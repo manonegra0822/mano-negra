@@ -1,58 +1,64 @@
 {
-  "actualizado": "2026-11-28T12:53:42-03:00",
+  "actualizado": "2026-11-28T19:53:24-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 97,
           "ejemplos": [
-            "Llegará el Gran Festival de The Beatles a la GAM con jornada de conciertos gratu",
-            "Perdió más de 100 kilos, se operó para retirar la piel sobrante y ahora podría s",
-            "Deporte, paseos en familia y un viaje a Ceuta: así pasan los candidatos la jorna"
+            "México mantiene firme su compromiso contra el crimen organizado, afirma Roberto ",
+            "EN VIVO Quindío vs. Boca Juniors de Cali, final Primera B: minuto a minuto de la",
+            "Alerta roja por frío y lluvia extrema: cómo proteger a niños, adultos mayores y "
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Los errores diplomáticos de Quirno facilitaron la victoria del Reino Unido en el"
+            "El fundador de Binance reconoció que la “complacencia” de los líderes de la empr"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 80,
-      "aceptadas": 2,
+      "leidas": 90,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 71,
           "ejemplos": [
-            "Se retiró Ryduan Palermo, el hijo de Martín: “Hoy elijo otro camino y será con e",
-            "Franco Colapinto quedó 16° en la práctica 3 del Gran Premio de Qatar de Fórmula ",
-            "De qué murió Javier Lozano, periodista de TN y eltrece, a los 66 años"
+            "Palmeiras campeón: el equipo brasileño venció por 1-0 a Estudiantes en el estadi",
+            "El frío saludo entre Verón y Tapia tras la derrota de Estudiantes en la final de",
+            "El truco de la abuela con laurel y bicarbonato de sodio que es furor para dejar "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 8,
           "ejemplos": [
-            "La reacción de un exsecretario de Malvinas por el impacto que podría tener el fa",
-            "El Tribunal del Mar rechazó el reclamo argentino para frenar provisoriamente la ",
-            "Los 4 argumentos de la Argentina sobre el reclamo por Malvinas y las razones del"
+            "Hadad se bajó de la carrera presidencial por la suspensión de las PASO: “Cambiar",
+            "La demanda de precisión no crea su propia oferta",
+            "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno lamenta que siga la explotación petrolera en Malvinas, pero celebra "
+            "El Gobierno anunció que ya hay más de 65 empresas y personas sancionadas por ope"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Milei dijo “no tener interés” en ir a la jura de Lula y lo calificó de “ladrón” "
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Las jubilaciones docentes subirán en diciembre entre 3% y 5,44% y los nuevos mon"
+            "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el transp"
           ]
         }
       }
@@ -88,9 +94,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
-            "El Tribunal del Mar rechazó el pedido argentino para frenar la explotación petro",
-            "Fallo del Tribunal del Mar: Londres celebró la decisión",
-            "Exitos y más éxitos"
+            "Tan amarrete como efectivo: Palmeiras derrotó a Estudiantes y se quedó con la Co",
+            "Exitos y más éxitos",
+            "La tercera vía electoral, en construcción"
           ]
         }
       }
@@ -98,14 +104,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 11,
           "ejemplos": [
-            "Córdoba tendrá un fin de semana caluroso: las máximas llegarán a 35°C",
-            "Estudiantes movilizó a 40.000 hinchas a Montevideo para la final",
-            "Incendio en una vivienda de Córdoba: rescataron a un perro y un gato"
+            "Estudiantes cayó ante Palmeiras en la final de la Libertadores",
+            "Propuestas culturales y recreativas en el Parque Las Heras Elisa y el Paseo Suqu",
+            "Colapinto quedó eliminado de la Q3 y largará décimocuarto en el GP de Qatar"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -119,10 +125,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 19,
+      "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 24,
+          "cantidad": 19,
           "ejemplos": [
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
             "Los argentinos compraron más de USD 3.000 millones en octubre",
@@ -143,11 +149,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 34,
+          "cantidad": 46,
           "ejemplos": [
-            "Diego Santilli desmintió los “30.000 terroristas” de Javier Milei y aclaró que e",
-            "La CGT confirmó una nueva medida de fuerza contra el Gobierno y evalúa realizar ",
-            "Punta del Este: Cipriani anunció la agenda de temporada con gastronomía, música "
+            "El Gobierno renovó vencimientos por más de $25 billones y no liberó pesos al mer",
+            "Consumo: la Cámara Argentina de Comercio midió un leve aumento en octubre",
+            "Provincia de Córdoba: oficializan el nombramiento de magistrados “reemplazantes”"
           ]
         }
       }
@@ -155,27 +161,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 17,
           "ejemplos": [
-            "Estudiantes y Palmeiras van por la Copa Libertadores: hora y dónde ver la final",
-            "Ford Ranger Tremor: cómo será la nueva pick-up que se fabricará en Argentina y l",
-            "Malvinas: el Tribunal del Mar rechazó el pedido argentino para frenar la explota"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Lobo Medina: filtran audio con pedido de 15 mil dólares",
-            "España: se esperan unas elecciones muy reñidas"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La nueva ley de ludopatía obliga a 10 clubes de la Liga Profesional a revisar su"
+            "Palmeiras venció a Estudiantes y Ramón Sosa le dio la cuarta Libertadores",
+            "Video: la espectacular maniobra de Colapinto para esquivar a Stroll y su respues",
+            "Russell hizo la pole en Qatar y Colapinto partirá desde el puesto 14"
           ]
         }
       }
@@ -195,22 +188,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 14,
+      "aceptadas": 11,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 18,
           "ejemplos": [
-            "Instituto, a todo o nada contra River por un lugar en la semifinal",
-            "Curaçao: la isla que conquista con sus colores, su cultura y sus sonrisas",
-            "Detuvieron en Bell Ville a tres sospechosos por balear a un comerciante de Villa"
+            "“Pinsiroli quiere colaborar con la Justicia y que la causa no quede cajoneada”",
+            "Maximiliano Hairabedian: “El lavado de activos agravado tiene una pena mínima de",
+            "Funes el memorioso ha regresado y los senderos ya no se bifurcan: llegan hasta e"
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 21,
           "ejemplos": [
-            "Ricardo Mazzuchi y Jorge Saieg: renuncia, sumario e imputaciones penales y un al",
-            "Stellantis reclama más impuestos a los autos importados: “No es suficiente” para",
-            "Luque se prepara para la Fiesta del Reencuentro con música, danzas y actividades"
+            "Massa en Córdoba: “Necesitamos ciencia y pensamiento autónomo para que también l",
+            "RIU cumple un objetivo histórico con la compra de su primer hotel en Barcelona",
+            "\"Quedamos en medio de una disputa política\": el reclamo de los organizadores del"
           ]
         }
       }
