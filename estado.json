@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-29T07:53:53-03:00",
+  "actualizado": "2026-11-29T12:53:35-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,47 +7,61 @@
       "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 97,
           "ejemplos": [
-            "El Niño reaviva el miedo a los hongos venenosos en California: cuatro muertos y ",
-            "Patxi López: \"Hoy no es un día para quedarse en casa si somos conscientes de tod",
-            "Prohens llama a la participación de toda la ciudadanía en unas elecciones \"trasc"
+            "Ministro de Vivienda recomienda a afectados por las lluvias que “suban sus perte",
+            "Franco Colapinto larga desde el puesto 14 el Gran Premio de Qatar de la Fórmula ",
+            "Kate Middleton rompe a llorar al escuchar los mensajes de sus hijos en su docume"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Cómo funciona el programa creado en la Argentina para dar una segunda vida a las",
+            "La CGT ratificó una protesta antes de fin de año y advirtió que puede terminar e"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Mayans cuestionó a Quirno tras el fallo del Tribunal del Mar: “No entiende nada "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
-      "aceptadas": 5,
+      "leidas": 96,
+      "aceptadas": 13,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 75,
+          "cantidad": 71,
           "ejemplos": [
-            "El Abierto de Palermo frente a una chance inédita: La Zeta-Kazak puede ser final",
-            "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las ",
-            "Hay alerta amarilla por tormentas y calor extremo para este domingo 29 de noviem"
+            "Cambian las reglas del Uscis y a partir del 21 de diciembre se separará el permi",
+            "Los Pumas derrotaron a Escocia por 34-26 y se quedaron con el séptimo puesto del",
+            "Chau al clásico de jamón y queso: tres rellenos salados y originales para lucirs"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 8,
           "ejemplos": [
-            "Quién es Florencia Sartirana: de las finanzas de la AFA a los negocios bajo sosp",
-            "La mujer de Toviggino cobra desde 2023 una comisión por todos los partidos de la",
-            "Milagros Gismondi: “Hoy todavía hay más dudas que certezas con respecto al progr"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo ",
-            "¿Se puede competir con China? Qué caminos están tomando las empresas para enfren"
+            "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más g",
+            "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
+            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026"
           ]
         },
         "sin ancla argentina": {
+          "cantidad": 3,
+          "ejemplos": [
+            "A cuánto llega la jubilación mínima en diciembre de 2026",
+            "Fecha límite: hasta qué día me pueden pagar el aguinaldo en diciembre 2026",
+            "Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se co"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Actividad económica: una opción razonable para tomar que no estará disponible en"
+            "Paritaria con aumento: cuánto gana el personal de la Policía Federal Argentina e"
           ]
         }
       }
@@ -58,33 +72,33 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Desobedecer la sangre",
-            "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm",
-            "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho"
+            "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm"
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 8,
           "ejemplos": [
+            "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho",
             "San Isidro-La Quintana: un conflicto inmobiliario pone en discusión el ordenamie",
-            "Córdoba: capital de la música en vivo",
-            "“¿Por qué marchan?”: el orgullo como resistencia, memoria y disputa"
+            "Córdoba: capital de la música en vivo"
           ]
         }
       }
     },
     {
       "medio": "Página/12",
-      "leidas": 4,
+      "leidas": 6,
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "Oídos muy sordos para la prédica del Papa",
-            "Pésima jugada diplomática ante el Tribunal del Mar sobre Malvinas"
+            "Pésima jugada diplomática ante el Tribunal del Mar sobre Malvinas",
+            "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio pol",
+            "Franco Colapinto en la Fórmula 1 por el GP de Qatar: la carrera, minuto a minuto"
           ]
         },
         "otro país": {
@@ -98,14 +112,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 13,
           "ejemplos": [
-            "River Plate fue demasiado para Instituto y terminó en cuartos el sueño de la Glo",
-            "Cáritas Córdoba lanza su Colecta de Navidad para acompañar a 20.000 familias",
-            "Santa Catalina, un Punto Azul para envejecer en comunidad"
+            "Rescataron una lampalagua de 2,20 metros en el ingreso a San Francisco del Chaña",
+            "Incendio en una escuela de Santa Fe: dejaron una amenaza de muerte en el pizarró",
+            "Epec programó cortes de luz para este domingo"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "España llega a las elecciones atravesada por la polarización y el deterioro del "
           ]
         }
       }
@@ -113,10 +133,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 9,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 5,
           "ejemplos": [
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
             "Los argentinos compraron más de USD 3.000 millones en octubre",
@@ -124,11 +144,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 62,
+          "cantidad": 67,
           "ejemplos": [
-            "Malvinas: Tribunal del Mar resolverá pedido argentino para frenar la explotación",
-            "El oficialismo aprobó el Presupuesto en Diputados y perdió un artículo clave vin",
-            "Paritarias: Llaryora oficializó combo de más de $300 mil millones de mejoras a e"
+            "Alivio en los mercados: suben acciones y bonos argentinos, y el riesgo país perf",
+            "Los cócteles con café ganan terreno entre los jóvenes",
+            "Casi 6 de cada 10 argentinos eligen apps y billeteras digitales por su rapidez y"
           ]
         }
       }
@@ -136,14 +156,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 19,
           "ejemplos": [
-            "River eliminó a Instituto en Alta Córdoba y terminó con el sueño de la Gloria",
-            "Cuánto cuesta la Honda Tornado y qué cambios tendrá la nueva versión que llegará",
-            "De relatar desde un cerro a la Libertadores: la historia de Cliver y un sueño cu"
+            "EN VIVO | Colapinto larga 14° en Qatar: seguí la carrera de Fórmula 1",
+            "Río Cuarto: un auto chocó contra un árbol y hay cinco personas heridas",
+            "Boca y Gimnasia definen un lugar entre los cuatro mejores del Torneo Clausura"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "España: gran incremento de la participación en las elecciones generales"
           ]
         }
       }
@@ -154,7 +180,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -163,10 +189,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 10,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 14,
           "ejemplos": [
             "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
             "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
@@ -174,11 +200,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 19,
+          "cantidad": 29,
           "ejemplos": [
-            "Cómo cerró la paritaria el SEP: bonos de $150 mil y 2% mensual hasta agosto de 2",
-            "Clima en Córdoba: cómo estará el tiempo este viernes 27 de noviembre y cuándo vu",
-            "Daños estimados en $620 millones: cómo se recuperó San Francisco tras una semana"
+            "La Iglesia de Córdoba celebra la ley de ludopatía y advierte que “sin reglamenta",
+            "El Niño en Córdoba: Mendiolaza prepara un operativo especial ante posibles lluvi",
+            "\"Casi sexto\": Clausuraron 8 fiestas clandestinas en Córdoba y con unos 1.200 men"
           ]
         }
       }
