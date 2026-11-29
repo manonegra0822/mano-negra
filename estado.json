@@ -1,23 +1,17 @@
 {
-  "actualizado": "2026-11-28T19:53:24-03:00",
+  "actualizado": "2026-11-29T07:53:53-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "México mantiene firme su compromiso contra el crimen organizado, afirma Roberto ",
-            "EN VIVO Quindío vs. Boca Juniors de Cali, final Primera B: minuto a minuto de la",
-            "Alerta roja por frío y lluvia extrema: cómo proteger a niños, adultos mayores y "
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El fundador de Binance reconoció que la “complacencia” de los líderes de la empr"
+            "El Niño reaviva el miedo a los hongos venenosos en California: cuatro muertos y ",
+            "Patxi López: \"Hoy no es un día para quedarse en casa si somos conscientes de tod",
+            "Prohens llama a la participación de toda la ciudadanía en unas elecciones \"trasc"
           ]
         }
       }
@@ -25,40 +19,35 @@
     {
       "medio": "La Nación",
       "leidas": 90,
-      "aceptadas": 8,
+      "aceptadas": 5,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 71,
+          "cantidad": 75,
           "ejemplos": [
-            "Palmeiras campeón: el equipo brasileño venció por 1-0 a Estudiantes en el estadi",
-            "El frío saludo entre Verón y Tapia tras la derrota de Estudiantes en la final de",
-            "El truco de la abuela con laurel y bicarbonato de sodio que es furor para dejar "
+            "El Abierto de Palermo frente a una chance inédita: La Zeta-Kazak puede ser final",
+            "Elecciones España 2026, EN VIVO: Sánchez y Feijóo disputan la presidencia y las ",
+            "Hay alerta amarilla por tormentas y calor extremo para este domingo 29 de noviem"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 7,
           "ejemplos": [
-            "Hadad se bajó de la carrera presidencial por la suspensión de las PASO: “Cambiar",
-            "La demanda de precisión no crea su propia oferta",
-            "El Niño: del calor agobiante a las heladas, advierten sobre fenómenos extremos"
+            "Quién es Florencia Sartirana: de las finanzas de la AFA a los negocios bajo sosp",
+            "La mujer de Toviggino cobra desde 2023 una comisión por todos los partidos de la",
+            "Milagros Gismondi: “Hoy todavía hay más dudas que certezas con respecto al progr"
           ]
         },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "El Gobierno anunció que ya hay más de 65 empresas y personas sancionadas por ope"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Milei dijo “no tener interés” en ir a la jura de Lula y lo calificó de “ladrón” "
+            "Seis de cada diez pesos ya tienen dueño: la política se grita y se pelea por lo ",
+            "¿Se puede competir con China? Qué caminos están tomando las empresas para enfren"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el transp"
+            "Actividad económica: una opción razonable para tomar que no estará disponible en"
           ]
         }
       }
@@ -88,15 +77,20 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 2,
+      "leidas": 4,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 2,
           "ejemplos": [
-            "Tan amarrete como efectivo: Palmeiras derrotó a Estudiantes y se quedó con la Co",
-            "Exitos y más éxitos",
-            "La tercera vía electoral, en construcción"
+            "Oídos muy sordos para la prédica del Papa",
+            "Pésima jugada diplomática ante el Tribunal del Mar sobre Malvinas"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Ministro de Economía se busca (y no se encuentra)"
           ]
         }
       }
@@ -104,20 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 13,
           "ejemplos": [
-            "Estudiantes cayó ante Palmeiras en la final de la Libertadores",
-            "Propuestas culturales y recreativas en el Parque Las Heras Elisa y el Paseo Suqu",
-            "Colapinto quedó eliminado de la Q3 y largará décimocuarto en el GP de Qatar"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El exministro de Economía de Paraguay se entregó y quedó detenido"
+            "River Plate fue demasiado para Instituto y terminó en cuartos el sueño de la Glo",
+            "Cáritas Córdoba lanza su Colecta de Navidad para acompañar a 20.000 familias",
+            "Santa Catalina, un Punto Azul para envejecer en comunidad"
           ]
         }
       }
@@ -125,35 +113,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 12,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 9,
           "ejemplos": [
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
             "Los argentinos compraron más de USD 3.000 millones en octubre",
             "Córdoba designó nuevos escribanos titulares para cubrir registros notariales vac"
           ]
         },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Las acciones de Embraer caen tras la amenaza de Trump de imponer aranceles a los",
-            "¿Exportaciones de Malvinas al Pacífico? Empresa chilena quiere hacer la ruta com"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Se concretó la séptima fase de la operación internacional “Aliados por la Infanc"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 46,
+          "cantidad": 62,
           "ejemplos": [
-            "El Gobierno renovó vencimientos por más de $25 billones y no liberó pesos al mer",
-            "Consumo: la Cámara Argentina de Comercio midió un leve aumento en octubre",
-            "Provincia de Córdoba: oficializan el nombramiento de magistrados “reemplazantes”"
+            "Malvinas: Tribunal del Mar resolverá pedido argentino para frenar la explotación",
+            "El oficialismo aprobó el Presupuesto en Diputados y perdió un artículo clave vin",
+            "Paritarias: Llaryora oficializó combo de más de $300 mil millones de mejoras a e"
           ]
         }
       }
@@ -166,9 +141,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Palmeiras venció a Estudiantes y Ramón Sosa le dio la cuarta Libertadores",
-            "Video: la espectacular maniobra de Colapinto para esquivar a Stroll y su respues",
-            "Russell hizo la pole en Qatar y Colapinto partirá desde el puesto 14"
+            "River eliminó a Instituto en Alta Córdoba y terminó con el sueño de la Gloria",
+            "Cuánto cuesta la Honda Tornado y qué cambios tendrá la nueva versión que llegará",
+            "De relatar desde un cerro a la Libertadores: la historia de Cliver y un sueño cu"
           ]
         }
       }
@@ -188,22 +163,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 21,
           "ejemplos": [
-            "“Pinsiroli quiere colaborar con la Justicia y que la causa no quede cajoneada”",
-            "Maximiliano Hairabedian: “El lavado de activos agravado tiene una pena mínima de",
-            "Funes el memorioso ha regresado y los senderos ya no se bifurcan: llegan hasta e"
+            "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
+            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
+            "Marcos López debuta como actor en Córdoba e inaugura una muestra en el Palacio D"
           ]
         },
         "muy vieja": {
-          "cantidad": 21,
+          "cantidad": 19,
           "ejemplos": [
-            "Massa en Córdoba: “Necesitamos ciencia y pensamiento autónomo para que también l",
-            "RIU cumple un objetivo histórico con la compra de su primer hotel en Barcelona",
-            "\"Quedamos en medio de una disputa política\": el reclamo de los organizadores del"
+            "Cómo cerró la paritaria el SEP: bonos de $150 mil y 2% mensual hasta agosto de 2",
+            "Clima en Córdoba: cómo estará el tiempo este viernes 27 de noviembre y cuándo vu",
+            "Daños estimados en $620 millones: cómo se recuperó San Francisco tras una semana"
           ]
         }
       }
