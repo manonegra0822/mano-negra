@@ -1,67 +1,51 @@
 {
-  "actualizado": "2026-11-29T12:53:35-03:00",
+  "actualizado": "2026-11-29T19:53:29-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 98,
           "ejemplos": [
-            "Ministro de Vivienda recomienda a afectados por las lluvias que “suban sus perte",
-            "Franco Colapinto larga desde el puesto 14 el Gran Premio de Qatar de la Fórmula ",
-            "Kate Middleton rompe a llorar al escuchar los mensajes de sus hijos en su docume"
+            "Solicitan a la Suprema Corte atraer el caso de Norma Romero por presunta violenc",
+            "Un PSC a la baja gana en Cataluña, donde ERC se dispara y el PP sube al tercer p",
+            "Otegi avisa de \"escenarios no deseados\" y dice a PP y Vox que no \"doblarán\" a lo"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Cómo funciona el programa creado en la Argentina para dar una segunda vida a las",
-            "La CGT ratificó una protesta antes de fin de año y advirtió que puede terminar e"
-          ]
-        },
-        "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Mayans cuestionó a Quirno tras el fallo del Tribunal del Mar: “No entiende nada "
+            "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 96,
-      "aceptadas": 13,
+      "leidas": 95,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 71,
+          "cantidad": 85,
           "ejemplos": [
-            "Cambian las reglas del Uscis y a partir del 21 de diciembre se separará el permi",
-            "Los Pumas derrotaron a Escocia por 34-26 y se quedaron con el séptimo puesto del",
-            "Chau al clásico de jamón y queso: tres rellenos salados y originales para lucirs"
+            "Quién ganó las elecciones generales de España 2026",
+            "Quién es Alberto Núñez Feijóo, el líder paciente de Galicia que quedó a un paso ",
+            "Resultados de las Elecciones en España: ganó el PP de Alberto Núñez Feijóo y pod"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno salió a festejar la performance de Vox, mientras que Pro celebró que"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 2,
           "ejemplos": [
             "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más g",
-            "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
-            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 3,
-          "ejemplos": [
-            "A cuánto llega la jubilación mínima en diciembre de 2026",
-            "Fecha límite: hasta qué día me pueden pagar el aguinaldo en diciembre 2026",
-            "Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se co"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Paritaria con aumento: cuánto gana el personal de la Policía Federal Argentina e"
+            "“El diario íntimo del papa Francisco”, un recorrido por las dimensiones más pers"
           ]
         }
       }
@@ -93,18 +77,18 @@
       "leidas": 6,
       "aceptadas": 1,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Pésima jugada diplomática ante el Tribunal del Mar sobre Malvinas",
-            "Una joven murió en una comisaría porteña y la familia denuncia un “femicidio pol",
-            "Franco Colapinto en la Fórmula 1 por el GP de Qatar: la carrera, minuto a minuto"
-          ]
-        },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Ministro de Economía se busca (y no se encuentra)"
+            "Resultados elecciones en España: se disputa la nueva presidencia"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 4,
+          "ejemplos": [
+            "Paraguay: El escándalo en Ueno Bank revela lazos con empresas israelíes",
+            "“Tengo tres patrias, pero en todas soy extranjero”",
+            "Los territorios perdidos de Olga Ravn"
           ]
         }
       }
@@ -112,20 +96,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "Rescataron una lampalagua de 2,20 metros en el ingreso a San Francisco del Chaña",
-            "Incendio en una escuela de Santa Fe: dejaron una amenaza de muerte en el pizarró",
-            "Epec programó cortes de luz para este domingo"
+            "Sin fondos ni acuerdos, se agrava la crisis de Pauny y sigue la toma",
+            "Seis muestras y un encuentro con artistas en el Museo Genaro Pérez",
+            "Instituto mira a 2027 tras River: la renovación de Flores y el futuro de Luna"
           ]
         },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "España llega a las elecciones atravesada por la polarización y el deterioro del "
+            "El PP y Vox consolidan su ventaja y quedan en posición de formar Gobierno en Esp",
+            "Israel no logra avanzar hacia un gobierno de unidad"
           ]
         }
       }
@@ -133,22 +118,26 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 8,
+      "aceptadas": 5,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 5,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
-            "Los argentinos compraron más de USD 3.000 millones en octubre",
-            "Córdoba designó nuevos escribanos titulares para cubrir registros notariales vac"
+            "Elecciones en España: récord histórico de participación en las primeras cinco ho"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes "
           ]
         },
         "muy vieja": {
-          "cantidad": 67,
+          "cantidad": 73,
           "ejemplos": [
-            "Alivio en los mercados: suben acciones y bonos argentinos, y el riesgo país perf",
-            "Los cócteles con café ganan terreno entre los jóvenes",
-            "Casi 6 de cada 10 argentinos eligen apps y billeteras digitales por su rapidez y"
+            "El mes pasado hubo récord histórico de exportaciones agroindustriales",
+            "Los argentinos compraron más de USD 3.000 millones en octubre",
+            "Córdoba designó nuevos escribanos titulares para cubrir registros notariales vac"
           ]
         }
       }
@@ -161,9 +150,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
-            "EN VIVO | Colapinto larga 14° en Qatar: seguí la carrera de Fórmula 1",
-            "Río Cuarto: un auto chocó contra un árbol y hay cinco personas heridas",
-            "Boca y Gimnasia definen un lugar entre los cuatro mejores del Torneo Clausura"
+            "El SUV chino de siete pasajeros que ahora cuesta menos de US$30.000",
+            "España: cerraron los colegios electorales y comenzó el escrutinio",
+            "Driussi mostró cómo le quedó el tobillo tras la patada de Alarcón y lanzó un men"
           ]
         },
         "otro país": {
@@ -189,10 +178,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 7,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 12,
           "ejemplos": [
             "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
             "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
@@ -200,11 +189,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 34,
           "ejemplos": [
-            "La Iglesia de Córdoba celebra la ley de ludopatía y advierte que “sin reglamenta",
-            "El Niño en Córdoba: Mendiolaza prepara un operativo especial ante posibles lluvi",
-            "\"Casi sexto\": Clausuraron 8 fiestas clandestinas en Córdoba y con unos 1.200 men"
+            "La Libertad Avanza mide el impactode la rosca porteña de De Loredo",
+            "Detuvieron en Bell Ville a tres sospechosos por balear a un comerciante de Villa",
+            "Tras la imputación de “Cañito” Flores, la UCR reclama a Prunotto anular los cont"
           ]
         }
       }
