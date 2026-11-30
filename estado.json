@@ -1,62 +1,54 @@
 {
-  "actualizado": "2026-11-30T07:53:53-03:00",
+  "actualizado": "2026-11-30T12:53:30-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 96,
           "ejemplos": [
-            "Gimena Accardi habló sobre su relación con Andrés Gil luego de los rumores de af",
-            "Elecciones generales España 2026, en directo | Las reacciones a la dimisión de P",
-            "Urtasun reconoce que la \"división\" ha penalizado a las izquierdas este 29N"
+            "España reactiva la prevención de la gripe aviar y confina las aves en unos mil m",
+            "Podemos inicia un proceso de \"reflexión y reorganización\" sobre su futuro tras e",
+            "México empata con Argentina 1-1 EN VIVO: sigue el minuto a minuto de los diecise"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "¿La caída del precio de Bitcoin anticipa la muerte del sueño cripto o una nueva "
+            "Aterrizó el primer vuelo directo de El Al entre Israel y la Argentina y su titul"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 95,
-      "aceptadas": 7,
+      "leidas": 91,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 78,
+          "cantidad": 69,
           "ejemplos": [
-            "Quién ganó las elecciones generales de España 2026",
-            "La reacción de los mercados en Europa tras el triunfo de la derecha en España",
-            "La IA definió la playa de Uruguay que hay que visitar este verano y nadie se esp"
+            "La Matanza: lo persiguieron para robarle la moto, no lo alcanzaron y lo asesinar",
+            "Un taxista arrastró varios metros a un automovilista tras una pelea de tránsito ",
+            "La derrota de Pedro Sánchez profundiza el giro a la derecha en Europa y deja a u"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 12,
           "ejemplos": [
-            "China: las supermáquinas para el agro, la minería y el petróleo y gas que antici",
-            "Solo en Off | Con acento italiano, Angelici busca convertirse en dirigente for e",
-            "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más g"
+            "Kenneth Rozenberg: “La Argentina tiene muchas oportunidades”",
+            "Cómo es Alquinta, una de las estancias de Lázaro Báez que la Justicia le cedió a",
+            "La startup argentina que busca hacer rentable el delivery para los restaurantes"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
-            "El Gobierno confirmó el bono previsional de diciembre para jubilados y pensionad",
-            "Tras la disputa presupuestaria por los fondos universitarios, se reactivó la int",
-            "El oficialismo se encamina a una derrota por el financiamiento universitario y e"
-          ]
-        },
-        "otro país": {
-          "cantidad": 3,
-          "ejemplos": [
-            "El Gobierno salió a festejar la performance de Vox, mientras que Pro celebró que",
-            "Pese a la derrota, Santilli consideró “altamente favorable” el fallo del Tribuna",
-            "Panamá será sede del II Foro Eurolatino de Economía sobre comercio y competitivi"
+            "Un grupo de organizaciones alerta sobre el amordazamiento de voces críticas en e",
+            "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el agua, ",
+            "El gasto silencioso que se come tu sueldo: suscripciones, apps y cuotas que no v"
           ]
         }
       }
@@ -67,14 +59,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "Desobedecer la sangre",
-            "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm"
+            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
+            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil",
+            "Desobedecer la sangre"
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 6,
           "ejemplos": [
             "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho",
             "San Isidro-La Quintana: un conflicto inmobiliario pone en discusión el ordenamie",
@@ -86,20 +79,20 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 5,
+          "ejemplos": [
+            "El Adornigate no tiene fin: Nuevos gastos de tarjeta bajo sospecha",
+            "Caso Micaela García: condenaron a Néstor Pavón a prisión perpetua",
+            "Lo despidieron y a los pocos días murió de un ataque al corazón"
+          ]
+        },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "España: Feijóo gana las elecciones, pero necesita a Vox para gobernar"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Regresión autoritaria y antisocial en la España que se viene",
-            "El Adornigate no tiene fin: Nuevos gastos de tarjeta bajo sospecha",
-            "Los operativos antipiquetes también son anticomercios"
+            "Resultados elecciones en España: la renuncia de Pedro Sánchez al PSOE y la trans"
           ]
         }
       }
@@ -107,20 +100,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 14,
           "ejemplos": [
-            "Los setenta no son el futuro de nadie",
-            "La Provincia ofreció a los docentes un 22% de suba garantizada y un bono de $270",
-            "Walter Garrone, del Atenas de los títulos a una misión que cambió su vida"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La derecha internacional celebró la victoria de Feijóo en España"
+            "“Casi Sexto”: desactivaron nueve fiestas clandestinas con más de 2.300 personas",
+            "El Seminario Nora Irinova presentara “El cascanueces”",
+            "La Caminera permitirá pagar multas con trabajo comunitario y reducirá un 40% las"
           ]
         }
       }
@@ -128,29 +115,30 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 10,
+      "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 11,
           "ejemplos": [
+            "Ganó la derecha en España: se impuso el Partido Popular y podrá gobernar con may",
             "Presentan un libro que analiza problemáticas de los docentes",
-            "La IA va por delante del derecho hispanoamericano",
-            "Infartos a los 30: especialistas advierten que cada vez atienden a más pacientes"
+            "La IA va por delante del derecho hispanoamericano"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
+            "Pedro Sánchez dimitió como secretario general del PSOE, luego de la derrota",
             "Elecciones en España: el Partido Popular ganó y podrá gobernar con mayoría absol",
             "Elecciones en España: récord histórico de participación en las primeras cinco ho"
           ]
         },
         "muy vieja": {
-          "cantidad": 57,
+          "cantidad": 54,
           "ejemplos": [
-            "Paritarias: oferta a UEPC incluye 22% de suba garantizada, bono de $270 mil y so",
-            "El mes pasado hubo récord histórico de exportaciones agroindustriales",
-            "Los argentinos compraron más de USD 3.000 millones en octubre"
+            "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
+            "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frena",
+            "Fin de semana largo de diciembre 2026: cómo se pagan el lunes 7 y el martes 8 se"
           ]
         }
       }
@@ -158,20 +146,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 16,
           "ejemplos": [
-            "La agenda cultural de Córdoba: cine, muestras, libros, música y teatro para desp",
-            "Lexus TX1: así es la extrema pickup basada en Tacoma",
-            "Argentina venció a Canadá y clasificó al Mundial de básquet 2027"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Elecciones en España: ganó la derecha y Pedro Sánchez dejará el poder"
+            "Córdoba reduce las multas de la Policía Caminera y se podrán pagar con trabajo c",
+            "Final caliente en Córdoba: Juniors venció a Defensores y jugará por el título re",
+            "Argentina busca el pase a los octavos de final del Mundial Sub-17 ante México"
           ]
         }
       }
@@ -191,22 +173,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 7,
+      "aceptadas": 11,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 19,
           "ejemplos": [
-            "Córdoba, rehén de la corrupción: los vecinos pagan la cuenta",
-            "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
-            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás "
+            "Aurelio García Elorrio: “Córdoba necesita un frente de alternancia para frenar l",
+            "Qué cambia en las multas de la Policía Caminera: descuento del 40%, trabajo comu",
+            "Driussi mostró las secuelas de la patada de Alarcón y lanzó una ironía contra el"
           ]
         },
         "muy vieja": {
-          "cantidad": 31,
+          "cantidad": 20,
           "ejemplos": [
-            "Curaçao: la isla que conquista con sus colores, su cultura y sus sonrisas",
-            "La Libertad Avanza mide el impactode la rosca porteña de De Loredo",
-            "Detuvieron en Bell Ville a tres sospechosos por balear a un comerciante de Villa"
+            "Instituto, a todo o nada contra River por un lugar en la semifinal",
+            "Paritaria docente en Córdoba: bono navideño de $270 mil y subas de hasta el 58%",
+            "Curaçao: la isla que conquista con sus colores, su cultura y sus sonrisas"
           ]
         }
       }
