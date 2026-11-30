@@ -1,23 +1,23 @@
 {
-  "actualizado": "2026-11-29T19:53:29-03:00",
+  "actualizado": "2026-11-30T07:53:53-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 99,
           "ejemplos": [
-            "Solicitan a la Suprema Corte atraer el caso de Norma Romero por presunta violenc",
-            "Un PSC a la baja gana en Cataluña, donde ERC se dispara y el PP sube al tercer p",
-            "Otegi avisa de \"escenarios no deseados\" y dice a PP y Vox que no \"doblarán\" a lo"
+            "Gimena Accardi habló sobre su relación con Andrés Gil luego de los rumores de af",
+            "Elecciones generales España 2026, en directo | Las reacciones a la dimisión de P",
+            "Urtasun reconoce que la \"división\" ha penalizado a las izquierdas este 29N"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Se profundiza la crisis de un sector clave del agro: desplome de ventas, aumento"
+            "¿La caída del precio de Bitcoin anticipa la muerte del sueño cripto o una nueva "
           ]
         }
       }
@@ -28,24 +28,35 @@
       "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 85,
+          "cantidad": 78,
           "ejemplos": [
             "Quién ganó las elecciones generales de España 2026",
-            "Quién es Alberto Núñez Feijóo, el líder paciente de Galicia que quedó a un paso ",
-            "Resultados de las Elecciones en España: ganó el PP de Alberto Núñez Feijóo y pod"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno salió a festejar la performance de Vox, mientras que Pro celebró que"
+            "La reacción de los mercados en Europa tras el triunfo de la derecha en España",
+            "La IA definió la playa de Uruguay que hay que visitar este verano y nadie se esp"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más g",
-            "“El diario íntimo del papa Francisco”, un recorrido por las dimensiones más pers"
+            "China: las supermáquinas para el agro, la minería y el petróleo y gas que antici",
+            "Solo en Off | Con acento italiano, Angelici busca convertirse en dirigente for e",
+            "A los 83 años, José Benito “Beno” Bustingorri repasa una vida a pleno: “Lo más g"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 3,
+          "ejemplos": [
+            "El Gobierno confirmó el bono previsional de diciembre para jubilados y pensionad",
+            "Tras la disputa presupuestaria por los fondos universitarios, se reactivó la int",
+            "El oficialismo se encamina a una derrota por el financiamiento universitario y e"
+          ]
+        },
+        "otro país": {
+          "cantidad": 3,
+          "ejemplos": [
+            "El Gobierno salió a festejar la performance de Vox, mientras que Pro celebró que",
+            "Pese a la derrota, Santilli consideró “altamente favorable” el fallo del Tribuna",
+            "Panamá será sede del II Foro Eurolatino de Economía sobre comercio y competitivi"
           ]
         }
       }
@@ -80,15 +91,15 @@
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Resultados elecciones en España: se disputa la nueva presidencia"
+            "España: Feijóo gana las elecciones, pero necesita a Vox para gobernar"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
-            "Paraguay: El escándalo en Ueno Bank revela lazos con empresas israelíes",
-            "“Tengo tres patrias, pero en todas soy extranjero”",
-            "Los territorios perdidos de Olga Ravn"
+            "Regresión autoritaria y antisocial en la España que se viene",
+            "El Adornigate no tiene fin: Nuevos gastos de tarjeta bajo sospecha",
+            "Los operativos antipiquetes también son anticomercios"
           ]
         }
       }
@@ -99,18 +110,17 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "Sin fondos ni acuerdos, se agrava la crisis de Pauny y sigue la toma",
-            "Seis muestras y un encuentro con artistas en el Museo Genaro Pérez",
-            "Instituto mira a 2027 tras River: la renovación de Flores y el futuro de Luna"
+            "Los setenta no son el futuro de nadie",
+            "La Provincia ofreció a los docentes un 22% de suba garantizada y un bono de $270",
+            "Walter Garrone, del Atenas de los títulos a una misión que cambió su vida"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El PP y Vox consolidan su ventaja y quedan en posición de formar Gobierno en Esp",
-            "Israel no logra avanzar hacia un gobierno de unidad"
+            "La derecha internacional celebró la victoria de Feijóo en España"
           ]
         }
       }
@@ -118,26 +128,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 5,
+      "aceptadas": 10,
       "descartadas": {
-        "otro país": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 11,
           "ejemplos": [
+            "Presentan un libro que analiza problemáticas de los docentes",
+            "La IA va por delante del derecho hispanoamericano",
+            "Infartos a los 30: especialistas advierten que cada vez atienden a más pacientes"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Elecciones en España: el Partido Popular ganó y podrá gobernar con mayoría absol",
             "Elecciones en España: récord histórico de participación en las primeras cinco ho"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes "
-          ]
-        },
         "muy vieja": {
-          "cantidad": 73,
+          "cantidad": 57,
           "ejemplos": [
+            "Paritarias: oferta a UEPC incluye 22% de suba garantizada, bono de $270 mil y so",
             "El mes pasado hubo récord histórico de exportaciones agroindustriales",
-            "Los argentinos compraron más de USD 3.000 millones en octubre",
-            "Córdoba designó nuevos escribanos titulares para cubrir registros notariales vac"
+            "Los argentinos compraron más de USD 3.000 millones en octubre"
           ]
         }
       }
@@ -145,20 +158,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 18,
           "ejemplos": [
-            "El SUV chino de siete pasajeros que ahora cuesta menos de US$30.000",
-            "España: cerraron los colegios electorales y comenzó el escrutinio",
-            "Driussi mostró cómo le quedó el tobillo tras la patada de Alarcón y lanzó un men"
+            "La agenda cultural de Córdoba: cine, muestras, libros, música y teatro para desp",
+            "Lexus TX1: así es la extrema pickup basada en Tacoma",
+            "Argentina venció a Canadá y clasificó al Mundial de básquet 2027"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "España: gran incremento de la participación en las elecciones generales"
+            "Elecciones en España: ganó la derecha y Pedro Sánchez dejará el poder"
           ]
         }
       }
@@ -178,22 +191,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 4,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 12,
           "ejemplos": [
+            "Córdoba, rehén de la corrupción: los vecinos pagan la cuenta",
             "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
-            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
-            "Marcos López debuta como actor en Córdoba e inaugura una muestra en el Palacio D"
+            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás "
           ]
         },
         "muy vieja": {
-          "cantidad": 34,
+          "cantidad": 31,
           "ejemplos": [
+            "Curaçao: la isla que conquista con sus colores, su cultura y sus sonrisas",
             "La Libertad Avanza mide el impactode la rosca porteña de De Loredo",
-            "Detuvieron en Bell Ville a tres sospechosos por balear a un comerciante de Villa",
-            "Tras la imputación de “Cañito” Flores, la UCR reclama a Prunotto anular los cont"
+            "Detuvieron en Bell Ville a tres sospechosos por balear a un comerciante de Villa"
           ]
         }
       }
