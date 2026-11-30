@@ -1,54 +1,60 @@
 {
-  "actualizado": "2026-11-30T12:53:30-03:00",
+  "actualizado": "2026-11-30T19:53:19-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 2,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 96,
-          "ejemplos": [
-            "España reactiva la prevención de la gripe aviar y confina las aves en unos mil m",
-            "Podemos inicia un proceso de \"reflexión y reorganización\" sobre su futuro tras e",
-            "México empata con Argentina 1-1 EN VIVO: sigue el minuto a minuto de los diecise"
-          ]
-        },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Aterrizó el primer vuelo directo de El Al entre Israel y la Argentina y su titul"
+            "Polémica en Córdoba: una madre cuestionó a un decano por su “discurso político” "
+          ]
+        },
+        "sección no permitida": {
+          "cantidad": 97,
+          "ejemplos": [
+            "Damon Albarn visitó a las Abuelas de Plaza de Mayo y le cantó a Estela de Carlot",
+            "Magistrados de la JEP protagonizaron fuerte choque con funcionario del Ministeri",
+            "El Consejo de Seguridad fracasó en designar al próximo Secretario General de la "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 91,
-      "aceptadas": 6,
+      "leidas": 89,
+      "aceptadas": 7,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 69,
+        "sin ancla argentina": {
+          "cantidad": 3,
           "ejemplos": [
-            "La Matanza: lo persiguieron para robarle la moto, no lo alcanzaron y lo asesinar",
-            "Un taxista arrastró varios metros a un automovilista tras una pelea de tránsito ",
-            "La derrota de Pedro Sánchez profundiza el giro a la derecha en Europa y deja a u"
+            "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las ",
+            "Polémica por las tasas: fueron a la Justicia y lograron que a un municipio le or",
+            "El Banco Central adquirió US$112 millones y evitó que noviembre sea el mes de me"
+          ]
+        },
+        "sección no permitida": {
+          "cantidad": 64,
+          "ejemplos": [
+            "El formulario I-20 del Uscis para un grupo de extranjeros que buscan permanecer ",
+            "“La pregunta no es si habrá incendios”: una chispa en Lago Puelo abrió la tempor",
+            "Cinco beneficios impensados de saltar la soga"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 14,
           "ejemplos": [
-            "Kenneth Rozenberg: “La Argentina tiene muchas oportunidades”",
-            "Cómo es Alquinta, una de las estancias de Lázaro Báez que la Justicia le cedió a",
-            "La startup argentina que busca hacer rentable el delivery para los restaurantes"
+            "Insfrán recurrió a la cláusula que permitió la reelección de Carlos Menem para j",
+            "La paradoja del atraso: por qué los países menos desarrollados podrían tener más",
+            "China: las supermáquinas para el agro, la minería y el petróleo y gas que antici"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 4,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Un grupo de organizaciones alerta sobre el amordazamiento de voces críticas en e",
-            "Los aumentos de diciembre, uno por uno: cuánto subirán la luz, el gas, el agua, ",
-            "El gasto silencioso que se come tu sueldo: suscripciones, apps y cuotas que no v"
+            "Tras el fallo del Tribunal del Mar, se dispararon las acciones de las petroleras"
           ]
         }
       }
@@ -79,20 +85,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 0,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 2,
           "ejemplos": [
-            "El Adornigate no tiene fin: Nuevos gastos de tarjeta bajo sospecha",
-            "Caso Micaela García: condenaron a Néstor Pavón a prisión perpetua",
-            "Lo despidieron y a los pocos días murió de un ataque al corazón"
+            "El Día Después: anatomía de una derrota y el deber de resistir",
+            "Spagnuolo sigue sin poder salir del país: la justicia volvió a rechazar un plant"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Resultados elecciones en España: la renuncia de Pedro Sánchez al PSOE y la trans"
+            "Elecciones en España: “No se puede decir que va a ser un gobierno de extrema der"
           ]
         }
       }
@@ -100,14 +105,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 9,
           "ejemplos": [
-            "“Casi Sexto”: desactivaron nueve fiestas clandestinas con más de 2.300 personas",
-            "El Seminario Nora Irinova presentara “El cascanueces”",
-            "La Caminera permitirá pagar multas con trabajo comunitario y reducirá un 40% las"
+            "Los adultos mayores de Córdoba son los principales usuarios de Uber Seniors",
+            "Sánchez renunció como líder del PSOE tras la derrota electoral",
+            "Un lobbista admitió pagos en negro de la droguería Suizo Argentina en la causa A"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "María Corina Machado presentó su plan de gobierno para Venezuela",
+            "Trump advirtió a Israel que no ataque a Irán hasta formar un nuevo Gobierno"
           ]
         }
       }
@@ -115,7 +127,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 12,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 11,
@@ -134,7 +146,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 54,
+          "cantidad": 52,
           "ejemplos": [
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
             "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frena",
@@ -146,14 +158,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 18,
           "ejemplos": [
-            "Córdoba reduce las multas de la Policía Caminera y se podrán pagar con trabajo c",
-            "Final caliente en Córdoba: Juniors venció a Defensores y jugará por el título re",
-            "Argentina busca el pase a los octavos de final del Mundial Sub-17 ante México"
+            "Argentina denuncia una operación aérea no autorizada entre Punta Arenas y las Is",
+            "CONOC SRL: los propietarios de la constructora irán a juicio por 206 estafas",
+            "Arte, música y danza: propuestas para disfrutar en espacios de la UNC"
           ]
         }
       }
@@ -173,22 +185,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 17,
           "ejemplos": [
-            "Aurelio García Elorrio: “Córdoba necesita un frente de alternancia para frenar l",
-            "Qué cambia en las multas de la Policía Caminera: descuento del 40%, trabajo comu",
-            "Driussi mostró las secuelas de la patada de Alarcón y lanzó una ironía contra el"
+            "Córdoba Avanza y Hacer Futuro: el nuevo choque entre Torres Lima y De Loredo por",
+            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui",
+            "Causa Conoc: los dueños de la empresa irán a juicio por 206 presuntas estafas co"
           ]
         },
         "muy vieja": {
-          "cantidad": 20,
+          "cantidad": 21,
           "ejemplos": [
-            "Instituto, a todo o nada contra River por un lugar en la semifinal",
-            "Paritaria docente en Córdoba: bono navideño de $270 mil y subas de hasta el 58%",
-            "Curaçao: la isla que conquista con sus colores, su cultura y sus sonrisas"
+            "“Pinsiroli quiere colaborar con la Justicia y que la causa no quede cajoneada”",
+            "Maximiliano Hairabedian: “El lavado de activos agravado tiene una pena mínima de",
+            "Inauguró “Manual de Kapelusz”, un cruce entre la pintura de los 80 y el arte con"
           ]
         }
       }
