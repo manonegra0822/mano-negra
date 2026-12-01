@@ -1,16 +1,16 @@
 {
   "nombre": "Dólar oficial",
-  "compra": 1585.0,
-  "venta": 1635.0,
-  "actualizado": "2026-12-01T12:53-03:00",
-  "consultado": "2026-12-01T12:53-03:00",
-  "fecha_fuente": "2026-12-01T09:00-03:00",
+  "compra": 1590.0,
+  "venta": 1640.0,
+  "actualizado": "2026-12-01T14:53-03:00",
+  "consultado": "2026-12-01T14:53-03:00",
+  "fecha_fuente": "2026-12-01T11:00-03:00",
   "fuente": "dolarapi.com",
   "vigente": true,
   "anterior": {
-    "compra": 1580.0,
-    "venta": 1630.0,
-    "actualizado": "2026-12-01T10:52-03:00"
+    "compra": 1585.0,
+    "venta": 1635.0,
+    "actualizado": "2026-12-01T12:53-03:00"
   },
   "indicadores": {
     "blue": {
