@@ -1,60 +1,54 @@
 {
-  "actualizado": "2026-12-01T12:53:32-03:00",
+  "actualizado": "2026-12-01T19:53:14-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 96,
           "ejemplos": [
-            "El Parque Nacional Grand Teton autoriza la reducción de alces con 40 cazadores h",
-            "Bayern Múnich vs. Hertha Berlín - EN VIVO: siga aquí el minuto a minuto de Luis ",
-            "Movilidad en Bogotá en VIVO hoy, 1 de diciembre: tres incidentes afectan el tráf"
+            "Capturan a presunto responsable de la explosión del coche bomba en Villanueva, Z",
+            "Arquero del Junior se pronunció tras criticar los aterrizajes del helicóptero pr",
+            "Bus estuvo a punto de ser arrastrado por el río Motupe en Lambayeque: trabajador"
           ]
         },
-        "sin ancla argentina": {
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Comienza a regir el FAL de la reforma laboral: cómo funcionará el nuevo fondo pa"
+            "Un municipio de Entre Ríos eximirá del pago de la Tasa Comercial por seis meses "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 93,
-      "aceptadas": 6,
+      "leidas": 86,
+      "aceptadas": 13,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 72,
+          "cantidad": 63,
           "ejemplos": [
-            "Migue Granados anunció el final de su ciclo en Olga, Soñé que volaba: “Vamos a c",
-            "Pampita y Martín Pepa, juntos en el cumpleaños de Puli Demaría: los looks y las ",
-            "Qué se sabe del acuerdo de Feijóo con VOX para formar gobierno tras las eleccion"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 10,
-          "ejemplos": [
-            "Un empresario cordobés les dio $1.000.000 extra a cada uno de sus más de 300 emp",
-            "Pablo Quirno: “el neoproteccionismo tiende a vestirse de verde”",
-            "Fraude en la UOM: no quiso declarar el sindicalista que se desprendió de su stud"
+            "A qué hora llegan las tormentas fuertes y eléctricas a Buenos Aires hoy, según e",
+            "La dieta recomendada para el hígado graso y el endulzante que conviene limitar",
+            "La mirada de Darío Sztajnszrajber sobre la función de la filosodía en la vida co"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 4,
           "ejemplos": [
-            "El dólar arranca diciembre con un nuevo valor máximo del año y el riesgo país su",
-            "La agroexportación ingresó US$1976 millones en noviembre: subió 161% interanual,",
-            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
+            "Luego de cuatro meses sin bajas, la recaudación cayó en noviembre 0,6%",
+            "“Primer año sin intervenciones”: la agroexportación va por una marca histórica m",
+            "El juez Lijo ordenó rastrear el patrimonio de Claudio “Chiqui” Tapia y su exespo"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 6,
           "ejemplos": [
-            "Nuevo comunicado del Gobierno contra el proyecto Sea Lion en Malvinas tras la de"
+            "Murió Hugo Curto, exintendente de Tres de Febrero",
+            "Remate ganadero: Gananor Pujol subasta 10.000 cabezas",
+            "El Niño: las claves para producir soja en un año con el clima como protagonista"
           ]
         }
       }
@@ -85,12 +79,13 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Murió el director de cine Raúl Perrone"
+            "Camila Ferro, la joven argentina apresada por ICE, denunció las graves condicion",
+            "GTA VI y las fantasías de poder masculino"
           ]
         }
       }
@@ -98,20 +93,26 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 11,
           "ejemplos": [
-            "Talleres pidió postergar la final ante Instituto y la Copa Córdoba quedó en paus",
-            "Argentina presentó una denuncia penal por un vuelo no autorizado entre Punta Are",
-            "Bridgerton adelantó imágenes de su quinta temporada"
+            "Martínez de Giorgi vuelve a sepultar la posibilidad de investigar el caso $Libra",
+            "Xi Jinping recibió a Kim Jong-Un en Pekín",
+            "Camino Pan de Azúcar: un hombre murió aplastado tras caer del camión en el que v"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Detuvieron a la esposa del ex presidente Peña por presunto lavado de dinero"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "La carga aérea internacional creció un 6,2% en América Latina y el Caribe"
+            "Eisenkot avanza en la formación de un nuevo Gobierno en Israel"
           ]
         }
       }
@@ -119,30 +120,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 15,
+      "aceptadas": 18,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 30,
           "ejemplos": [
-            "Tener empleo ya no alcanza: el 72% de los ocupados gana menos de $1.500.000",
-            "Hay alerta naranja por tormentas fuertes para Río Cuarto y el sur provincial",
-            "La carga aérea mundial creció 4,6% en octubre, aunque desaceleró su ritmo de exp"
+            "La Justicia prorrogó por 180 días la intervención de la UOM",
+            "Jubilados y pensionados: aprueba los cronogramas mensuales de cobro de enero a d",
+            "Las asignaciones familiares de diciembre 2026 suben 2,17%"
           ]
         },
         "otro país": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Pedro Sánchez dimitió como secretario general del PSOE, luego de la derrota",
-            "Elecciones en España: el Partido Popular ganó y podrá gobernar con mayoría absol",
-            "Elecciones en España: récord histórico de participación en las primeras cinco ho"
+            "Elecciones en España: el Partido Popular ganó y podrá gobernar con mayoría absol"
           ]
         },
         "muy vieja": {
-          "cantidad": 36,
+          "cantidad": 30,
           "ejemplos": [
-            "Reservas de oro del BCRA en Londres: la Justicia ordenó medidas y crece el cruce",
-            "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
-            "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frena"
+            "Advierten que el 72% de los empleados argentinos no llega a cubrir la canasta bá",
+            "Elecciones en España: récord histórico de participación en las primeras cinco ho",
+            "Reservas de oro del BCRA en Londres: la Justicia ordenó medidas y crece el cruce"
           ]
         }
       }
@@ -150,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 13,
           "ejemplos": [
-            "Comienza a regir el nuevo Fondo de Asistencia Laboral: qué cambia con el nuevo s",
-            "Presentan en la UNC un libro sobre el trabajo docente universitario y el conflic",
-            "Agostina Hein brilló en China: récord continental y actuación histórica en el Mu"
+            "Talleres volvió a entrenarse con un regreso: quiénes estuvieron en la primera pr",
+            "Córdoba: una mujer sufrió quemaduras tras el incendio de un depósito",
+            "El futuro judicial de Dani Alves, otra vez en manos de la Justicia española"
           ]
         }
       }
@@ -177,24 +177,25 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 23,
           "ejemplos": [
-            "Con más de 60 obras, Villa Carlos Paz presentó su temporada teatral en Buenos Ai",
-            "Fútbol femenino: Talleres se prepara para “la final” contra Boca",
-            "Demolieron 800 metros cuadrados del Ex ACISO: la obra para transformar el edific"
+            "La historia de Jade, la nena cordobesa que espera un trasplante de riñón: su mam",
+            "El detrás de escena del bono de $1 millón a los empleados en Blangino",
+            "El plan de Pablo Prigioni para reconstruir a la Selección y devolverla a un Mund"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Abusos en el Jardín Niño Dios de Carlos Paz: el ministro de Justicia recibirá a "
+            "El crimen en la interna del Soelsac expone una trama narco y barrabravas vincula",
+            "Abusos en el jardín de infantes de Carlos Paz: qué pasó en la reunión de las fam"
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 8,
           "ejemplos": [
             "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
             "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
