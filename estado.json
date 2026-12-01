@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-01T07:53:26-03:00",
+  "actualizado": "2026-12-01T12:53:32-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -9,52 +9,52 @@
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "EH Bildu afirma que en la cita de Gernika se tratará de formar \"un bloque sobera",
-            "Muere una mujer y otra resulta herida tras ser atropelladas en Moncada (Valencia",
-            "Los sueldos, la productividad y el deseo de permanecer muestran 'alegría moderad"
+            "El Parque Nacional Grand Teton autoriza la reducción de alces con 40 cazadores h",
+            "Bayern Múnich vs. Hertha Berlín - EN VIVO: siga aquí el minuto a minuto de Luis ",
+            "Movilidad en Bogotá en VIVO hoy, 1 de diciembre: tres incidentes afectan el tráf"
           ]
         },
-        "titular sin tema de política/economía": {
+        "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así f"
+            "Comienza a regir el FAL de la reforma laboral: cómo funcionará el nuevo fondo pa"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 94,
-      "aceptadas": 18,
+      "leidas": 93,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 72,
           "ejemplos": [
-            "Baja batería: cinco aplicaciones que consumen más de lo que pensás y cómo desact",
-            "La IA definió la playa de Uruguay que hay que visitar este verano y nadie se esp",
-            "Pablo Prigioni, el hacedor de la selección de básquetbol que resurgió de las cen"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 7,
-          "ejemplos": [
-            "El Gobierno denunció adoctrinamiento en una escuela de Zárate y pidió explicacio",
-            "Polémica por las tasas: fueron a la Justicia y lograron que a un municipio le or",
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en "
+            "Migue Granados anunció el final de su ciclo en Olga, Soñé que volaba: “Vamos a c",
+            "Pampita y Martín Pepa, juntos en el cumpleaños de Puli Demaría: los looks y las ",
+            "Qué se sabe del acuerdo de Feijóo con VOX para formar gobierno tras las eleccion"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 10,
           "ejemplos": [
-            "“Es una locura”: vendía carne de paloma de Brasil y por un gran revuelo suspendi",
-            "Feroz incendio: se quemaron dos cosechadoras y 165 hectáreas mientras cosechaban",
-            "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026"
+            "Un empresario cordobés les dio $1.000.000 extra a cada uno de sus más de 300 emp",
+            "Pablo Quirno: “el neoproteccionismo tiende a vestirse de verde”",
+            "Fraude en la UOM: no quiso declarar el sindicalista que se desprendió de su stud"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 4,
+          "ejemplos": [
+            "El dólar arranca diciembre con un nuevo valor máximo del año y el riesgo país su",
+            "La agroexportación ingresó US$1976 millones en noviembre: subió 161% interanual,",
+            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Tenaris anunció una inversión de US$580 millones para ampliar su planta de tuber"
+            "Nuevo comunicado del Gobierno contra el proyecto Sea Lion en Malvinas tras la de"
           ]
         }
       }
@@ -67,17 +67,17 @@
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
+            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
             "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
-            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil",
-            "Desobedecer la sangre"
+            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil"
           ]
         },
         "muy vieja": {
           "cantidad": 6,
           "ejemplos": [
+            "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm",
             "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho",
-            "San Isidro-La Quintana: un conflicto inmobiliario pone en discusión el ordenamie",
-            "Córdoba: capital de la música en vivo"
+            "San Isidro-La Quintana: un conflicto inmobiliario pone en discusión el ordenamie"
           ]
         }
       }
@@ -85,13 +85,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Sánchez se retira y Abascal exige “remigración”",
-            "Piden la liberación de Camila Ferro, joven argentina detenida por ICE"
+            "Murió el director de cine Raúl Perrone"
           ]
         }
       }
@@ -99,20 +98,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "La hiperconectividad desdibuja los límites entre el trabajo y la vida personal",
-            "Paulo Londra y Ed Sheeran compartieron escenario en dos ocasiones durante este f",
-            "Belgrano retomó las prácticas con la segunda estrella en el horizonte"
+            "Talleres pidió postergar la final ante Instituto y la Copa Córdoba quedó en paus",
+            "Argentina presentó una denuncia penal por un vuelo no autorizado entre Punta Are",
+            "Bridgerton adelantó imágenes de su quinta temporada"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "María Corina Machado presentó su plan de gobierno para Venezuela"
+            "La carga aérea internacional creció un 6,2% en América Latina y el Caribe"
           ]
         }
       }
@@ -120,14 +119,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 14,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 26,
           "ejemplos": [
-            "Rosario: un docente y dirigente de izquierda fue imputado por incitación al odio",
-            "Vivir más y mejor: cuánto impactan los hábitos cotidianos",
-            "Los propietarios de la constructora Conoc SRL van a juicio por más de 200 estafa"
+            "Tener empleo ya no alcanza: el 72% de los ocupados gana menos de $1.500.000",
+            "Hay alerta naranja por tormentas fuertes para Río Cuarto y el sur provincial",
+            "La carga aérea mundial creció 4,6% en octubre, aunque desaceleró su ritmo de exp"
           ]
         },
         "otro país": {
@@ -139,7 +138,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 40,
+          "cantidad": 36,
           "ejemplos": [
             "Reservas de oro del BCRA en Londres: la Justicia ordenó medidas y crece el cruce",
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
@@ -151,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 12,
           "ejemplos": [
-            "Aguas Cordobesas realiza tareas de mantenimiento en Planta Suquía: los barrios a",
-            "Córdoba: martes con lluvias, humedad, 30º y un alerta por tormentas",
-            "EPEC dispone casi una decena de cortes de luz este martes en Córdoba"
+            "Comienza a regir el nuevo Fondo de Asistencia Laboral: qué cambia con el nuevo s",
+            "Presentan en la UNC un libro sobre el trabajo docente universitario y el conflic",
+            "Agostina Hein brilló en China: récord continental y actuación histórica en el Mu"
           ]
         }
       }
@@ -169,7 +168,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -178,18 +177,24 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 19,
           "ejemplos": [
-            "Con cuatro días, se viene el último fin de semana extralargo del año",
-            "Córdoba Avanza y Hacer Futuro: el nuevo choque entre Torres Lima y De Loredo por",
-            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui"
+            "Con más de 60 obras, Villa Carlos Paz presentó su temporada teatral en Buenos Ai",
+            "Fútbol femenino: Talleres se prepara para “la final” contra Boca",
+            "Demolieron 800 metros cuadrados del Ex ACISO: la obra para transformar el edific"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Abusos en el Jardín Niño Dios de Carlos Paz: el ministro de Justicia recibirá a "
           ]
         },
         "muy vieja": {
-          "cantidad": 26,
+          "cantidad": 14,
           "ejemplos": [
             "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
             "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
