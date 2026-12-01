@@ -1,60 +1,60 @@
 {
-  "actualizado": "2026-11-30T19:53:19-03:00",
+  "actualizado": "2026-12-01T07:53:26-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
+        "sección no permitida": {
+          "cantidad": 98,
+          "ejemplos": [
+            "EH Bildu afirma que en la cita de Gernika se tratará de formar \"un bloque sobera",
+            "Muere una mujer y otra resulta herida tras ser atropelladas en Moncada (Valencia",
+            "Los sueldos, la productividad y el deseo de permanecer muestran 'alegría moderad"
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Polémica en Córdoba: una madre cuestionó a un decano por su “discurso político” "
-          ]
-        },
-        "sección no permitida": {
-          "cantidad": 97,
-          "ejemplos": [
-            "Damon Albarn visitó a las Abuelas de Plaza de Mayo y le cantó a Estela de Carlot",
-            "Magistrados de la JEP protagonizaron fuerte choque con funcionario del Ministeri",
-            "El Consejo de Seguridad fracasó en designar al próximo Secretario General de la "
+            "Zapatillas de lona, lágrimas, champagne y empresarios de tres continentes: así f"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
-      "aceptadas": 7,
+      "leidas": 94,
+      "aceptadas": 18,
       "descartadas": {
-        "sin ancla argentina": {
-          "cantidad": 3,
+        "sección no permitida": {
+          "cantidad": 62,
           "ejemplos": [
-            "El Gobierno denunció una operación aérea no autorizada entre Punta Arenas y las ",
-            "Polémica por las tasas: fueron a la Justicia y lograron que a un municipio le or",
-            "El Banco Central adquirió US$112 millones y evitó que noviembre sea el mes de me"
+            "Baja batería: cinco aplicaciones que consumen más de lo que pensás y cómo desact",
+            "La IA definió la playa de Uruguay que hay que visitar este verano y nadie se esp",
+            "Pablo Prigioni, el hacedor de la selección de básquetbol que resurgió de las cen"
           ]
         },
-        "sección no permitida": {
-          "cantidad": 64,
+        "sin ancla argentina": {
+          "cantidad": 7,
           "ejemplos": [
-            "El formulario I-20 del Uscis para un grupo de extranjeros que buscan permanecer ",
-            "“La pregunta no es si habrá incendios”: una chispa en Lago Puelo abrió la tempor",
-            "Cinco beneficios impensados de saltar la soga"
+            "El Gobierno denunció adoctrinamiento en una escuela de Zárate y pidió explicacio",
+            "Polémica por las tasas: fueron a la Justicia y lograron que a un municipio le or",
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 6,
           "ejemplos": [
-            "Insfrán recurrió a la cláusula que permitió la reelección de Carlos Menem para j",
-            "La paradoja del atraso: por qué los países menos desarrollados podrían tener más",
-            "China: las supermáquinas para el agro, la minería y el petróleo y gas que antici"
+            "“Es una locura”: vendía carne de paloma de Brasil y por un gran revuelo suspendi",
+            "Feroz incendio: se quemaron dos cosechadoras y 165 hectáreas mientras cosechaban",
+            "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Tras el fallo del Tribunal del Mar, se dispararon las acciones de las petroleras"
+            "Tenaris anunció una inversión de US$580 millones para ampliar su planta de tuber"
           ]
         }
       }
@@ -85,19 +85,13 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 2,
           "ejemplos": [
-            "El Día Después: anatomía de una derrota y el deber de resistir",
-            "Spagnuolo sigue sin poder salir del país: la justicia volvió a rechazar un plant"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Elecciones en España: “No se puede decir que va a ser un gobierno de extrema der"
+            "Sánchez se retira y Abascal exige “remigración”",
+            "Piden la liberación de Camila Ferro, joven argentina detenida por ICE"
           ]
         }
       }
@@ -105,21 +99,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 13,
           "ejemplos": [
-            "Los adultos mayores de Córdoba son los principales usuarios de Uber Seniors",
-            "Sánchez renunció como líder del PSOE tras la derrota electoral",
-            "Un lobbista admitió pagos en negro de la droguería Suizo Argentina en la causa A"
+            "La hiperconectividad desdibuja los límites entre el trabajo y la vida personal",
+            "Paulo Londra y Ed Sheeran compartieron escenario en dos ocasiones durante este f",
+            "Belgrano retomó las prácticas con la segunda estrella en el horizonte"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "María Corina Machado presentó su plan de gobierno para Venezuela",
-            "Trump advirtió a Israel que no ataque a Irán hasta formar un nuevo Gobierno"
+            "María Corina Machado presentó su plan de gobierno para Venezuela"
           ]
         }
       }
@@ -130,11 +123,11 @@
       "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 23,
           "ejemplos": [
-            "Ganó la derecha en España: se impuso el Partido Popular y podrá gobernar con may",
-            "Presentan un libro que analiza problemáticas de los docentes",
-            "La IA va por delante del derecho hispanoamericano"
+            "Rosario: un docente y dirigente de izquierda fue imputado por incitación al odio",
+            "Vivir más y mejor: cuánto impactan los hábitos cotidianos",
+            "Los propietarios de la constructora Conoc SRL van a juicio por más de 200 estafa"
           ]
         },
         "otro país": {
@@ -146,11 +139,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 52,
+          "cantidad": 40,
           "ejemplos": [
+            "Reservas de oro del BCRA en Londres: la Justicia ordenó medidas y crece el cruce",
             "Cronograma de pagos en Córdoba: cuándo cobran jubilados y estatales los haberes ",
-            "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frena",
-            "Fin de semana largo de diciembre 2026: cómo se pagan el lunes 7 y el martes 8 se"
+            "El Tribunal del Mar rechazó por 18 votos contra 3 el pedido argentino para frena"
           ]
         }
       }
@@ -158,14 +151,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 17,
           "ejemplos": [
-            "Argentina denuncia una operación aérea no autorizada entre Punta Arenas y las Is",
-            "CONOC SRL: los propietarios de la constructora irán a juicio por 206 estafas",
-            "Arte, música y danza: propuestas para disfrutar en espacios de la UNC"
+            "Aguas Cordobesas realiza tareas de mantenimiento en Planta Suquía: los barrios a",
+            "Córdoba: martes con lluvias, humedad, 30º y un alerta por tormentas",
+            "EPEC dispone casi una decena de cortes de luz este martes en Córdoba"
           ]
         }
       }
@@ -176,7 +169,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -185,22 +178,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 11,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 13,
           "ejemplos": [
+            "Con cuatro días, se viene el último fin de semana extralargo del año",
             "Córdoba Avanza y Hacer Futuro: el nuevo choque entre Torres Lima y De Loredo por",
-            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui",
-            "Causa Conoc: los dueños de la empresa irán a juicio por 206 presuntas estafas co"
+            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui"
           ]
         },
         "muy vieja": {
-          "cantidad": 21,
+          "cantidad": 26,
           "ejemplos": [
-            "“Pinsiroli quiere colaborar con la Justicia y que la causa no quede cajoneada”",
-            "Maximiliano Hairabedian: “El lavado de activos agravado tiene una pena mínima de",
-            "Inauguró “Manual de Kapelusz”, un cruce entre la pintura de los 80 y el arte con"
+            "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
+            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
+            "Armado opositor: crece la tensión entre De Loredo con el tándem Bornoroni-Juez"
           ]
         }
       }
