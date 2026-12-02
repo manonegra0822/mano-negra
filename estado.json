@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-02T10:54:25-03:00",
+  "actualizado": "2026-12-02T12:53:07-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -9,46 +9,46 @@
         "sección no permitida": {
           "cantidad": 99,
           "ejemplos": [
-            "Carlos Tevez contó por qué se cayó su pase al Real Madrid y reveló el mensaje qu",
-            "¿Karla Ortiz reaparecerá en el Universitario vs Alianza Lima? Lo último que se s",
-            "Una fragata española aborda un petrolero de la flota fantasma rusa en el mar Ará"
+            "Corte Constitucional ordenó revisar la salud de los internos de la cárcel La Pic",
+            "Un ataque ruso contra la estación de autobuses en Kharkiv dejó al menos seis mue",
+            "Gustavo Petro reaccionó a las críticas del ministro de Defensa al fusil Jaguar: "
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Laura Alonso: \"Nuestra pelea es que no vuelva el pasado, que no vuelva la corrup"
+            "Impacto en el mundo de las startups tecnológicas argentinas: una empresa que nac"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
+      "leidas": 89,
       "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 68,
+          "cantidad": 65,
           "ejemplos": [
-            "Avanza un “subibaja térmico” en AMBA que provocará ráfagas de hasta 70 km/h, bru",
-            "A qué hora se espera el pico de la crecida excepcional del Río de la Plata por s",
-            "Altura de los ríos en la Argentina, según Prefectura: esta es la situación en el"
+            "La oposición israelí se acerca a los votos que necesita para gobernar sin Netany",
+            "Qué se sabe de la persecución, choque y tiroteo en la Panamericana hoy, miércole",
+            "En qué canal pasan Barcelona vs. Atlético de Madrid por la Liga de España 2026-2"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 11,
+          "ejemplos": [
+            "Un empresario cordobés les dio $1.000.000 extra a cada uno de sus más de 300 emp",
+            "Dividendos en el mundo: las empresas repartieron US$534.900 millones en el terce",
+            "La ciudad que vive del turismo y sufre las consecuencias de su propio éxito"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 4,
           "ejemplos": [
-            "La fiscalía anticorrupción se presentó en la causa Adorni: pidió ver el expedien",
-            "El presidente del BID habló del financiamiento por US$6000 millones al país y de",
-            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 9,
-          "ejemplos": [
-            "Murió Hugo Curto, exintendente de Tres de Febrero",
-            "Cambio en semillas: simplifican los datos en las facturas de venta y derogan una",
-            "Un empresario cordobés les dio $1.000.000 extra a cada uno de sus más de 300 emp"
+            "El dólar vuelve a subir y llega a $1645",
+            "Los siete pasos de Warren Buffet para invertir en una empresa, aun en crisis o d",
+            "La fiscalía anticorrupción se presentó en la causa Adorni: pidió ver el expedien"
           ]
         }
       }
@@ -95,16 +95,17 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 13,
           "ejemplos": [
-            "Ofrecían descuentos a adultos mayores, les robaban los datos y los estafaban",
-            "Dennis Chambers y Christian Gálvez llegan a Córdoba con un cuarteto de jazz fusi",
-            "Córdoba Me Capacita sumó 57 mil inscriptos y 21 mil egresados"
+            "Belgrano coronó una temporada histórica con el título de la Primera División de ",
+            "El Enacom aprobó la fusión entre Telecom y Telefónica",
+            "MiDocta incorporó el trámite gratuito para obtener la escritura de viviendas soc"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Belgrano puso en marcha la campaña de abonos para el primer semestre de 2027",
             "Murió Warren Buffett a los 96 años, referente mundial de las inversiones"
           ]
         }
@@ -113,7 +114,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 33,
@@ -130,11 +131,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 30,
+          "cantidad": 32,
           "ejemplos": [
-            "Malvinas, en agenda de extraordinarias: LLA negocia con aliados para llevar la l",
-            "Ganó la derecha en España: se impuso el Partido Popular y podrá gobernar con may",
-            "YPF, Eni y XRG firmarán la inversión final de US$50.750 millones para el proyect"
+            "Dólar oficial, blue, MEP y CCL: las cotizaciones en el inicio del último día de ",
+            "El Gobierno postergó hasta enero de 2027 el incremento del impuesto a los combus",
+            "Malvinas, en agenda de extraordinarias: LLA negocia con aliados para llevar la l"
           ]
         }
       }
@@ -144,18 +145,18 @@
       "leidas": 20,
       "aceptadas": 5,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 14,
+          "ejemplos": [
+            "La música como espacio de encuentro y participación",
+            "Carnets truchos en Mendiolaza: 24 allanamientos y dos empleados municipales dete",
+            "Córdoba: detuvieron a dos personas por presuntas estafas con la venta de camione"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Luis Juez dijo que van a “ir a fondo” con la causa de abusos en el jardín de Car"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 14,
-          "ejemplos": [
-            "Córdoba: detuvieron a dos personas por presuntas estafas con la venta de camione",
-            "Spider-Man: Un nuevo día regresa a Cinemacenter con una versión extendida y enca",
-            "Boca y Platense definen la Copa Argentina: formaciones, horario y TV"
           ]
         }
       }
@@ -178,11 +179,11 @@
       "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 28,
+          "cantidad": 24,
           "ejemplos": [
+            "\"No vemos cosas muy diferentes a las que estamos transitando ahora\": el pronósti",
             "Cómo funcionará el nuevo Fondo de Asistencia Laboral: \"No reemplaza el sistema i",
-            "Tras el crímen de Mauro Quinteros, proponen cambios en las apps de delivery: \"Si",
-            "Empresario 2026: las startups que representan la nueva generación de negocios"
+            "Tras el crímen de Mauro Quinteros, proponen cambios en las apps de delivery: \"Si"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -193,11 +194,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 9,
           "ejemplos": [
-            "Investigan un presunto homicidio en el norte de Córdoba: detuvieron al hermano d",
-            "Murió Héctor Paglia, ex presidente del Banco de Córdoba y referente del ámbito e",
-            "Brenda Austin apuntó contra Prunotto por los contratos de \"Cañito\" Flores: \"La s"
+            "Aurelio García Elorrio: “Córdoba necesita un frente de alternancia para frenar l",
+            "Qué cambia en las multas de la Policía Caminera: descuento del 40%, trabajo comu",
+            "Driussi mostró las secuelas de la patada de Alarcón y lanzó una ironía contra el"
           ]
         }
       }

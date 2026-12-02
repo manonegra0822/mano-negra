@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-02T10:54:25-03:00",
+  "actualizado": "2026-12-02T12:53:07-03:00",
   "notas": [
     {
       "id": "4c806c6dad",
       "seccion": "cordoba",
-      "rel": 33.9,
-      "relevancia": 33.9,
+      "rel": 46.0,
+      "relevancia": 46.0,
       "fecha": "2026-12-02T07:36:45-03:00",
       "hora": "07:36",
       "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 2 de diciembre",
@@ -21,76 +21,111 @@
           "fuente": "La Nación",
           "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 2 de diciembre",
           "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid02122026/"
+        },
+        {
+          "fuente": "Página/12",
+          "titulo": "Dólar blue, dólar hoy: a cuánto cotizan el miércoles 2 de diciembre de 2026",
+          "url": "https://www.pagina12.com.ar/2026/12/02/dolar-blue-dolar-hoy-a-cuanto-cotizan-el-miercoles-2-de-diciembre-de-2026/"
         }
       ],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "824c9028c6",
-      "seccion": "argentina",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-01T22:32:15-03:00",
-      "hora": "22:32",
-      "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/02/macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich/",
-      "acceso": "suscripcion",
-      "resumen": "La primera etapa de la campaña es onda intelectual. Milei presentó un libro y ahora Macri su documental en La Rural. La hermana del presidente se sentó junto al exmandatario. Luego reconoció que hay charlas con vistas a las elecciones.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/L4ZP3RKXPBCQ3H72Z7YDHTNG4I.jpeg?auth=ecfe6d4069fa2823cbbd13ed82e4f9ec7c188fa142148e5521120aaff22f6027&smart=true&width=1280&height=866",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Jorge Macri respondió al posteo con tono electoral de Karina Milei: “Son muy lindos los jacarandá”",
-          "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.097,
-        "x1": 0.247,
-        "y0": 0.272,
-        "y1": 0.496
-      }
-    },
-    {
-      "id": "3cbb3b2b66",
-      "seccion": "cordoba",
-      "rel": 33.8,
-      "relevancia": 33.8,
-      "fecha": "2026-12-01T11:58:22-03:00",
-      "hora": "11:58",
-      "titulo": "Municipios y comunas de Córdoba podrán solicitar adelantos de coparticipación por hasta $25.000 millones",
+      "id": "99a8a4de5b",
+      "seccion": "economia",
+      "rel": 43.8,
+      "relevancia": 43.8,
+      "fecha": "2026-12-02T11:44:32-03:00",
+      "hora": "11:44",
+      "titulo": "Mercado Pago obtuvo la licencia para operar como banco digital: qué cambia para los usuarios",
       "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/municipios-y-comunas-de-cordoba-podran-solicitar-adelantos-de-coparticipacion-por-hasta--25-000-millones_a6b0eddefcd8da17f035cbfe1",
+      "url": "https://www.cba24n.com.ar/argentina/mercado-pago-obtuvo-la-licencia-para-operar-como-banco-digital--que-cambia-para-los-usuarios_a6b102c820a1509ff05a67772",
       "acceso": "abierto",
-      "resumen": "La medida se definió en la Unidad de Trabajo Provincia-Municipios y Comunas, encabezada por el ministro Manuel Calvo. Los fondos se devolverán en cinco cuotas y buscan garantizar el pago de compromisos de fin de año.",
+      "resumen": "Tras dos años de trámite, el Banco Central aprobó la solicitud de la fintech de Marcos Galperin, que operaría bajo el nombre de Mercado Banco. La habilitación permite sumar acreditación de sueldos y jubilaciones, plazos fijos y el paso de CVU a CBU, aunque desde la empresa aclararon que no habrá modificaciones inmediatas.",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b0ede5fcd8da17f035cc398/720.jpeg",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b102e900a1509ff05a68dab/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [
         {
+          "fuente": "La Nación",
+          "titulo": "Qué significa que Mercado Pago tenga licencia del BCRA para operar como banco",
+          "url": "https://www.lanacion.com.ar/economia/que-significa-que-mercado-pago-tenga-licencia-del-bcra-para-operar-como-banco-nid02122026/"
+        },
+        {
           "fuente": "Hoy Día Córdoba",
-          "titulo": "La Provincia habilitó adelantos de coparticipación por $25.000 millones para municipios y comunas",
-          "url": "https://hoydia.com.ar/hoy-cordoba/la-provincia-habilito-adelantos-de-coparticipacion-por-25-000-millones-para-municipios-y-comunas/"
+          "titulo": "Mercado Pago avanza para empezar a operar como banco digital en Argentina",
+          "url": "https://hoydia.com.ar/economia/mercado-pago-avanza-para-empezar-a-operar-como-banco-digital-en-la-argentina/"
         }
       ],
-      "dia": 1,
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "539c606461",
+      "seccion": "argentina",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-02T11:30:00-03:00",
+      "hora": "11:30",
+      "titulo": "Jorge Macri respondió al posteo con tono electoral de Karina Milei: “Son muy lindos los jacarandá”",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/",
+      "acceso": "suscripcion",
+      "resumen": "El jefe de Gobierno porteño dijo que le pareció “creativa” la publicación de la secretaria general de la Presidencia, en medio de los tironeos entre LLA y el Pro por los comicios del año que viene",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/IJ7A5LANCJDGFHSK5NNRT3LJDI.png?auth=e8bd408231b0d9ddbd6dad361f907cda9b4ec61b70baeb45098266bd3bd9baa4&smart=true&width=860&height=541",
+      "imagen_credito": "La Nación",
+      "otros": [
+        {
+          "fuente": "Página/12",
+          "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
+          "url": "https://www.pagina12.com.ar/2026/12/02/macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich/"
+        }
+      ],
+      "dia": 0,
       "rostros": {
-        "x0": 0.449,
+        "x0": 0.266,
+        "x1": 0.636,
+        "y0": 0.445,
+        "y1": 1.0
+      }
+    },
+    {
+      "id": "8b1015108b",
+      "seccion": "cordoba",
+      "rel": 33.7,
+      "relevancia": 33.7,
+      "fecha": "2026-12-02T09:59:35-03:00",
+      "hora": "09:59",
+      "titulo": "Senado: el oficialismo dictaminará el jueves el Presupuesto con el aumento para las universidades",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/informacion-general/senado-el-oficialismo-dictaminara-el-jueves-el-presupuesto-con-el-aumento-para-las-universidades/",
+      "acceso": "abierto",
+      "resumen": "El Senado dictaminará mañana en comisión el proyecto de ley Presupuesto 2027 sin realizar ningún cambio sobre el proyecto votado en la Cámara de Diputados pese a que el Gobierno rechaza el aumento de casi cuatro billones de pesos que se le otorgó a las Universidades. La iniciativa se discutirá este jueves a las 12 […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/06/Bullrich.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [
+        {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "El oficialismo dictaminará este jueves el Presupuesto con el aumento para las universidades",
+          "url": "https://hoydia.com.ar/politica/nacional/el-oficialismo-dictaminara-el-jueves-el-presupuesto-con-el-aumento-para-las-universidades/"
+        }
+      ],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.256,
         "x1": 0.614,
-        "y0": 0.292,
-        "y1": 0.541
+        "y0": 0.062,
+        "y1": 0.678
       }
     },
     {
       "id": "9a2ad12463",
       "seccion": "cordoba",
-      "rel": 33.6,
-      "relevancia": 33.6,
+      "rel": 33.3,
+      "relevancia": 33.3,
       "fecha": "2026-12-02T08:37:04-03:00",
       "hora": "08:37",
       "titulo": "Pagos por discapacidad: la Cámara Federal revocó el alcance nacional de un amparo en Córdoba",
@@ -114,8 +149,8 @@
     {
       "id": "c32229e61f",
       "seccion": "cordoba",
-      "rel": 33.4,
-      "relevancia": 33.4,
+      "rel": 33.1,
+      "relevancia": 33.1,
       "fecha": "2026-12-01T22:56:53-03:00",
       "hora": "22:56",
       "titulo": "Llaryora habló sobre las elecciones: “No estoy pensando en convocar a votar tan temprano”",
@@ -134,6 +169,49 @@
         }
       ],
       "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "055560f2f0",
+      "seccion": "cordoba",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-02T12:52:56-03:00",
+      "hora": "12:52",
+      "titulo": "Por iniciativa popular impulsan la Ley de Emergencia Social en Córdoba",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/hoy-cordoba/impulsan-ley-emergencia-social-cordoba/",
+      "acceso": "abierto",
+      "resumen": "Tras el lanzamiento en la CGT, más de 30 organizaciones buscan llevar a la Legislatura un proyecto con tarifa social, alivio de deudas familiares y relevamiento de salud mental.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/IMG_20261201_182354882-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.469,
+        "x1": 0.659,
+        "y0": 0.136,
+        "y1": 0.452
+      }
+    },
+    {
+      "id": "dd852cb853",
+      "seccion": "argentina",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-02T12:42:00-03:00",
+      "hora": "12:42",
+      "titulo": "Javier Milei y sus medidas, en vivo: el Presidente aseguró que no va a “defaultear” la economía",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JKS4TMIV4VBULKCT5ZWOZ7IVKE.JPG?auth=9831cd1449e4db9694e6f26ee82148df00def0d95a3cf503aa76cf46a966b60d&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
       "rostros": null
     },
     {
@@ -158,30 +236,6 @@
         "x1": 0.343,
         "y0": 0.009,
         "y1": 0.345
-      }
-    },
-    {
-      "id": "7e519049ec",
-      "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-01T19:46:10-03:00",
-      "hora": "19:46",
-      "titulo": "Javier Milei y sus medidas, EN VIVO: “A la inflación la vamos a exterminar”, prometió el Presidente",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-se-refirio-a-las-elecciones-2027-y-aseguro-que-voy-nid01122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/4RPYAET3NVCDFGJYHUD4KTQQIA.jpg?auth=543432026238f5588c8fc7532ca34a4b12136b46f0ba1858ad7829fffa58340c&smart=true&width=1280&height=853",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.41,
-        "x1": 0.889,
-        "y0": 0.118,
-        "y1": 0.86
       }
     },
     {
@@ -226,73 +280,6 @@
       "otros": [],
       "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "70cd05a692",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-02T10:34:12-03:00",
-      "hora": "10:34",
-      "titulo": "El oficialismo se asegura en el Senado una comisión clave para la designación de jueces, pero relega a la favorita de Karina Milei",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-se-asegura-en-el-senado-una-comision-clave-para-la-designacion-de-jueces-pero-relega-nid02122026/",
-      "acceso": "suscripcion",
-      "resumen": "El rionegrino Enzo Fullone asumiría al frente de Acuerdos, un paso decisivo para el tratamiento de pliegos de magistrados y diplomáticos",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7GB5BMDV5ZFNNIFMFDADPT253I.jpg?auth=304daac6e7727d2cc06c52a6ac47d98e99a0827ef5c29f62a94d3fb698f212f6&smart=true&width=1976&height=1249",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.0,
-        "x1": 0.98,
-        "y0": 0.0,
-        "y1": 0.454
-      }
-    },
-    {
-      "id": "dd852cb853",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-02T10:32:38-03:00",
-      "hora": "10:32",
-      "titulo": "Javier Milei y sus medidas, en vivo: el Gobierno cerró un nuevo acuerdo con el BID y avanza con la suspensión de las PASO",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/JKS4TMIV4VBULKCT5ZWOZ7IVKE.JPG?auth=9831cd1449e4db9694e6f26ee82148df00def0d95a3cf503aa76cf46a966b60d&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "7d14293e35",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-02T10:29:54-03:00",
-      "hora": "10:29",
-      "titulo": "Milei, en la inauguración de la segunda ronda del RIGI: “Acorde a nuestra administración, no voy a defaultear”",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/milei-en-la-inauguracion-de-la-segunda-ronda-del-rigi-acorde-a-nuestra-administracion-no-voy-a-nid02122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente elogió nuevamente al ministro de Economía, Luis Caputo, y habló de creación de empleo y la suba del PBI; “No subestimen a los argentinos”, dijo sobre las elecciones de 2027",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/OVIJJYDHOND3PME7LHYV4HIMZE.png?auth=0f8a87af08e9fe60f9c2078d08e336bc450192a6abdd26048a854001a8135b3c&smart=true&width=1360&height=910",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.409,
-        "x1": 0.609,
-        "y0": 0.164,
-        "y1": 0.464
-      }
     },
     {
       "id": "cdb8a19d2d",
@@ -424,27 +411,65 @@
       }
     },
     {
-      "id": "8b1015108b",
+      "id": "9ec6a09a67",
       "seccion": "cordoba",
       "rel": 21.8,
       "relevancia": 21.8,
-      "fecha": "2026-12-02T09:59:35-03:00",
-      "hora": "09:59",
-      "titulo": "Senado: el oficialismo dictaminará el jueves el Presupuesto con el aumento para las universidades",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/informacion-general/senado-el-oficialismo-dictaminara-el-jueves-el-presupuesto-con-el-aumento-para-las-universidades/",
+      "fecha": "2026-12-02T11:58:56-03:00",
+      "hora": "11:58",
+      "titulo": "Tensión entre el PRO y LLA en la presentación del documental de Macri",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/presentacion-documental-macri/",
       "acceso": "abierto",
-      "resumen": "El Senado dictaminará mañana en comisión el proyecto de ley Presupuesto 2027 sin realizar ningún cambio sobre el proyecto votado en la Cámara de Diputados pese a que el Gobierno rechaza el aumento de casi cuatro billones de pesos que se le otorgó a las Universidades. La iniciativa se discutirá este jueves a las 12 […]",
+      "resumen": "El expresidente presentó en La Rural \"La tarea conjunta\", un repaso de su gestión, pero el foco estuvo en el desencuentro entre Karina Milei y Patricia Bullrich.",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/06/Bullrich.jpg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/mauricio-macri-la-presentacion-del-documental-su-gestion-presidencial-2015-y-2019-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "16e5543b20",
+      "seccion": "cordoba",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-02T11:43:00-03:00",
+      "hora": "11:43",
+      "titulo": "Presupuesto 2027: Luis Juez dijo que todavía no está definido cómo votará",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/presupuesto-2027--luis-juez-dijo-que-todavia-no-esta-definido-como-votara_a6b102bac0a1509ff05a66f99",
+      "acceso": "abierto",
+      "resumen": "El senador nacional por Córdoba habló en Canal 10 y confirmó que analizarán los reclamos vinculados a universidades y discapacidad antes de resolver cómo votar.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b102ffe0a1509ff05a69ccc/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "936278d1ab",
+      "seccion": "economia",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-02T11:38:43-03:00",
+      "hora": "11:38",
+      "titulo": "Caputo defendió el impacto del RIGI en las pymes y adelantó que habrá rondas de negocios todos los meses",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/caputo-defendio-el-impacto-del-rigi-en-las-pymes-y-adelanto-rondas-de-negocios-todos-los-meses-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El ministro de Economía dijo que el 82% de las compras ejecutadas son a empresas locales y pidió a las grandes corporaciones “cuidar a sus proveedores”; elogió a los Milei y a Horacio Marín",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/AMTNROOTHJDQTJMUNIMQIFY6NQ.jpeg?auth=7cf4038c068c2634a7d81ae5276755ca19c9f857af506905437e769692812057&smart=true&width=1600&height=1067",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.256,
-        "x1": 0.614,
-        "y0": 0.062,
-        "y1": 0.678
+        "x0": 0.797,
+        "x1": 0.967,
+        "y0": 0.431,
+        "y1": 0.687
       }
     },
     {
@@ -515,6 +540,25 @@
       "rostros": null
     },
     {
+      "id": "3833386e56",
+      "seccion": "economia",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-02T10:57:32-03:00",
+      "hora": "10:57",
+      "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este miércoles 2 de diciembre",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-miercoles-2-de-diciembre-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/WOE3DXDZ5REU3LNS7652IUYWQA.jpg?auth=090f48284122b14e755b582d222efcec665673230f24171a59f32815cc779d88&smart=true&width=6000&height=4000",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "6ae2386eab",
       "seccion": "economia",
       "rel": 21.7,
@@ -563,27 +607,51 @@
       }
     },
     {
-      "id": "808ee52898",
-      "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-02T08:07:25-03:00",
-      "hora": "08:07",
-      "titulo": "Juego online: la oposición desafía al PJ y exige adaptar la ley cordobesa contra la ludopatía",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/juego-online-la-oposicion-desafia-al-pj-y-exige-adaptar-la-ley-cordobesa-contra-la-ludopatia-aMFXz3B5NA3Q",
-      "acceso": "abierto",
-      "resumen": "La oposición busca trasladar a la Legislatura cordobesa el consenso alcanzado en el Senado, bajo el impulso del efecto Papa León XIV, y presiona al gobierno de Llaryora para endurecer las restricciones al juego online. Leer más",
+      "id": "70cd05a692",
+      "seccion": "argentina",
+      "rel": 21.6,
+      "relevancia": 21.6,
+      "fecha": "2026-12-02T10:34:12-03:00",
+      "hora": "10:34",
+      "titulo": "El oficialismo se asegura en el Senado una comisión clave para la designación de jueces, pero relega a la favorita de Karina Milei",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-oficialismo-se-asegura-en-el-senado-una-comision-clave-para-la-designacion-de-jueces-pero-relega-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El rionegrino Enzo Fullone asumiría al frente de Acuerdos, un paso decisivo para el tratamiento de pliegos de magistrados y diplomáticos",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/bb38e1516a47-sesion-hernadez-maqueda-y-oposicion.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/7GB5BMDV5ZFNNIFMFDADPT253I.jpg?auth=304daac6e7727d2cc06c52a6ac47d98e99a0827ef5c29f62a94d3fb698f212f6&smart=true&width=1976&height=1249",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.21,
-        "x1": 0.343,
-        "y0": 0.732,
-        "y1": 0.931
+        "x0": 0.0,
+        "x1": 0.98,
+        "y0": 0.0,
+        "y1": 0.454
+      }
+    },
+    {
+      "id": "7d14293e35",
+      "seccion": "argentina",
+      "rel": 21.6,
+      "relevancia": 21.6,
+      "fecha": "2026-12-02T10:29:54-03:00",
+      "hora": "10:29",
+      "titulo": "Milei, en la inauguración de la segunda ronda del RIGI: “Acorde a nuestra administración, no voy a defaultear”",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/milei-en-la-inauguracion-de-la-segunda-ronda-del-rigi-acorde-a-nuestra-administracion-no-voy-a-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente elogió nuevamente al ministro de Economía, Luis Caputo, y habló de creación de empleo y la suba del PBI; “No subestimen a los argentinos”, dijo sobre las elecciones de 2027",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/OVIJJYDHOND3PME7LHYV4HIMZE.png?auth=0f8a87af08e9fe60f9c2078d08e336bc450192a6abdd26048a854001a8135b3c&smart=true&width=1360&height=910",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.409,
+        "x1": 0.609,
+        "y0": 0.164,
+        "y1": 0.464
       }
     },
     {
@@ -630,10 +698,34 @@
       "rostros": null
     },
     {
-      "id": "7ddc30b777",
+      "id": "808ee52898",
       "seccion": "cordoba",
       "rel": 21.2,
       "relevancia": 21.2,
+      "fecha": "2026-12-02T08:07:25-03:00",
+      "hora": "08:07",
+      "titulo": "Juego online: la oposición desafía al PJ y exige adaptar la ley cordobesa contra la ludopatía",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/juego-online-la-oposicion-desafia-al-pj-y-exige-adaptar-la-ley-cordobesa-contra-la-ludopatia-aMFXz3B5NA3Q",
+      "acceso": "abierto",
+      "resumen": "La oposición busca trasladar a la Legislatura cordobesa el consenso alcanzado en el Senado, bajo el impulso del efecto Papa León XIV, y presiona al gobierno de Llaryora para endurecer las restricciones al juego online. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/bb38e1516a47-sesion-hernadez-maqueda-y-oposicion.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.21,
+        "x1": 0.343,
+        "y0": 0.732,
+        "y1": 0.931
+      }
+    },
+    {
+      "id": "7ddc30b777",
+      "seccion": "cordoba",
+      "rel": 20.9,
+      "relevancia": 20.9,
       "fecha": "2026-12-02T06:00:00-03:00",
       "hora": "06:00",
       "titulo": "Ahora Llaryora no asegura la baja de dos puntos de aporte máximo a la Caja",
@@ -716,71 +808,23 @@
       "rostros": null
     },
     {
-      "id": "4d5ddc9cad",
-      "seccion": "cordoba",
-      "rel": 19.9,
-      "relevancia": 19.9,
-      "fecha": "2026-12-01T22:35:36-03:00",
-      "hora": "22:35",
-      "titulo": "El Gobernador busca hasta US$300 millones en el mercado de capitales",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/el-gobernador-busca-hasta-us300-millones-en-el-mercado-de-capitales/",
-      "acceso": "abierto",
-      "resumen": "Martín Llaryora encabezó esta tarde en la Ciudad de Buenos Aires reuniones con diferentes bancos de cara a la emisión de deuda ya autorizada por el Ministerio que conduce Luis Caputo. Aunque una emisión ya estaba en los planes del Gobierno, la idea es tener todo listo para salir cuando el mercado lo permita. La […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/images.jpeg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "f05c1ed696",
-      "seccion": "cordoba",
+      "id": "cab29f9bdc",
+      "seccion": "argentina",
       "rel": 19.8,
       "relevancia": 19.8,
-      "fecha": "2026-12-01T21:37:43-03:00",
-      "hora": "21:37",
-      "titulo": "\"Cajas en rojo\" y coparticipación: malestar de intendentes radicales por la respuesta del gobierno de Llaryora",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/cajas-en-rojo-y-coparticipacion-malestar-de-intendentes-radicales-por-la-respuesta-del-gobierno-de-llaryora-a9BCy6n2L4rG",
-      "acceso": "abierto",
-      "resumen": "El auxilio financiero que anunció la Provincia no conformó a los jefes comunales radicales, que advierten sobre la asfixia de las cuentas municipales. La UCR reclama fondos pendientes y cambios en la distribución de la coparticipación, mientras define su estrategia frente al Presupuesto 2027 de Llaryora. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/71e15c61fbaf-whatsapp-image-2026-12-01-at-104850-am.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.187,
-        "x1": 0.371,
-        "y0": 0.311,
-        "y1": 0.588
-      }
-    },
-    {
-      "id": "adb0c83795",
-      "seccion": "argentina",
-      "rel": 19.7,
-      "relevancia": 19.7,
-      "fecha": "2026-12-02T09:06:20-03:00",
-      "hora": "09:06",
-      "titulo": "Eduardo Duhalde fulminó a Milei: “Es medio mufa”",
+      "fecha": "2026-12-02T11:30:24-03:00",
+      "hora": "11:30",
+      "titulo": "“No voy a defaultear”: la inesperada aclaración de Milei ante empresarios",
       "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/02/eduardo-duhalde-fulmino-a-milei-es-medio-mufa/",
+      "url": "https://www.pagina12.com.ar/2026/12/02/no-voy-a-defaultear-la-inesperada-aclaracion-de-milei-ante-empresarios/",
       "acceso": "suscripcion",
-      "resumen": "A 25 años del corralito y en las vísperas del aniversario del estallido social, político y económico de diciembre de 2001, el expresidente lanzó duras críticas a Javier Milei, cuestionó el rumbo y afirmó que es un “hombre sin experiencia”.",
+      "resumen": "El Presidente comenzó con esa frase su discurso en un encuentro para impulsar el RIGI. También celebró que crezca el trabajo informal, hizo una extraña interpretación de la visita del Papa y se mostró confiado en que será reelecto.",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/HBSWGN3DHAYTQNBXMZRWENBRMM.jpg?auth=18fb53e00db406affb3045850e87d44b11c5aaac940a74050080399fbbfc3ee2&smart=true&width=960&height=640",
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/CNSL33ISYBCNNGJHWS64LAFHMA.jpg?auth=8393ca85423f2c488be78f9e09f0f8c0e44986129ca99f98d121ff44e3a83813&smart=true&width=4160&height=2773",
       "imagen_credito": "Página/12",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.47,
-        "x1": 0.723,
-        "y0": 0.159,
-        "y1": 0.539
-      }
+      "rostros": null
     },
     {
       "id": "098830da44",
@@ -826,6 +870,25 @@
       "rostros": null
     },
     {
+      "id": "4d5ddc9cad",
+      "seccion": "cordoba",
+      "rel": 19.6,
+      "relevancia": 19.6,
+      "fecha": "2026-12-01T22:35:36-03:00",
+      "hora": "22:35",
+      "titulo": "El Gobernador busca hasta US$300 millones en el mercado de capitales",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/el-gobernador-busca-hasta-us300-millones-en-el-mercado-de-capitales/",
+      "acceso": "abierto",
+      "resumen": "Martín Llaryora encabezó esta tarde en la Ciudad de Buenos Aires reuniones con diferentes bancos de cara a la emisión de deuda ya autorizada por el Ministerio que conduce Luis Caputo. Aunque una emisión ya estaba en los planes del Gobierno, la idea es tener todo listo para salir cuando el mercado lo permita. La […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/images.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
       "id": "bc9a96b96e",
       "seccion": "cordoba",
       "rel": 19.6,
@@ -848,63 +911,6 @@
         "y0": 0.116,
         "y1": 0.615
       }
-    },
-    {
-      "id": "3ea3e0df33",
-      "seccion": "cordoba",
-      "rel": 19.5,
-      "relevancia": 19.5,
-      "fecha": "2026-12-01T19:55:12-03:00",
-      "hora": "19:55",
-      "titulo": "Cae el consumo, cierran más de 330 comercios en Córdoba y 9 de cada 10 hogares financia la comida",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/almaceneros-alimentos-consumo-noviembre/",
-      "acceso": "abierto",
-      "resumen": "Aunque la inflación de noviembre se ubicó en el 1,91%, el último informe del IETSE advierte sobre señales de recesión técnica, el cierre de 334 locales en el último trimestre y una fuerte vulnerabilidad alimentaria: una familia tipo necesitó más de $2,15 millones para no ser pobre.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Cae-el-consumo-cierran-mas-de-330-comercios-en-Cordoba-y-casi-9-de-cada-10-hogares-financia-la-comida-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "45317efb9d",
-      "seccion": "economia",
-      "rel": 19.5,
-      "relevancia": 19.5,
-      "fecha": "2026-12-01T19:49:04-03:00",
-      "hora": "19:49",
-      "titulo": "La recaudación tributaria creció 31,4% y volvió a quedar debajo de la inflación",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/racaudacion-tributaria-arca-inflacion/",
-      "acceso": "abierto",
-      "resumen": "Los ingresos tributarios crecieron 31,4% interanual en noviembre, pero quedaron por debajo de la suba de precios. El IVA registró una caída real del 9,9%, según estimaciones del Iaraf.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/La-recaudacion-tributaria-crecio-31_4_-y-volvio-a-quedar-debajo-de-la-inflacion-optimized.jpeg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "04fbfce1e3",
-      "seccion": "cordoba",
-      "rel": 19.1,
-      "relevancia": 19.1,
-      "fecha": "2026-12-02T05:17:00-03:00",
-      "hora": "05:17",
-      "titulo": "De la unanimidad al desfinanciamiento: la discapacidad y las contradicciones del Congreso",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/justicia/de-la-unanimidad-al-desfinanciamiento-la-discapacidad-y-las-contradicciones-del-congreso/",
-      "acceso": "abierto",
-      "resumen": "Por Marta Lastra (*) En el pasado noviembre se expuso la contradicción en la conducción de las políticas públicas para la discapacidad en la República Argentina. En el transcurso de pocas semanas, el Congreso de la Nación pasó de sancionar por unanimidad la nueva Ley de Discapacidad (redactada entre gallos y medianoche, para congraciar al […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-01-at-8.29.19-PM-1.jpeg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     }
   ],
   "opinion": []
