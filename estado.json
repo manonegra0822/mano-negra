@@ -1,23 +1,29 @@
 {
-  "actualizado": "2026-12-02T12:53:07-03:00",
+  "actualizado": "2026-12-02T19:53:25-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 97,
           "ejemplos": [
-            "Corte Constitucional ordenó revisar la salud de los internos de la cárcel La Pic",
-            "Un ataque ruso contra la estación de autobuses en Kharkiv dejó al menos seis mue",
-            "Gustavo Petro reaccionó a las críticas del ministro de Defensa al fusil Jaguar: "
+            "Alarma Lamine Yamal: el extremo del FC Barcelona se retira del campo después de ",
+            "Luis Díaz y el Bayern Múnich se sumaron a la tendencia ‘Wrapped’: estos fueron s",
+            "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud "
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Alivio parcial para las familias: la mora cayó en octubre y ya se refinanció un "
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Impacto en el mundo de las startups tecnológicas argentinas: una empresa que nac"
+            "El día que Galperin habló 10 minutos con Warren Buffet sin saber quién era y cóm"
           ]
         }
       }
@@ -25,30 +31,37 @@
     {
       "medio": "La Nación",
       "leidas": 89,
-      "aceptadas": 9,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 65,
+          "cantidad": 64,
           "ejemplos": [
-            "La oposición israelí se acerca a los votos que necesita para gobernar sin Netany",
-            "Qué se sabe de la persecución, choque y tiroteo en la Panamericana hoy, miércole",
-            "En qué canal pasan Barcelona vs. Atlético de Madrid por la Liga de España 2026-2"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 11,
-          "ejemplos": [
-            "Un empresario cordobés les dio $1.000.000 extra a cada uno de sus más de 300 emp",
-            "Dividendos en el mundo: las empresas repartieron US$534.900 millones en el terce",
-            "La ciudad que vive del turismo y sufre las consecuencias de su propio éxito"
+            "Boca vs. Platense, por la final de la Copa Argentina, en vivo: hora, TV y formac",
+            "Un argentino quedó varado por un desperfecto técnico en su vuelo y terminó deten",
+            "Barcelona derrotó a Atlético de Madrid y sacó una ventaja de seis puntos en la L"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 4,
+          "cantidad": 9,
           "ejemplos": [
-            "El dólar vuelve a subir y llega a $1645",
-            "Los siete pasos de Warren Buffet para invertir en una empresa, aun en crisis o d",
-            "La fiscalía anticorrupción se presentó en la causa Adorni: pidió ver el expedien"
+            "Biocombustibles: apoyos y pedidos de cambios en el agro tras el dictamen en Dipu",
+            "El Gobierno buscó transmitir previsibilidad frente a la turbulencia de los merca",
+            "La reforma electoral obtuvo dictamen en comisión y se tratará en Diputados"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 6,
+          "ejemplos": [
+            "Compraron asado, se les ocurrió una idea y pusieron la primera máquina expendedo",
+            "El Niño, en varias velocidades: anticipan lluvias escasas en una región, muy abu",
+            "“Que tengamos una salida”: un pueblo reclama una obra luego de quedar aislado tr"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Presente y futuro del precio del dólar",
+            "Los diputados Jorge Taiana y Eduardo Valdés fueron indagados en la causa por el "
           ]
         }
       }
@@ -79,12 +92,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 3,
           "ejemplos": [
-            "Cómo va estar el clima este verano: el pronóstico trimestral del SMN"
+            "La UCA publica un informe que deja al desnudo la crisis",
+            "¡Los inmigrantes, los nuevos proletarios mundiales!",
+            "Crónica de una tragedia anunciada"
           ]
         }
       }
@@ -92,21 +107,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 10,
           "ejemplos": [
-            "Belgrano coronó una temporada histórica con el título de la Primera División de ",
-            "El Enacom aprobó la fusión entre Telecom y Telefónica",
-            "MiDocta incorporó el trámite gratuito para obtener la escritura de viviendas soc"
+            "El Turismo Carretera definirá un nuevo campeón en La Plata",
+            "Un fallo limitó el reclamo colectivo por los pagos a prestadores de discapacidad",
+            "Imputaron a Peña y a su esposa por enriquecimiento ilícito y lavado de activos"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 2,
           "ejemplos": [
-            "Belgrano puso en marcha la campaña de abonos para el primer semestre de 2027",
-            "Murió Warren Buffett a los 96 años, referente mundial de las inversiones"
+            "El Gobierno envió al Senado el acuerdo comercial con Estados Unidos",
+            "La economía de Brasil cayó 0,4% y puso fin a cinco años de crecimiento"
           ]
         }
       }
@@ -117,11 +132,11 @@
       "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 33,
+          "cantidad": 36,
           "ejemplos": [
-            "LATAM incorporó contenido original de Apple TV a bordo",
-            "La industria se encuentra 12% por debajo de los niveles de 2023 y sin expectativ",
-            "Chile negó una violación del espacio aéreo y rechazó la denuncia argentina por u"
+            "La PIA busca revisar el expediente por enriquecimiento ilícito contra Adorni",
+            "Paraguay: Santiago Peña y su esposa quedaron imputados por enriquecimiento ilíci",
+            "Fondo de Asistencia Laboral: la ARCA definió cómo se calculan las contribuciones"
           ]
         },
         "otro país": {
@@ -131,11 +146,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 32,
+          "cantidad": 29,
           "ejemplos": [
-            "Dólar oficial, blue, MEP y CCL: las cotizaciones en el inicio del último día de ",
-            "El Gobierno postergó hasta enero de 2027 el incremento del impuesto a los combus",
-            "Malvinas, en agenda de extraordinarias: LLA negocia con aliados para llevar la l"
+            "Cristina Kirchner seguirá cumpliendo condena por “Vialidad” con tobillera",
+            "Javier Milei aseguró que en el país de acabó el “combatiendo al capital”",
+            "Dólar oficial, blue, MEP y CCL: las cotizaciones en el inicio del último día de "
           ]
         }
       }
@@ -143,14 +158,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 10,
           "ejemplos": [
-            "La música como espacio de encuentro y participación",
-            "Carnets truchos en Mendiolaza: 24 allanamientos y dos empleados municipales dete",
-            "Córdoba: detuvieron a dos personas por presuntas estafas con la venta de camione"
+            "Córdoba: un peatón murió tras ser atropellado por un camión",
+            "El Cineclub Municipal despide el año con una película, música y festejo",
+            "Prestadores de Apross denuncian retrasos en los pagos"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -179,11 +194,11 @@
       "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 24,
+          "cantidad": 26,
           "ejemplos": [
-            "\"No vemos cosas muy diferentes a las que estamos transitando ahora\": el pronósti",
-            "Cómo funcionará el nuevo Fondo de Asistencia Laboral: \"No reemplaza el sistema i",
-            "Tras el crímen de Mauro Quinteros, proponen cambios en las apps de delivery: \"Si"
+            "\"No tenemos agua\": El relato de una argentina detenida por el ICE",
+            "El changuito en Córdoba cuesta $988.271 en noviembre, aunque no es el más caro d",
+            "El encuentro del pop argentino llega a Córdoba: Lali y Miranda! presentan BOM en"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -194,11 +209,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 7,
           "ejemplos": [
-            "Aurelio García Elorrio: “Córdoba necesita un frente de alternancia para frenar l",
-            "Qué cambia en las multas de la Policía Caminera: descuento del 40%, trabajo comu",
-            "Driussi mostró las secuelas de la patada de Alarcón y lanzó una ironía contra el"
+            "Córdoba Avanza y Hacer Futuro: el nuevo choque entre Torres Lima y De Loredo por",
+            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui",
+            "Pami se quedaría sin diálisis para sus afiliados: \"No se recibirán nuevos ingres"
           ]
         }
       }
