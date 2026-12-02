@@ -1,54 +1,48 @@
 {
-  "actualizado": "2026-12-01T19:53:14-03:00",
+  "actualizado": "2026-12-02T07:53:42-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 100,
           "ejemplos": [
-            "Capturan a presunto responsable de la explosión del coche bomba en Villanueva, Z",
-            "Arquero del Junior se pronunció tras criticar los aterrizajes del helicóptero pr",
-            "Bus estuvo a punto de ser arrastrado por el río Motupe en Lambayeque: trabajador"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Un municipio de Entre Ríos eximirá del pago de la Tasa Comercial por seis meses "
+            "Disney+ ya muestra los canales en vivo de Hulu y permite grabar programas desde ",
+            "Interceptados 63 migrantes a bordo de cuatro pateras llegadas a Formentera y Cab",
+            "Andueza anima a consensuar el lider del PSOE, que podría ser una mujer, sin eter"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 86,
-      "aceptadas": 13,
+      "leidas": 97,
+      "aceptadas": 14,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 63,
+          "cantidad": 69,
           "ejemplos": [
-            "A qué hora llegan las tormentas fuertes y eléctricas a Buenos Aires hoy, según e",
-            "La dieta recomendada para el hígado graso y el endulzante que conviene limitar",
-            "La mirada de Darío Sztajnszrajber sobre la función de la filosodía en la vida co"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Luego de cuatro meses sin bajas, la recaudación cayó en noviembre 0,6%",
-            "“Primer año sin intervenciones”: la agroexportación va por una marca histórica m",
-            "El juez Lijo ordenó rastrear el patrimonio de Claudio “Chiqui” Tapia y su exespo"
+            "Cuánto sale pintar una casa completa de 100 metros cuadrados en noviembre 2026",
+            "Cuánto cuesta hacer una pérgola o un toldo para el patio: precios por material e",
+            "Ana Paula Dutil habló de los rumores de reconciliación con Emanuel Ortega: “No q"
           ]
         },
         "titular sin tema de política/economía": {
+          "cantidad": 8,
+          "ejemplos": [
+            "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calend",
+            "SUAF de Anses: el monto de las asignaciones familiares en diciembre de 2026",
+            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026"
+          ]
+        },
+        "sin ancla argentina": {
           "cantidad": 6,
           "ejemplos": [
-            "Murió Hugo Curto, exintendente de Tres de Febrero",
-            "Remate ganadero: Gananor Pujol subasta 10.000 cabezas",
-            "El Niño: las claves para producir soja en un año con el clima como protagonista"
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
+            "A cuánto llega la jubilación mínima en diciembre de 2026",
+            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
           ]
         }
       }
@@ -59,7 +53,7 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 3,
           "ejemplos": [
             "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
             "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
@@ -67,11 +61,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 7,
           "ejemplos": [
+            "Desobedecer la sangre",
             "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm",
-            "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho",
-            "San Isidro-La Quintana: un conflicto inmobiliario pone en discusión el ordenamie"
+            "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho"
           ]
         }
       }
@@ -84,7 +78,7 @@
         "titular sin tema de política/economía": {
           "cantidad": 2,
           "ejemplos": [
-            "Camila Ferro, la joven argentina apresada por ICE, denunció las graves condicion",
+            "La abstención socialista que no llegará y el pacto inevitable con la ultraderech",
             "GTA VI y las fantasías de poder masculino"
           ]
         }
@@ -93,26 +87,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 14,
           "ejemplos": [
-            "Martínez de Giorgi vuelve a sepultar la posibilidad de investigar el caso $Libra",
-            "Xi Jinping recibió a Kim Jong-Un en Pekín",
-            "Camino Pan de Azúcar: un hombre murió aplastado tras caer del camión en el que v"
+            "Fuertes ráfagas de viento provocaron más de 90 llamados a Defensa Civil",
+            "La Argentina en capítulos: las series que explican nuestra nación",
+            "Isaac Asimov, el profeta de la esperanza"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Detuvieron a la esposa del ex presidente Peña por presunto lavado de dinero"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Eisenkot avanza en la formación de un nuevo Gobierno en Israel"
+            "Murió Warren Buffett a los 96 años, referente mundial de las inversiones"
           ]
         }
       }
@@ -120,29 +108,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 18,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 30,
           "ejemplos": [
-            "La Justicia prorrogó por 180 días la intervención de la UOM",
-            "Jubilados y pensionados: aprueba los cronogramas mensuales de cobro de enero a d",
-            "Las asignaciones familiares de diciembre 2026 suben 2,17%"
+            "Solo la unidad de los pueblos impide el ejercicio de las demodictaduras",
+            "Rechazan archivar una causa por un presunto abuso sexual infantil ocurrido hace ",
+            "“No se ven perspectivas de reactivación”"
           ]
         },
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
-            "Pedro Sánchez dimitió como secretario general del PSOE, luego de la derrota",
-            "Elecciones en España: el Partido Popular ganó y podrá gobernar con mayoría absol"
+            "Las exportaciones químicas y petroquímicas crecieron 52% hasta septiembre",
+            "Pedro Sánchez dimitió como secretario general del PSOE, luego de la derrota"
           ]
         },
         "muy vieja": {
-          "cantidad": 30,
+          "cantidad": 31,
           "ejemplos": [
-            "Advierten que el 72% de los empleados argentinos no llega a cubrir la canasta bá",
-            "Elecciones en España: récord histórico de participación en las primeras cinco ho",
-            "Reservas de oro del BCRA en Londres: la Justicia ordenó medidas y crece el cruce"
+            "Presentan un libro que analiza problemáticas de los docentes",
+            "La Provincia trabaja en un esquema para diferenciar tarifas eléctricas por horar",
+            "Diputados aprobó cambios en la Ley pyme para incorporar expresamente a las coope"
           ]
         }
       }
@@ -155,9 +143,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 13,
           "ejemplos": [
-            "Talleres volvió a entrenarse con un regreso: quiénes estuvieron en la primera pr",
-            "Córdoba: una mujer sufrió quemaduras tras el incendio de un depósito",
-            "El futuro judicial de Dani Alves, otra vez en manos de la Justicia española"
+            "Oktubre Sinfónico: las canciones de los Redondos en una nueva dimensión sonora",
+            "Las Pérez Correa despiden el año a pura piñata política",
+            "Incendio en un barrio de Córdoba: bomberos rescataron a dos perros y evitaron qu"
           ]
         }
       }
@@ -180,11 +168,11 @@
       "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 25,
           "ejemplos": [
-            "La historia de Jade, la nena cordobesa que espera un trasplante de riñón: su mam",
-            "El detrás de escena del bono de $1 millón a los empleados en Blangino",
-            "El plan de Pablo Prigioni para reconstruir a la Selección y devolverla a un Mund"
+            "El Emprende+ volverá a reunir a más de 7.000 de emprendedores en el Centro de Co",
+            "Copa Argentina: cuatro cordobeses en busca de la vuelta olímpica",
+            "\"Nadie se merece el odio\": las frases del decano de Famaf tras el cruce con una "
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -195,11 +183,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 6,
           "ejemplos": [
-            "Escándalo en el Coys: Las imputaciones podrían llegar al ala del Surrbac y a exp",
-            "Horacio Liendo: “Argentina necesita un nuevo régimen monetario para dejar atrás ",
-            "Armado opositor: crece la tensión entre De Loredo con el tándem Bornoroni-Juez"
+            "El dólar en Córdoba: cuánto cotiza este lunes 30 de noviembre",
+            "La carrera por el Empresario del Año 2026: conocé a los nominados por el máximo ",
+            "Con la mira en 2027, el PJ cordobés entrenó a su tropa digital y lanzó \"Córdoba "
           ]
         }
       }

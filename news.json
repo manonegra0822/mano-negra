@@ -1,35 +1,90 @@
 {
-  "actualizado": "2026-12-01T19:53:14-03:00",
+  "actualizado": "2026-12-02T07:53:42-03:00",
   "notas": [
     {
-      "id": "eeb12635b5",
-      "seccion": "economia",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-01T13:46:07-03:00",
-      "hora": "13:46",
-      "titulo": "El riesgo país vuelve a superar los 1.000 puntos",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/el-riesgo-pais-vuelve-a-superar-los-1-000-puntos/",
+      "id": "4c806c6dad",
+      "seccion": "cordoba",
+      "rel": 34.0,
+      "relevancia": 34.0,
+      "fecha": "2026-12-02T07:36:45-03:00",
+      "hora": "07:36",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 2 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-miercoles-2-de-diciembre-apMxb1M9LcIn",
       "acceso": "abierto",
-      "resumen": "El riesgo país vuelve a ubicarse por encima de los 1.000 puntos en la apertura de los negocios de este martes. El indicador soberano que elabora J.P. Morgan llega a 1.016 unidades ante una nueva caída de los títulos públicos nacionales, que en algunos casos llega a 2,7%. En tanto, el MERVAL cede 0,2% y […]",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.640 y cotiza a $1.590 para la compra. Leer más",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GI2WMZRSGI2DOOJTGZSGCYJWMU.jpg?auth=f97eb6fb64a1182ed68181aacf87ea94598091f7e8492e00d0116418a243d663&smart=true&width=6720&height=3780",
-      "imagen_credito": "Página/12",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/193bd4a96fc4-dolares-2350363.webp",
+      "imagen_credito": "Perfil",
       "otros": [
         {
-          "fuente": "Página/12",
-          "titulo": "El riesgo país supera otra vez los 1000 puntos y complica el plan de Milei",
-          "url": "https://www.pagina12.com.ar/2026/12/01/el-riesgo-pais-supera-otra-vez-los-1000-puntos-y-complica-el-plan-de-milei/"
-        },
-        {
           "fuente": "La Nación",
-          "titulo": "Por qué el riesgo país volvió a acercarse a los 1000 puntos y rebotaron las acciones argentinas en Wall Street",
-          "url": "https://www.lanacion.com.ar/economia/por-que-el-riesgo-pais-volvio-a-acercarse-a-los-1000-puntos-y-rebotaron-las-acciones-argentinas-en-nid01122026/"
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 2 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid02122026/"
         }
       ],
       "dia": 0,
       "rostros": null
+    },
+    {
+      "id": "c32229e61f",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-01T22:56:53-03:00",
+      "hora": "22:56",
+      "titulo": "Llaryora habló sobre las elecciones: “No estoy pensando en convocar a votar tan temprano”",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/llaryora-hablo-sobre-las-elecciones-no-estoy-pensando-en-convocar-a-votar-tan-temprano-attfr3u8ta6J",
+      "acceso": "abierto",
+      "resumen": "El gobernador aseguró que todavía no tiene una fecha definida para los comicios provinciales y afirmó que su prioridad está puesta en la gestión. También respaldó la suspensión de las Paso nacionales y sostuvo que los partidos deben resolver sus candidaturas mediante mecanismos internos. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/4b9e9d932875-llaryora-impuestos-por-inversion.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "Cba24n",
+          "titulo": "Martín Llaryora y las elecciones en Córdoba: “No estoy pensando en hacerlas muy temprano\"",
+          "url": "https://www.cba24n.com.ar/cordoba/martin-llaryora-y-las-elecciones-en-cordoba---no-estoy-pensando-en-hacerlas-muy-temprano-_a6b0fec200a1509ff05a43a64"
+        }
+      ],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "824c9028c6",
+      "seccion": "argentina",
+      "rel": 33.8,
+      "relevancia": 33.8,
+      "fecha": "2026-12-01T22:32:15-03:00",
+      "hora": "22:32",
+      "titulo": "Macri, en formato electoral, se mostró con Karina Milei y Patricia Bullrich",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/02/macri-en-formato-electoral-se-mostro-con-karina-milei-y-patricia-bullrich/",
+      "acceso": "suscripcion",
+      "resumen": "La primera etapa de la campaña es onda intelectual. Milei presentó un libro y ahora Macri su documental en La Rural. La hermana del presidente se sentó junto al exmandatario. Luego reconoció que hay charlas con vistas a las elecciones.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/L4ZP3RKXPBCQ3H72Z7YDHTNG4I.jpeg?auth=ecfe6d4069fa2823cbbd13ed82e4f9ec7c188fa142148e5521120aaff22f6027&smart=true&width=1280&height=866",
+      "imagen_credito": "Página/12",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Jorge Macri respondió al posteo con tono electoral de Karina Milei: “Son muy lindos los jacarandá”",
+          "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/"
+        },
+        {
+          "fuente": "La Nación",
+          "titulo": "Macri presenta su documental, con Karina Milei y Patricia Bullrich como invitadas especiales",
+          "url": "https://www.lanacion.com.ar/politica/macri-presenta-su-documental-con-karina-milei-y-patricia-bullrich-como-invitadas-especiales-nid01122026/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.097,
+        "x1": 0.247,
+        "y0": 0.272,
+        "y1": 0.496
+      }
     },
     {
       "id": "3cbb3b2b66",
@@ -53,7 +108,7 @@
           "url": "https://hoydia.com.ar/hoy-cordoba/la-provincia-habilito-adelantos-de-coparticipacion-por-25-000-millones-para-municipios-y-comunas/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.449,
         "x1": 0.614,
@@ -62,142 +117,71 @@
       }
     },
     {
-      "id": "684ae453fc",
-      "seccion": "cordoba",
-      "rel": 33.7,
-      "relevancia": 33.7,
-      "fecha": "2026-12-01T07:15:21-03:00",
-      "hora": "07:15",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este martes 1 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-martes-1-de-diciembre-a3j864g7iKww",
+      "id": "95380284c4",
+      "seccion": "economia",
+      "rel": 29.1,
+      "relevancia": 29.1,
+      "fecha": "2026-12-01T14:23:02-03:00",
+      "hora": "14:23",
+      "titulo": "La Anses oficializó el aumento del 2,17% para jubilaciones y pensiones de diciembre de 2026",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/leyes-y-comentarios/la-anses-oficializo-el-aumento-del-217-para-jubilaciones-y-pensiones-de-diciembre-de-2026/",
       "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.635 y cotiza a $1.585 para la compra. Leer más",
+      "resumen": "Con este ajuste, el haber mínimo garantizado asciende a $453.796,70, mientras que el haber máximo alcanza los $3.053.622,04. En tanto, la Prestación Básica Universal (PBU) quedó fijada en $207.591,27 y la Pensión Universal para el Adulto Mayor (PUAM) se ubicó en $363.037,36. La normativa también actualiza las bases imponibles para los aportes y contribuciones previsionales […]",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/646ab3514337-0.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/PSNZFSU7TBBXDP66NGNWS7Z7RI.JPG?auth=52876944b33d12de42eab298e76851137a80e411eff4046d91bd119dbc214b14&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [
         {
           "fuente": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 1° de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid01122026/"
+          "titulo": "Pagos Anses: a cuánto llega la PUAM en diciembre de 2026 con el aumento, el bono confirmado y el aguinaldo",
+          "url": "https://www.lanacion.com.ar/economia/pagos-anses-a-cuanto-llega-la-puam-en-diciembre-de-2026-con-el-aumento-el-bono-confirmado-y-el-nid19112026/"
         }
       ],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "dd852cb853",
+      "seccion": "argentina",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-02T07:38:51-03:00",
+      "hora": "07:38",
+      "titulo": "Javier Milei y sus medidas, en vivo: el Gobierno cerró un nuevo acuerdo con el BID y avanza con la suspensión de las PASO",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-gobierno-cerro-un-nuevo-acuerdo-con-el-bid-y-avanza-con-la-nid02122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JKS4TMIV4VBULKCT5ZWOZ7IVKE.JPG?auth=9831cd1449e4db9694e6f26ee82148df00def0d95a3cf503aa76cf46a966b60d&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "5af58854c5",
-      "seccion": "cordoba",
-      "rel": 33.6,
-      "relevancia": 33.6,
-      "fecha": "2026-12-01T18:22:50-03:00",
-      "hora": "18:22",
-      "titulo": "El Gobierno nacional acordó con el BID financiamiento por US$ 6.000 millones",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/el-gobierno-nacional-acordo-con-el-bid-financiamiento-por-us--6-000-millones_a6b0f3822cd8da17f035fae59",
-      "acceso": "abierto",
-      "resumen": "Será para garantías para operaciones de los gobiernos nacional y provinciales y también el sector privado durante 2027.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b0f3835cd8da17f035faf45/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "El Gobierno y el BID cierran un financiamiento de US$6000 millones para el país en 2027",
-          "url": "https://www.lanacion.com.ar/economia/el-gobierno-y-el-bid-cierran-un-financiamiento-de-us6000-millones-para-el-pais-en-2027-nid01122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.241,
-        "x1": 0.38,
-        "y0": 0.279,
-        "y1": 0.518
-      }
-    },
-    {
-      "id": "5ea075c584",
-      "seccion": "cordoba",
-      "rel": 33.5,
-      "relevancia": 33.5,
-      "fecha": "2026-12-01T08:35:57-03:00",
-      "hora": "08:35",
-      "titulo": "La Mesa Política se vuelve a reunir para definir la estrategia legislativa de extraordinarias",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/informacion-general/la-mesa-politica-se-vuelve-a-reunir-para-definir-la-estrategia-legislativa-de-extraordinarias/",
-      "acceso": "abierto",
-      "resumen": "La Mesa Política del gobierno de La Libertad Avanza tomará contacto en la Casa Rosada este martes a las 13 horas con un eje particular: el de diseñar la estrategia legislativa para que los proyectos que propuso para las sesiones extraordinarias lleguen a buen puerto. Las prioridades del amplio temario que propuso el oficialismo para la discusión parlamentaria […]",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/3IXNQ33QHJGNXPZ5CJER3VEUXU.jpg?auth=90c617d9029d7a8bcc7d0d655c79208cdfb05a8b9810b6e25acb13c1952f8998&smart=true&width=1280&height=854",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "Página/12",
-          "titulo": "La mesa política pierde fuerza, pero insiste en ordenar la agenda legislativa para extraordinarias",
-          "url": "https://www.pagina12.com.ar/2026/12/01/la-mesa-politica-pierde-fuerza-pero-insiste-en-ordenar-la-agenda-legislativa-para-extraordinarias/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.101,
-        "x1": 0.929,
-        "y0": 0.229,
-        "y1": 0.45
-      }
-    },
-    {
-      "id": "12876cd834",
-      "seccion": "argentina",
-      "rel": 23.8,
-      "relevancia": 23.8,
-      "fecha": "2026-12-01T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "El Gobierno no entregó preservativos ni test rápidos de VIH en 2026",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/01/el-gobierno-no-entrego-preservativos-ni-test-rapidos-de-vih-en-2026/",
-      "acceso": "suscripcion",
-      "resumen": "Fundación Huésped denuncia que no se ejecutó el presupuesto asignado a la prevención de infecciones de transmisión sexual. El impacto sanitario sobre los pacientes que implica un Estado ausente.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/ZUW45LFMFVFDLIB7PLFV2GURVI.jpg?auth=72a1cbe51cb32e53d489d387747b762585b5254b05a7c5ec3679499cd71abb1f&smart=true&width=1296&height=855",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "Denuncian que el Gobierno no entregó preservativos ni ejecutó el presupuesto contra las ITS en 2026",
-          "url": "https://hoydia.com.ar/politica/nacional/denuncian-que-el-gobierno-no-entrego-preservativos-ni-ejecuto-el-presupuesto-contra-las-its-en-2026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.383,
-        "x1": 0.789,
-        "y0": 0.348,
-        "y1": 0.769
-      }
-    },
-    {
-      "id": "01b75b51da",
+      "id": "0877e211fb",
       "seccion": "argentina",
       "rel": 22.0,
       "relevancia": 22.0,
-      "fecha": "2026-12-01T19:47:30-03:00",
-      "hora": "19:47",
-      "titulo": "Macri presenta su documental, con Karina Milei y Patricia Bullrich como invitadas especiales",
+      "fecha": "2026-12-02T07:38:25-03:00",
+      "hora": "07:38",
+      "titulo": "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/macri-presenta-su-documental-con-karina-milei-y-patricia-bullrich-como-invitadas-especiales-nid01122026/",
+      "url": "https://www.lanacion.com.ar/politica/donde-voto-publicaron-el-padron-provisorio-para-las-elecciones-de-argentina-2027-nid02112026/",
       "acceso": "suscripcion",
-      "resumen": "El expresidente y líder del PRO vuelve a la escena con “La tarea conjunta”, una producción que destaca los momentos de su gestión, incluyendo los de mayor complejidad; en el primer trailer, se escucha a Macri decir: “¿Ustedes pensaron que…",
+      "resumen": "El año que viene los argentinos elegirán a su próximo presidente, y es importante para los que van a votar conocer previamente el lugar en el que ejercerán el sufragio para agilizar el trámite electoral",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/G2GDC46WRZAFBGXMJYFISVW53I.jpg?auth=0c1470441d9834ebf331b5cc241e574370944850c3e2cbf7901f2d44b17a3ddd&smart=true&width=3898&height=2597",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/K6FY2PGOZBFGZBXUIOPB5MFU24.jpg?auth=7806600ea6fa8a117b63c855234abf0afa9c626833509eadb98e8629cee69269&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.304,
-        "x1": 0.916,
-        "y0": 0.043,
-        "y1": 0.425
+        "x0": 0.119,
+        "x1": 0.343,
+        "y0": 0.009,
+        "y1": 0.345
       }
     },
     {
@@ -216,7 +200,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/4RPYAET3NVCDFGJYHUD4KTQQIA.jpg?auth=543432026238f5588c8fc7532ca34a4b12136b46f0ba1858ad7829fffa58340c&smart=true&width=1280&height=853",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.41,
         "x1": 0.889,
@@ -240,7 +224,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/SRXTWVSTH5FBHLZSEVE7SGR7BQ.jpg?auth=f2fd8ca98e6cd0b8ae72d3fc75d4e533514faa8bd635c9f5d27aa1232080bb9f&smart=true&width=1920&height=1080",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.186,
         "x1": 0.84,
@@ -264,31 +248,61 @@
       "imagen": "https://www.infobae.com/resizer/v2/AEZKVUX5VRA3ZMPA72YHDYHDPY.jpeg?auth=a551e7a78322de99ddd664fe69523c00f87eae468eeb7bcd74a56cc11b789434&smart=true&width=1280&height=854",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "539c606461",
+      "id": "b0140c23b6",
       "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-01T19:41:03-03:00",
-      "hora": "19:41",
-      "titulo": "Jorge Macri respondió al posteo con tono electoral de Karina Milei: “Son muy lindos los jacarandá”",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-02T07:02:21-03:00",
+      "hora": "07:02",
+      "titulo": "Mauricio Macri presentó su documental entre guiños al Gobierno y abrazos con Karina Milei",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/jorge-macri-respondio-al-guino-preelectoral-de-karina-milei-son-muy-lindos-los-jacaranda-nid01122026/",
+      "url": "https://www.lanacion.com.ar/politica/mauricio-macri-presento-su-documental-entre-guinos-al-gobierno-y-abrazos-con-karina-milei-nid01122026/",
       "acceso": "suscripcion",
-      "resumen": "El jefe de Gobierno porteño dijo que le pareció “creativa” la publicación de la secretaria general de la Presidencia, en medio de los tironeos entre LLA y el Pro por los comicios del año que viene",
+      "resumen": "En su discurso el expresidente planteó que no se puede “volver atrás”; asistieron también Patricia Bullrich, Diego Santilli y Martín Menem; frío saludo con Jorge Macri",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/IJ7A5LANCJDGFHSK5NNRT3LJDI.png?auth=e8bd408231b0d9ddbd6dad361f907cda9b4ec61b70baeb45098266bd3bd9baa4&smart=true&width=860&height=541",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/PS3JN2Z3KRE63OFWVOI2NDKOFA.JPG?auth=0f0eb7b630db48608eb9d625e5d501599101f36def13532bd9428f177b980e22&smart=true&width=1280&height=869",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.266,
-        "x1": 0.636,
-        "y0": 0.445,
-        "y1": 1.0
+        "x0": 0.483,
+        "x1": 0.871,
+        "y0": 0.024,
+        "y1": 0.466
+      }
+    },
+    {
+      "id": "bc9a96b96e",
+      "seccion": "cordoba",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-01T20:27:58-03:00",
+      "hora": "20:27",
+      "titulo": "Senadores opositores ampliaron la denuncia penal por el traslado del oro del BCRA",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/senadores-opositores-ampliaron-la-denuncia-penal-por-el-traslado-del-oro-del-bcra/",
+      "acceso": "abierto",
+      "resumen": "Di Tullio, Soria y López cuestionan el envío de 1.000 lingotes al exterior en 2024 y apuntan contra Bausili, Caputo y Santilli tras el cruce en el Senado.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/tty_1795641878-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [
+        {
+          "fuente": "Infobae",
+          "titulo": "Senadores opositores ampliaron la denuncia por el traslado del oro del Banco Central",
+          "url": "https://www.infobae.com/politica/2026/12/01/senadores-opositores-ampliaron-la-denuncia-por-el-traslado-del-oro-del-banco-central/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.407,
+        "x1": 0.7,
+        "y0": 0.116,
+        "y1": 0.615
       }
     },
     {
@@ -307,56 +321,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/432VWJQWURDI3J244BMX5YDNRI.jpg?auth=f4b7a886632657d26a765c5ee72ff8b31e333b20572186452cb9f7084c14e777&smart=true&width=2000&height=1334",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.343,
         "x1": 0.577,
         "y0": 0.112,
         "y1": 0.991
       }
-    },
-    {
-      "id": "81b57caa5d",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-01T19:21:22-03:00",
-      "hora": "19:21",
-      "titulo": "Senadores opositores ampliaron la denuncia por el traslado del oro del Banco Central",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/01/senadores-opositores-ampliaron-la-denuncia-por-el-traslado-del-oro-del-banco-central/",
-      "acceso": "abierto",
-      "resumen": "El documento fue presentado horas atrás por los kirchneristas Juliana di Tullio y Martín Soria, junto a la justicialista Florencia López. La última, también precandidata a gobernadora en La Rioja, se cruzó días atrás en el recinto con el jefe de Gabinete, Diego Santilli. Qué les respondió el funcionario. Cuál fue la réplica del jefe cristinista, José Mayans",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/LBXH4OFDDVCRVJEKK3CTRNU6EY.jpg?auth=2a7ae6a4a3051e82dd7c4072dea454bfaca4340fc5944b486846e0eb376bfe80&smart=true&width=2560&height=1706",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.214,
-        "x1": 0.63,
-        "y0": 0.133,
-        "y1": 0.549
-      }
-    },
-    {
-      "id": "fcb9d90e39",
-      "seccion": "cordoba",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-01T19:18:30-03:00",
-      "hora": "19:18",
-      "titulo": "Marcha atrás en un amparo colectivo por discapacidad: la Cámara Federal de Córdoba lo validó solo al caso individual",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/marcha-atras-en-un-amparo-colectivo-por-discapacidad-la-camara-federal-de-cordoba-lo-valido-solo-al-caso-individual-a1F8O8c2Ww74",
-      "acceso": "abierto",
-      "resumen": "En fallo dividido dejó sin efecto la sentencia de fondo que obligaba a Incluir Salud y a PAMI a regularizar pagos a prestadores en todo el país. ¿Cuáles son las razones? Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/01c498fd6cae-marcha-discapacidad.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "d6f21f378d",
@@ -374,7 +345,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/E3UXIV3E4ZA75ERGGW2NEM7VZE.png?auth=d0b9639f77b3c20548c9c1815e065cf81b597a58d65cef63945a6d9c8cf47c13&smart=true&width=759&height=508",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -393,7 +364,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-60-de-los-argentinos-prefiere-la-Boleta-Unica-para-votar-en-las-elecciones-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -412,7 +383,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-BID-comprometio-US_6.000-millones-para-inversiones-en-Argentina-durante-2027-optimized.jpeg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -431,7 +402,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2023/04/horacio-rodriguez-larreta-2023-conferencia-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.364,
         "x1": 0.841,
@@ -455,56 +426,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/7ODCPGSCYFDJFK7VKTVBLLMT3E.jfif?auth=5b2e4ddf326ca01939f7f62a66baecc56b2cec06cce4ae82b20dbe43de3c1e4d&smart=true&width=827&height=552",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.16,
         "x1": 0.693,
         "y0": 0.122,
         "y1": 0.501
       }
-    },
-    {
-      "id": "0877e211fb",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-01T07:10:32-03:00",
-      "hora": "07:10",
-      "titulo": "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/donde-voto-publicaron-el-padron-provisorio-para-las-elecciones-de-argentina-2027-nid02112026/",
-      "acceso": "suscripcion",
-      "resumen": "El año que viene los argentinos elegirán a su próximo presidente, y es importante para los que van a votar conocer previamente el lugar en el que ejercerán el sufragio para agilizar el trámite electoral",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/K6FY2PGOZBFGZBXUIOPB5MFU24.jpg?auth=7806600ea6fa8a117b63c855234abf0afa9c626833509eadb98e8629cee69269&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.119,
-        "x1": 0.343,
-        "y0": 0.009,
-        "y1": 0.345
-      }
-    },
-    {
-      "id": "3ea3e0df33",
-      "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-01T18:46:12-03:00",
-      "hora": "18:46",
-      "titulo": "Cae el consumo, cierran más de 330 comercios en Córdoba y 9 de cada 10 hogares financia la comida",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/almaceneros-alimentos-consumo-noviembre/",
-      "acceso": "abierto",
-      "resumen": "Aunque la inflación de noviembre se ubicó en el 1,91%, el último informe del IETSE advierte sobre señales de recesión técnica, el cierre de 334 locales en el último trimestre y una fuerte vulnerabilidad alimentaria: una familia tipo necesitó más de $2,15 millones para no ser pobre.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Cae-el-consumo-cierran-mas-de-330-comercios-en-Cordoba-y-casi-9-de-cada-10-hogares-financia-la-comida-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "fb869f5fad",
@@ -522,73 +450,24 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/tty_1796158412-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "044be96690",
-      "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-01T06:49:28-03:00",
-      "hora": "06:49",
-      "titulo": "La Nación accedió a los reclamos de Santa Fe y Córdoba por la Ley de Biocombustibles",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/la-nacion-accedio-a-los-reclamos-de-santa-fe-y-cordoba-por-la-ley-de-biocombustibles/",
-      "acceso": "abierto",
-      "resumen": "El oficialismo nacional se comprometió a apurar en Diputados el dictamen respectivo, que es rechazado por el PRO y la UCR.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2024/11/lla-cba1-e1796078931515-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.0,
-        "x1": 0.966,
-        "y0": 0.203,
-        "y1": 0.938
-      }
-    },
-    {
-      "id": "f8255fa0dc",
-      "seccion": "economia",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-01T06:32:28-03:00",
-      "hora": "06:32",
-      "titulo": "El Gobierno oficializó los nuevos aumentos en las tarifas de luz y gas a partir de diciembre",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/el-gobierno-oficializo-los-nuevos-aumentos-en-las-tarifas-de-luz-y-gas-a-partir-de-diciembre-nid01122026/",
-      "acceso": "suscripcion",
-      "resumen": "Las actualizaciones fueron fijadas a través de una serie de resoluciones publicadas en el Boletín Oficial",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/53LSSZRIVFBVXAFHJIJTONKIPU.jpg?auth=41572c2e68923b6016b1f4ce6d8ac8381643e7208c7a7f86f2b2b40c2d1bf9d5&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "Página/12",
-          "titulo": "Transporte, prepagas y tarifas: todos los aumentos que se vienen en diciembre",
-          "url": "https://www.pagina12.com.ar/2026/11/30/transporte-prepagas-y-tarifas-todos-los-aumentos-que-se-vienen-en-diciembre/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "c1b5249f3b",
+      "id": "7ddc30b777",
       "seccion": "cordoba",
       "rel": 21.7,
       "relevancia": 21.7,
-      "fecha": "2026-12-01T17:59:54-03:00",
-      "hora": "17:59",
-      "titulo": "Drones de control: la Municipalidad de Córdoba registró diez episodios de arrojo clandestino",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/drones-de-control--la-municipalidad-de-cordoba-registro-diez-episodios-de-arrojo-clandestino_a6b0f34cdcd8da17f035f8eaf",
+      "fecha": "2026-12-02T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Ahora Llaryora no asegura la baja de dos puntos de aporte máximo a la Caja",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/ahora-llaryora-no-asegura-la-baja-de-dos-puntos-de-aporte-maximo-a-la-caja/",
       "acceso": "abierto",
-      "resumen": "Fiscalizaron el arrojo clandestino de residuos en los basurales de Roque Arias, Los Polacos y Bajada de Piedra. Los responsables pueden recibir multas de entre 3,5 y 35 millones de pesos.",
+      "resumen": "La noticia fue comunicada por el ministro de Justicia, Julián López, a la presidente de la Asociación de Magistrados, Silvana Chiapero. Sólo confirmó que desde enero se reducirá la alícuota de 8% a 7%. Sin embargo, adelantó que “se está evaluando una disminución mayor que aún no está definida”, según un comunicado de la entidad, […]",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b0f34c0cd8da17f035f8d98/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/09/Caja-de-Jubilaciones.gif",
+      "imagen_credito": "Comercio y Justicia",
       "otros": [],
       "dia": 0,
       "rostros": null
@@ -609,7 +488,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/DSC7414-1-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.323,
         "x1": 0.639,
@@ -633,32 +512,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/5BHMHWRJ4RELZA5OPDFH6KS7FQ.jpg?auth=ea0bf6dc7eb0a771912bf89d63ceb8a78ca2463982dcde52c2c5b8c5358ac57c&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 0.984,
         "y0": 0.157,
         "y1": 0.712
       }
-    },
-    {
-      "id": "ef9ff87825",
-      "seccion": "economia",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-01T06:00:00-03:00",
-      "hora": "06:00",
-      "titulo": "Billonario en pesos: tres consejos para construir un patrimonio de $1.000 millones",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/billonario-en-pesos-tres-consejos-para-construir-un-patrimonio-de-1000-millones-nid01122026/",
-      "acceso": "suscripcion",
-      "resumen": "Hablar de un patrimonio de $1.000 millones de pesos suena, para la mayoría de los ahorristas, a premio de lotería o a herencia inesperada.",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/DPPFRP2JTREVDE3NF7POSMRDBA.jpg?auth=c1a1939b61d10bd3384447a0abc7e764df74c818be702dbb41a3f2e75ef8f1f0&smart=true&width=1440&height=900",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "4405a98619",
@@ -676,7 +536,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/JYK72UKCDFG2XBZ3ZG4BYQUJIU.jpg?auth=ee6923c0898d2c9ac1763be5e9d526c005fc65ea727aa6d6de814272a853e22f&smart=true&width=2000&height=1331",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.374,
         "x1": 0.536,
@@ -700,7 +560,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/AYEGTORVFNCA5N4XPBOGZGW3SA.jpg?auth=74f32d2f46e9b4eaa10a265f5357df78c4d83876a8073b122c31b2a793c78b08&smart=true&width=7864&height=5245",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.346,
         "x1": 0.9,
@@ -724,7 +584,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3ETFOKDBOBH75ONEZX4ERTCKY4.jpeg?auth=16fcdf81a998ec4fc2e93055f37654092308d89cd06e96876f6f2ff65b0b08b3&smart=true&width=1360&height=910",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -743,26 +603,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/VFAJ7RJTXNEFDPUL5B4XKMMGRY.jpg?auth=423f99e94f9f2f89a35135adcb6ee782b95290926385364bc2af821cd3e5d7f6&smart=true&width=1011&height=674",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "aebab06b1c",
-      "seccion": "economia",
-      "rel": 21.4,
-      "relevancia": 21.4,
-      "fecha": "2026-12-01T16:25:44-03:00",
-      "hora": "16:25",
-      "titulo": "Caputo anunció un nuevo RIGI por más de US$1.000 millones",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/caputo-anuncio-un-nuevo-rigi-por-mas-de-us1-000-millones/",
-      "acceso": "abierto",
-      "resumen": "El Proyecto Desarrollo Integrado Loma Jarillosa Este - Puesto Silva Oeste involucra dos áreas de Vaca Muerta",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/05/vaca-muerta-desde-arriba.jpg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -781,7 +622,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b0eb13ccd8da17f035afe71/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.401,
         "x1": 0.637,
@@ -805,7 +646,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2025/10/De-la-Sota-1-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.084,
         "x1": 0.864,
@@ -814,75 +655,51 @@
       }
     },
     {
-      "id": "ac259a34cf",
-      "seccion": "argentina",
+      "id": "99fade983f",
+      "seccion": "economia",
       "rel": 20.7,
       "relevancia": 20.7,
-      "fecha": "2026-12-01T00:01:00-03:00",
+      "fecha": "2026-12-02T00:01:00-03:00",
       "hora": "00:01",
-      "titulo": "Milei y el lanzamiento de su libro como pretexto para comenzar la campaña electoral",
+      "titulo": "Amplían la denuncia contra Milei, Caputo y Bausili por el oro",
       "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/01/milei-y-el-lanzamiento-de-su-libro-como-pretexto-para-comenzar-la-campana-electoral/",
+      "url": "https://www.pagina12.com.ar/2026/12/02/amplian-la-denuncia-contra-milei-caputo-y-bausili-por-el-oro/",
       "acceso": "suscripcion",
-      "resumen": "Milei, acompañado de Agapito Maestre y Juan Carlos de Pablo, presentó el primer tomo de una trilogía. Se autoalabó, mezcló historia, filosofía, relatos bíblicos para justificar su gobierno y, cual pitoniso, presagió su reelección.",
+      "resumen": "Los senadores Di Tullio, López y Soria sumaron el informe de la AGN: el Central negó operaciones que figuran en sus propios registros, perdió 1.023 millones de dólares y no entregó contratos ni la póliza del seguro.",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GNJDXKDK2BAEXOKPSXNQUIG42A.jpg?auth=c463c0b71429e2d79d03ade31f80450fea5c27c72fd6e6acd5c7916e1d3f37ff&smart=true&width=1469&height=980",
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/6GKFNKVY6VBBPMX4MSHJYLLGHU.jpg?auth=a0b464c68ae177da1154c04c7d5e7336431ed8fdcbcba5e481825044d15dbd80&smart=true&width=2433&height=1622",
       "imagen_credito": "Página/12",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.239,
-        "x1": 0.489,
-        "y0": 0.105,
-        "y1": 0.481
+        "x0": 0.114,
+        "x1": 0.341,
+        "y0": 0.213,
+        "y1": 0.554
       }
     },
     {
-      "id": "253f8bdfc1",
-      "seccion": "argentina",
-      "rel": 20.7,
-      "relevancia": 20.7,
-      "fecha": "2026-12-01T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "La Casa Rosada calcula que tiene los votos para suspender las PASO",
+      "id": "4b2d033790",
+      "seccion": "economia",
+      "rel": 20.5,
+      "relevancia": 20.5,
+      "fecha": "2026-12-01T22:37:03-03:00",
+      "hora": "22:37",
+      "titulo": "Galperín, el CEO subsidiado con nueva licencia bancaria",
       "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/11/30/la-casa-rosada-calcula-que-tiene-los-votos-para-suspender-las-paso/",
+      "url": "https://www.pagina12.com.ar/2026/12/02/galperin-el-ceo-subsidiado-con-nueva-licencia-bancaria/",
       "acceso": "suscripcion",
-      "resumen": "La iniciativa será debatida en comisión esta semana y el oficialismo apunta a llevarla al recinto de Diputados a mediados de diciembre. El peronismo sostiene que la votación será ajustada.",
+      "resumen": "El también titular de Mercado Libre, que ya había sido noticia por haber conseguido millones de dólares en exenciones de impuestos del Estado, con este beneficio que le otorga la gestión de Javier Milei, podrá expandir aún más su negocio…",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/Z6BEBHZLABGILJ5QTXV5I4G2RA.jpg?auth=12281816fa26e3146e46ba7ebe9ad50515060aa16093b185e876846e2ae95b60&smart=true&width=2560&height=1707",
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/RECAUAXKCVGPHPMYELZ3HHUVJ4.jpg?auth=adf4e3e8468d558bdf2ad934aa438c74288ec1cc9838ef9f1aa6aa0e20dddf97&smart=true&width=1209&height=806",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
-        "x0": 0.25,
-        "x1": 0.429,
-        "y0": 0.056,
-        "y1": 0.324
-      }
-    },
-    {
-      "id": "c5316cebec",
-      "seccion": "cordoba",
-      "rel": 20.6,
-      "relevancia": 20.6,
-      "fecha": "2026-12-01T11:45:24-03:00",
-      "hora": "11:45",
-      "titulo": "\"Córdoba nunca tuvo un plan estratégico\": COPEC busca acordar 10 políticas de Estado que trasciendan los gobiernos",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/cordoba-nunca-tuvo-un-plan-estrategico-copec-busca-acordar-10-politicas-de-estado-que-trasciendan-los-gobiernos-ahkPN8u6H8fx",
-      "acceso": "abierto",
-      "resumen": "El Consejo para la Planificación Estratégica de Córdoba presentará un decálogo de compromisos para promover acuerdos de largo plazo en áreas clave como educación, salud, seguridad y desarrollo. Su titular, Emilio Graglia, planteó la necesidad de sostener una agenda común más allá de los cambios de gestión. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/9c8c06ec6cfb-n7xrhts1qi1200x630.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.811,
-        "x1": 0.996,
-        "y0": 0.661,
-        "y1": 0.981
+        "x0": 0.503,
+        "x1": 0.733,
+        "y0": 0.215,
+        "y1": 0.56
       }
     },
     {
@@ -901,7 +718,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b0ed090cd8da17f035c3ee3/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -920,7 +737,169 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b0ecf89cd8da17f035c3582/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "4d5ddc9cad",
+      "seccion": "cordoba",
+      "rel": 20.4,
+      "relevancia": 20.4,
+      "fecha": "2026-12-01T22:35:36-03:00",
+      "hora": "22:35",
+      "titulo": "El Gobernador busca hasta US$300 millones en el mercado de capitales",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/el-gobernador-busca-hasta-us300-millones-en-el-mercado-de-capitales/",
+      "acceso": "abierto",
+      "resumen": "Martín Llaryora encabezó esta tarde en la Ciudad de Buenos Aires reuniones con diferentes bancos de cara a la emisión de deuda ya autorizada por el Ministerio que conduce Luis Caputo. Aunque una emisión ya estaba en los planes del Gobierno, la idea es tener todo listo para salir cuando el mercado lo permita. La […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/images.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "f05c1ed696",
+      "seccion": "cordoba",
+      "rel": 20.3,
+      "relevancia": 20.3,
+      "fecha": "2026-12-01T21:37:43-03:00",
+      "hora": "21:37",
+      "titulo": "\"Cajas en rojo\" y coparticipación: malestar de intendentes radicales por la respuesta del gobierno de Llaryora",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/cajas-en-rojo-y-coparticipacion-malestar-de-intendentes-radicales-por-la-respuesta-del-gobierno-de-llaryora-a9BCy6n2L4rG",
+      "acceso": "abierto",
+      "resumen": "El auxilio financiero que anunció la Provincia no conformó a los jefes comunales radicales, que advierten sobre la asfixia de las cuentas municipales. La UCR reclama fondos pendientes y cambios en la distribución de la coparticipación, mientras define su estrategia frente al Presupuesto 2027 de Llaryora. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/71e15c61fbaf-whatsapp-image-2026-12-01-at-104850-am.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.187,
+        "x1": 0.371,
+        "y0": 0.311,
+        "y1": 0.588
+      }
+    },
+    {
+      "id": "098830da44",
+      "seccion": "cordoba",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-01T20:53:01-03:00",
+      "hora": "20:53",
+      "titulo": "Diputados convocó a un plenario de comisiones para dictaminar la ley de Biocombustibles",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/diputados-convoco-a-un-plenario-de-comisiones-para-dictaminar-la-ley-de-biocombustibles/",
+      "acceso": "abierto",
+      "resumen": "La reunión será este miércoles a las 15 en el Anexo C del Palacio Legislativo. El texto sancionado en el Senado es resistido por el PRO, la UCR y el MID, mientras Santa Fe y Córdoba reclaman celeridad.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/tty_1796168750-optimized.webp",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.02,
+        "x1": 0.726,
+        "y0": 0.167,
+        "y1": 0.978
+      }
+    },
+    {
+      "id": "20a84a95a7",
+      "seccion": "argentina",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-02T07:38:29-03:00",
+      "hora": "07:38",
+      "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
+      "acceso": "suscripcion",
+      "resumen": "La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/62GUKPBGPZGQJH4LIGIZBDDGIY.jpeg?auth=ed383e3d05694ee2f1474d95c15f94a0002a4f9d952b27e02d35c44e3554e850&smart=true&width=2560&height=1706",
+      "imagen_credito": "La Nación",
+      "otros": [],
       "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "3ea3e0df33",
+      "seccion": "cordoba",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-01T19:55:12-03:00",
+      "hora": "19:55",
+      "titulo": "Cae el consumo, cierran más de 330 comercios en Córdoba y 9 de cada 10 hogares financia la comida",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/almaceneros-alimentos-consumo-noviembre/",
+      "acceso": "abierto",
+      "resumen": "Aunque la inflación de noviembre se ubicó en el 1,91%, el último informe del IETSE advierte sobre señales de recesión técnica, el cierre de 334 locales en el último trimestre y una fuerte vulnerabilidad alimentaria: una familia tipo necesitó más de $2,15 millones para no ser pobre.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Cae-el-consumo-cierran-mas-de-330-comercios-en-Cordoba-y-casi-9-de-cada-10-hogares-financia-la-comida-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "45317efb9d",
+      "seccion": "economia",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-01T19:49:04-03:00",
+      "hora": "19:49",
+      "titulo": "La recaudación tributaria creció 31,4% y volvió a quedar debajo de la inflación",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/racaudacion-tributaria-arca-inflacion/",
+      "acceso": "abierto",
+      "resumen": "Los ingresos tributarios crecieron 31,4% interanual en noviembre, pero quedaron por debajo de la suba de precios. El IVA registró una caída real del 9,9%, según estimaciones del Iaraf.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/La-recaudacion-tributaria-crecio-31_4_-y-volvio-a-quedar-debajo-de-la-inflacion-optimized.jpeg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "fcb9d90e39",
+      "seccion": "cordoba",
+      "rel": 19.9,
+      "relevancia": 19.9,
+      "fecha": "2026-12-01T19:18:30-03:00",
+      "hora": "19:18",
+      "titulo": "Marcha atrás en un amparo colectivo por discapacidad: la Cámara Federal de Córdoba lo validó solo al caso individual",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/marcha-atras-en-un-amparo-colectivo-por-discapacidad-la-camara-federal-de-cordoba-lo-valido-solo-al-caso-individual-a1F8O8c2Ww74",
+      "acceso": "abierto",
+      "resumen": "En fallo dividido dejó sin efecto la sentencia de fondo que obligaba a Incluir Salud y a PAMI a regularizar pagos a prestadores en todo el país. ¿Cuáles son las razones? Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/01c498fd6cae-marcha-discapacidad.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "c1b5249f3b",
+      "seccion": "cordoba",
+      "rel": 19.7,
+      "relevancia": 19.7,
+      "fecha": "2026-12-01T17:59:54-03:00",
+      "hora": "17:59",
+      "titulo": "Drones de control: la Municipalidad de Córdoba registró diez episodios de arrojo clandestino",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/drones-de-control--la-municipalidad-de-cordoba-registro-diez-episodios-de-arrojo-clandestino_a6b0f34cdcd8da17f035f8eaf",
+      "acceso": "abierto",
+      "resumen": "Fiscalizaron el arrojo clandestino de residuos en los basurales de Roque Arias, Los Polacos y Bajada de Piedra. Los responsables pueden recibir multas de entre 3,5 y 35 millones de pesos.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b0f34c0cd8da17f035f8d98/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 1,
       "rostros": null
     }
   ],
