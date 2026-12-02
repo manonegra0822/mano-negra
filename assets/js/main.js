@@ -600,9 +600,20 @@
     // Efecto en perspectiva: cada tarjeta gira y se aleja según su distancia al centro
     // Las medidas de cada tarjeta se guardan (no cambian al deslizar) para no recalcular la página en cada cuadro
     var medidas = [], anchoPista = 0;
+    // Puntos de anclaje fijos (sin el giro 3D): el navegador calcula dónde frenar sobre la caja ya girada
+    // de cada tarjeta, y eso hacía que algunas (como la 5ª) no quedaran fijas y saltara a la siguiente.
+    var anclas = [];
     function medir() {
       anchoPista = pista.clientWidth;
       medidas = visibles.map(function (s) { return { izq: s.offsetLeft, w: s.offsetWidth || 1 }; });
+      anclas.forEach(function (a) { a.remove(); });
+      anclas = medidas.map(function (m) {
+        var a = document.createElement("span");
+        a.className = "slider-ancla"; a.setAttribute("aria-hidden", "true");
+        a.style.left = (m.izq + m.w / 2) + "px";
+        pista.appendChild(a);
+        return a;
+      });
     }
     var cuadro = 0;
     function pedirPerspectiva() { if (!cuadro) cuadro = requestAnimationFrame(function () { cuadro = 0; perspectiva(); }); }

@@ -1314,3 +1314,7 @@ html:has(.riel-abierto) .resumen-btn { display: none; }
   .cab-pie { display: none; }
   .cabecera .envoltura { padding-block: 12px; }
 }
+
+/* Carrusel: frena en anclas fijas (una por tarjeta) en lugar de en las tarjetas giradas */
+.slider .slide { scroll-snap-align: none; }
+.slider-ancla { position: absolute; top: 0; width: 1px; height: 1px; margin-left: -.5px; pointer-events: none; scroll-snap-align: center; scroll-snap-stop: always; }
