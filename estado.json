@@ -1,54 +1,48 @@
 {
-  "actualizado": "2026-12-03T07:53:11-03:00",
+  "actualizado": "2026-12-03T08:53:23-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 99,
           "ejemplos": [
-            "Feijóo y Abascal inician las conversaciones para formar un nuevo Gobierno en Esp",
-            "Alemania convoca al embajador de Rusia por los daños en su Embajada en Ucrania e",
-            "La ONU denuncia un ataque con dron contra residencia que alberga a su personal e"
+            "Teresa Font, la montadora en la sombra de los grandes cineastas, gana el Gaudí d",
+            "Acepta 2 años de cárcel tras violar en Tomiño (Pontevedra) a una mujer en situac",
+            "Alcocero (Burgos) pierde tras 88 años el apellido 'Mola' y cumple ley Memoria De"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 3,
+      "leidas": 88,
+      "aceptadas": 13,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 77,
+          "cantidad": 63,
           "ejemplos": [
-            "Día de las Personas con Discapacidad: por qué se conmemora hoy y las claves de l",
-            "La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026",
-            "Hay alerta amarilla por lluvias y calor extremo para este jueves 3 de noviembre:"
+            "Conocé tu horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 4 d",
+            "Andreu, educador canino: “Tener un perro no es solo cuidarlo, darle de comer y p",
+            "La agencia AFP eligió las mejores 40 imágenes del año"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 6,
           "ejemplos": [
-            "Promociones y ofertas de Cuenta DNI en diciembre 2026: todos los beneficios para",
-            "Sorpresa en La Plata: alerta en el campo por una nueva tasa que recaudaría $3500",
-            "Una demanda en auge: cuáles son las academias argentinas que te capacitan para u"
+            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic",
+            "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calend",
+            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 6,
           "ejemplos": [
-            "Ludopatía y federalismo: lo que enseñó la ley antitabaco",
-            "La reforma electoral obtuvo dictamen en comisión y se tratará en Diputados",
-            "El Senado otorgó su máxima distinción al periodista José Claudio Escribano"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "“Se murió la Argentina del populismo y lo vamos a corroborar el año que viene en"
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
+            "A cuánto llega la jubilación mínima en diciembre de 2026",
+            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
           ]
         }
       }
@@ -86,7 +80,7 @@
           "ejemplos": [
             "El músculo no duerme y la ambición no descansa: Boca ganó la Copa Argentina y ah",
             "La UCA publica un informe que deja al desnudo la crisis",
-            "Causa Pablo Grillo: Los jefes de Gendarmería, a indagatoria"
+            "Crónica de una tragedia anunciada"
           ]
         }
       }
@@ -94,13 +88,13 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "Volver a empezar / Con la ñata contra el vidrio",
             "El PP entre el futuro y el vacío",
+            "Volver a empezar / Con la ñata contra el vidrio",
             "Claudia Piñeiro y el género policial como espejo social"
           ]
         }
@@ -109,14 +103,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 17,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 34,
           "ejemplos": [
+            "YPF: Argentina pidió a la Corte estadounidense que no revise el fallo favorable ",
             "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act",
-            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron",
-            "Griffa es el primer concesionario oficial New Holland que entrega un tractor “ro"
+            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron"
           ]
         },
         "otro país": {
@@ -126,11 +120,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 28,
+          "cantidad": 29,
           "ejemplos": [
-            "Liquidez se busca: Passerini emite bono hasta $80 mil millones y pide anticipo a",
-            "Rosario: un docente y dirigente de izquierda fue imputado por incitación al odio",
-            "Vivir más y mejor: cuánto impactan los hábitos cotidianos"
+            "La Mesa Política se vuelve a reunir para definir la estrategia legislativa de ex",
+            "La carga aérea mundial creció 4,6% en octubre, aunque desaceleró su ritmo de exp",
+            "Liquidez se busca: Passerini emite bono hasta $80 mil millones y pide anticipo a"
           ]
         }
       }
@@ -138,14 +132,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 14,
           "ejemplos": [
-            "Pronóstico extendido: el viento norte toma protagonismo en Córdoba",
-            "EPEC dispone cortes múltiples de energía en Córdoba este jueves",
-            "Tres historias para descubrir en la pantalla del Cine Arte Córdoba"
+            "Córdoba: una mujer de 70 años murió en el incendio de una vivienda en Bialet Mas",
+            "Los seis títulos que puede conseguir Boca después del triplete",
+            "Pronóstico extendido: viento norte y suba progresiva del mercurio en Córdoba"
           ]
         }
       }
@@ -165,10 +159,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 27,
+          "cantidad": 26,
           "ejemplos": [
             "Quality concentró el 70% de la producción de shows en Córdoba en 2026: qué se vi",
             "Uber se prepara para llegar a Río Tercero, Villa Dolores y Deán Funes",
@@ -176,18 +170,17 @@
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El crimen en la interna del Soelsac expone una trama narco y barrabravas vincula",
-            "Abusos en el jardín de infantes de Carlos Paz: qué pasó en la reunión de las fam"
+            "El crimen en la interna del Soelsac expone una trama narco y barrabravas vincula"
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 8,
           "ejemplos": [
-            "Alerta naranja en Córdoba: anuncian tormentas fuertes, lluvias intensas y ráfaga",
-            "El dólar en Córdoba: cuánto cotiza este martes 1 de diciembre",
-            "Con cuatro días, se viene el último fin de semana extralargo del año"
+            "Aguinaldo 2026: en qué gastarán los argentinos el ingreso extra de diciembre",
+            "Córdoba: 8 de cada 10 alumnos de sexto grado tienen problemas para concentrarse ",
+            "Abusos en el jardín de infantes de Carlos Paz: qué pasó en la reunión de las fam"
           ]
         }
       }

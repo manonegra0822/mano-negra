@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T07:53:11-03:00",
+  "actualizado": "2026-12-03T08:53:23-03:00",
   "notas": [
     {
       "id": "8c2dfef70b",
@@ -14,14 +14,9 @@
       "acceso": "abierto",
       "resumen": "Los valores relevados en YPF y Shell muestran estabilidad en la mayoría de los productos respecto de noviembre. En paralelo, las ventas de combustibles cayeron 0,54% interanual en octubre, según un informe sectorial.",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/c1131a933c9a-dolares-2348612.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/Q6EZVCOJS5HWNNRECDDYX2XJUM.jpg?auth=e5a4c765cf7b7ad3c743309860206287605e6de6fe22c2435e2c2c9741f5e529&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [
-        {
-          "fuente": "Perfil",
-          "titulo": "El dólar en Córdoba: cuánto cotiza este jueves 3 de diciembre",
-          "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-jueves-3-de-diciembre-au5n60t74GiJ"
-        },
         {
           "fuente": "La Nación",
           "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 3 de diciembre",
@@ -29,12 +24,17 @@
         },
         {
           "fuente": "Perfil",
-          "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 2 de diciembre",
-          "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-miercoles-2-de-diciembre-apMxb1M9LcIn"
+          "titulo": "El dólar en Córdoba: cuánto cotiza este jueves 3 de diciembre",
+          "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-jueves-3-de-diciembre-au5n60t74GiJ"
         }
       ],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.344,
+        "x1": 0.544,
+        "y0": 0.223,
+        "y1": 0.524
+      }
     },
     {
       "id": "539c606461",
@@ -67,35 +67,10 @@
       }
     },
     {
-      "id": "9a2ad12463",
-      "seccion": "cordoba",
-      "rel": 33.3,
-      "relevancia": 33.3,
-      "fecha": "2026-12-02T08:37:04-03:00",
-      "hora": "08:37",
-      "titulo": "Pagos por discapacidad: la Cámara Federal revocó el alcance nacional de un amparo en Córdoba",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/pagos-por-discapacidad--la-camara-federal-revoco-el-alcance-nacional-de-un-amparo-en-cordoba_a6b0ff9e10a1509ff05a4b9fd",
-      "acceso": "abierto",
-      "resumen": "La Sala B dejó sin efecto la sentencia de primera instancia que ordenaba regularizar pagos en todo el país por considerarla “difusa” e imprecisa. El juez Miguel Vaca Narvaja deberá dictar un nuevo fallo delimitando quiénes están alcanzados, aunque la medida cautelar sigue vigente para el beneficiario cordobés.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/614253267f524d0ad3d55b31/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Perfil",
-          "titulo": "Marcha atrás en un amparo colectivo por discapacidad: la Cámara Federal de Córdoba lo validó solo al caso individual",
-          "url": "https://www.perfil.com/cordoba/marcha-atras-en-un-amparo-colectivo-por-discapacidad-la-camara-federal-de-cordoba-lo-valido-solo-al-caso-individual-a1F8O8c2Ww74"
-        }
-      ],
-      "dia": 1,
-      "rostros": null
-    },
-    {
       "id": "bcbd024aae",
       "seccion": "cordoba",
-      "rel": 32.1,
-      "relevancia": 32.1,
+      "rel": 32.0,
+      "relevancia": 32.0,
       "fecha": "2026-12-02T20:45:37-03:00",
       "hora": "20:45",
       "titulo": "Reforma Electoral: hubo dictamen en Diputados y el Gobierno se encamina a suspender las PASO",
@@ -122,52 +97,29 @@
       }
     },
     {
-      "id": "6efa0c3385",
-      "seccion": "cordoba",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-03T07:51:20-03:00",
-      "hora": "07:51",
-      "titulo": "Senado: el oficialismo dictaminará el Presupuesto con el aumento para las universidades",
+      "id": "19d5212755",
+      "seccion": "economia",
+      "rel": 25.9,
+      "relevancia": 25.9,
+      "fecha": "2026-12-02T13:15:42-03:00",
+      "hora": "13:15",
+      "titulo": "Aguinaldo de diciembre 2026: fechas de cobro, quiénes lo reciben y cómo calcular el monto exacto",
       "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/informacion-general/senado-el-oficialismo-dictaminara-el-presupuesto-con-el-aumento-para-las-universidades/",
+      "url": "https://comercioyjusticia.info/lo-ultimo/aguinaldo-de-diciembre-2026-fechas-de-cobro-quienes-lo-reciben-y-como-calcular-el-monto-exacto/",
       "acceso": "abierto",
-      "resumen": "El Senado dictaminará este jueves en comisión el proyecto de ley Presupuesto 2027 sin realizar ningún cambio sobre el proyecto votado en la Cámara de Diputados pese a que el Gobierno rechaza el aumento de casi cuatro billones de pesos que se le otorgó a las Universidades. La iniciativa se discutirá este jueves a las 12 en […]",
+      "resumen": "Con la llegada del cierre de año, se aproxima el depósito de la segunda cuota del Sueldo Anual Complementario (SAC) correspondiente a 2026. Millones de trabajadores en relación de dependencia, junto con jubilados y pensionados, aguardan este ingreso extra clave para las finanzas de fin de año. Ante la cercanía del cobro, resultan fundamentales dos […]",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2025/11/La-ministra-Patricia-Bullrich.webp",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.226,
-        "x1": 0.44,
-        "y0": 0.242,
-        "y1": 0.54
-      }
-    },
-    {
-      "id": "a334b49af3",
-      "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-03T07:38:59-03:00",
-      "hora": "07:38",
-      "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente dijo que “la minería les va a dar autonomía” a las provincias",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/3WLTJ33QUFB5PPFXJEGJ353NAM.png?auth=c586ed5002a230e6056ddde7b85575d134eed8b51ab3c22d915f341cc06b4328&smart=true&width=1096&height=696",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/K6DWFL2E5FA4JLDJEBZFRLM35Q.jpg?auth=1165a19dbfbc18e597e223a2b666dc4596d9cd1747b51e1989ec6f3275311fe6&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.403,
-        "x1": 0.649,
-        "y0": 0.174,
-        "y1": 0.555
-      }
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Calendario de pagos de Anses: cuándo se cobra la PUAM de diciembre de 2026 con el aumento, el bono y el aguinaldo",
+          "url": "https://www.lanacion.com.ar/economia/calendario-de-pagos-de-anses-cuando-se-cobra-la-puam-de-diciembre-de-2026-nid03122026/"
+        }
+      ],
+      "dia": 1,
+      "rostros": null
     },
     {
       "id": "055560f2f0",
@@ -191,6 +143,140 @@
         "x1": 0.659,
         "y0": 0.136,
         "y1": 0.452
+      }
+    },
+    {
+      "id": "1644d04409",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-03T08:25:40-03:00",
+      "hora": "08:25",
+      "titulo": "Vicuña aprobó una inversión de USD 8.700 millones para arrancar su proyecto RIGI minero en San Juan",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/03/vicuna-aprobo-una-inversion-de-usd-8700-millones-para-arrancar-su-proyecto-rigi-minero-en-san-juan/",
+      "acceso": "abierto",
+      "resumen": "La decisión final de inversión fue anunciada por BHP y Lundin Mining. El proyecto, que cuenta con la aprobación del RIGI, prevé comenzar las obras a gran escala en el primer trimestre de 2027",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/W6FI2DDBXRGONDQ5BJ5UN6DM7Q.JPG?auth=4479403b339e216ee7d29c07cd512ec4b69a47383f83828d3a86739acea5e637&smart=true&width=5000&height=3151",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "73d7b5268f",
+      "seccion": "cordoba",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-03T08:11:04-03:00",
+      "hora": "08:11",
+      "titulo": "La intensidad de la pobreza en Córdoba, en el informe multimensional de la UNC",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/la-intensidad-de-la-pobreza-en-cordoba--en-el-informe-multimensional-de-la-unc_a6b113754b83f2294074031d6",
+      "acceso": "abierto",
+      "resumen": "Investigadores de la Universidad Nacional de Córdoba concluyeron los primeros informes tras largos análisis. Los indicadores que resaltan en la provincia y la importancia de las mediciones.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b114f69b83f22940740ecdb/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "0877e211fb",
+      "seccion": "argentina",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-03T08:06:50-03:00",
+      "hora": "08:06",
+      "titulo": "Dónde voto: publicaron el padrón provisorio para las elecciones de Argentina 2027",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/donde-voto-publicaron-el-padron-provisorio-para-las-elecciones-de-argentina-2027-nid02112026/",
+      "acceso": "suscripcion",
+      "resumen": "El año que viene los argentinos elegirán a su próximo presidente, y es importante para los que van a votar conocer previamente el lugar en el que ejercerán el sufragio para agilizar el trámite electoral",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/K6FY2PGOZBFGZBXUIOPB5MFU24.jpg?auth=7806600ea6fa8a117b63c855234abf0afa9c626833509eadb98e8629cee69269&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.119,
+        "x1": 0.343,
+        "y0": 0.009,
+        "y1": 0.345
+      }
+    },
+    {
+      "id": "6efa0c3385",
+      "seccion": "cordoba",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-03T07:51:20-03:00",
+      "hora": "07:51",
+      "titulo": "Senado: el oficialismo dictaminará el Presupuesto con el aumento para las universidades",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/informacion-general/senado-el-oficialismo-dictaminara-el-presupuesto-con-el-aumento-para-las-universidades/",
+      "acceso": "abierto",
+      "resumen": "El Senado dictaminará este jueves en comisión el proyecto de ley Presupuesto 2027 sin realizar ningún cambio sobre el proyecto votado en la Cámara de Diputados pese a que el Gobierno rechaza el aumento de casi cuatro billones de pesos que se le otorgó a las Universidades. La iniciativa se discutirá este jueves a las 12 en […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2025/11/La-ministra-Patricia-Bullrich.webp",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.226,
+        "x1": 0.44,
+        "y0": 0.242,
+        "y1": 0.54
+      }
+    },
+    {
+      "id": "68c02de877",
+      "seccion": "economia",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-03T07:46:52-03:00",
+      "hora": "07:46",
+      "titulo": "Pettovello cuestionó el informe sobre pobreza de la UCA y defendió los datos del Indec",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/pettovello-cuestiono-el-informe-sobre-pobreza-de-la-uca-y-defendio-los-datos-del-indec/",
+      "acceso": "abierto",
+      "resumen": "La ministra de Capital Humano sostuvo que las únicas mediciones oficiales son las del organismo estadístico, luego de que la UCA ubicara la pobreza en el 43,4% durante el tercer trimestre.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2025/11/La-Ministra-de-Capital-Humano-Sandra-Pettovello-e1762439755937-1024x646-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.477,
+        "x1": 0.706,
+        "y0": 0.121,
+        "y1": 0.477
+      }
+    },
+    {
+      "id": "019525c4e4",
+      "seccion": "economia",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-03T07:43:00-03:00",
+      "hora": "07:43",
+      "titulo": "Mercado Pago se recibe de banco: logró la licencia del BCRA y podrá pagar salarios y jubilaciones",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/mercado-pago-se-recibe-de-banco-logro-la-licencia-del-bcra-y-podra-pagar-salarios-y-jubilaciones-a8Xjg0G2me9S",
+      "acceso": "abierto",
+      "resumen": "La autorización permitirá a la plataforma avanzar hacia su funcionamiento como banco digital y ampliar sus servicios, aunque no habrá cambios inmediatos para los usuarios. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/3f38547a8090-mercado-pago-y-uso-del-qr-2278748.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.464,
+        "x1": 0.767,
+        "y0": 0.261,
+        "y1": 0.778
       }
     },
     {
@@ -328,25 +414,6 @@
       }
     },
     {
-      "id": "713867a057",
-      "seccion": "cordoba",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-03T06:00:00-03:00",
-      "hora": "06:00",
-      "titulo": "Passerini recaudó $80 mil millones a 15 meses pero el mercado pasó factura",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/passerini-recaudo-80-mil-millones-a-15-meses-pero-el-mercado-paso-factura/",
-      "acceso": "abierto",
-      "resumen": "La Municipalidad de Córdoba emitió un título que vence en marzo de 2028. Logró liquidez para afrontar vencimientos de deuda, entre ellos un bono que amortiza en breve por $70 mil millones. Pagó Tamar más 12%. La tasa estuvo en línea con la que “cortó” el soberano sumada al denominado “riesgo subsoberano”, en este caso […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2025/03/DANIEL-PASERINI.webp",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
       "id": "972ef528dd",
       "seccion": "argentina",
       "rel": 21.7,
@@ -431,60 +498,6 @@
       "otros": [],
       "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "6ae2386eab",
-      "seccion": "economia",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-02T08:48:32-03:00",
-      "hora": "08:48",
-      "titulo": "Las empresas argentinas aceleran la recompra de acciones",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/las-empresas-argentinas-aceleran-la-recompra-de-acciones-nid01122026/",
-      "acceso": "suscripcion",
-      "resumen": "Compañías como Transener, Loma Negra, Banco Macro y Vista Energy destinan miles de millones a adquirir papeles propios para sostener sus cotizaciones en la Bolsa porteña y Wall Street",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/IG25EUDUZBDXZIJKIXCT3TEPXA.JPG?auth=33cc1bc81e79efbe734335bd0517006e9b72d4e802c0e5d4d86da55033353dec&smart=true&width=2000&height=1334",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.44,
-        "x1": 0.57,
-        "y0": 0.68,
-        "y1": 0.875
-      }
-    },
-    {
-      "id": "ce214ace88",
-      "seccion": "cordoba",
-      "rel": 21.6,
-      "relevancia": 21.6,
-      "fecha": "2026-12-02T20:18:06-03:00",
-      "hora": "20:18",
-      "titulo": "Avanza el proyecto de biocombustibles, que podría ser ley a mediados de diciembre",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/avanza-el-proyecto-de-biocombustibles-que-podria-ser-ley-a-mediados-de-diciembre/",
-      "acceso": "abierto",
-      "resumen": "El oficialismo consiguió darle dictamen y aspira a tratarlo entre el 15 y 16 de diciembre en la Cámara de Diputados.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2021/07/CarlosGutierrez-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Negociación en Diputados: avanza el proyecto para ampliar el uso de biocombustibles, en medio de una puja entre provincias",
-          "url": "https://www.lanacion.com.ar/politica/negociacion-en-diputados-avanza-el-proyecto-para-ampliar-el-uso-de-biocombustibles-en-medio-de-una-nid02122026/"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.364,
-        "x1": 0.59,
-        "y0": 0.204,
-        "y1": 0.59
-      }
     },
     {
       "id": "fba9497829",
@@ -607,6 +620,25 @@
       }
     },
     {
+      "id": "713867a057",
+      "seccion": "cordoba",
+      "rel": 21.5,
+      "relevancia": 21.5,
+      "fecha": "2026-12-03T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Passerini recaudó $80 mil millones a 15 meses pero el mercado pasó factura",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/passerini-recaudo-80-mil-millones-a-15-meses-pero-el-mercado-paso-factura/",
+      "acceso": "abierto",
+      "resumen": "La Municipalidad de Córdoba emitió un título que vence en marzo de 2028. Logró liquidez para afrontar vencimientos de deuda, entre ellos un bono que amortiza en breve por $70 mil millones. Pagó Tamar más 12%. La tasa estuvo en línea con la que “cortó” el soberano sumada al denominado “riesgo subsoberano”, en este caso […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2025/03/DANIEL-PASERINI.webp",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "1eb01dc0bd",
       "seccion": "argentina",
       "rel": 21.1,
@@ -664,25 +696,6 @@
       "rostros": null
     },
     {
-      "id": "8691c43934",
-      "seccion": "argentina",
-      "rel": 20.7,
-      "relevancia": 20.7,
-      "fecha": "2026-12-03T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "El proyecto de Milei con el que busca convertir el país en una colonia de Trump",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/03/milei-busca-convertir-el-pais-en-colonia-de-trump/",
-      "acceso": "suscripcion",
-      "resumen": "El proyecto de ley, incluido en el período de sesiones extraordinarias, destruye la soberanía en materia económica, seguridad, tecnología e incluye seis tratados de propiedad intelectual, la Carta del Consejo de Paz de Trump para controlar la Franja de Gaza…",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/3WSUGWGOEVHR3LXEJ2ZPSA3LBA.jpg?auth=91ac2248bf82f8e5efd07fca8bc01275d641ae27e71069cd418425ba7f0bff87&smart=true&width=6373&height=4248",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
       "id": "16e5543b20",
       "seccion": "cordoba",
       "rel": 20.6,
@@ -702,10 +715,72 @@
       "rostros": null
     },
     {
+      "id": "8691c43934",
+      "seccion": "argentina",
+      "rel": 20.5,
+      "relevancia": 20.5,
+      "fecha": "2026-12-03T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "El proyecto de Milei con el que busca convertir el país en una colonia de Trump",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/03/milei-busca-convertir-el-pais-en-colonia-de-trump/",
+      "acceso": "suscripcion",
+      "resumen": "El proyecto de ley, incluido en el período de sesiones extraordinarias, destruye la soberanía en materia económica, seguridad, tecnología e incluye seis tratados de propiedad intelectual, la Carta del Consejo de Paz de Trump para controlar la Franja de Gaza…",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/3WSUGWGOEVHR3LXEJ2ZPSA3LBA.jpg?auth=91ac2248bf82f8e5efd07fca8bc01275d641ae27e71069cd418425ba7f0bff87&smart=true&width=6373&height=4248",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "a334b49af3",
+      "seccion": "argentina",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-03T08:36:29-03:00",
+      "hora": "08:36",
+      "titulo": "Javier Milei y sus medidas, en VIVO: el Presidente dijo que “la minería les va a dar autonomía” a las provincias",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-dijo-que-la-mineria-les-va-a-dar-autonomia-a-las-nid03122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/3WLTJ33QUFB5PPFXJEGJ353NAM.png?auth=c586ed5002a230e6056ddde7b85575d134eed8b51ab3c22d915f341cc06b4328&smart=true&width=1096&height=696",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.403,
+        "x1": 0.649,
+        "y0": 0.174,
+        "y1": 0.555
+      }
+    },
+    {
+      "id": "20a84a95a7",
+      "seccion": "argentina",
+      "rel": 19.9,
+      "relevancia": 19.9,
+      "fecha": "2026-12-03T08:06:52-03:00",
+      "hora": "08:06",
+      "titulo": "Calendario electoral 2027: cuándo se vota gobernador en Salta",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/calendario-electoral-2027-cuando-se-vota-gobernador-en-salta-nid17112026/",
+      "acceso": "suscripcion",
+      "resumen": "La provincia desdobla la votación de las elecciones nacionales del año próximo; cuándo serán los comicios locales",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/62GUKPBGPZGQJH4LIGIZBDDGIY.jpeg?auth=ed383e3d05694ee2f1474d95c15f94a0002a4f9d952b27e02d35c44e3554e850&smart=true&width=2560&height=1706",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "8b73f09cc0",
       "seccion": "cordoba",
-      "rel": 20.1,
-      "relevancia": 20.1,
+      "rel": 19.9,
+      "relevancia": 19.9,
       "fecha": "2026-12-02T20:23:58-03:00",
       "hora": "20:23",
       "titulo": "En la rosca Macri-Karina Milei por 2027, De Loredo refuerza el aval para liderar la oposición en Córdoba",
@@ -723,49 +798,6 @@
         "x1": 0.861,
         "y0": 0.133,
         "y1": 0.394
-      }
-    },
-    {
-      "id": "93b77777fd",
-      "seccion": "cordoba",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-02T19:40:24-03:00",
-      "hora": "19:40",
-      "titulo": "El PRO propone fijar por ley el cuarto domingo de junio para las elecciones provinciales en Córdoba",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-pro-propone-fijar-por-ley-el-cuarto-domingo-de-junio-para-las-elecciones-provinciales-en-cordoba-aRgOC4S5er9i",
-      "acceso": "abierto",
-      "resumen": "El legislador Oscar Agost Carreño presentó un proyecto para que el gobernador deje de elegir la fecha de los comicios. Mientras tanto, Martín Llaryora sigue sin definir el calendario de 2027 y dice que no tiene apuro. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/b25331794b34-urna-voto.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "aef8bc3345",
-      "seccion": "cordoba",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-02T19:35:12-03:00",
-      "hora": "19:35",
-      "titulo": "Milei empieza a organizar su campaña en torno al rechazo al pasado",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/milei-empieza-a-organizar-su-campana-en-torno-al-rechazo-al-pasado/",
-      "acceso": "abierto",
-      "resumen": "“Los argentinos no van a volver para atrás”, aseveró el jefe de Estado en un acto por el Rigi. Gesto de acercamiento de Macri, con el peronismo fragmentado.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-empieza-a-organizar-su-campana-en-torno-al-rechazo-al-pasado-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.439,
-        "x1": 0.609,
-        "y0": 0.14,
-        "y1": 0.412
       }
     },
     {
@@ -793,10 +825,53 @@
       }
     },
     {
+      "id": "93b77777fd",
+      "seccion": "cordoba",
+      "rel": 19.8,
+      "relevancia": 19.8,
+      "fecha": "2026-12-02T19:40:24-03:00",
+      "hora": "19:40",
+      "titulo": "El PRO propone fijar por ley el cuarto domingo de junio para las elecciones provinciales en Córdoba",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-pro-propone-fijar-por-ley-el-cuarto-domingo-de-junio-para-las-elecciones-provinciales-en-cordoba-aRgOC4S5er9i",
+      "acceso": "abierto",
+      "resumen": "El legislador Oscar Agost Carreño presentó un proyecto para que el gobernador deje de elegir la fecha de los comicios. Mientras tanto, Martín Llaryora sigue sin definir el calendario de 2027 y dice que no tiene apuro. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/b25331794b34-urna-voto.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "aef8bc3345",
+      "seccion": "cordoba",
+      "rel": 19.8,
+      "relevancia": 19.8,
+      "fecha": "2026-12-02T19:35:12-03:00",
+      "hora": "19:35",
+      "titulo": "Milei empieza a organizar su campaña en torno al rechazo al pasado",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/milei-empieza-a-organizar-su-campana-en-torno-al-rechazo-al-pasado/",
+      "acceso": "abierto",
+      "resumen": "“Los argentinos no van a volver para atrás”, aseveró el jefe de Estado en un acto por el Rigi. Gesto de acercamiento de Macri, con el peronismo fragmentado.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-empieza-a-organizar-su-campana-en-torno-al-rechazo-al-pasado-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.439,
+        "x1": 0.609,
+        "y0": 0.14,
+        "y1": 0.412
+      }
+    },
+    {
       "id": "7927052ac8",
       "seccion": "economia",
-      "rel": 19.9,
-      "relevancia": 19.9,
+      "rel": 19.8,
+      "relevancia": 19.8,
       "fecha": "2026-12-02T19:28:25-03:00",
       "hora": "19:28",
       "titulo": "El observatorio de la UCA informó que la pobreza alcanza al 38,3% de los argentinos",
@@ -829,92 +904,6 @@
       "otros": [],
       "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "c39a5a58e7",
-      "seccion": "cordoba",
-      "rel": 19.6,
-      "relevancia": 19.6,
-      "fecha": "2026-12-02T17:28:44-03:00",
-      "hora": "17:28",
-      "titulo": "Alejandra Vigo contra el Gobierno Nacional: “Incumplió su palabra otra vez\"",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/alejandra-vigo-contra-el-gobierno-nacional---incumplio-su-palabra-otra-vez-_a6b107d230a1509ff05a8e743",
-      "acceso": "abierto",
-      "resumen": "La senadora se mostró crítica ante la decisión del oficialismo de no incluir en las sesiones extraordinarias el proyecto que penaliza la edición de imágenes que violentan a niñas y mujeres.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b107d910a1509ff05a8ec0a/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.402,
-        "x1": 0.636,
-        "y0": 0.247,
-        "y1": 0.597
-      }
-    },
-    {
-      "id": "135b9497c4",
-      "seccion": "cordoba",
-      "rel": 19.3,
-      "relevancia": 19.3,
-      "fecha": "2026-12-02T15:37:44-03:00",
-      "hora": "15:37",
-      "titulo": "Milei se mostró confiado para las elecciones de 2027: “Nadie va a votar para atrás”",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/milei-se-mostro-confiado-para-las-elecciones-de-2027---nadie-va-a-votar-para-atras-_a6b1064d40a1509ff05a81ead",
-      "acceso": "abierto",
-      "resumen": "El mandatario nacional brindó un discurso en la segunda ronda de negocios del Régimen de Incentivo para Grandes Inversiones (RIGI).",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b10655a0a1509ff05a8236b/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "06768d4f7c",
-      "seccion": "cordoba",
-      "rel": 18.9,
-      "relevancia": 18.9,
-      "fecha": "2026-12-02T13:21:23-03:00",
-      "hora": "13:21",
-      "titulo": "Argentina enfrenta una doble cita ante la Corte Suprema de Estados Unidos por YPF y Aerolíneas",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/justicia/argentina-enfrenta-una-doble-cita-ante-la-corte-suprema-de-estados-unidos-por-ypf-y-aerolineas/",
-      "acceso": "abierto",
-      "resumen": "La Argentina enfrenta este miércoles una doble cita con la Corte Suprema de Estados Unidos por los casos de expropiación de la petrolera YPF y Aerolíneas Argentinas. El Estado argentino deberá realizar dos presentaciones judiciales ante el máximo tribunal estadounidense. Por un lado, tendrá que documentar su defensa en el caso de expropiación de YPF […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/YPF.jpg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "808ee52898",
-      "seccion": "cordoba",
-      "rel": 18.0,
-      "relevancia": 18.0,
-      "fecha": "2026-12-02T08:07:25-03:00",
-      "hora": "08:07",
-      "titulo": "Juego online: la oposición desafía al PJ y exige adaptar la ley cordobesa contra la ludopatía",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/juego-online-la-oposicion-desafia-al-pj-y-exige-adaptar-la-ley-cordobesa-contra-la-ludopatia-aMFXz3B5NA3Q",
-      "acceso": "abierto",
-      "resumen": "La oposición busca trasladar a la Legislatura cordobesa el consenso alcanzado en el Senado, bajo el impulso del efecto Papa León XIV, y presiona al gobierno de Llaryora para endurecer las restricciones al juego online. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/bb38e1516a47-sesion-hernadez-maqueda-y-oposicion.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.21,
-        "x1": 0.343,
-        "y0": 0.732,
-        "y1": 0.931
-      }
     }
   ],
   "opinion": []
