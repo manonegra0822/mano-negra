@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-03T12:53:17-03:00",
+  "actualizado": "2026-12-03T19:53:08-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,60 +7,50 @@
       "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 95,
           "ejemplos": [
-            "Cafetaleros tendrán Polo del Bienestar y podrán vender a otras empresas: Gobiern",
-            "Fiscalía tomó importante decisión en el proceso de las llamadas ‘mariposas amari",
-            "Carlos Antonio Vélez lanzó dura advertencia a Alfredo Morelos tras fuerte polémi"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Bitcoin cayó a su menor precio en más de dos años: por qué el mensaje de un C"
+            "Ronald Johnson respalda detenciones de presidentes municipales del Edomex por ex",
+            "Convocan una velatón con organizaciones de víctimas para pedir la renuncia de la",
+            "La Bolsa de Buenos Aires cierra con un baja del 2,70 %"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 3,
           "ejemplos": [
-            "El riesgo país recorta la suba, pero se mantiene por encima de los 1.000 puntos"
+            "Universidades: el Gobierno estaría dispuesto a estirar los fondos hasta $9 billo",
+            "Ley del Ticket: el Gobierno dio un paso clave para transparentar el peso de los ",
+            "Sergio Massa respaldó en Misiones el proyecto de reelección de Hugo Passalacqua "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 9,
+      "leidas": 87,
+      "aceptadas": 13,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 67,
+          "cantidad": 55,
           "ejemplos": [
-            "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ",
-            "António Guterres, secretario general de la ONU, y una advertencia sobre el Super",
-            "Qué se sabe de la alerta por crecida del Río de la Plata en la Ciudad hoy: las r"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Desconfianza y pronóstico de tormenta política, en la previa del reencuentro de "
+            "Conocé tu horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 4 d",
+            "Edmundo González Urrutia vuelve a una Venezuela sin Maduro y con una incógnita s",
+            "Festejos que nos cuestionan: no es lo mismo aprender que comprender"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 11,
           "ejemplos": [
-            "Orden judicial: se aprobó la venta de activos por más de US$9,5 millones de una ",
-            "La CGT activaría un paro parcial de cuatro horas antes de la Navidad",
-            "Bitcoin se desploma a mínimos de dos años y crece la preocupación por su segurid"
+            "Citan a indagatoria a un oficial de Gendarmería por el ataque al fotógrafo Pablo",
+            "Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país ",
+            "Se va de la Argentina: la multinacional inglesa Finlays vendió su productora de "
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 4,
+          "cantidad": 8,
           "ejemplos": [
-            "Medida: el Gobierno flexibilizó el régimen que ayuda a importar millones de tone",
-            "Con un video en redes, Bullrich dijo que le ganó un juicio a Alberto Fernández p",
-            "Cómo quedó el salario mínimo, vital y móvil en diciembre 2026"
+            "La mora de las familias bajó porque los bancos pasaron a pérdida $540.000 millon",
+            "El presidente Avenger y sus triunfos imaginarios",
+            "La cobertura cambiaria ya superó el pico que mostró durante la tensión electoral"
           ]
         }
       }
@@ -91,14 +81,18 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 1,
           "ejemplos": [
-            "Causa Pablo Grillo: Los jefes de Gendarmería, a indagatoria",
-            "Tirar de la cadena del neofascismo",
-            "El ICE de Donald Trump detuvo a otros dos argentinos: denuncian maltratos y tort"
+            "Nvidia reconoció el contrabando de chips hacia China"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Un fiscal presentó una denuncia para que se investigue a LLA por apología del cr"
           ]
         }
       }
@@ -106,14 +100,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "Realizaron un pedido de información en el Palacio Municipal por irregularidades",
-            "Cronograma de atención de los CPC durante los sábados de diciembre",
-            "Una mujer de 70 años murió en el incendio de una vivienda en Bialet Massé"
+            "Hugo Pizzi: «No podemos actuar con indiferencia ante el sarampión o el dengue»",
+            "El Buen Pastor recibirá “La pista es de todos”, un encuentro artístico abierto a",
+            "Argentina ya conoce sus rivales para el Mundial de Polonia 2027"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Feijóo y Abascal iniciaron las negociaciones para formar un gobierno de coalició"
           ]
         }
       }
@@ -121,28 +121,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 17,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 33,
-          "ejemplos": [
-            "El streaming se consolida como una nueva herramienta para generar clientes y pot",
-            "YPF: Argentina pidió a la Corte estadounidense que no revise el fallo favorable ",
-            "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act"
-          ]
-        },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "España: Núñez Feijóo y Abascal iniciaron negociaciones para formar gobierno",
             "Las exportaciones químicas y petroquímicas crecieron 52% hasta septiembre"
           ]
         },
-        "muy vieja": {
+        "titular sin tema de política/economía": {
           "cantidad": 30,
           "ejemplos": [
-            "Tener empleo ya no alcanza: el 72% de los ocupados gana menos de $1.500.000",
-            "Hay alerta naranja por tormentas fuertes para Río Cuarto y el sur provincial",
-            "La Mesa Política se vuelve a reunir para definir la estrategia legislativa de ex"
+            "Edmundo González Urrutia regresa a Venezuela",
+            "El Ministerio de Justicia creó el Repertorio Nacional del Derecho de Autor y Der",
+            "El streaming se consolida como una nueva herramienta para generar clientes y pot"
+          ]
+        },
+        "muy vieja": {
+          "cantidad": 31,
+          "ejemplos": [
+            "Justicia laboral en Córdoba: magistrados de Capital asumirán expedientes de Carl",
+            "La Justicia prorrogó por 180 días la intervención de la UOM",
+            "Caputo anunció un nuevo RIGI por más de US$1.000 millones"
           ]
         }
       }
@@ -150,14 +151,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 17,
           "ejemplos": [
-            "Infartante definición del descenso en Brasil: dos gigantes a la B y un polémico ",
-            "Nueve artistas de Córdoba fueron premiados en el 113.º Salón Nacional de Artes V",
-            "En juego: Argentina golea a Croacia y acaricia los cuartos del Mundial Sub-17"
+            "Juan José Blangino contó cómo nació la decisión de darle $1 millón a cada trabaj",
+            "Hallaron en La Perla los restos del dirigente sindical René Salamanca",
+            "Solo Cello: un instrumento, una voz, un universo musical"
           ]
         }
       }
@@ -177,28 +178,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 15,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 24,
+          "cantidad": 23,
           "ejemplos": [
-            "“La justicia que tarda 28 años no puede repetirse”: exintendentes acusados de co",
-            "“Hay mucha irregularidad todavía”: el balance del municipio a un año de la regul",
-            "Clima en Córdoba: jueves con viento fuerte y ráfagas de hasta 50 km/h"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El crimen en la interna del Soelsac expone una trama narco y barrabravas vincula"
+            "Cómo el fútbol se convirtió en una pasión de multitudes en Curaçao",
+            "Causa Bomberos: pedidos de penas para todos los acusados y demanda millonaria co",
+            "\"Tenemos que hacer un hombre de orquesta para poder llegar a fin de mes”: Un méd"
           ]
         },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 11,
           "ejemplos": [
-            "Con más de 60 obras, Villa Carlos Paz presentó su temporada teatral en Buenos Ai",
-            "Fútbol femenino: Talleres se prepara para “la final” contra Boca",
-            "\"Córdoba nunca tuvo un plan estratégico\": COPEC busca acordar 10 políticas de Es"
+            "Marcha atrás en un amparo colectivo por discapacidad: la Cámara Federal de Córdo",
+            "La historia de Jade, la nena cordobesa que espera un trasplante de riñón: su mam",
+            "El detrás de escena del bono de $1 millón a los empleados en Blangino"
           ]
         }
       }
