@@ -1,48 +1,66 @@
 {
-  "actualizado": "2026-12-03T08:53:23-03:00",
+  "actualizado": "2026-12-03T12:53:17-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 96,
           "ejemplos": [
-            "Teresa Font, la montadora en la sombra de los grandes cineastas, gana el Gaudí d",
-            "Acepta 2 años de cárcel tras violar en Tomiño (Pontevedra) a una mujer en situac",
-            "Alcocero (Burgos) pierde tras 88 años el apellido 'Mola' y cumple ley Memoria De"
+            "Cafetaleros tendrán Polo del Bienestar y podrán vender a otras empresas: Gobiern",
+            "Fiscalía tomó importante decisión en el proceso de las llamadas ‘mariposas amari",
+            "Carlos Antonio Vélez lanzó dura advertencia a Alfredo Morelos tras fuerte polémi"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Bitcoin cayó a su menor precio en más de dos años: por qué el mensaje de un C"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El riesgo país recorta la suba, pero se mantiene por encima de los 1.000 puntos"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 13,
+      "leidas": 85,
+      "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 63,
+          "cantidad": 67,
           "ejemplos": [
-            "Conocé tu horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 4 d",
-            "Andreu, educador canino: “Tener un perro no es solo cuidarlo, darle de comer y p",
-            "La agencia AFP eligió las mejores 40 imágenes del año"
+            "Super Niño 2026: qué se espera en la Argentina (y el mundo) del fenómeno que la ",
+            "António Guterres, secretario general de la ONU, y una advertencia sobre el Super",
+            "Qué se sabe de la alerta por crecida del Río de la Plata en la Ciudad hoy: las r"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Desconfianza y pronóstico de tormenta política, en la previa del reencuentro de "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 4,
           "ejemplos": [
-            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic",
-            "Pensiones no Contributivas: cuándo se cobra en diciembre de 2026 según el calend",
-            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en diciembre 2026"
+            "Orden judicial: se aprobó la venta de activos por más de US$9,5 millones de una ",
+            "La CGT activaría un paro parcial de cuatro horas antes de la Navidad",
+            "Bitcoin se desploma a mínimos de dos años y crece la preocupación por su segurid"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 6,
+          "cantidad": 4,
           "ejemplos": [
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
-            "A cuánto llega la jubilación mínima en diciembre de 2026",
-            "Servicio doméstico en diciembre 2026: cuánto cobran, quiénes reciben el aumento "
+            "Medida: el Gobierno flexibilizó el régimen que ayuda a importar millones de tone",
+            "Con un video en redes, Bullrich dijo que le ganó un juicio a Alberto Fernández p",
+            "Cómo quedó el salario mínimo, vital y móvil en diciembre 2026"
           ]
         }
       }
@@ -78,9 +96,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
-            "El músculo no duerme y la ambición no descansa: Boca ganó la Copa Argentina y ah",
-            "La UCA publica un informe que deja al desnudo la crisis",
-            "Crónica de una tragedia anunciada"
+            "Causa Pablo Grillo: Los jefes de Gendarmería, a indagatoria",
+            "Tirar de la cadena del neofascismo",
+            "El ICE de Donald Trump detuvo a otros dos argentinos: denuncian maltratos y tort"
           ]
         }
       }
@@ -88,14 +106,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 13,
           "ejemplos": [
-            "El PP entre el futuro y el vacío",
-            "Volver a empezar / Con la ñata contra el vidrio",
-            "Claudia Piñeiro y el género policial como espejo social"
+            "Realizaron un pedido de información en el Palacio Municipal por irregularidades",
+            "Cronograma de atención de los CPC durante los sábados de diciembre",
+            "Una mujer de 70 años murió en el incendio de una vivienda en Bialet Massé"
           ]
         }
       }
@@ -106,11 +124,11 @@
       "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 34,
+          "cantidad": 33,
           "ejemplos": [
+            "El streaming se consolida como una nueva herramienta para generar clientes y pot",
             "YPF: Argentina pidió a la Corte estadounidense que no revise el fallo favorable ",
-            "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act",
-            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron"
+            "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act"
           ]
         },
         "otro país": {
@@ -120,11 +138,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 30,
           "ejemplos": [
-            "La Mesa Política se vuelve a reunir para definir la estrategia legislativa de ex",
-            "La carga aérea mundial creció 4,6% en octubre, aunque desaceleró su ritmo de exp",
-            "Liquidez se busca: Passerini emite bono hasta $80 mil millones y pide anticipo a"
+            "Tener empleo ya no alcanza: el 72% de los ocupados gana menos de $1.500.000",
+            "Hay alerta naranja por tormentas fuertes para Río Cuarto y el sur provincial",
+            "La Mesa Política se vuelve a reunir para definir la estrategia legislativa de ex"
           ]
         }
       }
@@ -132,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 19,
           "ejemplos": [
-            "Córdoba: una mujer de 70 años murió en el incendio de una vivienda en Bialet Mas",
-            "Los seis títulos que puede conseguir Boca después del triplete",
-            "Pronóstico extendido: viento norte y suba progresiva del mercurio en Córdoba"
+            "Infartante definición del descenso en Brasil: dos gigantes a la B y un polémico ",
+            "Nueve artistas de Córdoba fueron premiados en el 113.º Salón Nacional de Artes V",
+            "En juego: Argentina golea a Croacia y acaricia los cuartos del Mundial Sub-17"
           ]
         }
       }
@@ -162,11 +180,11 @@
       "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 24,
           "ejemplos": [
-            "Quality concentró el 70% de la producción de shows en Córdoba en 2026: qué se vi",
-            "Uber se prepara para llegar a Río Tercero, Villa Dolores y Deán Funes",
-            "Con casi 60 mil inscripciones para mostrar, Marcos Torres empieza a jugar su par"
+            "“La justicia que tarda 28 años no puede repetirse”: exintendentes acusados de co",
+            "“Hay mucha irregularidad todavía”: el balance del municipio a un año de la regul",
+            "Clima en Córdoba: jueves con viento fuerte y ráfagas de hasta 50 km/h"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -176,11 +194,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 10,
           "ejemplos": [
-            "Aguinaldo 2026: en qué gastarán los argentinos el ingreso extra de diciembre",
-            "Córdoba: 8 de cada 10 alumnos de sexto grado tienen problemas para concentrarse ",
-            "Abusos en el jardín de infantes de Carlos Paz: qué pasó en la reunión de las fam"
+            "Con más de 60 obras, Villa Carlos Paz presentó su temporada teatral en Buenos Ai",
+            "Fútbol femenino: Talleres se prepara para “la final” contra Boca",
+            "\"Córdoba nunca tuvo un plan estratégico\": COPEC busca acordar 10 políticas de Es"
           ]
         }
       }
