@@ -1,67 +1,54 @@
 {
-  "actualizado": "2026-12-02T19:53:25-03:00",
+  "actualizado": "2026-12-03T07:53:11-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Alarma Lamine Yamal: el extremo del FC Barcelona se retira del campo después de ",
-            "Luis Díaz y el Bayern Múnich se sumaron a la tendencia ‘Wrapped’: estos fueron s",
-            "Diputados aprueban nueva Ley del IMSS-Bienestar para regular servicios de salud "
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Alivio parcial para las familias: la mora cayó en octubre y ya se refinanció un "
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El día que Galperin habló 10 minutos con Warren Buffet sin saber quién era y cóm"
+            "Feijóo y Abascal inician las conversaciones para formar un nuevo Gobierno en Esp",
+            "Alemania convoca al embajador de Rusia por los daños en su Embajada en Ucrania e",
+            "La ONU denuncia un ataque con dron contra residencia que alberga a su personal e"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
-      "aceptadas": 8,
+      "leidas": 87,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 64,
+          "cantidad": 77,
           "ejemplos": [
-            "Boca vs. Platense, por la final de la Copa Argentina, en vivo: hora, TV y formac",
-            "Un argentino quedó varado por un desperfecto técnico en su vuelo y terminó deten",
-            "Barcelona derrotó a Atlético de Madrid y sacó una ventaja de seis puntos en la L"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 9,
-          "ejemplos": [
-            "Biocombustibles: apoyos y pedidos de cambios en el agro tras el dictamen en Dipu",
-            "El Gobierno buscó transmitir previsibilidad frente a la turbulencia de los merca",
-            "La reforma electoral obtuvo dictamen en comisión y se tratará en Diputados"
+            "Día de las Personas con Discapacidad: por qué se conmemora hoy y las claves de l",
+            "La receta que todos aman: cómo hacer matambre arrollado para la Navidad 2026",
+            "Hay alerta amarilla por lluvias y calor extremo para este jueves 3 de noviembre:"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 3,
           "ejemplos": [
-            "Compraron asado, se les ocurrió una idea y pusieron la primera máquina expendedo",
-            "El Niño, en varias velocidades: anticipan lluvias escasas en una región, muy abu",
-            "“Que tengamos una salida”: un pueblo reclama una obra luego de quedar aislado tr"
+            "Promociones y ofertas de Cuenta DNI en diciembre 2026: todos los beneficios para",
+            "Sorpresa en La Plata: alerta en el campo por una nueva tasa que recaudaría $3500",
+            "Una demanda en auge: cuáles son las academias argentinas que te capacitan para u"
           ]
         },
-        "otro país": {
-          "cantidad": 2,
+        "sin ancla argentina": {
+          "cantidad": 3,
           "ejemplos": [
-            "Presente y futuro del precio del dólar",
-            "Los diputados Jorge Taiana y Eduardo Valdés fueron indagados en la causa por el "
+            "Ludopatía y federalismo: lo que enseñó la ley antitabaco",
+            "La reforma electoral obtuvo dictamen en comisión y se tratará en Diputados",
+            "El Senado otorgó su máxima distinción al periodista José Claudio Escribano"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "“Se murió la Argentina del populismo y lo vamos a corroborar el año que viene en"
           ]
         }
       }
@@ -92,14 +79,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
+            "El músculo no duerme y la ambición no descansa: Boca ganó la Copa Argentina y ah",
             "La UCA publica un informe que deja al desnudo la crisis",
-            "¡Los inmigrantes, los nuevos proletarios mundiales!",
-            "Crónica de una tragedia anunciada"
+            "Causa Pablo Grillo: Los jefes de Gendarmería, a indagatoria"
           ]
         }
       }
@@ -107,21 +94,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 15,
           "ejemplos": [
-            "El Turismo Carretera definirá un nuevo campeón en La Plata",
-            "Un fallo limitó el reclamo colectivo por los pagos a prestadores de discapacidad",
-            "Imputaron a Peña y a su esposa por enriquecimiento ilícito y lavado de activos"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "El Gobierno envió al Senado el acuerdo comercial con Estados Unidos",
-            "La economía de Brasil cayó 0,4% y puso fin a cinco años de crecimiento"
+            "Volver a empezar / Con la ñata contra el vidrio",
+            "El PP entre el futuro y el vacío",
+            "Claudia Piñeiro y el género policial como espejo social"
           ]
         }
       }
@@ -129,14 +109,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 14,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 36,
+          "cantidad": 34,
           "ejemplos": [
-            "La PIA busca revisar el expediente por enriquecimiento ilícito contra Adorni",
-            "Paraguay: Santiago Peña y su esposa quedaron imputados por enriquecimiento ilíci",
-            "Fondo de Asistencia Laboral: la ARCA definió cómo se calculan las contribuciones"
+            "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act",
+            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron",
+            "Griffa es el primer concesionario oficial New Holland que entrega un tractor “ro"
           ]
         },
         "otro país": {
@@ -146,11 +126,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 28,
           "ejemplos": [
-            "Cristina Kirchner seguirá cumpliendo condena por “Vialidad” con tobillera",
-            "Javier Milei aseguró que en el país de acabó el “combatiendo al capital”",
-            "Dólar oficial, blue, MEP y CCL: las cotizaciones en el inicio del último día de "
+            "Liquidez se busca: Passerini emite bono hasta $80 mil millones y pide anticipo a",
+            "Rosario: un docente y dirigente de izquierda fue imputado por incitación al odio",
+            "Vivir más y mejor: cuánto impactan los hábitos cotidianos"
           ]
         }
       }
@@ -158,20 +138,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 13,
           "ejemplos": [
-            "Córdoba: un peatón murió tras ser atropellado por un camión",
-            "El Cineclub Municipal despide el año con una película, música y festejo",
-            "Prestadores de Apross denuncian retrasos en los pagos"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Luis Juez dijo que van a “ir a fondo” con la causa de abusos en el jardín de Car"
+            "Pronóstico extendido: el viento norte toma protagonismo en Córdoba",
+            "EPEC dispone cortes múltiples de energía en Córdoba este jueves",
+            "Tres historias para descubrir en la pantalla del Cine Arte Córdoba"
           ]
         }
       }
@@ -191,14 +165,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 15,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 27,
           "ejemplos": [
-            "\"No tenemos agua\": El relato de una argentina detenida por el ICE",
-            "El changuito en Córdoba cuesta $988.271 en noviembre, aunque no es el más caro d",
-            "El encuentro del pop argentino llega a Córdoba: Lali y Miranda! presentan BOM en"
+            "Quality concentró el 70% de la producción de shows en Córdoba en 2026: qué se vi",
+            "Uber se prepara para llegar a Río Tercero, Villa Dolores y Deán Funes",
+            "Con casi 60 mil inscripciones para mostrar, Marcos Torres empieza a jugar su par"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -209,11 +183,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 5,
           "ejemplos": [
-            "Córdoba Avanza y Hacer Futuro: el nuevo choque entre Torres Lima y De Loredo por",
-            "Los vecinos de Nueva Córdoba en contra de las caravanas de egresados: \"Es un rui",
-            "Pami se quedaría sin diálisis para sus afiliados: \"No se recibirán nuevos ingres"
+            "Alerta naranja en Córdoba: anuncian tormentas fuertes, lluvias intensas y ráfaga",
+            "El dólar en Córdoba: cuánto cotiza este martes 1 de diciembre",
+            "Con cuatro días, se viene el último fin de semana extralargo del año"
           ]
         }
       }
