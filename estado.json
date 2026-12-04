@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-04T07:53:03-03:00",
+  "actualizado": "2026-12-04T12:53:19-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -9,50 +9,46 @@
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "Tragedia en Villa Pueyrredón: un hombre de 62 años murió tras un incendio en un ",
-            "Amancio Ortega se convierte en el hombre más rico de Europa: el empresario galle",
-            "FundéuRAE: “a bordo” y “abordo” no significan lo mismo"
+            "Piden investigar a subdirector de Conagua tras reporte sobre observaciones de la",
+            "Bono Preventivo FEN 2026: Estos distritos serían tomados en cuenta para la entre",
+            "Feroz incendio en una fábrica química del Parque Industrial Garín"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "“Nos hemos sentido bienvenidos”: el agradecimiento del papa León XIV tras su pas"
+            "Cortes de luz en el verano: los planes de las distribuidoras del AMBA para enfre"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
-      "aceptadas": 6,
+      "leidas": 91,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 79,
+          "cantidad": 72,
           "ejemplos": [
-            "Emergencia e incendio en el principal centro de investigación nuclear de Rusia: ",
-            "Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya",
-            "Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los "
+            "Incendio en una fábrica de productos químicos de Malvinas Argentinas",
+            "Qué se sabe del incendio de gran magnitud en una fábrica de alcohol en Malvinas ",
+            "De qué murió Chi McBride: las dudas detrás de la misteriosa muerte del actor de "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 7,
           "ejemplos": [
-            "Fondo para indemnizaciones: cómo funciona la herramienta que busca darle previsi",
-            "Medio siglo después, identificaron los restos de René Salamanca, el dirigente ob",
-            "El uso de contenidos periodísticos por parte de la IA, eje del encuentro de ADEP"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno anunció que sancionará a otras cuatro empresas extranjeras por explo"
+            "El año se encamina a cerrar con una fuerte pérdida de recursos para las provinci",
+            "La historia secreta del lazo de sangre que se reveló discutiendo el acuerdo que ",
+            "Anses: cuándo cobro en diciembre 2026 según el número de DNI"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 4,
           "ejemplos": [
-            "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tie"
+            "La oposición formoseña se presentó en la Corte: se opuso a la novena reelección ",
+            "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tie",
+            "Presupuesto 2027: los aliados exigieron a Bullrich y Santilli el aval de los rec"
           ]
         }
       }
@@ -63,19 +59,18 @@
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
-            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
-            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil"
+            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico",
+            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ"
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 7,
           "ejemplos": [
-            "Desobedecer la sangre",
-            "Lo que se ve no se pregunta: aquel escándalo llamado Federico Klemm",
-            "¿Otra vez hay que explicarlo? Un 25N para repetir lo que ya está dicho"
+            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
+            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil",
+            "Desobedecer la sangre"
           ]
         }
       }
@@ -83,13 +78,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMAT",
-            "Causa judicial por apología de la dictadura militar"
+            "Identificaron en La Perla los restos de once desaparecidos"
           ]
         }
       }
@@ -97,14 +91,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Identificaron los restos de tres desaparecidos hallados en Loma del Torito",
-            "Identificaron los restos de René Salamanca, histórico dirigente del Smata Córdob",
-            "Tapa 04-12-26"
+            "Cristian Pavón tendría nuevo destino y se alejaría otra vez de Talleres",
+            "Gallard y la emoción por su golazo ante River: «No tiene explicación»",
+            "Colapinto terminó duodécimo en la segunda práctica libre del GP de Abu Dhabi"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Muerte de Denisse Agüero: la Fiscalía ordenó proteger la identidad de los dos me"
           ]
         }
       }
@@ -112,14 +112,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 14,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 29,
+          "cantidad": 26,
           "ejemplos": [
+            "Petroquímica Río Tercero: más de un año sin producir, 280 puestos perdidos y una",
             "La identidad humana: un derecho que la tecnología no puede vulnerar",
-            "Exigir control sistemático de dichos de terceros es incompatible con programas a",
-            "Tras comprar Versace por US$1.400 millones, el grupo Prada cambia de nombre y ab"
+            "Exigir control sistemático de dichos de terceros es incompatible con programas a"
           ]
         },
         "otro país": {
@@ -130,11 +130,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 35,
+          "cantidad": 36,
           "ejemplos": [
-            "Ahora Llaryora no asegura la baja de dos puntos de aporte máximo a la Caja",
-            "Solo la unidad de los pueblos impide el ejercicio de las demodictaduras",
-            "Rechazan archivar una causa por un presunto abuso sexual infantil ocurrido hace "
+            "Fondo de Asistencia Laboral: la ARCA definió cómo se calculan las contribuciones",
+            "LATAM incorporó contenido original de Apple TV a bordo",
+            "La industria se encuentra 12% por debajo de los niveles de 2023 y sin expectativ"
           ]
         }
       }
@@ -142,14 +142,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 16,
           "ejemplos": [
-            "“El pueblo de Córdoba, contra el imperialismo”: la última carta de René Salamanc",
-            "El fracaso de la SAD de Botafogo: de ganar la Libertadores al descenso en apenas",
-            "Córdoba: el fin de semana (largo) va de primaverales jornadas a las tormentas"
+            "Cómo le fue a Franco Colapinto en la segunda práctica libre del GP de Abu Dhabi",
+            "“Los nombres que devuelve la tierra”: un documental de Canal 10 sobre la búsqued",
+            "El día que René Salamanca tomó la fábrica de Fiat con el respaldo de un joven Ra"
           ]
         }
       }
@@ -172,19 +172,19 @@
       "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 22,
           "ejemplos": [
-            "Empresario del Año 2026: cuenta regresiva para conocer a los mejores de Córdoba",
-            "Cómo el fútbol se convirtió en una pasión de multitudes en Curaçao",
-            "Causa Bomberos: pedidos de penas para todos los acusados y demanda millonaria co"
+            "Río Cuarto enfrenta una crisis sanitaria: puede perder hasta 150 camas privadas ",
+            "Río Cuarto quedó segunda entre las ciudades medianas del país por su calidad de ",
+            "Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los producto"
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 13,
           "ejemplos": [
-            "El dólar en Córdoba: cuánto cotiza este miércoles 2 de diciembre",
-            "El Emprende+ volverá a reunir a más de 7.000 de emprendedores en el Centro de Co",
-            "Copa Argentina: cuatro cordobeses en busca de la vuelta olímpica"
+            "\"No vemos cosas muy diferentes a las que estamos transitando ahora\": el pronósti",
+            "Médicos de guardia: el 89% cobra por debajo del arancel ético y casi el 30% trab",
+            "Marta Lastra: “El fallo de la Cámara Federal deja desamparadas a muchas personas"
           ]
         }
       }
