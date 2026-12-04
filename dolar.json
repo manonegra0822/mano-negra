@@ -2,9 +2,9 @@
   "nombre": "Dólar oficial",
   "compra": 1595.0,
   "venta": 1645.0,
-  "actualizado": "2026-12-04T07:53-03:00",
-  "consultado": "2026-12-04T07:53-03:00",
-  "fecha_fuente": "2026-12-03T15:00-03:00",
+  "actualizado": "2026-12-04T10:52-03:00",
+  "consultado": "2026-12-04T10:52-03:00",
+  "fecha_fuente": "2026-12-04T07:00-03:00",
   "fuente": "dolarapi.com",
   "vigente": true,
   "anterior": {
@@ -18,8 +18,8 @@
       "venta": 1665.0
     },
     "riesgo": {
-      "valor": 996.0,
-      "fecha": "2026-12-02"
+      "valor": 984.0,
+      "fecha": "2026-12-03"
     }
   }
 }
