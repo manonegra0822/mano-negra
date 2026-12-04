@@ -1,56 +1,58 @@
 {
-  "actualizado": "2026-12-03T19:53:08-03:00",
+  "actualizado": "2026-12-04T07:53:03-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 98,
           "ejemplos": [
-            "Ronald Johnson respalda detenciones de presidentes municipales del Edomex por ex",
-            "Convocan una velatón con organizaciones de víctimas para pedir la renuncia de la",
-            "La Bolsa de Buenos Aires cierra con un baja del 2,70 %"
+            "Tragedia en Villa Pueyrredón: un hombre de 62 años murió tras un incendio en un ",
+            "Amancio Ortega se convierte en el hombre más rico de Europa: el empresario galle",
+            "FundéuRAE: “a bordo” y “abordo” no significan lo mismo"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 3,
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
           "ejemplos": [
-            "Universidades: el Gobierno estaría dispuesto a estirar los fondos hasta $9 billo",
-            "Ley del Ticket: el Gobierno dio un paso clave para transparentar el peso de los ",
-            "Sergio Massa respaldó en Misiones el proyecto de reelección de Hugo Passalacqua "
+            "“Nos hemos sentido bienvenidos”: el agradecimiento del papa León XIV tras su pas"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 13,
+      "leidas": 90,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 55,
+          "cantidad": 79,
           "ejemplos": [
-            "Conocé tu horóscopo: ¿qué dice tu ascendente para hoy y el fin de semana del 4 d",
-            "Edmundo González Urrutia vuelve a una Venezuela sin Maduro y con una incógnita s",
-            "Festejos que nos cuestionan: no es lo mismo aprender que comprender"
+            "Emergencia e incendio en el principal centro de investigación nuclear de Rusia: ",
+            "Crean un barrio con calles, patios, callejones y plazas pensados para quienes ya",
+            "Después de más de 10 años, IRSA abre un nuevo shopping y revive un ícono de los "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 3,
           "ejemplos": [
-            "Citan a indagatoria a un oficial de Gendarmería por el ataque al fotógrafo Pablo",
-            "Empezó con 12 gallinas y es un imperio: el segundo mayor grupo avícola del país ",
-            "Se va de la Argentina: la multinacional inglesa Finlays vendió su productora de "
+            "Fondo para indemnizaciones: cómo funciona la herramienta que busca darle previsi",
+            "Medio siglo después, identificaron los restos de René Salamanca, el dirigente ob",
+            "El uso de contenidos periodísticos por parte de la IA, eje del encuentro de ADEP"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno anunció que sancionará a otras cuatro empresas extranjeras por explo"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 8,
+          "cantidad": 1,
           "ejemplos": [
-            "La mora de las familias bajó porque los bancos pasaron a pérdida $540.000 millon",
-            "El presidente Avenger y sus triunfos imaginarios",
-            "La cobertura cambiaria ya superó el pico que mostró durante la tensión electoral"
+            "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tie"
           ]
         }
       }
@@ -84,15 +86,10 @@
       "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Nvidia reconoció el contrabando de chips hacia China"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Un fiscal presentó una denuncia para que se investigue a LLA por apología del cr"
+            "Identificaron en La Perla los restos de René Salamanca, histórico líder del SMAT",
+            "Causa judicial por apología de la dictadura militar"
           ]
         }
       }
@@ -100,20 +97,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Hugo Pizzi: «No podemos actuar con indiferencia ante el sarampión o el dengue»",
-            "El Buen Pastor recibirá “La pista es de todos”, un encuentro artístico abierto a",
-            "Argentina ya conoce sus rivales para el Mundial de Polonia 2027"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Feijóo y Abascal iniciaron las negociaciones para formar un gobierno de coalició"
+            "Identificaron los restos de tres desaparecidos hallados en Loma del Torito",
+            "Identificaron los restos de René Salamanca, histórico dirigente del Smata Córdob",
+            "Tapa 04-12-26"
           ]
         }
       }
@@ -121,29 +112,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 17,
+      "aceptadas": 14,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 29,
+          "ejemplos": [
+            "La identidad humana: un derecho que la tecnología no puede vulnerar",
+            "Exigir control sistemático de dichos de terceros es incompatible con programas a",
+            "Tras comprar Versace por US$1.400 millones, el grupo Prada cambia de nombre y ab"
+          ]
+        },
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
-            "España: Núñez Feijóo y Abascal iniciaron negociaciones para formar gobierno",
-            "Las exportaciones químicas y petroquímicas crecieron 52% hasta septiembre"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 30,
-          "ejemplos": [
-            "Edmundo González Urrutia regresa a Venezuela",
-            "El Ministerio de Justicia creó el Repertorio Nacional del Derecho de Autor y Der",
-            "El streaming se consolida como una nueva herramienta para generar clientes y pot"
+            "El papa León XIV y América del Sur contra la deshumanización de la economía",
+            "España: Núñez Feijóo y Abascal iniciaron negociaciones para formar gobierno"
           ]
         },
         "muy vieja": {
-          "cantidad": 31,
+          "cantidad": 35,
           "ejemplos": [
-            "Justicia laboral en Córdoba: magistrados de Capital asumirán expedientes de Carl",
-            "La Justicia prorrogó por 180 días la intervención de la UOM",
-            "Caputo anunció un nuevo RIGI por más de US$1.000 millones"
+            "Ahora Llaryora no asegura la baja de dos puntos de aporte máximo a la Caja",
+            "Solo la unidad de los pueblos impide el ejercicio de las demodictaduras",
+            "Rechazan archivar una causa por un presunto abuso sexual infantil ocurrido hace "
           ]
         }
       }
@@ -156,9 +147,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Juan José Blangino contó cómo nació la decisión de darle $1 millón a cada trabaj",
-            "Hallaron en La Perla los restos del dirigente sindical René Salamanca",
-            "Solo Cello: un instrumento, una voz, un universo musical"
+            "“El pueblo de Córdoba, contra el imperialismo”: la última carta de René Salamanc",
+            "El fracaso de la SAD de Botafogo: de ganar la Libertadores al descenso en apenas",
+            "Córdoba: el fin de semana (largo) va de primaverales jornadas a las tormentas"
           ]
         }
       }
@@ -178,22 +169,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 21,
           "ejemplos": [
+            "Empresario del Año 2026: cuenta regresiva para conocer a los mejores de Córdoba",
             "Cómo el fútbol se convirtió en una pasión de multitudes en Curaçao",
-            "Causa Bomberos: pedidos de penas para todos los acusados y demanda millonaria co",
-            "\"Tenemos que hacer un hombre de orquesta para poder llegar a fin de mes”: Un méd"
+            "Causa Bomberos: pedidos de penas para todos los acusados y demanda millonaria co"
           ]
         },
         "muy vieja": {
-          "cantidad": 11,
+          "cantidad": 14,
           "ejemplos": [
-            "Marcha atrás en un amparo colectivo por discapacidad: la Cámara Federal de Córdo",
-            "La historia de Jade, la nena cordobesa que espera un trasplante de riñón: su mam",
-            "El detrás de escena del bono de $1 millón a los empleados en Blangino"
+            "El dólar en Córdoba: cuánto cotiza este miércoles 2 de diciembre",
+            "El Emprende+ volverá a reunir a más de 7.000 de emprendedores en el Centro de Co",
+            "Copa Argentina: cuatro cordobeses en busca de la vuelta olímpica"
           ]
         }
       }
