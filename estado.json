@@ -1,54 +1,60 @@
 {
-  "actualizado": "2026-12-04T12:53:19-03:00",
+  "actualizado": "2026-12-04T19:53:03-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 95,
           "ejemplos": [
-            "Piden investigar a subdirector de Conagua tras reporte sobre observaciones de la",
-            "Bono Preventivo FEN 2026: Estos distritos serían tomados en cuenta para la entre",
-            "Feroz incendio en una fábrica química del Parque Industrial Garín"
+            "El PNUD impulsa una iniciativa para mejorar la recogida de la basura en La Haban",
+            "Del desecho al prebiótico: desarrollan una fórmula para aprovechar el suero del ",
+            "La Bolsa de México retrocede un 0,14 % en la semana y baja a 71.555,67 unidades"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y q"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Cortes de luz en el verano: los planes de las distribuidoras del AMBA para enfre"
+            "El Mercosur respaldó a la Argentina en la disputa por Malvinas tras el revés en "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 91,
+      "leidas": 90,
       "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 72,
+          "cantidad": 60,
           "ejemplos": [
-            "Incendio en una fábrica de productos químicos de Malvinas Argentinas",
-            "Qué se sabe del incendio de gran magnitud en una fábrica de alcohol en Malvinas ",
-            "De qué murió Chi McBride: las dudas detrás de la misteriosa muerte del actor de "
+            "Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panf",
+            "Franco Masini se reconcilió con su novia, Juana Farrell",
+            "Dispararon semillas a escopetazos en una montaña arrasada y lograron un milagro "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 16,
           "ejemplos": [
-            "El año se encamina a cerrar con una fuerte pérdida de recursos para las provinci",
-            "La historia secreta del lazo de sangre que se reveló discutiendo el acuerdo que ",
-            "Anses: cuándo cobro en diciembre 2026 según el número de DNI"
+            "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al ",
+            "Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en alguno",
+            "Tras el fallo del Tribunal del Mar, el Reino Unido confirma más explotaciones de"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 4,
+          "cantidad": 6,
           "ejemplos": [
-            "La oposición formoseña se presentó en la Corte: se opuso a la novena reelección ",
-            "El diagnóstico de Martín Redrado sobre la gestión de la economía: “El equipo tie",
-            "Presupuesto 2027: los aliados exigieron a Bullrich y Santilli el aval de los rec"
+            "El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el ",
+            "Siete de cada diez empresas necesitaron crédito, pero la mitad no pudo acceder",
+            "El crédito en pesos rebotó, pero sigue estancado en dólares"
           ]
         }
       }
@@ -78,11 +84,13 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 4,
           "ejemplos": [
+            "Se desplomó la producción automotriz",
+            "“El que no aporta se va...”: el grupo de varones de Telegram que exigía imágenes",
             "Identificaron en La Perla los restos de once desaparecidos"
           ]
         }
@@ -94,17 +102,11 @@
       "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "Cristian Pavón tendría nuevo destino y se alejaría otra vez de Talleres",
-            "Gallard y la emoción por su golazo ante River: «No tiene explicación»",
-            "Colapinto terminó duodécimo en la segunda práctica libre del GP de Abu Dhabi"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Muerte de Denisse Agüero: la Fiscalía ordenó proteger la identidad de los dos me"
+            "Detienen a seis empleados del Servicio Penitenciario de Villa María",
+            "Una automotriz china escala en el ranking de ventas y expande su red de concesio",
+            "Comienza la entrega de módulos alimentarios del Paicor para 300 mil alumnos"
           ]
         }
       }
@@ -112,14 +114,20 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 19,
       "descartadas": {
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay "
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 26,
           "ejemplos": [
-            "Petroquímica Río Tercero: más de un año sin producir, 280 puestos perdidos y una",
-            "La identidad humana: un derecho que la tecnología no puede vulnerar",
-            "Exigir control sistemático de dichos de terceros es incompatible con programas a"
+            "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos",
+            "Trámites 100% digitales: el Ministerio de Justicia convoca a certificadores priv",
+            "Petroquímica Río Tercero: más de un año sin producir, 280 puestos perdidos y una"
           ]
         },
         "otro país": {
@@ -130,11 +138,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 36,
+          "cantidad": 32,
           "ejemplos": [
-            "Fondo de Asistencia Laboral: la ARCA definió cómo se calculan las contribuciones",
-            "LATAM incorporó contenido original de Apple TV a bordo",
-            "La industria se encuentra 12% por debajo de los niveles de 2023 y sin expectativ"
+            "La PIA busca revisar el expediente por enriquecimiento ilícito contra Adorni",
+            "Paraguay: Santiago Peña y su esposa quedaron imputados por enriquecimiento ilíci",
+            "Argentina enfrenta una doble cita ante la Corte Suprema de Estados Unidos por YP"
           ]
         }
       }
@@ -142,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 12,
           "ejemplos": [
-            "Cómo le fue a Franco Colapinto en la segunda práctica libre del GP de Abu Dhabi",
-            "“Los nombres que devuelve la tierra”: un documental de Canal 10 sobre la búsqued",
-            "El día que René Salamanca tomó la fábrica de Fiat con el respaldo de un joven Ra"
+            "Tragedia en el fútbol peruano: cuatro jugadores murieron en un accidente cuando ",
+            "Operativo de seguridad para el show de Milo J en el Estadio Kempes de Córdoba: l",
+            "Córdoba: varios heridos tras un choque y vuelco en la Ruta Nacional 9"
           ]
         }
       }
@@ -169,22 +177,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 15,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 22,
+          "cantidad": 19,
           "ejemplos": [
-            "Río Cuarto enfrenta una crisis sanitaria: puede perder hasta 150 camas privadas ",
-            "Río Cuarto quedó segunda entre las ciudades medianas del país por su calidad de ",
-            "Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los producto"
+            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po",
+            "Comenzaron las compras anticipadas para las Fiestas: cuánto cuesta la carne en e",
+            "Río Cuarto enfrenta una crisis sanitaria: puede perder hasta 150 camas privadas "
           ]
         },
         "muy vieja": {
-          "cantidad": 13,
+          "cantidad": 14,
           "ejemplos": [
-            "\"No vemos cosas muy diferentes a las que estamos transitando ahora\": el pronósti",
-            "Médicos de guardia: el 89% cobra por debajo del arancel ético y casi el 30% trab",
-            "Marta Lastra: “El fallo de la Cámara Federal deja desamparadas a muchas personas"
+            "El PRO propone fijar por ley el cuarto domingo de junio para las elecciones prov",
+            "\"No tenemos agua\": El relato de una argentina detenida por el ICE",
+            "Chateau Milenium renueva su histórica casona y comienza una nueva etapa de gesti"
           ]
         }
       }
