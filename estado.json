@@ -1,47 +1,61 @@
 {
-  "actualizado": "2026-12-05T07:52:57-03:00",
+  "actualizado": "2026-12-05T12:53:04-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 96,
           "ejemplos": [
-            "Cotrina (PSOE) pide paso a \"una nueva generación que quiera comerse el futuro\" y",
-            "Page insta a mirar hacia delante en el PSOE y dejar la autocrítica para más adel",
-            "El PSOE cierra filas en torno a Armengol y aparca el debate sobre el congreso y "
+            "Salvatore Mancuso repitió que no le consta que Álvaro Uribe ordenara acciones pa",
+            "Escándalo en Manchester United por una violenta protesta de los fanáticos contra",
+            "¿Interbank con nueva caída? Clientes reportan que no pueden ingresar a la banca "
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Desde la CGT defendieron el paro de cuatro horas aunque admitieron su escaso imp",
+            "Para evitar multas durante el fin de semana largo: qué documentación hay que lle",
+            "Una cadena de supermercados abrió una sucursal en las Islas Malvinas: el retrato"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "“Ley de competitividad financiera”: tras reformar el Banco Central, el gobierno "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 82,
+      "leidas": 80,
       "aceptadas": 2,
       "descartadas": {
+        "sección no permitida": {
+          "cantidad": 62,
+          "ejemplos": [
+            "Franco Colapinto quedó 13° en la clasificación del Gran Premio de Abu Dhabi de F",
+            "Una automotriz china lanzó rebajas de hasta US$3000 en tres modelos que mantiene",
+            "Ahora sí: el posteo de Cande Ruggeri luego de que a su papá se le escapara al ai"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 14,
+          "ejemplos": [
+            "Compras navideñas: los argentinos buscan ofertas, cuotas y ayuda de la IA para a",
+            "El Niño, a medias: las lluvias en la principal zona productiva no fueron las esp",
+            "Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la"
+          ]
+        },
         "sin ancla argentina": {
           "cantidad": 2,
           "ejemplos": [
             "El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el ",
             "La planificación tributaría ya es una herramienta estratégica"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 15,
-          "ejemplos": [
-            "El Niño, a medias: las lluvias en la principal zona productiva no fueron las esp",
-            "Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la",
-            "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe co"
-          ]
-        },
-        "sección no permitida": {
-          "cantidad": 63,
-          "ejemplos": [
-            "Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Air",
-            "Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?",
-            "Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires"
           ]
         }
       }
@@ -52,32 +66,31 @@
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico",
-            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ"
+            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico"
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 8,
           "ejemplos": [
+            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
             "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
-            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil",
-            "Desobedecer la sangre"
+            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil"
           ]
         }
       }
     },
     {
       "medio": "Página/12",
-      "leidas": 4,
+      "leidas": 6,
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 5,
           "ejemplos": [
-            "“Vamos a derrotar a la extrema derecha en la región”",
             "La moral como mentira de Estado",
+            "Colapinto en la Fórmula 1 por el GP de Abu Dabi: la clasificación, minuto a minu",
             "Identificaron en La Perla los restos de once desaparecidos"
           ]
         }
@@ -91,9 +104,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Imputaron a Barrelier por amenazar a la madre de Agostina Vega",
-            "Un encuentro con el cine que nos piensa",
-            "Detienen a seis empleados del Servicio Penitenciario de Villa María"
+            "Cuándo se enciende el árbol de Navidad más grande del país",
+            "Diez animales silvestres fueron liberados tras su rehabilitación",
+            "Crean el Boleto Penitenciario para cadetes y agentes en actividad"
           ]
         }
       }
@@ -110,7 +123,7 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 14,
           "ejemplos": [
             "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos",
             "Trámites 100% digitales: el Ministerio de Justicia convoca a certificadores priv",
@@ -125,11 +138,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 45,
+          "cantidad": 48,
           "ejemplos": [
-            "Senado: el oficialismo dictaminará el Presupuesto con el aumento para las univer",
-            "Passerini recaudó $80 mil millones a 15 meses pero el mercado pasó factura",
-            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron"
+            "El streaming se consolida como una nueva herramienta para generar clientes y pot",
+            "YPF: Argentina pidió a la Corte estadounidense que no revise el fallo favorable ",
+            "Violencia sexual digital en tiempos de IA: Paris Hilton y la Defiance Act"
           ]
         }
       }
@@ -137,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 18,
           "ejemplos": [
-            "Bart Johnson, el actor de “High School Musical”, fue atendido en un centro de sa",
-            "Todas las ilusiones de mi vida real: un encuentro con el fotógrafo Guillermo Fra",
-            "La música barroca despide el año en la Estancia Jesuítica de Jesús María"
+            "Turismo Carretera: cuatro favoritos pelean el título en La Plata",
+            "Fatal accidente en Córdoba: un músico murió tras despistar y dar varios tumbos c",
+            "Agostina Hein logró el bronce y su sexto récord sudamericano en Pekín"
           ]
         }
       }
@@ -164,22 +177,28 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 14,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 22,
           "ejemplos": [
-            "La casa giratoria: cómo salvamos un símbolo del ingenio cordobés",
-            "Ivanna Aguilera: \"Yo trabajo para que las generaciones futuras tengan la liberta",
-            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po"
+            "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
+            "Miguel Ángel Toma: “El aparato de inteligencia argentino está destruido, somos u",
+            "Más de 1.400 declaratorias de herederos tardaron tres años"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Marcelo Jaime: “En Córdoba faltan jueces y necesitamos por lo menos tres cámaras"
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 12,
           "ejemplos": [
-            "Mercado Pago se recibe de banco: logró la licencia del BCRA y podrá pagar salari",
-            "El dólar en Córdoba: cuánto cotiza este jueves 3 de diciembre",
-            "Quality concentró el 70% de la producción de shows en Córdoba en 2026: qué se vi"
+            "Olga Riutort apuntó contra Nación por la crisis del PAMI: “Piensan que hay una e",
+            "Llaryora y Pullaro acuerdan en impulsar a un diputado del cordobesismo para la M",
+            "A 28 años de los hechos, exintendentes acusados de corrupción pagarán hasta $30 "
           ]
         }
       }
