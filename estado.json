@@ -1,60 +1,47 @@
 {
-  "actualizado": "2026-12-04T19:53:03-03:00",
+  "actualizado": "2026-12-05T07:52:57-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 99,
           "ejemplos": [
-            "El PNUD impulsa una iniciativa para mejorar la recogida de la basura en La Haban",
-            "Del desecho al prebiótico: desarrollan una fórmula para aprovechar el suero del ",
-            "La Bolsa de México retrocede un 0,14 % en la semana y baja a 71.555,67 unidades"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Entre el dólar y la inflación: cuánto aumentaron los autos 0 km en diciembre y q"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Mercosur respaldó a la Argentina en la disputa por Malvinas tras el revés en "
+            "Cotrina (PSOE) pide paso a \"una nueva generación que quiera comerse el futuro\" y",
+            "Page insta a mirar hacia delante en el PSOE y dejar la autocrítica para más adel",
+            "El PSOE cierra filas en torno a Armengol y aparca el debate sobre el congreso y "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
-      "aceptadas": 8,
+      "leidas": 82,
+      "aceptadas": 2,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 60,
+        "sin ancla argentina": {
+          "cantidad": 2,
           "ejemplos": [
-            "Desconcierto en La Habana por una avioneta que sobrevoló la ciudad y arrojó panf",
-            "Franco Masini se reconcilió con su novia, Juana Farrell",
-            "Dispararon semillas a escopetazos en una montaña arrasada y lograron un milagro "
+            "El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el ",
+            "La planificación tributaría ya es una herramienta estratégica"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos de viaje al ",
-            "Se vienen las Fiestas: prevén que la carne siga estable y haya ofertas en alguno",
-            "Tras el fallo del Tribunal del Mar, el Reino Unido confirma más explotaciones de"
+            "El Niño, a medias: las lluvias en la principal zona productiva no fueron las esp",
+            "Día Mundial del Suelo: se pierden 4,5 millones de hectáreas por año a raíz de la",
+            "Les dio un bono de $1,5 millones a sus empleados y planea llevarlos al Caribe co"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 6,
+        "sección no permitida": {
+          "cantidad": 63,
           "ejemplos": [
-            "El dólar tiene poco margen para seguir subiendo este año y seguiría calmo en el ",
-            "Siete de cada diez empresas necesitaron crédito, pero la mitad no pudo acceder",
-            "El crédito en pesos rebotó, pero sigue estancado en dólares"
+            "Cuánto cuesta el pan dulce de Artiaga, uno de los más emblemáticos de Buenos Air",
+            "Efemérides del 5 de diciembre: ¿qué pasó un día como hoy?",
+            "Buscan prohibir las franquicias inmobiliarias en la provincia de Buenos Aires"
           ]
         }
       }
@@ -83,14 +70,14 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 2,
+      "leidas": 4,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 3,
           "ejemplos": [
-            "Se desplomó la producción automotriz",
-            "“El que no aporta se va...”: el grupo de varones de Telegram que exigía imágenes",
+            "“Vamos a derrotar a la extrema derecha en la región”",
+            "La moral como mentira de Estado",
             "Identificaron en La Perla los restos de once desaparecidos"
           ]
         }
@@ -99,14 +86,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 17,
           "ejemplos": [
-            "Detienen a seis empleados del Servicio Penitenciario de Villa María",
-            "Una automotriz china escala en el ranking de ventas y expande su red de concesio",
-            "Comienza la entrega de módulos alimentarios del Paicor para 300 mil alumnos"
+            "Imputaron a Barrelier por amenazar a la madre de Agostina Vega",
+            "Un encuentro con el cine que nos piensa",
+            "Detienen a seis empleados del Servicio Penitenciario de Villa María"
           ]
         }
       }
@@ -114,7 +101,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 19,
+      "aceptadas": 15,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
@@ -123,7 +110,7 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 17,
           "ejemplos": [
             "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos",
             "Trámites 100% digitales: el Ministerio de Justicia convoca a certificadores priv",
@@ -138,11 +125,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 32,
+          "cantidad": 45,
           "ejemplos": [
-            "La PIA busca revisar el expediente por enriquecimiento ilícito contra Adorni",
-            "Paraguay: Santiago Peña y su esposa quedaron imputados por enriquecimiento ilíci",
-            "Argentina enfrenta una doble cita ante la Corte Suprema de Estados Unidos por YP"
+            "Senado: el oficialismo dictaminará el Presupuesto con el aumento para las univer",
+            "Passerini recaudó $80 mil millones a 15 meses pero el mercado pasó factura",
+            "En CABA, 61% del total de homicidios dolosos de mujeres entre 2015 y 2025 fueron"
           ]
         }
       }
@@ -150,14 +137,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 16,
           "ejemplos": [
-            "Tragedia en el fútbol peruano: cuatro jugadores murieron en un accidente cuando ",
-            "Operativo de seguridad para el show de Milo J en el Estadio Kempes de Córdoba: l",
-            "Córdoba: varios heridos tras un choque y vuelco en la Ruta Nacional 9"
+            "Bart Johnson, el actor de “High School Musical”, fue atendido en un centro de sa",
+            "Todas las ilusiones de mi vida real: un encuentro con el fotógrafo Guillermo Fra",
+            "La música barroca despide el año en la Estancia Jesuítica de Jesús María"
           ]
         }
       }
@@ -177,22 +164,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 17,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 18,
           "ejemplos": [
-            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po",
-            "Comenzaron las compras anticipadas para las Fiestas: cuánto cuesta la carne en e",
-            "Río Cuarto enfrenta una crisis sanitaria: puede perder hasta 150 camas privadas "
+            "La casa giratoria: cómo salvamos un símbolo del ingenio cordobés",
+            "Ivanna Aguilera: \"Yo trabajo para que las generaciones futuras tengan la liberta",
+            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po"
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 18,
           "ejemplos": [
-            "El PRO propone fijar por ley el cuarto domingo de junio para las elecciones prov",
-            "\"No tenemos agua\": El relato de una argentina detenida por el ICE",
-            "Chateau Milenium renueva su histórica casona y comienza una nueva etapa de gesti"
+            "Mercado Pago se recibe de banco: logró la licencia del BCRA y podrá pagar salari",
+            "El dólar en Córdoba: cuánto cotiza este jueves 3 de diciembre",
+            "Quality concentró el 70% de la producción de shows en Córdoba en 2026: qué se vi"
           ]
         }
       }
