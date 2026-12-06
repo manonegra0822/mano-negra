@@ -1,60 +1,35 @@
 {
-  "actualizado": "2026-12-05T19:53:05-03:00",
+  "actualizado": "2026-12-06T07:52:49-03:00",
   "notas": [
-    {
-      "id": "c387d045eb",
-      "seccion": "argentina",
-      "rel": 58.0,
-      "relevancia": 58.0,
-      "fecha": "2026-12-05T06:33:41-03:00",
-      "hora": "06:33",
-      "titulo": "Crisis en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil también negociará con otros países",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
-      "acceso": "abierto",
-      "resumen": "Ambos mandatarios se cruzaron en Montevideo luego de una serie de incidentes que escalaron hasta la actual crisis diplomática. No hubo saludo formal. La Argentina asumió la presidencia pro tempore del bloque",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/D2HRCDGU5RE4JHZ3I6DALSXYWE.jpg?auth=0c2cf884e476185912a01e63d5046b86fa612b2182795923a243518560c0d96f&smart=true&width=7771&height=5181",
-      "imagen_credito": "Infobae",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Javier Milei y Lula, cara a cara en el Mercosur: cruces y amenazas por los acuerdos",
-          "url": "https://www.cba24n.com.ar/argentina/javier-milei-y-lula--cara-a-cara-en-el-mercosur--cruces-y-amenazas-por-los-acuerdos_a6b12d4ffb532405cfb7638a9"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.074,
-        "x1": 0.944,
-        "y0": 0.148,
-        "y1": 0.399
-      }
-    },
     {
       "id": "4faa3187a6",
       "seccion": "argentina",
-      "rel": 34.0,
-      "relevancia": 34.0,
-      "fecha": "2026-12-05T19:44:09-03:00",
-      "hora": "19:44",
-      "titulo": "Javier Milei cierra el acto de la juventud libertaria en Rosario",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-06T07:33:25-03:00",
+      "hora": "07:33",
+      "titulo": "Milei arengó a la juventud libertaria en Rosario y apuntó contra el kirchnerismo: “Les vamos a ganar en primera vuelta”",
       "fuente": "Infobae",
       "url": "https://www.infobae.com/politica/2026/12/05/javier-milei-cierra-el-acto-de-la-juventud-libertaria-en-rosario/",
       "acceso": "abierto",
-      "resumen": "El Presidente será el orador principal del encuentro que organizó el sector que responde a Karina Milei. Se esperan más de 5.000 militantes y una foto que muestre estructura de cara a las elecciones del año próximo",
+      "resumen": "El presidente cerró en Rosario el Congreso Nacional de la Juventud de La Libertad Avanza con un mensaje dirigido a la campaña de 2027. Ante más de 5.000 militantes, anticipó que el oficialismo buscará asegurar la reelección sin balotaje y llamó a “hundir y enterrar el pasado decadente”",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/A3NWRWCJ7ZGFFCCPFVE7U7HJN4.jpg?auth=f86d33abe114877c8f7abf3c3ce83aec9f49c47d8ceba8f0287ac524b23aa042&smart=true&width=1600&height=900",
+      "imagen": "https://www.infobae.com/resizer/v2/5OFMX53DUNFINLGUGZHQZ73ZGY.png?auth=8c109333c77a820697c7d9f10770cd11832e7f028f962bb8d39ed5d5963049d2&smart=true&width=1121&height=717",
       "imagen_credito": "Infobae",
       "otros": [
         {
           "fuente": "La Nación",
-          "titulo": "Milei va a Rosario para un acto con la juventud de LLA cruzado por dos polémicos videos y un evento previo del Gordo Dan",
-          "url": "https://www.lanacion.com.ar/politica/milei-va-a-rosario-para-un-acto-con-la-juventud-de-lla-cruzado-por-dos-polemicos-videos-y-un-evento-nid05122026/"
+          "titulo": "Javier Milei apuntó contra el kirchnerismo y arengó a una multitud de jóvenes en un acto en Rosario: “No vamos a volver al pasado”",
+          "url": "https://www.lanacion.com.ar/politica/milei-arengo-a-una-multitud-de-jovenes-en-rosario-hoy-la-alegria-es-liberal-nid05122026/"
         }
       ],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.319,
+        "x1": 0.546,
+        "y0": 0.083,
+        "y1": 0.434
+      }
     },
     {
       "id": "3676dd2990",
@@ -71,6 +46,25 @@
       "impacto": null,
       "imagen": "https://www.infobae.com/resizer/v2/6QICOW5MYBD23PGEPK5WLJLVAA.png?auth=a95a71c1425b25b3f44c8a56235beba407462ab20e85aa0be7fa6c3f8560e361&smart=true&width=1536&height=1024",
       "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "8b8c82052b",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-06T07:01:00-03:00",
+      "hora": "07:01",
+      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 6 de diciembre",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-6-de-diciembre-nid06122026/",
+      "acceso": "suscripcion",
+      "resumen": "La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/HGBZWIHSVVDBVBCF23NUUJ2XLY.jpg?auth=40e09115afc78a149c92d253c6c6877abd691d700b49b22373bfe4895a7d234d&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": null
@@ -91,12 +85,36 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/Y46DKW6R3ZA2ZOIRLWTB6YI7UY.jpg?auth=8d4796fba1b909e672d97fcb68e89c063785695e16494c89b4b2ffc569eb0de6&smart=true&width=6000&height=4000",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.149,
         "x1": 0.553,
         "y0": 0.17,
         "y1": 0.534
+      }
+    },
+    {
+      "id": "57b7dcd8ea",
+      "seccion": "argentina",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-06T06:00:01-03:00",
+      "hora": "06:00",
+      "titulo": "“Es como llamar a Nerón para apagar un incendio”. Milei y Bullrich trabajan para evitar el juego de suma cero",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/es-como-llamar-a-neron-para-apagar-un-incendio-milei-y-bullrich-trabajan-para-evitar-el-juego-de-nid05122026/",
+      "acceso": "suscripcion",
+      "resumen": "Los datos que traen las últimas encuestas; el plan de Caputo y las ideas de la oposición de cara al 2027; la vuelta de Macri y el déjà vu que todos quieren evitar; de la juventud libertaria a la imagen…",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/GTNQK6TXDFDGDLWFKV3S6TLK6I.jpeg?auth=421d683f514ad6bf6d8237118b4c09417360414120fad3dd8e6e3cbe296c3b2c&smart=true&width=1600&height=1057",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.034,
+        "x1": 0.964,
+        "y0": 0.083,
+        "y1": 0.521
       }
     },
     {
@@ -115,7 +133,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/PE77B6ZFTRCRBHLP4BPYJLELDI.jpg?auth=3f5a2f4988989b61c50f728e5897f2b72e5d12bfc8b6f6e1ee8b7d09d1838f39&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.167,
         "x1": 0.86,
@@ -124,10 +142,130 @@
       }
     },
     {
+      "id": "2c21f6ba34",
+      "seccion": "cordoba",
+      "rel": 21.0,
+      "relevancia": 21.0,
+      "fecha": "2026-12-06T01:37:00-03:00",
+      "hora": "01:37",
+      "titulo": "Bornoroni juega fuerte y lanza su operativo 2027 con Karina Milei y Juez",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/bornoroni-juega-fuerte-y-lanza-su-operativo-2027-con-karina-milei-y-juez-pero-sin-de-loredo-apEZw8L8xxas",
+      "acceso": "abierto",
+      "resumen": "El jefe de diputados libertarios encabezará el sábado 12 de diciembre en el Estadio Atenas un acto llamado “Córdoba se levanta” que oficiará como puntapié de campaña. Se espera que también participen Martín Menem, referentes del PRO y del Partido Demócrata. Mientras, el radicalismo y Verónica Sikora preparan convocatorias propias. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/9f0e0e077537-bornoroni-acto.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.809,
+        "x1": 0.94,
+        "y0": 0.187,
+        "y1": 0.384
+      }
+    },
+    {
+      "id": "a18807d46c",
+      "seccion": "argentina",
+      "rel": 20.4,
+      "relevancia": 20.4,
+      "fecha": "2026-12-05T22:26:33-03:00",
+      "hora": "22:26",
+      "titulo": "Javier Milei arrancó la campaña con un acto de la Juventud de LLA y arremetió contra el kirchnerismo: “Nosotros o el pasado”",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-arranco-la-campana-para-la-reeleccion-con-un-acto-de-la-juventud-de-la-libertad-avanza-nid05122026/",
+      "acceso": "suscripcion",
+      "resumen": "En el cierre del encuentro partidario en Rosario, el Presidente reivindicó su gestión y dijo que ganará ”en primera vuelta\" en 2027; el fervor militante en el Parque de España, los micros y el protagonismo de “El Jefe”",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/6M6FU24CYBHUXIQUTS65GUSOY4.jpg?auth=61b7c690368700c09884d3ca51648c980c9f82921983e750887b7ecee1a4985e&smart=true&width=2000&height=1279",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.029,
+        "x1": 0.936,
+        "y0": 0.0,
+        "y1": 0.273
+      }
+    },
+    {
+      "id": "0508daccc1",
+      "seccion": "cordoba",
+      "rel": 20.4,
+      "relevancia": 20.4,
+      "fecha": "2026-12-05T22:19:35-03:00",
+      "hora": "22:19",
+      "titulo": "Milei arengó a la militancia a “dar la batalla hasta el último día de 2031”",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-arengo-a-la-militancia-a-dar-la-batalla-hasta-el-ultimo-dia-de-2031/",
+      "acceso": "abierto",
+      "resumen": "El Presidente participó de un congreso nacional de la Juventud de La Libertad Avanza (LLA) en Rosario. Agradeció a los jóvenes y aseguró que “harán grande a la Argentina nuevamente”. Cuestionó al PJ y dijo que “siempre vuelven más chorros y más corruptos” El presidente Javier Milei encabezó este sábado el cierre del congreso nacional […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/el-presidente-javier-milei-en-el-acto-de-la-HDBYPP65XZH5BLLLFCL6ZXVBEI.avif",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.369,
+        "x1": 0.604,
+        "y0": 0.202,
+        "y1": 0.556
+      }
+    },
+    {
+      "id": "6cf40afec2",
+      "seccion": "argentina",
+      "rel": 20.3,
+      "relevancia": 20.3,
+      "fecha": "2026-12-05T21:46:51-03:00",
+      "hora": "21:46",
+      "titulo": "El Gordo Dan llevó “La Misa” al Gran Rex: la presencia de Santiago Caputo y el mensaje al sector de Karina Milei",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-gordo-dan-llevo-la-misa-al-gran-rex-la-presencia-de-santiago-caputo-y-el-mensaje-al-sector-de-nid05122026/",
+      "acceso": "suscripcion",
+      "resumen": "Los referentes de Las Fuerzas del Cielo buscaron exhibir su poder de convocatoria en la previa del congreso de la juventud libertaria en Rosario",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/L4TDIWWTEZHWFGDGN4JMI2AI44.jpg?auth=7a18e8626091999743a722e179a507534dd1202775384620a99eaf033f94e045&smart=true&width=2048&height=1536",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.677,
+        "x1": 0.896,
+        "y0": 0.584,
+        "y1": 0.889
+      }
+    },
+    {
+      "id": "c9abae6188",
+      "seccion": "argentina",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-05T20:54:21-03:00",
+      "hora": "20:54",
+      "titulo": "Ninguno de los cinco gobernadores que desdoblaron su elección cerró aún una alianza con La Libertad Avanza",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/ninguno-de-los-cinco-gobernadores-que-desdoblaron-su-eleccion-cerro-aun-una-alianza-con-la-libertad-nid05122026/",
+      "acceso": "suscripcion",
+      "resumen": "Neuquén, Chubut, Tucumán, Salta y Santa Fe irán a las urnas durante el primer semestre de 2027; por ahora, la mayoría de los mandatarios se encaminan a enfrentar a los libertarios en sus distritos",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/HU3ZTVXRBZBLLGATAGDMYFMYTU.JPG?auth=ef6e54969ae5610ff44f7108ce04ba00afd3a3909faf70b5b27b36726d8b239c&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.183,
+        "x1": 1.0,
+        "y0": 0.075,
+        "y1": 0.474
+      }
+    },
+    {
       "id": "b272d0c475",
       "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
+      "rel": 19.5,
+      "relevancia": 19.5,
       "fecha": "2026-12-05T17:00:36-03:00",
       "hora": "17:00",
       "titulo": "El Gobierno busca que los cupones de tarjetas de crédito se negocien en el mercado de capitales",
@@ -139,38 +277,38 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/tARJETAS-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "2cad9d3348",
+      "id": "50ed286227",
       "seccion": "argentina",
-      "rel": 20.5,
-      "relevancia": 20.5,
-      "fecha": "2026-12-04T23:08:24-03:00",
-      "hora": "23:08",
-      "titulo": "Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump",
+      "rel": 18.5,
+      "relevancia": 18.5,
+      "fecha": "2026-12-05T22:36:12-03:00",
+      "hora": "22:36",
+      "titulo": "Marcela Pagano dijo que desea que Milei no logre terminar su mandato",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
+      "url": "https://www.lanacion.com.ar/politica/marcela-pagano-dijo-que-desea-que-milei-no-logre-terminar-su-mandato-nid05122026/",
       "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "resumen": "Aludió al instrumento de juicio político para desplazar al Presidente y llamó “cuevero de baja monta” a Luis Caputo",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/GFI5WKRZXFCTVBDPRV5TNKFLBM.jpeg?auth=d6bf021d76417262f870295e82a057841f66b839f2b8b8a1c03bac9dd1330eb2&smart=true&width=1280&height=852",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/XZFYBEADKRC77CQ7T7VDF4OSNM.JPG?auth=37b92b8d2de594641cf5293b9df015e2aace074af4cfc0dbf86f445cb2b49c2b&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 1,
       "rostros": {
-        "x0": 0.427,
-        "x1": 0.806,
-        "y0": 0.243,
-        "y1": 0.679
+        "x0": 0.403,
+        "x1": 0.604,
+        "y0": 0.204,
+        "y1": 0.506
       }
     },
     {
       "id": "84be1cfa69",
       "seccion": "cordoba",
-      "rel": 20.0,
-      "relevancia": 20.0,
+      "rel": 18.0,
+      "relevancia": 18.0,
       "fecha": "2026-12-05T08:00:00-03:00",
       "hora": "08:00",
       "titulo": "Llaryora retiene la llave electoral y la oposición presiona por una fecha fija",
@@ -179,46 +317,17 @@
       "acceso": "abierto",
       "resumen": "El gobernador evita anticipar cuándo se votará y conserva una herramienta central de su estrategia electoral. PRO, UCR, juecismo y Encuentro Vecinal reclaman una fecha fija, mientras las sospechas sobre posibles cambios en las reglas de juego recalientan la disputa rumbo a 2027. Leer más",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/438d40d3ff54-llaryora-y-acosta-caba.webp",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/4b9e9d932875-llaryora-impuestos-por-inversion.webp",
       "imagen_credito": "Perfil",
       "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.41,
-        "x1": 0.596,
-        "y0": 0.118,
-        "y1": 0.426
-      }
-    },
-    {
-      "id": "893d4332cf",
-      "seccion": "argentina",
-      "rel": 19.9,
-      "relevancia": 19.9,
-      "fecha": "2026-12-05T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "Dura réplica de Lula a Milei: “Se está cruzando una línea roja”",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/04/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja/",
-      "acceso": "suscripcion",
-      "resumen": "El presidente de Brasil reaccionó ante la intención del argentino de dinamitar el bloque regional. No hubo saludo entre ambos y la tensión quedó reflejada en los discursos y en sus gestos públicos durante el encuentro.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/BCH6IXVJXBHDHEOJT3N675CHNQ.JPG?auth=dba02f3e2d9e75ee8d589de29732c3d2d13995ed3199c9ef91585d1361e1fd8b&smart=true&width=5930&height=3954",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.454,
-        "x1": 0.987,
-        "y0": 0.155,
-        "y1": 0.519
-      }
+      "dia": 1,
+      "rostros": null
     },
     {
       "id": "33314ea4fa",
       "seccion": "cordoba",
-      "rel": 18.2,
-      "relevancia": 18.2,
+      "rel": 16.2,
+      "relevancia": 16.2,
       "fecha": "2026-12-05T08:57:00-03:00",
       "hora": "08:57",
       "titulo": "Según la intención de voto, el llaryorismo estaría sacando ventaja",
@@ -230,7 +339,7 @@
       "imagen": "https://media.perfil.com/prod/images/gm_preview/ddfbaa685198-whatsapp-image-2026-11-17-at-134006-perfil-institucionales.webp",
       "imagen_credito": "Perfil",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.814,
         "x1": 0.944,
@@ -241,8 +350,8 @@
     {
       "id": "26dd1dca32",
       "seccion": "cordoba",
-      "rel": 18.0,
-      "relevancia": 18.0,
+      "rel": 16.0,
+      "relevancia": 16.0,
       "fecha": "2026-12-05T07:58:00-03:00",
       "hora": "07:58",
       "titulo": "La Cámara Federal de Córdoba muestra un nuevo mapa de poder con equilibrio interno",
@@ -254,7 +363,7 @@
       "imagen": "https://media.perfil.com/prod/images/gm_preview/428f9533168d-camara-federal.webp",
       "imagen_credito": "Perfil",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.073,
         "x1": 0.86,
@@ -263,29 +372,10 @@
       }
     },
     {
-      "id": "9a493ede97",
-      "seccion": "cordoba",
-      "rel": 18.0,
-      "relevancia": 18.0,
-      "fecha": "2026-12-04T20:00:58-03:00",
-      "hora": "20:00",
-      "titulo": "Bullrich se desmarcó de Milei: Cuando se está en el poder hay que bancarse lo que digan",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/bullrich-se-desmarco-del-video-de-milei-en-el-poder-hay-que-bancarse-lo-que-digan/",
-      "acceso": "abierto",
-      "resumen": "La senadora nacional cuestionó la difusión del clip generado con inteligencia artificial que compartió el Presidente, advirtió que ese tipo de mensajes desgastan a la gestión y adelantó que volverá a hablar en privado con el primer mandatario.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/La-interna-libertaria-se-volvio-a-activar-apenas-termino-la-visita-del-Papa-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
       "id": "f7775fa090",
       "seccion": "economia",
-      "rel": 17.3,
-      "relevancia": 17.3,
+      "rel": 15.3,
+      "relevancia": 15.3,
       "fecha": "2026-12-05T15:58:05-03:00",
       "hora": "15:58",
       "titulo": "Tras el tenso encuentro, Milei volvió a cargar contra Lula por la pobreza en Brasil",
@@ -297,7 +387,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Lula-y-Milei-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.347,
         "x1": 0.74,
@@ -306,12 +396,31 @@
       }
     },
     {
+      "id": "7afc48dc07",
+      "seccion": "cordoba",
+      "rel": 11.7,
+      "relevancia": 11.7,
+      "fecha": "2026-12-05T18:00:19-03:00",
+      "hora": "18:00",
+      "titulo": "Rige un nuevo aumento y los senadores pasarán a cobrar $13 millones a partir de 2027",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/rige-un-nuevo-aumento-y-los-senadores-pasaran-a-cobrar-13-millones-a-partir-de-2027/",
+      "acceso": "abierto",
+      "resumen": "La cifra nace de la aplicación del último tramo del acuerdo paritario alcanzado entre las autoridades del Congreso y los sindicatos legislativos.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Senado-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
       "id": "bd5eb5f523",
       "seccion": "economia",
-      "rel": 13.5,
-      "relevancia": 13.5,
-      "fecha": "2026-12-05T17:04:38-03:00",
-      "hora": "17:04",
+      "rel": 11.6,
+      "relevancia": 11.6,
+      "fecha": "2026-12-05T17:30:38-03:00",
+      "hora": "17:30",
       "titulo": "Una de las calles que rodean Comodoro Py pasará a llamarse “Fiscal Alberto Nisman”",
       "fuente": "Hoy Día Córdoba",
       "url": "https://hoydia.com.ar/hoypais/una-de-las-calles-que-rodean-comodoro-py-pasara-a-llamarse-fiscal-alberto-nisman/",
@@ -321,7 +430,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Nisman-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.523,
         "x1": 0.811,
@@ -330,34 +439,10 @@
       }
     },
     {
-      "id": "55d1a4e40a",
-      "seccion": "economia",
-      "rel": 12.0,
-      "relevancia": 12.0,
-      "fecha": "2026-12-05T07:49:00-03:00",
-      "hora": "07:49",
-      "titulo": "Anticipan un 2027 con menos crecimiento y demoras en la llegada de inversiones",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/anticipan-un-2027-con-menos-crecimiento-y-demoras-en-la-llegada-de-inversiones-a7IuG2d0kk6D",
-      "acceso": "abierto",
-      "resumen": "El economista Santiago Bulat advirtió que las proyecciones de crecimiento para 2026 se redujeron y anticipó que el año próximo habrá una mejora, aunque menor a la prevista en el Presupuesto. “Para nosotros va a estar un poquitín por debajo” de la estimación actual, señaló. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/f0662c21ecce-caputo3.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.167,
-        "x1": 0.361,
-        "y0": 0.0,
-        "y1": 0.305
-      }
-    },
-    {
       "id": "2c40617d98",
       "seccion": "cordoba",
-      "rel": 10.8,
-      "relevancia": 10.8,
+      "rel": 8.8,
+      "relevancia": 8.8,
       "fecha": "2026-12-05T12:52:00-03:00",
       "hora": "12:52",
       "titulo": "Millonario aumento de las dietas en el Senado: cuánto cobrarán desde enero",
@@ -369,109 +454,63 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b1433e6118b80fef9a8f377/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "8287505363",
-      "seccion": "cordoba",
-      "rel": 45.9,
-      "relevancia": -454.1,
-      "fecha": "2026-12-03T20:16:24-03:00",
-      "hora": "20:16",
-      "titulo": "Adepa y Fopea repudiaron el video de Milei hecho con IA donde el Presidente golpea a periodistas",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/adepa-y-fopea-repudiaron-el-video-de-milei-hecho-con-ia-donde-el-presidente-golpea-a-periodistas/",
-      "acceso": "abierto",
-      "resumen": "La asociación periodística lamentó la naturalización de la violencia; mientras que el foro anunció que denunciará el caso ante organismos internacionales;",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/MGLMD3UHZNBRRDQDSZAYJ6SROU.jpg?auth=1f36ab3e4a011f8cb3429dff04b709ba10802c0f5706cc95141d865871995da9&smart=true&width=992&height=661",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "Página/12",
-          "titulo": "Bullrich aprovechó para volver a diferenciarse de Milei y criticó el video de los golpes a periodistas",
-          "url": "https://www.pagina12.com.ar/2026/12/04/bullrich-aprovecho-para-volver-a-diferenciarse-de-milei-y-critico-el-video-de-los-golpes-a-periodistas/"
-        },
-        {
-          "fuente": "La Nación",
-          "titulo": "Bullrich criticó el video hecho con inteligencia artificial en el que Milei golpea a periodistas: “Es algo que no tiene que pasar”",
-          "url": "https://www.lanacion.com.ar/politica/bullrich-critico-el-video-hecho-con-inteligencia-artificial-en-el-que-milei-golpea-a-periodistas-es-nid03122026/"
-        },
-        {
-          "fuente": "Página/12",
-          "titulo": "Repudio generalizado al video de Milei golpeando periodistas",
-          "url": "https://www.pagina12.com.ar/2026/12/03/repudio-generalizado-al-video-de-milei-golpeando-periodistas/"
-        }
-      ],
-      "dia": 2,
-      "rostros": {
-        "x0": 0.171,
-        "x1": 0.557,
-        "y0": 0.131,
-        "y1": 0.71
-      }
-    },
-    {
-      "id": "00d7369a94",
-      "seccion": "cordoba",
-      "rel": 33.2,
-      "relevancia": -466.8,
-      "fecha": "2026-12-04T07:42:48-03:00",
-      "hora": "07:42",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este viernes 4 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-viernes-4-de-diciembre-aQS7y4l032Ik",
-      "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.645 y cotiza a $1.595 para la compra. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/5494110d4943-pesos-argentinos-y-dolares-2351999.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "A cuánto abre el dólar el miércoles 9 de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/a-cuanto-abre-el-dolar-el-miercoles-9-de-diciembre-nid05122026/"
-        }
-      ],
       "dia": 1,
       "rostros": null
     },
     {
-      "id": "281ab1d348",
+      "id": "e7e2e83e7e",
       "seccion": "economia",
-      "rel": 30.0,
-      "relevancia": -470.0,
-      "fecha": "2026-12-03T20:00:47-03:00",
-      "hora": "20:00",
-      "titulo": "Se posterga el dictamen del Presupuesto 2027 por la disputa de los fondos para las universidades",
+      "rel": 8.1,
+      "relevancia": 8.1,
+      "fecha": "2026-12-05T20:30:52-03:00",
+      "hora": "20:30",
+      "titulo": "Las palabras y los presupuestos",
       "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/se-posterga-dictamen-del-presupuesto-2027-por-la-disputa-de-los-fondos-para-las-universidades/",
+      "url": "https://hoydia.com.ar/opinion/las-palabras-y-los-presupuestos/",
       "acceso": "abierto",
-      "resumen": "La Libertad Avanza busca acuerdos con los aliados y rectores para modificar el presupuesto asignado a las casas de estudio en Diputados y evitar un veto presidencial.",
+      "resumen": "A partir de Foucault y Orwell, una reflexión sobre el uso del lenguaje para justificar decisiones en salud y ambiente.",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b11b978bb7904ead085e702/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hacia-la-tierra-sin-mal-optimized.jpeg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "c387d045eb",
+      "seccion": "argentina",
+      "rel": 58.0,
+      "relevancia": -442.0,
+      "fecha": "2026-12-05T06:33:41-03:00",
+      "hora": "06:33",
+      "titulo": "Crisis en el Mercosur: Milei advirtió que no tolerará vetos a los acuerdos individuales y Lula anunció que Brasil también negociará con otros países",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/04/tension-en-el-mercosur-milei-advirtio-que-no-tolerara-vetos-a-los-acuerdos-individuales-y-lula-anuncio-que-brasil-negociara-por-su-cuenta-con-otros-paises/",
+      "acceso": "abierto",
+      "resumen": "Ambos mandatarios se cruzaron en Montevideo luego de una serie de incidentes que escalaron hasta la actual crisis diplomática. No hubo saludo formal. La Argentina asumió la presidencia pro tempore del bloque",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/D2HRCDGU5RE4JHZ3I6DALSXYWE.jpg?auth=0c2cf884e476185912a01e63d5046b86fa612b2182795923a243518560c0d96f&smart=true&width=7771&height=5181",
+      "imagen_credito": "Infobae",
       "otros": [
         {
           "fuente": "Cba24n",
-          "titulo": "Finalmente, el Senado postergó el dictamen del Presupuesto 2027",
-          "url": "https://www.cba24n.com.ar/argentina/finalmente--el-senado-postergo-el-dictamen-del-presupuesto-2027_a6b11b93bbb7904ead085e566"
+          "titulo": "Javier Milei y Lula, cara a cara en el Mercosur: cruces y amenazas por los acuerdos",
+          "url": "https://www.cba24n.com.ar/argentina/javier-milei-y-lula--cara-a-cara-en-el-mercosur--cruces-y-amenazas-por-los-acuerdos_a6b12d4ffb532405cfb7638a9"
         }
       ],
-      "dia": 2,
+      "dia": 1,
       "rostros": {
-        "x0": 0.221,
-        "x1": 0.691,
-        "y0": 0.243,
-        "y1": 0.609
+        "x0": 0.074,
+        "x1": 0.944,
+        "y0": 0.148,
+        "y1": 0.399
       }
     },
     {
       "id": "377f7526f1",
       "seccion": "cordoba",
-      "rel": 29.7,
-      "relevancia": -470.3,
+      "rel": 28.0,
+      "relevancia": -472.0,
       "fecha": "2026-12-04T16:37:48-03:00",
       "hora": "16:37",
       "titulo": "Con amplia mayoría, la UEPC aceptó la oferta salarial del Gobierno de Córdoba",
@@ -489,7 +528,7 @@
           "url": "https://comercioyjusticia.info/lo-ultimo/la-asamblea-provincial-de-uepc-aprobo-la-propuesta-salarial-del-gobierno-de-cordoba/"
         }
       ],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -508,7 +547,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/GTZKWK3W2JFBVC6ELEPRZVY2ZI.JPG?auth=f95e94dbde081c88650f0db6b5b6b258fc8304b909481c2bda1ec359c08fbf58&smart=true&width=4000&height=2668",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.436,
         "x1": 0.686,
@@ -532,7 +571,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/EAKBAYXKU5DVNOSMLH26W63OFA.JPG?auth=8aeb28bd4d8e62507fa78092cdd124565d9fc2d8b3638578a69f37840ca8f68d&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -551,7 +590,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/5ZZHT6EB6ZBFDD26TJWEWVF7II.JPG?auth=04c7a28542a60c6413508b0b17f6e5b7405791e7b057e2cb60cadad7bc8c6729&smart=true&width=4320&height=3086",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.057,
         "x1": 0.947,
@@ -575,7 +614,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/NPL4KAYBTBD2HMC6DGD4OUDTVM.jpg?auth=b29ab69e6d759a214436e4011aed80f462e13973c1d183cbc92f5b0bc3e43b53&smart=true&width=1920&height=1079",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -594,7 +633,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/milei-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.8,
         "x1": 1.0,
@@ -618,7 +657,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/XEJEDW2FBNGGFFW5IYYJXE76C4.jpg?auth=949421d055602a32ce18dca0cbb993e45848172cd1f564d3cea1f55d2b07ff18&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.103,
         "x1": 0.954,
@@ -642,7 +681,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/2LVRXXYBRNHBJHBSRUSJ5BOLVE.jpg?auth=5e9d901ceb0f4e7a705e8d40d7332c38f0c3f91904119758bf692d4f55b13f85&smart=true&width=2480&height=1654",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -661,7 +700,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b118aa5bb7904ead08481d1/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.0,
         "x1": 1.0,
@@ -685,7 +724,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b12f5d5b532405cfb7729b8/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.38,
         "x1": 1.0,
@@ -709,12 +748,36 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/StellantisMotores-Principal-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.063,
         "x1": 0.886,
         "y0": 0.066,
         "y1": 0.305
+      }
+    },
+    {
+      "id": "2cad9d3348",
+      "seccion": "argentina",
+      "rel": 20.5,
+      "relevancia": -479.5,
+      "fecha": "2026-12-04T23:08:24-03:00",
+      "hora": "23:08",
+      "titulo": "Javier Milei sostuvo que no tolerará “vetos” a su acuerdo comercial con Donald Trump",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-continua-la-discusion-por-el-presupuesto-universitario-y-la-nid04122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/GFI5WKRZXFCTVBDPRV5TNKFLBM.jpeg?auth=d6bf021d76417262f870295e82a057841f66b839f2b8b8a1c03bac9dd1330eb2&smart=true&width=1280&height=852",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 2,
+      "rostros": {
+        "x0": 0.427,
+        "x1": 0.806,
+        "y0": 0.243,
+        "y1": 0.679
       }
     },
     {
@@ -733,8 +796,32 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/60acdaa5bf78b016a75e043f/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
+    },
+    {
+      "id": "893d4332cf",
+      "seccion": "argentina",
+      "rel": 19.9,
+      "relevancia": -480.1,
+      "fecha": "2026-12-05T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Dura réplica de Lula a Milei: “Se está cruzando una línea roja”",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/04/dura-replica-de-lula-a-milei-se-esta-cruzando-una-linea-roja/",
+      "acceso": "suscripcion",
+      "resumen": "El presidente de Brasil reaccionó ante la intención del argentino de dinamitar el bloque regional. No hubo saludo entre ambos y la tensión quedó reflejada en los discursos y en sus gestos públicos durante el encuentro.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/BCH6IXVJXBHDHEOJT3N675CHNQ.JPG?auth=dba02f3e2d9e75ee8d589de29732c3d2d13995ed3199c9ef91585d1361e1fd8b&smart=true&width=5930&height=3954",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.454,
+        "x1": 0.987,
+        "y0": 0.155,
+        "y1": 0.519
+      }
     },
     {
       "id": "b8f0b51986",
@@ -752,7 +839,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b132965b532405cfb78d85b/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": {
         "x0": 0.316,
         "x1": 0.634,
@@ -761,22 +848,22 @@
       }
     },
     {
-      "id": "3c8a102994",
-      "seccion": "economia",
+      "id": "9a493ede97",
+      "seccion": "cordoba",
       "rel": 18.0,
       "relevancia": -482.0,
-      "fecha": "2026-12-04T19:37:06-03:00",
-      "hora": "19:37",
-      "titulo": "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/bajo-el-riesgo-pais-y-las-acciones-argentinas-rebotaron-hasta-8-en-wall-street/",
+      "fecha": "2026-12-04T20:00:58-03:00",
+      "hora": "20:00",
+      "titulo": "Bullrich se desmarcó de Milei: Cuando se está en el poder hay que bancarse lo que digan",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/bullrich-se-desmarco-del-video-de-milei-en-el-poder-hay-que-bancarse-lo-que-digan/",
       "acceso": "abierto",
-      "resumen": "El dólar operó estable y el Central volvió a comprar divisas",
+      "resumen": "La senadora nacional cuestionó la difusión del clip generado con inteligencia artificial que compartió el Presidente, advirtió que ese tipo de mensajes desgastan a la gestión y adelantó que volverá a hablar en privado con el primer mandatario.",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2022/05/WALL-STREET.jpg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/La-interna-libertaria-se-volvio-a-activar-apenas-termino-la-visita-del-Papa-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -795,7 +882,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/ZSQKZHYNBNC5ZEKB3RA7Q4JUZE.jpg?auth=6e4f94c9555ba1afb76c214dd9129e380e02dccc083a1c70d42ed2cdb0c96158&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
     },
     {
@@ -814,118 +901,8 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/HQV2KYN4T5F3RK6PWAQQHGP44M.jpg?auth=57c124de8e433336b3520eb19461d3bc5bf513549a91541e5f1186eb539da37e&smart=true&width=2000&height=1331",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 2,
       "rostros": null
-    },
-    {
-      "id": "c98e00294a",
-      "seccion": "argentina",
-      "rel": 17.7,
-      "relevancia": -482.3,
-      "fecha": "2026-12-04T11:20:07-03:00",
-      "hora": "11:20",
-      "titulo": "Caso $LIBRA: se definió el tribunal que resolverá si los damnificados pueden reclamar la reapertura de la causa contra Milei",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/caso-libra-se-definio-el-tribunal-que-resolvera-si-los-damnificados-pueden-reclamar-la-reapertura-de-nid04122026/",
-      "acceso": "suscripcion",
-      "resumen": "Gustavo Hornos salió sorteado para completar la sala que debe resolver si reincorpora como querellantes a los perjudicados por el desplome del activo que promocionó el Presidente; reemplazará a Ledesma, a quien él votó por correr del caso",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/4FYHVW4EV5HUBN6KTSNLIIBO6Y.jpg?auth=ffc4414796a4a9b07e4fac8f6400b49dcb5d12314a842503d17be53f1dbe5e8a&smart=true&width=711&height=474",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.161,
-        "x1": 0.459,
-        "y0": 0.333,
-        "y1": 0.779
-      }
-    },
-    {
-      "id": "927006b639",
-      "seccion": "cordoba",
-      "rel": 17.6,
-      "relevancia": -482.4,
-      "fecha": "2026-12-04T17:19:03-03:00",
-      "hora": "17:19",
-      "titulo": "Martín Llaryora anunció la creación del Boleto Penitenciario para cadetes y agentes en actividad",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/martin-llaryora-anuncio-la-creacion-del-boleto-penitenciario-para-cadetes-y-agentes-en-actividad_a6b132006b532405cfb78865a",
-      "acceso": "abierto",
-      "resumen": "“Esa es una reivindicación que hacía años que había que tomar y vamos a empezar los trámites para que sea efectiva”, precisó el gobernador.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b131febb532405cfb7884c0/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "66c2ad6d4c",
-      "seccion": "cordoba",
-      "rel": 17.1,
-      "relevancia": -482.9,
-      "fecha": "2026-12-04T14:36:27-03:00",
-      "hora": "14:36",
-      "titulo": "Passerini mueve las reglas electorales y la oposición denuncia ventajas para el PJ",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/passerini-mueve-las-reglas-electorales-y-la-oposicion-denuncia-ventajas-para-el-pj-aVuZr3j3G17q",
-      "acceso": "abierto",
-      "resumen": "El presidente del bloque oficialista, Martín Simonian defendió la iniciativa y la oposición acusa al intendente de inclinar la cancha a las puertas de 2027. Qué dicen desde el Frente Cívico y la UCR. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/1445f5843180-elecciones-en-cordoba-capital.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.463,
-        "x1": 0.641,
-        "y0": 0.577,
-        "y1": 0.872
-      }
-    },
-    {
-      "id": "ea99b4d137",
-      "seccion": "economia",
-      "rel": 16.9,
-      "relevancia": -483.1,
-      "fecha": "2026-12-04T13:05:08-03:00",
-      "hora": "13:05",
-      "titulo": "El Banco Central difunde hoy el REM de noviembre con las proyecciones del mercado sobre inflación y dólar",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/el-banco-central-difunde-hoy-el-rem-de-noviembre-con-las-proyecciones-del-mercado-sobre-inflacion-y-dolar/",
-      "acceso": "abierto",
-      "resumen": "El Banco Central (BCRA) difundirá este viernes el Relevamiento de Expectativas de Mercado (REM) de noviembre, en el que los principales analistas estiman sus proyecciones sobre las variables macroeconómicas. El informe elaborado por la autoridad monetaria es generado a partir de una encuesta realizada a agentes especializados, del país y del extranjero. Hay 45 participantes, […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/12/BCRA-jpg.webp",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "45885c0366",
-      "seccion": "cordoba",
-      "rel": 16.8,
-      "relevancia": -483.2,
-      "fecha": "2026-12-04T12:56:26-03:00",
-      "hora": "12:56",
-      "titulo": "Llaryora repudió el video de Milei: “Quienes tenemos responsabilidades públicas debemos dar el ejemplo”",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/llaryora-repudio-el-video-de-milei-quienes-tenemos-responsabilidades-publicas-debemos-dar-el-ejemplo-agD2f3H2Wt3y",
-      "acceso": "abierto",
-      "resumen": "El gobernador cordobés cuestionó la difusión de imágenes generadas con inteligencia artificial en las que el Presidente aparece agrediendo a periodistas. Además, defendió la libertad de prensa y sostuvo que los trabajadores de medios no deben ser perseguidos ni violentados. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/15b33a1ec346-llaryora-mileijpgjpg.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.106,
-        "x1": 0.924,
-        "y0": 0.192,
-        "y1": 0.928
-      }
     }
   ],
   "opinion": []

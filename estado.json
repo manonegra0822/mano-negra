@@ -1,52 +1,60 @@
 {
-  "actualizado": "2026-12-05T19:53:05-03:00",
+  "actualizado": "2026-12-06T07:52:49-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
           "cantidad": 97,
           "ejemplos": [
-            "Cayó ‘Comando 90′, cabecilla del frente Javier Cáceres de las Acsn: fue elegido ",
-            "PlayStation Plus gratis este fin de semana: cómo jugar online sin suscripción en",
-            "(Crónica) El Chelsea somete al Liverpool y el United gana por fin"
+            "Jensen Huang, el Congreso de EEUU y la Teoría de las Élites",
+            "Salvamento Marítimo recupera dos de los cuerpos de los migrantes que busca en Gr",
+            "Barbón reivindica la Constitución como base de las políticas de la \"vía asturian"
           ]
         },
-        "titular sin tema de política/economía": {
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Murió a los 74 años Roberto Salvarezza, exministro de Ciencia y extitular del Co"
+            "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y ex titular del "
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Se adelantó la dolarización preelectoral y el Gobierno se prepara para un verano"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 80,
-      "aceptadas": 4,
+      "leidas": 88,
+      "aceptadas": 8,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 71,
+        "titular sin tema de política/economía": {
+          "cantidad": 8,
           "ejemplos": [
-            "Enzo Fernández respondió con su talento a los abucheos en el agónico empate de M",
-            "El pueblo escondido de las Sierras de Córdoba con playas desoladas y menos de mi",
-            "Abierto de Palermo: La Natividad-La Dolfina venció a La Hache y jugará la final "
+            "La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la",
+            "La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y u",
+            "Maíz: claves en un mercado atípico"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 4,
+        "sección no permitida": {
+          "cantidad": 67,
           "ejemplos": [
-            "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza a los 74 años",
-            "Beneficencia: ¿con tu plata o con la de los consumidores?",
-            "YPF aplica un sistema de amortiguación para mantener estable el precio de las ga"
+            "Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace gol",
+            "Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciemb",
+            "Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de ve"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 5,
           "ejemplos": [
-            "Uno de los institutos para discapacitados más grandes de la provincia denuncia q"
+            "Más salario, crédito y obra pública: la receta de los analistas para reactivar l",
+            "El desafío más sigiloso para la próxima elección",
+            "Pliegos en el Senado: solo uno de los 20 candidatos a jueces del Gobierno ocupó "
           ]
         }
       }
@@ -74,15 +82,15 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
+      "leidas": 4,
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 4,
           "ejemplos": [
-            "Resultados del modelo expulsivo",
-            "Murió el exministro de Ciencia y Tecnología Roberto Salvarezza",
-            "La dirigencia política y la comunidad científica despiden a Roberto Salvarezza"
+            "La SIDE vuelve a abrir la puerta para violadores de derechos humanos",
+            "Tres equívocos sobre la ultraderecha",
+            "“Las FAL vienen a ser como las AFJP de los despidos”"
           ]
         }
       }
@@ -95,9 +103,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Mundial de Natación: Agostina Hein consiguió el bronce en los 400 metros combina",
-            "Córdoba aplicará un programa de la ONU para prevenir adicciones desde la infanci",
-            "Un supermercado británico abrió en las Islas Malvinas y exhibió un retrato de Ma"
+            "Hugo Pizzi: «No podemos actuar con indiferencia ante el sarampión o el dengue»",
+            "Nuevos libros, talleres de verano y salidas para compartir entre generaciones",
+            "“Él se hizo presente”: el alivio de las familias tras 50 años de búsqueda"
           ]
         }
       }
@@ -105,10 +113,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 10,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 4,
           "ejemplos": [
             "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%",
             "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos",
@@ -121,18 +129,12 @@
             "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay "
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El papa León XIV y América del Sur contra la deshumanización de la economía"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 55,
+          "cantidad": 66,
           "ejemplos": [
-            "España: Núñez Feijóo y Abascal iniciaron negociaciones para formar gobierno",
-            "Edmundo González Urrutia regresa a Venezuela",
-            "Paritarias: UEPC se encamina a aprobar la oferta de Llaryora y destraba baja de "
+            "La identidad humana: un derecho que la tecnología no puede vulnerar",
+            "Transporte: Passerini prorroga por 36 meses los permisos precarios para las pres",
+            "Exigir control sistemático de dichos de terceros es incompatible con programas a"
           ]
         }
       }
@@ -145,9 +147,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 18,
           "ejemplos": [
-            "Córdoba encenderá el árbol de Navidad más grande del país en el Parque Sarmiento",
-            "Talleres va por el título ante Boca: cuándo y dónde se juega la final de Reserva",
-            "La siguió cuando volvía de trabajar y le disparó: conmoción por el femicidio de "
+            "Milo J convirtió al Kempes en una fiesta musical con invitados y un escenario 36",
+            "“Umbral”, un concierto para celebrar lo recorrido y abrir nuevos caminos",
+            "Los Pumas 7s aplastaron 40-12 a Australia y están en semifinales"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -173,14 +175,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
+            "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
             "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
-            "Miguel Ángel Toma: “El aparato de inteligencia argentino está destruido, somos u",
-            "Más de 1.400 declaratorias de herederos tardaron tres años"
+            "Miguel Ángel Toma: “El aparato de inteligencia argentino está destruido, somos u"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -190,11 +192,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 17,
+          "cantidad": 18,
           "ejemplos": [
-            "Cómo el fútbol se convirtió en una pasión de multitudes en Curaçao",
-            "Causa Bomberos: pedidos de penas para todos los acusados y demanda millonaria co",
-            "Allanaron dos domicilios en Córdoba por piratería digital: bloquearon más de 2.7"
+            "El dólar en Córdoba: cuánto cotiza este viernes 4 de diciembre",
+            "Empresario del Año 2026: cuenta regresiva para conocer a los mejores de Córdoba",
+            "La cúpula UCR pone orden: castigo a los aliados del PJ y presión sobre los radic"
           ]
         }
       }
