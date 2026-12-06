@@ -1,60 +1,46 @@
 {
-  "actualizado": "2026-12-06T12:53:25-03:00",
+  "actualizado": "2026-12-06T19:53:06-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "Karol G se conmovió por el homenaje de sus fans con carteles y sombreros vueltia",
-            "Elecciones regionales 2026 EN VIVO: 96,21% de mesas recibió material electoral d",
-            "La transformación de Oriana Sabatini que desató comparaciones con Catherine Fulo"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Luces y sombras de la pesca: récord de exportaciones, aumento de costos, pérdida"
+            "EN VIVO | Independiente Medellín vs. Atlético Nacional: siga el minuto a minuto ",
+            "River Plate le gana a Independiente por la semifinal del Torneo Clausura",
+            "Sinuano Día resultados de hoy domingo 6 de diciembre: ganadores del último sorte"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Se recuperan bitcoin y las criptomonedas, pero siguen muy por debajo de la últim"
+            "Construir cuesta casi lo mismo en distintos barrios porteños, pero conviene hace"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 95,
-      "aceptadas": 9,
+      "leidas": 94,
+      "aceptadas": 4,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 65,
+          "cantidad": 84,
           "ejemplos": [
-            "Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el títu",
-            "Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la ",
-            "Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto term"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 7,
-          "ejemplos": [
-            "Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula",
-            "Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se co",
-            "Paso a paso: cómo calcular tu aguinaldo de diciembre 2026"
+            "ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciuda",
+            "River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora",
+            "Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en l"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 6,
           "ejemplos": [
-            "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en",
-            "¿Qué se sabe de la empresa creada por un monotributista y una jubilada que es la",
-            "La apuesta de Manuel Antelo por un nuevo negocio que quiere traer a la Argentina"
+            "Malvinas: un exjefe de la Armada de Chile pidió que haya presencia militar duran",
+            "La nueva geografía de los ingresos: nueve provincias ganan y el resto no recuper",
+            "Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta pri"
           ]
         }
       }
@@ -83,14 +69,20 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 6,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "El problema de los aplaudidores",
-            "La SIDE vuelve a abrir la puerta para violadores de derechos humanos",
-            "Tres equívocos sobre la ultraderecha"
+            "Eisenkot anunció que logró formar un nuevo Gobierno en Israel"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 4,
+          "ejemplos": [
+            "La histeria antiinmigrante y las embarazadas bajo el ICE",
+            "Milo J llega a River Plate: cómo conseguir las entradas y todo lo que hay que sa",
+            "Un desquiciado a lo Marvel"
           ]
         }
       }
@@ -98,14 +90,27 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 11,
           "ejemplos": [
-            "Ecuador enfrenta una grave emergencia por El Niño con más de 144.000 damnificado",
-            "River e Independiente protagonizan un clásico decisivo por un lugar en la final",
-            "Colapinto cerró la temporada de Fórmula 1 con un undécimo puesto en Abu Dhabi"
+            "Navidad anticipada en Córdoba: cuánto cuestan las carnes en el Mercado Norte",
+            "Un policía fue atropellado en Circunvalación cuando auxiliaba a un familiar",
+            "Argentina se mide con España por los cuartos de final del Mundial Sub 17"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Carboni y un Talleres que no se conforma: las claves de una campaña soñada"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Gadi Eisenkot anunció que logró formar un nuevo Gobierno en Israel",
+            "Lula fue operado y Bolsonaro recibió el alta tras 16 días internado"
           ]
         }
       }
@@ -113,28 +118,21 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 8,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 2,
           "ejemplos": [
             "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a",
-            "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%",
-            "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay "
+            "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%"
           ]
         },
         "muy vieja": {
-          "cantidad": 67,
+          "cantidad": 75,
           "ejemplos": [
-            "Petroquímica Río Tercero: más de un año sin producir, 280 puestos perdidos y una",
-            "Revés para el Gobierno: la Corte Suprema dejó firme la cautelar contra las SAD",
-            "Milei viaja a Uruguay para asumir la presidencia del Mercosur y profundizar su a"
+            "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street",
+            "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay ",
+            "La Asamblea Provincial de UEPC aprobó la propuesta salarial del Gobierno de Córd"
           ]
         }
       }
@@ -142,20 +140,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 17,
           "ejemplos": [
-            "Di María y Paredes, cara a cara: Central y Boca buscan la final del Clausura",
-            "Suba mensual pero baja interanual de las ventas minoristas",
-            "Colapinto luchó en el GP de Abu Dhabi, pero quedó fuera de los puntos"
+            "¡Campeones! Los Pumas 7s derrotaron a Sudáfrica por 24-17",
+            "River e Independiente juegan en el Monumental por un lugar en la definición",
+            "Domingo con tiempo cálido en la antesala de una semana lluviosa"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Abonos Belgrano 2027: precios, fechas y prioridad de compra"
+            "“Negra, puta, tenista y peronista”: Arturo Jaimez Lucchetta presenta un libro de"
           ]
         }
       }
@@ -175,10 +173,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 9,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 9,
           "ejemplos": [
             "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
             "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
@@ -192,11 +190,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 35,
           "ejemplos": [
-            "Río Cuarto podría perder hasta 150 camas privadas y quedar sin capacidad para re",
-            "Río Cuarto quedó segunda entre las ciudades medianas del país por su calidad de ",
-            "Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los producto"
+            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po",
+            "Con amplia mayoría, la UEPC aceptó la oferta salarial del Gobierno de Córdoba",
+            "Verónica Sikora tensa la interna opositora y no descarta pelear por la Gobernaci"
           ]
         }
       }
