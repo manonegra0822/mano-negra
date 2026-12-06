@@ -1,60 +1,60 @@
 {
-  "actualizado": "2026-12-06T07:52:49-03:00",
+  "actualizado": "2026-12-06T12:53:25-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 98,
           "ejemplos": [
-            "Jensen Huang, el Congreso de EEUU y la Teoría de las Élites",
-            "Salvamento Marítimo recupera dos de los cuerpos de los migrantes que busca en Gr",
-            "Barbón reivindica la Constitución como base de las políticas de la \"vía asturian"
+            "Karol G se conmovió por el homenaje de sus fans con carteles y sombreros vueltia",
+            "Elecciones regionales 2026 EN VIVO: 96,21% de mesas recibió material electoral d",
+            "La transformación de Oriana Sabatini que desató comparaciones con Catherine Fulo"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Murió a los 74 años Roberto Salvarezza, ex ministro de Ciencia y ex titular del "
+            "Luces y sombras de la pesca: récord de exportaciones, aumento de costos, pérdida"
           ]
         },
-        "sin ancla argentina": {
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Se adelantó la dolarización preelectoral y el Gobierno se prepara para un verano"
+            "Se recuperan bitcoin y las criptomonedas, pero siguen muy por debajo de la últim"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 8,
+      "leidas": 95,
+      "aceptadas": 9,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 8,
-          "ejemplos": [
-            "La empresa “dueña” de las mansiones de Pilar le facturó casi $2200 millones a la",
-            "La nueva quinta asociada a la AFA: inquietudes entre los vecinos de La Lonja y u",
-            "Maíz: claves en un mercado atípico"
-          ]
-        },
         "sección no permitida": {
-          "cantidad": 67,
+          "cantidad": 65,
           "ejemplos": [
-            "Del escándalo a una temporada mágica: Gianluca Prestianni corre, juega, hace gol",
-            "Hay alerta amarilla por tormentas y calor extremo para este domingo 6 de diciemb",
-            "Breve historia de la mesa de luz: del comienzo funcional a su lugar actual de ve"
+            "Los Pumas 7s derrotaron a Sudáfrica en Ciudad del Cabo y se quedaron con el títu",
+            "Adiós al gas y al petróleo: el ambicioso plan europeo que promete transforma la ",
+            "Verstappen cerró el año con una maniobra de campeón en Abu Dhabi; Colapinto term"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 5,
+          "cantidad": 7,
           "ejemplos": [
-            "Más salario, crédito y obra pública: la receta de los analistas para reactivar l",
-            "El desafío más sigiloso para la próxima elección",
-            "Pliegos en el Senado: solo uno de los 20 candidatos a jueces del Gobierno ocupó "
+            "Calendario del aguinaldo 2026: cuándo se cobra y cómo se calcula",
+            "Aguinaldo de diciembre 2026: cuándo se paga y el cálculo para saber cuánto se co",
+            "Paso a paso: cómo calcular tu aguinaldo de diciembre 2026"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 14,
+          "ejemplos": [
+            "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en",
+            "¿Qué se sabe de la empresa creada por un monotributista y una jubilada que es la",
+            "La apuesta de Manuel Antelo por un nuevo negocio que quiere traer a la Argentina"
           ]
         }
       }
@@ -62,7 +62,7 @@
     {
       "medio": "La tinta",
       "leidas": 10,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 1,
@@ -71,26 +71,26 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 9,
           "ejemplos": [
+            "Lo que cuentan las deudas",
             "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
-            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin",
-            "Las apuestas online encuentran en jóvenes y adolescentes su terreno más fértil"
+            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin"
           ]
         }
       }
     },
     {
       "medio": "Página/12",
-      "leidas": 4,
+      "leidas": 6,
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 6,
           "ejemplos": [
+            "El problema de los aplaudidores",
             "La SIDE vuelve a abrir la puerta para violadores de derechos humanos",
-            "Tres equívocos sobre la ultraderecha",
-            "“Las FAL vienen a ser como las AFJP de los despidos”"
+            "Tres equívocos sobre la ultraderecha"
           ]
         }
       }
@@ -98,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 13,
           "ejemplos": [
-            "Hugo Pizzi: «No podemos actuar con indiferencia ante el sarampión o el dengue»",
-            "Nuevos libros, talleres de verano y salidas para compartir entre generaciones",
-            "“Él se hizo presente”: el alivio de las familias tras 50 años de búsqueda"
+            "Ecuador enfrenta una grave emergencia por El Niño con más de 144.000 damnificado",
+            "River e Independiente protagonizan un clásico decisivo por un lugar en la final",
+            "Colapinto cerró la temporada de Fórmula 1 con un undécimo puesto en Abu Dhabi"
           ]
         }
       }
@@ -113,14 +113,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 9,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
+            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a",
             "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%",
-            "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos",
-            "Trámites 100% digitales: el Ministerio de Justicia convoca a certificadores priv"
+            "Córdoba convoca a concurso público para cubrir 19 cargos científico-tecnológicos"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -130,11 +130,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 66,
+          "cantidad": 67,
           "ejemplos": [
-            "La identidad humana: un derecho que la tecnología no puede vulnerar",
-            "Transporte: Passerini prorroga por 36 meses los permisos precarios para las pres",
-            "Exigir control sistemático de dichos de terceros es incompatible con programas a"
+            "Petroquímica Río Tercero: más de un año sin producir, 280 puestos perdidos y una",
+            "Revés para el Gobierno: la Corte Suprema dejó firme la cautelar contra las SAD",
+            "Milei viaja a Uruguay para asumir la presidencia del Mercosur y profundizar su a"
           ]
         }
       }
@@ -147,9 +147,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 18,
           "ejemplos": [
-            "Milo J convirtió al Kempes en una fiesta musical con invitados y un escenario 36",
-            "“Umbral”, un concierto para celebrar lo recorrido y abrir nuevos caminos",
-            "Los Pumas 7s aplastaron 40-12 a Australia y están en semifinales"
+            "Di María y Paredes, cara a cara: Central y Boca buscan la final del Clausura",
+            "Suba mensual pero baja interanual de las ventas minoristas",
+            "Colapinto luchó en el GP de Abu Dhabi, pero quedó fuera de los puntos"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -175,10 +175,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 11,
           "ejemplos": [
             "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
             "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
@@ -192,11 +192,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 29,
           "ejemplos": [
-            "El dólar en Córdoba: cuánto cotiza este viernes 4 de diciembre",
-            "Empresario del Año 2026: cuenta regresiva para conocer a los mejores de Córdoba",
-            "La cúpula UCR pone orden: castigo a los aliados del PJ y presión sobre los radic"
+            "Río Cuarto podría perder hasta 150 camas privadas y quedar sin capacidad para re",
+            "Río Cuarto quedó segunda entre las ciudades medianas del país por su calidad de ",
+            "Córdoba declaró la emergencia agropecuaria por granizo: quiénes son los producto"
           ]
         }
       }
