@@ -1,75 +1,88 @@
 {
-  "actualizado": "2026-12-07T12:53:34-03:00",
+  "actualizado": "2026-12-07T19:53:09-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 96,
           "ejemplos": [
-            "Tom Cruise fue nominado al Globo de Oro cinco años después de devolver sus tres ",
-            "Mañana, nieblas densas en la meseta y en Galicia",
-            "Los sindicatos policiales ante la salida de Marlaska: \"Se va dejando una deuda h"
+            "El regreso de Mirtha Legrand a la televisión: quiénes serían sus invitados en su",
+            "El asesor legal de Nvidia negó ante el Congreso haber buscado debilitar los cont",
+            "Línea 3 del Metro CDMX podría cerrar más temprano durante obras de remodelación "
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La Justicia intervino el sindicato de trabajadores rurales y apartó a Voytenco e"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
-      "aceptadas": 11,
+      "leidas": 88,
+      "aceptadas": 10,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 70,
+          "cantidad": 71,
           "ejemplos": [
-            "Qué se sabe del corte total en la avenida Lugones",
-            "Conmoción en EE.UU. por el ataque mortal de tres menores a un chef chino en el s",
-            "Toyota publicó los precios para diciembre 2026: los modelos que están más barato"
+            "Mateo Pellegrino, el optimista del gol: el gigante de Fiorentina marcó de cabeza",
+            "Cómo ser más feliz con los años: qué propone Arthur Brooks para la segunda mitad",
+            "La policía francesa frustró un plan para secuestrar a Kylian Mbappé y otras pers"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 7,
           "ejemplos": [
-            "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comp",
-            "Comprar un auto sin perder plata: cuánto cuesta mantenerlo, 0 km o usado y cómo ",
-            "Cuánto cuesta cargar nafta en Brasil 2027"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno no tendió aún puentes con el opositor a Netanyahu, pero aseguran que"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Más salario, crédito y obra pública: la receta de los analistas para reactivar l"
+            "Compraba hacienda con cheques sin fondos: detuvieron a un hombre por una presunt",
+            "Murió Ricardo “Gato” Handley, un líder del Citibank que tuvo un rol clave en las",
+            "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comp"
           ]
         }
       }
     },
     {
       "medio": "La tinta",
-      "error": "no se pudo leer el feed (<urlopen error timed out>)"
-    },
-    {
-      "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 4,
+      "leidas": 10,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Un desquiciado a lo Marvel"
+            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico"
+          ]
+        },
+        "muy vieja": {
+          "cantidad": 9,
+          "ejemplos": [
+            "Lo que cuentan las deudas",
+            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
+            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin"
+          ]
+        }
+      }
+    },
+    {
+      "medio": "Página/12",
+      "leidas": 6,
+      "aceptadas": 2,
+      "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Las familias reducen la compra de alimentos",
+            "“Recuperamos sueños de lucha”",
+            "La Sole lanzará la versión estudio de Alma Misionera"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Eisenkot anunció que logró formar un nuevo Gobierno en Israel"
+            "Le Pen y Meloni se unen para promover un bloque de extrema derecha en Europa"
           ]
         }
       }
@@ -77,14 +90,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Octavio Rondoletto, el riocuartense clasificado a la Final Mundial de Ferrari HP",
-            "Dos adolescentes fueron detenidos tras asaltar a una pareja en barrio Providenci",
-            "Finalizó la temporada 2026 de Fórmula 1: cuándo volverá a competir Colapinto"
+            "Más de 50 dirigentes firmaron una solicitada para agradecer la visita del Papa a",
+            "Córdoba encenderá el árbol de Navidad más grande del país con un show de más de ",
+            "La final del Torneo Clausura entre River y Rosario Central será el sábado a las "
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Lula anunció un nuevo ajuste fiscal en Brasil"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -98,22 +117,21 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Sorprender en un mundo que ya lo vio todo",
-            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a",
-            "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%"
+            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a"
           ]
         },
         "muy vieja": {
           "cantidad": 73,
           "ejemplos": [
+            "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%",
             "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street",
-            "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay ",
-            "La Asamblea Provincial de UEPC aprobó la propuesta salarial del Gobierno de Córd"
+            "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay "
           ]
         }
       }
@@ -121,20 +139,26 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 18,
-          "ejemplos": [
-            "El 90% de los inquilinos en Córdoba no puede acceder a una vivienda propia",
-            "Abren las inscripciones para las Escuelas de Verano de Córdoba: requisitos y cuá",
-            "Aumento de casos de dengue en Argentina: recomendaciones para viajeros"
-          ]
-        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El tributo internacional a KATSEYE llega hoy a Córdoba con un show en Quality Es"
+            "Lunes con alertas: ya cayó granizo en distintos puntos de la provincia de Córdob"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 16,
+          "ejemplos": [
+            "Interior de Córdoba: un hombre murió tras el ataque de un enjambre de abejas",
+            "EPEC informó nuevos cortes de luz para este martes en Córdoba",
+            "Luis Miguel vuelve a presentarse en Córdoba con el “Tour 2027”"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Gadi Eisenkot aseguró que llegó a un acuerdo para formar gobierno en Israel"
           ]
         }
       }
@@ -154,18 +178,18 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 16,
           "ejemplos": [
-            "Impulsado por el show de Milo J y eventos serranos, el turismo en Córdoba creció",
-            "Leandro Iglesias palpitó la final de Talleres ante Boca: “No es fácil, pero sí s",
-            "Talleres va por el título ante Boca: hora, TV y el camino de la Reserva hacia un"
+            "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be",
+            "\"Si cerramos por arriba del 50%, lo veo muy positivo\": Mina Clavero proyecta su ",
+            "Un programa conocido versión salteña: la provincia norteña lanzó el PreSalta"
           ]
         },
         "muy vieja": {
-          "cantidad": 35,
+          "cantidad": 28,
           "ejemplos": [
             "Según la intención de voto, el llaryorismo estaría sacando ventaja",
             "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",

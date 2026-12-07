@@ -1,36 +1,46 @@
 {
-  "actualizado": "2026-12-07T12:53:34-03:00",
+  "actualizado": "2026-12-07T19:53:09-03:00",
   "notas": [
     {
-      "id": "31084e5d35",
-      "seccion": "argentina",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-07T12:28:37-03:00",
-      "hora": "12:28",
-      "titulo": "Javier Milei y sus medidas, en vivo: el Presidente anticipó un triunfo “en primera vuelta” para las elecciones de 2027",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "id": "20dfc4b260",
+      "seccion": "cordoba",
+      "rel": 45.9,
+      "relevancia": 45.9,
+      "fecha": "2026-12-07T19:34:10-03:00",
+      "hora": "19:34",
+      "titulo": "Milei encabezará un acto para celebrar la aprobación de la reforma del Banco Central",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/informacion-general/milei-encabezara-un-acto-para-celebrar-la-aprobacion-de-la-reforma-del-banco-central/",
+      "acceso": "abierto",
+      "resumen": "Será este miércoles y luego de que el Congreso sancionará los cambios a la Carta Orgánica. En el evento también participará el ministro Luis Caputo El presidente Javier Milei encabezará este miércoles un acto en la sede del Banco Central de la República Argentina (BCRA), en Reconquista 266, para celebrar la reforma de la Carta […]",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/65S6NJR5MNACZC5G2PYBIURBYQ.JPG?auth=93dde31f496e6080d34537b09567e293d27fb527058c1a0b09ebb5e8e554460a&smart=true&width=2000&height=1333",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/5G44KTL2HJGLNIQB7TFEMW4ZEY.jpeg?auth=53173a787741d9b60ff5a4dfb60b08515dde35c2dd940cb360872cb4bd6478f7&smart=true&width=1600&height=1200",
       "imagen_credito": "La Nación",
       "otros": [
         {
-          "fuente": "Cba24n",
-          "titulo": "Milei en Rosario: \"Vamos a ganar de vuelta y a ganar en primera vuelta”",
-          "url": "https://www.cba24n.com.ar/argentina/milei-en-rosario---vamos-a-ganar-de-vuelta-y-a-ganar-en-primera-vuelta-_a6b159761d89f8baf734b4cba"
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "Milei encabezará un acto para celebrar la reforma de la Carta Orgánica del Banco Central",
+          "url": "https://hoydia.com.ar/politica/milei-encabezara-un-acto-para-celebrar-la-reforma-de-la-carta-organica-del-banco-central/"
+        },
+        {
+          "fuente": "La Nación",
+          "titulo": "Después del feriado, Javier Milei va al Banco Central a celebrar la reforma de la carta orgánica",
+          "url": "https://www.lanacion.com.ar/politica/agenda-presidencial-javier-milei-mantendra-reuniones-con-empresarios-y-encabezara-un-encuentro-nid06122026/"
         }
       ],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.383,
+        "x1": 0.546,
+        "y0": 0.471,
+        "y1": 0.702
+      }
     },
     {
       "id": "09c02ba421",
       "seccion": "cordoba",
-      "rel": 33.9,
-      "relevancia": 33.9,
+      "rel": 33.4,
+      "relevancia": 33.4,
       "fecha": "2026-12-07T07:24:51-03:00",
       "hora": "07:24",
       "titulo": "El dólar en Córdoba: cuánto cotiza este lunes 7 de diciembre",
@@ -52,6 +62,36 @@
       "rostros": null
     },
     {
+      "id": "c9b7fa75b1",
+      "seccion": "economia",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-07T19:23:50-03:00",
+      "hora": "19:23",
+      "titulo": "Polémica con la UCA por los datos de pobreza: qué dice la carta de profesores y alumnos que cuestiona la medición de Agustín Salvia",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/07/polemica-con-la-uca-por-los-datos-de-pobreza-que-dice-que-carta-de-profesores-y-alumnos-que-cuestiona-la-medicion-de-agustin-salvia/",
+      "acceso": "abierto",
+      "resumen": "Integrantes de la Universidad Católica Argentina pidieron al rector que adopte las estadísticas oficiales como referencia y no los que hace el Observatorio de la Deuda Social Argentina de la casa de estudios (ODSA-UCA)",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/553ZAQCOERGJVIVEBNAU3MO3PI.jpg?auth=cc7e76fbdbc7b96583fab81657bd317c6b163323b5122de17e0a11bd8a58a297&smart=true&width=1280&height=720",
+      "imagen_credito": "Infobae",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Qué dice la carta de profesores y egresados de la UCA que cuestiona la medición de la pobreza de Agustín Salvia",
+          "url": "https://www.lanacion.com.ar/politica/que-dice-la-carta-de-profesores-y-egresados-de-la-uca-que-cuestiona-la-medicion-de-la-pobreza-de-nid07122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.353,
+        "x1": 0.596,
+        "y0": 0.098,
+        "y1": 0.508
+      }
+    },
+    {
       "id": "1357197044",
       "seccion": "economia",
       "rel": 22.0,
@@ -69,30 +109,6 @@
       "otros": [],
       "dia": 0,
       "rostros": null
-    },
-    {
-      "id": "a4be67a089",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-07T11:02:13-03:00",
-      "hora": "11:02",
-      "titulo": "Qué dice la carta de profesores y egresados de la UCA que cuestiona la medición de la pobreza de Agustín Salvia",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/que-dice-la-carta-de-profesores-y-egresados-de-la-uca-que-cuestiona-la-medicion-de-la-pobreza-de-nid07122026/",
-      "acceso": "suscripcion",
-      "resumen": "Los firmantes de la misiva aseguran que, normalizado el Indec, sus cifras deben tomarse como válidas; además, cuestionan el uso político del relevamiento",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7MBI4IKBWRF2XOPXJHONZNZ6RA.jpg?auth=30406a538848413420e76cf7fe8870e8b3917d0073f5780b25eae7feaaac87f8&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.24,
-        "x1": 0.686,
-        "y0": 0.039,
-        "y1": 0.665
-      }
     },
     {
       "id": "eb4e259dcb",
@@ -117,6 +133,68 @@
         "y0": 0.833,
         "y1": 1.0
       }
+    },
+    {
+      "id": "31084e5d35",
+      "seccion": "argentina",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-07T19:35:00-03:00",
+      "hora": "19:35",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Nosotros nos preparamos para escenarios súper adversos”, dijo el Presidente",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-presidente-anticipo-un-triunfo-en-primera-vuelta-para-las-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/65S6NJR5MNACZC5G2PYBIURBYQ.JPG?auth=93dde31f496e6080d34537b09567e293d27fb527058c1a0b09ebb5e8e554460a&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "628f67eb89",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-07T19:32:07-03:00",
+      "hora": "19:32",
+      "titulo": "El riesgo país subió más de 25 puntos y las acciones argentinas cayeron en Wall Street",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/07/las-acciones-de-empresas-argentinas-muestran-mayoria-de-bajas-en-nueva-york-y-sube-el-riesgo-pais/",
+      "acceso": "abierto",
+      "resumen": "Los ADR retrocedieron en su mayoría, mientras el indicador de J.P. Morgan avanzó 3,03% hasta los 951 puntos básicos. El Merval cerró con bajas en pesos y en dólares",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/AGRXK2ZUTNHE3MNLKHBJ3UYTRI.JPG?auth=b4fca521efb42b459a6ccb70253641c58361f78bb2d0f736756f0db13e2ef920&smart=true&width=5805&height=3870",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.121,
+        "x1": 0.42,
+        "y0": 0.144,
+        "y1": 0.472
+      }
+    },
+    {
+      "id": "7458588609",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-07T19:13:16-03:00",
+      "hora": "19:13",
+      "titulo": "Cuántos dólares podrían comprar los argentinos en el año electoral y por qué el Gobierno es optimista",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/cuantos-dolares-podrian-comprar-los-argentinos-en-el-ano-electoral-y-por-que-el-gobierno-es-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "Comafi estimó que la demanda privada de divisas crecería un 26% respecto de este año; Caputo apuesta a que las inversiones del RIGI y las exportaciones fortalezcan la oferta",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/W5BJ4EY335DFXBNVVXJYQ5LDCQ.JPG?auth=005a20c356dac98fcc0f11ad1139887ee6758737f4371cd7377c2654746da8eb&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "9710d07ac7",
@@ -229,105 +307,27 @@
       }
     },
     {
-      "id": "0035ad1c15",
+      "id": "9a108a22dd",
       "seccion": "argentina",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-06T18:46:38-03:00",
-      "hora": "18:46",
-      "titulo": "Las tres prioridades legislativas que fijó Milei para cerrar el año y los desafíos que suponen",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/06/las-tres-prioridades-legislativas-que-fijo-milei-para-cerrar-el-ano-y-los-desafios-que-suponen/",
-      "acceso": "abierto",
-      "resumen": "Pese al listado enviado a extraordinarias, la Casa Rosada tiene sus prioridades para finalizar el 2026 de manera ordenada. La centralidad de los aliados y la presión electoral en el Congreso",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/QCVHSPG43NGWHC54MT4TSSABU4.jpg?auth=f9f8bcd6cc601cba281b59f4a387a48890e7800776ba2b7d84de91459d6e807b&smart=true&width=4160&height=2340",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.007,
-        "x1": 0.234,
-        "y0": 0.1,
-        "y1": 0.482
-      }
-    },
-    {
-      "id": "2fb00e82a6",
-      "seccion": "argentina",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-06T18:05:00-03:00",
-      "hora": "18:05",
-      "titulo": "Milei renovó sus críticas a Lula: dijo que perjudica al Mercosur y cuestionó su reunión con el presidente de Irán",
+      "rel": 21.6,
+      "relevancia": 21.6,
+      "fecha": "2026-12-07T17:29:42-03:00",
+      "hora": "17:29",
+      "titulo": "Un intendente radical llegó a La Plata a pie para promocionarse como candidato a gobernador bonaerense",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/milei-renovo-sus-criticas-a-lula-dijo-que-perjudica-al-mercosur-y-cuestiono-su-reunion-con-el-nid06122026/",
+      "url": "https://www.lanacion.com.ar/politica/un-intendente-radical-llego-a-la-plata-a-pie-para-promocionarse-como-candidato-a-gobernador-nid07122026/",
       "acceso": "suscripcion",
-      "resumen": "El Presidente acusó a su par brasileño de intentar “imponer su política proteccionista” en el bloque de países sudamericanos; “Se abrazó con los que nos pusieron dos bombas en Argentina”, apuntó",
+      "resumen": "Franco Flexas, de General Viamonte, hizo un recorrido con paradas en pueblos que comenzó el 17 de noviembre; la última fórmula radical fue Alfonsín-Brandoni, en 2007",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/M523GFYTNFFMJKZI2NYRHEAGSQ.jpg?auth=2160ed16f7f8a4054ca7b6dd4541ac9c9b4176167a4bed90c28b7a60ce618c1f&smart=true&width=2000&height=1126",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JQUQOUJP4RBQJDODPWYG4COWE4.jpg?auth=0d605b64e2ef08926029962b4cff9084d7a19126a8129b86032678bcd21ea9f5&smart=true&width=890&height=668",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 0,
       "rostros": {
-        "x0": 0.66,
-        "x1": 0.929,
-        "y0": 0.153,
-        "y1": 0.608
-      }
-    },
-    {
-      "id": "4761d739f4",
-      "seccion": "cordoba",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-06T18:03:47-03:00",
-      "hora": "18:03",
-      "titulo": "El peronismo evalúa las alternativas para definir a sus candidatos sin las Paso",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/el-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-paso/",
-      "acceso": "abierto",
-      "resumen": "Organizar una votación partidaria demandaría al menos US$ 4 millones; Kicillof, Cristina Kirchner, Massa y Uñac impulsan distintas variantes sin consenso.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-peronismo-evalua-las-alternativas-para-definir-a-sus-candidatos-sin-las-Paso-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "En el peronismo ya evalúan alternativas para definir el candidato sin PASO, pero están lejos de un acuerdo",
-          "url": "https://www.lanacion.com.ar/politica/en-el-peronismo-ya-evaluan-alternativas-para-definir-el-candidato-sin-paso-pero-estan-lejos-de-un-nid05122026/"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.006,
-        "x1": 0.941,
-        "y0": 0.071,
-        "y1": 0.554
-      }
-    },
-    {
-      "id": "7c59337f53",
-      "seccion": "argentina",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-06T17:47:55-03:00",
-      "hora": "17:47",
-      "titulo": "Pese a las peleas internas, el Gobierno confía en que el proyecto por Malvinas se aprobará antes de fin de año",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/pese-a-las-peleas-internas-el-gobierno-confia-en-que-el-proyecto-por-malvinas-se-aprobara-antes-de-nid06122026/",
-      "acceso": "suscripcion",
-      "resumen": "En la Casa Rosada apuestan a que la ley quede sancionada el 30 de diciembre, al filo del cierre de las sesiones extraordinarias; “Es una iniciativa del Presidente”, insisten en la Casa Rosada, en medio de la tensión entre Caputo…",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/V3EQSPS4QBF2FEP2ZZ6NWYNC6U.JPG?auth=dcda38b95bd76d6f4f9f3e3e2ef7261197cdd8db26618e8f5aef085f8af9a80b&smart=true&width=2000&height=1334",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.69,
-        "x1": 0.93,
-        "y0": 0.221,
-        "y1": 0.581
+        "x0": 0.147,
+        "x1": 0.63,
+        "y0": 0.344,
+        "y1": 0.963
       }
     },
     {
@@ -355,27 +355,51 @@
       }
     },
     {
-      "id": "9ca8c126e5",
-      "seccion": "argentina",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-06T16:38:43-03:00",
-      "hora": "16:38",
-      "titulo": "Martín Lousteau: “Es importante que Cristina Kirchner participe de diálogos para pensar el 2027; su opinión vale para mucha gente”",
+      "id": "33edbf0d70",
+      "seccion": "economia",
+      "rel": 21.4,
+      "relevancia": 21.4,
+      "fecha": "2026-12-07T16:26:38-03:00",
+      "hora": "16:26",
+      "titulo": "Sin un “plan platita” en agenda, el Gobierno apunta al RIGI para reactivar la economía",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/martin-lousteau-es-importante-que-cristina-kirchner-participe-de-dialogos-para-pensar-el-2027-su-nid06122026/",
+      "url": "https://www.lanacion.com.ar/politica/sin-un-plan-platita-en-agenda-el-gobierno-apunta-al-rigi-para-reactivar-la-economia-nid07122026/",
       "acceso": "suscripcion",
-      "resumen": "El diputado radical promueve la construcción de un frente amplio para enfrentar a Milei; en una entrevista con LA NACION, plantea la revisión de los “errores del pasado” como una condición fundamental",
+      "resumen": "En Balcarce 50 apuestan a las actividades que se suman al régimen, pero también a las pymes que puedan convertirse en proveedoras; la mira oficial puesta en cómo terminará el Presupuesto para proyectar el 2027",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/I6M3PZXLGNF6LKWWLDWCOSR2EU.JPG?auth=a617dfd02f391a52d80008c795fe5da155049c932fbadc42c35553227365c4ab&smart=true&width=2000&height=1333",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JRGMIJIL55CHDH4Z4FKG4OKAJU.JPG?auth=110dc3942e915c46cc144a83070eaa14dce9916f349194319b85638a8c2e170e&smart=true&width=2000&height=1332",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 0,
       "rostros": {
-        "x0": 0.169,
-        "x1": 0.379,
-        "y0": 0.549,
-        "y1": 0.865
+        "x0": 0.024,
+        "x1": 0.301,
+        "y0": 0.054,
+        "y1": 0.47
+      }
+    },
+    {
+      "id": "cd2ccff6a3",
+      "seccion": "economia",
+      "rel": 21.4,
+      "relevancia": 21.4,
+      "fecha": "2026-12-07T16:20:41-03:00",
+      "hora": "16:20",
+      "titulo": "Caputo se sumó a las críticas contra la UCA por el informe de pobreza",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/caputo-se-sumo-a-las-criticas-contra-la-uca-por-el-informe-de-pobreza/",
+      "acceso": "abierto",
+      "resumen": "El ministro de Economía acusó al director del Observatorio de la Deuda Social de perseguir un “objetivo político”.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Caputo-se-sumo-a-las-criticas-contra-la-UCA-por-el-informe-de-pobreza-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.424,
+        "x1": 0.641,
+        "y0": 0.122,
+        "y1": 0.487
       }
     },
     {
@@ -441,34 +465,23 @@
       }
     },
     {
-      "id": "d38b47bafc",
-      "seccion": "cordoba",
+      "id": "95612019fa",
+      "seccion": "argentina",
       "rel": 21.3,
       "relevancia": 21.3,
-      "fecha": "2026-12-07T08:53:00-03:00",
-      "hora": "08:53",
-      "titulo": "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/milei-volvio-a-cargar-contra-lula-y-complica-la-dinamica-del-mercosur/",
-      "acceso": "abierto",
-      "resumen": "El Presidente acusó a su par brasileño por su acercamiento a Irán. Fue luego de cuestionarlo por impulsar una política proteccionista que perjudica al bloque comercial El presidente Javier Milei redobló sus cuestionamientos hacia su par de Brasil, Luiz Inácio Lula da Silva, tras la tensa cumbre del Mercosur celebrada en Montevideo, al acusarlo de […]",
+      "fecha": "2026-12-07T15:32:24-03:00",
+      "hora": "15:32",
+      "titulo": "AySA: últimos 10 días de una creación de Kirchner, que perdió millones de la mano de los Massa y se equilibró con Milei",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/aysa-ultimos-10-dias-de-una-creacion-de-kirchner-que-perdio-millones-de-la-mano-de-los-massa-y-se-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Tesoro le giró más de US$13.400 millones; unos US$3600 millones, en los años de Malena Galmarini; la cobertura mejoró, pero el nuevo contrato tiene un compromiso de expansión más de 10 veces más lento que en los 90",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/AP26338524815472.jpg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "Milei se abraza al conflicto en clave electoral: volvió a cargar contra Lula y atacó al periodismo",
-          "url": "https://hoydia.com.ar/politica/nacional/milei-se-abraza-al-conflicto-en-clave-electoral-volvio-a-cargar-contra-lula-y-ataco-al-periodismo/"
-        }
-      ],
+      "imagen": "https://resizer.glanacion.com/resizer/v2/U5NXWQWNZFFJFA5U6MO3W3PAWA.jpg?auth=c36629a0ffa4f58f0c9ad984537e408a5dc0d6cf98ac5fc2f04db912ac309994&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.346,
-        "x1": 0.48,
-        "y0": 0.159,
-        "y1": 0.376
-      }
+      "rostros": null
     },
     {
       "id": "24917867c2",
@@ -519,6 +532,30 @@
       }
     },
     {
+      "id": "d38b47bafc",
+      "seccion": "cordoba",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-07T08:53:00-03:00",
+      "hora": "08:53",
+      "titulo": "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-volvio-a-cargar-contra-lula-y-complica-la-dinamica-del-mercosur/",
+      "acceso": "abierto",
+      "resumen": "El Presidente acusó a su par brasileño por su acercamiento a Irán. Fue luego de cuestionarlo por impulsar una política proteccionista que perjudica al bloque comercial El presidente Javier Milei redobló sus cuestionamientos hacia su par de Brasil, Luiz Inácio Lula da Silva, tras la tensa cumbre del Mercosur celebrada en Montevideo, al acusarlo de […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/AP26338524815472.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.346,
+        "x1": 0.48,
+        "y0": 0.159,
+        "y1": 0.376
+      }
+    },
+    {
       "id": "d0ce4e8d85",
       "seccion": "economia",
       "rel": 19.9,
@@ -538,30 +575,6 @@
       "rostros": null
     },
     {
-      "id": "d0124426df",
-      "seccion": "cordoba",
-      "rel": 19.9,
-      "relevancia": 19.9,
-      "fecha": "2026-12-07T00:02:00-03:00",
-      "hora": "00:02",
-      "titulo": "Cuánto pesca Llaryora entre los votantes de Milei, el PRO y la UCR",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/cuanto-pesca-llaryora-entre-los-votantes-de-milei-el-pro-y-la-ucr-afExm0g9keSL",
-      "acceso": "abierto",
-      "resumen": "Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/dceebe919114-whatsapp-image-2026-11-15-at-162209.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.749,
-        "x1": 0.879,
-        "y0": 0.263,
-        "y1": 0.458
-      }
-    },
-    {
       "id": "e7b4c8ce15",
       "seccion": "argentina",
       "rel": 19.9,
@@ -576,6 +589,63 @@
       "impacto": null,
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/4ZGXT4QLEZDB5PCHNUBVHI74FA.jpg?auth=d7309d6c3c45a7140517e3b1c2fb543a52476ce859ba5af7105365c6fb25e368&smart=true&width=3333&height=2375",
       "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "65ac90b2d5",
+      "seccion": "economia",
+      "rel": 19.8,
+      "relevancia": 19.8,
+      "fecha": "2026-12-07T18:47:14-03:00",
+      "hora": "18:47",
+      "titulo": "\"El 2027 podría repetir el 2026\": Un economista anticipa una economía gemela para el año que viene",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-2027-podria-repetir-el-2026-un-economista-anticipa-una-economia-gemela-para-el-ano-que-viene-aFVEt7n3ehCX",
+      "acceso": "abierto",
+      "resumen": "Víctor Beker, ex director de Estadísticas Económicas del INDEC, espera una economía parecida a la de este año y atribuye la suba del riesgo país a un fenómeno global. Sobre la pobreza, pide discutir la tendencia y no la cifra exacta. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/b133bed88746-pesos-y-dolares.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "fc573cc242",
+      "seccion": "argentina",
+      "rel": 19.8,
+      "relevancia": 19.8,
+      "fecha": "2026-12-07T18:42:36-03:00",
+      "hora": "18:42",
+      "titulo": "Javier Milei demora la primera comunicación con Feijóo en España y prioriza su vínculo con Abascal",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/07/javier-milei-demora-la-primera-comunicacion-con-feijoo-en-espana-y-prioriza-su-vinculo-con-abascal/",
+      "acceso": "abierto",
+      "resumen": "El Presidente supervisa los pasos del líder del PP, que ganó las elecciones hace dos semanas, y la relación con su amigo, el líder de Vox. El argumento detrás del llamado que no se materializa",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/R7OVXN3FIER7SMQRA7FQAORFCY.jpg?auth=db9d25f418d4ee481b31e6ec68227a7768f5328e7b16bbeba41440694bbb61f4&smart=true&width=4553&height=3035",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "ced07e0d21",
+      "seccion": "economia",
+      "rel": 19.7,
+      "relevancia": 19.7,
+      "fecha": "2026-12-07T18:05:49-03:00",
+      "hora": "18:05",
+      "titulo": "En un día con poco movimiento, el riesgo país arrancó la semana al alza y se consolidó por encima de los 900 puntos",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/dolar/dia-de-poco-movimiento-el-riesgo-pais-arranca-la-semana-al-alza-y-se-consolida-por-encima-de-los-900-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "Los títulos soberanos en dólares operaron con pérdidas, mientras que las acciones argentinas que cotizan en Wall Street tendieron a la baja",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/DD4COVBT45F7XDCIGPOQSJEMIE.jpg?auth=c985c65778d6af84a70e680ec251704ee30bbd8b3da66b379a8382128509cd23&smart=true&width=4697&height=3131",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": null
@@ -629,6 +699,73 @@
       }
     },
     {
+      "id": "d0124426df",
+      "seccion": "cordoba",
+      "rel": 18.7,
+      "relevancia": 18.7,
+      "fecha": "2026-12-07T00:02:00-03:00",
+      "hora": "00:02",
+      "titulo": "Cuánto pesca Llaryora entre los votantes de Milei, el PRO y la UCR",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/cuanto-pesca-llaryora-entre-los-votantes-de-milei-el-pro-y-la-ucr-afExm0g9keSL",
+      "acceso": "abierto",
+      "resumen": "Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/dceebe919114-whatsapp-image-2026-11-15-at-162209.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.749,
+        "x1": 0.879,
+        "y0": 0.263,
+        "y1": 0.458
+      }
+    },
+    {
+      "id": "8589e9ba06",
+      "seccion": "economia",
+      "rel": 18.0,
+      "relevancia": 18.0,
+      "fecha": "2026-12-07T19:40:19-03:00",
+      "hora": "19:40",
+      "titulo": "El video de Agustín Salvia con Francisco y Prevost que se viralizó en medio de la tensión entre Milei y la UCA por la pobreza",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-video-de-agustin-salvia-con-francisco-y-prevost-que-se-viralizo-en-medio-de-la-tension-entre-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "El registro, filmado en 2019 por la hija del investigador, muestra al entonces Papa elogiar el trabajo del director del observatorio; el Santo Padre destacaba la solidez de su metodología y le advertía sobre posibles intentos de influir en sus…",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JUDYU34SGNB4RE56UAVSBCWFXY.jpg?auth=3f6a8c457add4b180cb7fad2364448d1a9fd8947b5a61d9ef127e20aeaf3e088&smart=true&width=1190&height=670",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.324,
+        "x1": 0.657,
+        "y0": 0.28,
+        "y1": 0.862
+      }
+    },
+    {
+      "id": "62c6aa7f52",
+      "seccion": "economia",
+      "rel": 17.5,
+      "relevancia": 17.5,
+      "fecha": "2026-12-07T16:39:33-03:00",
+      "hora": "16:39",
+      "titulo": "Una encuesta indica que el desempleo es la principal preocupación de los argentinos",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/una-encuesta-indica-que-el-desempleo-es-la-principal-preocupacion-de-los-argentinos_a6b1709f33391c04a9666fae1",
+      "acceso": "abierto",
+      "resumen": "Una investigación de la Universidad Siglo 21 reveló que la falta de trabajo se ubica entre los tres problemas que más inquietan a la población.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b1709fc3391c04a9666fbd7/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "9962bcb9bb",
       "seccion": "argentina",
       "rel": 17.5,
@@ -646,6 +783,30 @@
       "otros": [],
       "dia": 0,
       "rostros": null
+    },
+    {
+      "id": "91b95ca27a",
+      "seccion": "argentina",
+      "rel": 17.2,
+      "relevancia": 17.2,
+      "fecha": "2026-12-07T15:17:27-03:00",
+      "hora": "15:17",
+      "titulo": "Karina Milei levanta el perfil y se muestra como complemento de su hermano",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/karina-milei-levanta-el-perfil-y-se-muestra-como-complemento-de-su-hermano-nid07122026/",
+      "acceso": "suscripcion",
+      "resumen": "La secretaria general visita empresas y busca mostrar un rol “productivista” en medio de las turbulencias económicas; el ida y vuelta con Moria Casán y el rechazo a la Revista Gente",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/ZSEOLFUCBJE5ZKFJBGYVIQNFTQ.jpg?auth=fc135013224a6f073598e432fdc88906c5facdc3074784472090f49ed920c23a&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.473,
+        "x1": 0.711,
+        "y0": 0.103,
+        "y1": 0.461
+      }
     },
     {
       "id": "dceb328b55",
@@ -672,30 +833,6 @@
       }
     },
     {
-      "id": "5d3c948f62",
-      "seccion": "cordoba",
-      "rel": 15.9,
-      "relevancia": 15.9,
-      "fecha": "2026-12-07T12:24:00-03:00",
-      "hora": "12:24",
-      "titulo": "Rumbo a 2027, Javier Milei dijo que Karina no tiene intenciones de ser su vice",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/rumbo-a-2027--javier-milei-dijo-que-karina-no-tiene-intenciones-de-ser-su-vice_a6b16ce9b3391c04a9664e2b8",
-      "acceso": "abierto",
-      "resumen": "En una entrevista con CNN en Español, el Presidente aseguró que irá por la reelección. También cargó contra los medios: “El 95% del periodismo está podrido”.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b16d1f53391c04a96654595/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.119,
-        "x1": 0.94,
-        "y0": 0.14,
-        "y1": 0.571
-      }
-    },
-    {
       "id": "69600fdc64",
       "seccion": "economia",
       "rel": 15.9,
@@ -715,30 +852,6 @@
       "rostros": null
     },
     {
-      "id": "d716f6c589",
-      "seccion": "cordoba",
-      "rel": 15.8,
-      "relevancia": 15.8,
-      "fecha": "2026-12-06T23:44:44-03:00",
-      "hora": "23:44",
-      "titulo": "Alejandro Catterberg: “Hoy, si vuelve el peronismo, en los sectores populares aparece la idea de que vuelve el quilombo”",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/alejandro-catterberg-hoy-si-vuelve-el-peronismo-en-los-sectores-populares-aparece-la-idea-de-que-vuelve-el-quilombo-afT7J3Y2TZ1Z",
-      "acceso": "abierto",
-      "resumen": "El director de Poliarquía advirtió que el justicialismo atraviesa una crisis territorial, de identidad y de representación. También analizó los factores que sostienen el respaldo a Javier Milei y señaló que el orden y la estabilidad serán determinantes en el escenario electoral de 2027. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/b03aa4cd0065-alejandro-catterberg-1511510.jpg",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.336,
-        "x1": 0.664,
-        "y0": 0.108,
-        "y1": 0.672
-      }
-    },
-    {
       "id": "c6844a49bc",
       "seccion": "economia",
       "rel": 15.6,
@@ -756,30 +869,6 @@
       "otros": [],
       "dia": 0,
       "rostros": null
-    },
-    {
-      "id": "b73aa5d3d5",
-      "seccion": "economia",
-      "rel": 15.6,
-      "relevancia": 15.6,
-      "fecha": "2026-12-06T17:25:47-03:00",
-      "hora": "17:25",
-      "titulo": "Siete de cada diez industrias necesitaron crédito, pero la mitad no pudo concretarlo",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/industrias-credito-siete-de-diez/",
-      "acceso": "abierto",
-      "resumen": "Un relevamiento conjunto de la UIA y Adimra advirtió que las altas tasas y la incertidumbre frenaron el financiamiento, agravando la morosidad y la cadena de pagos en un escenario de caída de ventas y fuerte retroceso en las expectativas para 2027.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Siete-de-cada-diez-industrias-necesitaron-credito-pero-la-mitad-no-pudo-concretarlo-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.073,
-        "x1": 0.209,
-        "y0": 0.2,
-        "y1": 0.419
-      }
     },
     {
       "id": "d4473db1ef",
@@ -804,111 +893,6 @@
         "y0": 0.23,
         "y1": 0.526
       }
-    },
-    {
-      "id": "c1efadaa44",
-      "seccion": "cordoba",
-      "rel": 15.5,
-      "relevancia": 15.5,
-      "fecha": "2026-12-06T17:00:00-03:00",
-      "hora": "17:00",
-      "titulo": "El PRO condicionó el acuerdo con LLA a que acepten la reelección de Jorge Macri en la CABA",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/el-pro-condiciono-el-acuerdo-con-lla-a-que-acepten-la-reeleccion-de-jorge-macri-en-la-caba/",
-      "acceso": "abierto",
-      "resumen": "Laura Alonso aseguró que \"vamos por su reelección porque ha hecho una excelente gestión y ojalá podamos sumar a otros partidos\".",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Laura-Alonso-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.345,
-        "x1": 0.627,
-        "y0": 0.123,
-        "y1": 0.506
-      }
-    },
-    {
-      "id": "9a5ccbc81a",
-      "seccion": "cordoba",
-      "rel": 13.6,
-      "relevancia": 13.6,
-      "fecha": "2026-12-06T17:37:51-03:00",
-      "hora": "17:37",
-      "titulo": "Carta del Papa a Milei: le agradeció por “el desarrollo pacífico y seguro” de su viaje al país",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/carta-del-papa-a-milei-le-agradecio-por-el-desarrollo-pacifico-y-seguro-de-su-viaje-al-pais/",
-      "acceso": "abierto",
-      "resumen": "El Sumo Pontífice también deseó que nuestra nación “siga siendo tierra de encuentro y fraternidad”.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/Los-medios-internacionales-destacaron-las-22criticas22-del-Papa-al-Gobierno-de-Milei.avif",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.21,
-        "x1": 0.77,
-        "y0": 0.0,
-        "y1": 0.386
-      }
-    },
-    {
-      "id": "6096dac449",
-      "seccion": "economia",
-      "rel": 9.7,
-      "relevancia": 9.7,
-      "fecha": "2026-12-07T11:15:17-03:00",
-      "hora": "11:15",
-      "titulo": "\"Todos los encuentros han sido individuales\": la fiscal descartó una asociación ilícita en la causa de grooming en Dean Funes",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/todos-los-encuentros-han-sido-individuales-la-fiscal-descarto-una-asociacion-ilicita-en-la-causa-de-grooming-en-dean-funes-aWKw58Q6qk3B",
-      "acceso": "abierto",
-      "resumen": "La investigación que involucra a exasesores de «Cañito» Flores está prácticamente cerrada y 14 imputados deberán afrontar un juicio. Otros seis acusados aceptaron condenas de seis meses de prisión condicional. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/948134978762-ramon-flores-en-sesion.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "09e9a0d15b",
-      "seccion": "economia",
-      "rel": 7.2,
-      "relevancia": 7.2,
-      "fecha": "2026-12-06T20:11:55-03:00",
-      "hora": "20:11",
-      "titulo": "La industria textil cayó 18,6% y las importaciones de ropa marcaron un récord",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/industria-textil-cayo/",
-      "acceso": "abierto",
-      "resumen": "La actividad acumuló una contracción interanual entre enero y septiembre, mientras que las compras externas de indumentaria crecieron 39% en volumen. El sector operó al 41% de su capacidad instalada y perdió casi 30.000 empleos registrados desde diciembre de 2023.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/La-industria-textil-cayo-186-y-las-importaciones-de-ropa-marcaron-un-record-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "3676dd2990",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": -478.0,
-      "fecha": "2026-12-05T19:45:03-03:00",
-      "hora": "19:45",
-      "titulo": "Comercio con Brasil: noviembre mostró el primer aumento del déficit bilateral en un año, justo cuando se complica el Mercosur",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/05/comercio-con-brasil-noviembre-mostro-el-primer-aumento-del-deficit-bilateral-en-un-ano-justo-cuando-se-complica-el-mercosur/",
-      "acceso": "abierto",
-      "resumen": "Las importaciones argentinas alcanzaron USD 1.252 millones tras crecer 1,8%, mientras las exportaciones cayeron 0,7%, hasta USD 1.094 millones",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/6QICOW5MYBD23PGEPK5WLJLVAA.png?auth=a95a71c1425b25b3f44c8a56235beba407462ab20e85aa0be7fa6c3f8560e361&smart=true&width=1536&height=1024",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 2,
-      "rostros": null
     }
   ],
   "opinion": []
