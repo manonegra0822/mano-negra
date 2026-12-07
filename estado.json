@@ -1,90 +1,69 @@
 {
-  "actualizado": "2026-12-07T07:52:58-03:00",
+  "actualizado": "2026-12-07T12:53:34-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "Eguiguren cree que, si el PSOE \"no resuelve de forma inmediata celebrar el Congr",
-            "Reclusa condenada por asesinar al marido escapa de cárcel en Bruselas con ropa d",
-            "Los trabajadores extranjeros ganan peso en el mercado laboral español ante la fa"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "ANSES: cuándo cobro en dciembre 2026 si mi DNI termina en 5"
+            "Tom Cruise fue nominado al Globo de Oro cinco años después de devolver sus tres ",
+            "Mañana, nieblas densas en la meseta y en Galicia",
+            "Los sindicatos policiales ante la salida de Marlaska: \"Se va dejando una deuda h"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 93,
-      "aceptadas": 12,
+      "leidas": 89,
+      "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 70,
           "ejemplos": [
-            "Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse",
-            "Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y",
-            "Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilid"
+            "Qué se sabe del corte total en la avenida Lugones",
+            "Conmoción en EE.UU. por el ataque mortal de tres menores a un chef chino en el s",
+            "Toyota publicó los precios para diciembre 2026: los modelos que están más barato"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 6,
           "ejemplos": [
-            "Calendario Anses: cuándo cobro la AUH en noviembre 2026 si mi DNI termina en 0",
-            "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
-            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic"
+            "Mercado Libre prohíbe a ChatGPT, Claude y Perplexity entrar a su sitio para comp",
+            "Comprar un auto sin perder plata: cuánto cuesta mantenerlo, 0 km o usado y cómo ",
+            "Cuánto cuesta cargar nafta en Brasil 2027"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno no tendió aún puentes con el opositor a Netanyahu, pero aseguran que"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 7,
+          "cantidad": 1,
           "ejemplos": [
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
-            "A cuánto llega la jubilación mínima en diciembre de 2026",
-            "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, q"
+            "Más salario, crédito y obra pública: la receta de los analistas para reactivar l"
           ]
         }
       }
     },
     {
       "medio": "La tinta",
-      "leidas": 10,
-      "aceptadas": 0,
-      "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 9,
-          "ejemplos": [
-            "Lo que cuentan las deudas",
-            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
-            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin"
-          ]
-        }
-      }
+      "error": "no se pudo leer el feed (<urlopen error timed out>)"
     },
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 1,
           "ejemplos": [
-            "Un desquiciado a lo Marvel",
-            "A Boca no le entró ni la de Valencia y chau 2026",
-            "River pasó por arriba a Independiente con un Correa iluminado"
+            "Un desquiciado a lo Marvel"
           ]
         },
         "otro país": {
@@ -98,14 +77,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 15,
           "ejemplos": [
-            "Aprueban en la Argentina una nueva alternativa de tratamiento para el mieloma mú",
-            "Una cordobesa creó una aplicación que reúne información útil de la ciudad",
-            "Rosario Central fue Ángel y corazón: venció 2-0 a Boca y jugará la final con Riv"
+            "Octavio Rondoletto, el riocuartense clasificado a la Final Mundial de Ferrari HP",
+            "Dos adolescentes fueron detenidos tras asaltar a una pareja en barrio Providenci",
+            "Finalizó la temporada 2026 de Fórmula 1: cuándo volverá a competir Colapinto"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -113,20 +92,13 @@
           "ejemplos": [
             "Carboni y un Talleres que no se conforma: las claves de una campaña soñada"
           ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Gadi Eisenkot anunció que logró formar un nuevo Gobierno en Israel",
-            "Lula fue operado y Bolsonaro recibió el alta tras 16 días internado"
-          ]
         }
       }
     },
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 3,
@@ -137,7 +109,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 74,
+          "cantidad": 73,
           "ejemplos": [
             "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street",
             "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay ",
@@ -149,20 +121,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 18,
           "ejemplos": [
-            "Lunes caluroso, húmedo e inestable en Córdoba: ¿Llegan las lluvias otra vez?",
-            "Rosario Central eliminó a Boca y enfrentará a River en la final del Clausura",
-            "El Real Betis le ganó al Atlético de Madrid por 6-5 en un partidazo"
+            "El 90% de los inquilinos en Córdoba no puede acceder a una vivienda propia",
+            "Abren las inscripciones para las Escuelas de Verano de Córdoba: requisitos y cuá",
+            "Aumento de casos de dengue en Argentina: recomendaciones para viajeros"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "“Negra, puta, tenista y peronista”: Arturo Jaimez Lucchetta presenta un libro de"
+            "El tributo internacional a KATSEYE llega hoy a Córdoba con un show en Quality Es"
           ]
         }
       }
@@ -182,28 +154,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 7,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 10,
           "ejemplos": [
-            "Nuevocentro invertirá US$ 13 millones para ampliar el shopping y busca sumar a H",
-            "Volvieron los naranjitas, ahora en versión “blue”: sin chalecos, a escondidas y ",
-            "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Marcelo Jaime: “En Córdoba faltan jueces y necesitamos por lo menos tres cámaras"
+            "Impulsado por el show de Milo J y eventos serranos, el turismo en Córdoba creció",
+            "Leandro Iglesias palpitó la final de Talleres ante Boca: “No es fácil, pero sí s",
+            "Talleres va por el título ante Boca: hora, TV y el camino de la Reserva hacia un"
           ]
         },
         "muy vieja": {
           "cantidad": 35,
           "ejemplos": [
-            "Anticipan un 2027 con menos crecimiento y demoras en la llegada de inversiones",
-            "Instituto, Talleres y Belgrano: el diciembre de los planetas desalineados",
-            "‘Cata’ Primo: “Queremos formar partede la historia grande de Talleres”"
+            "Según la intención de voto, el llaryorismo estaría sacando ventaja",
+            "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
+            "Llaryora retiene la llave electoral y la oposición presiona por una fecha fija"
           ]
         }
       }
