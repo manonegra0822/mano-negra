@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-06T19:53:06-03:00",
+  "actualizado": "2026-12-07T07:52:58-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -9,38 +9,46 @@
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "EN VIVO | Independiente Medellín vs. Atlético Nacional: siga el minuto a minuto ",
-            "River Plate le gana a Independiente por la semifinal del Torneo Clausura",
-            "Sinuano Día resultados de hoy domingo 6 de diciembre: ganadores del último sorte"
+            "Eguiguren cree que, si el PSOE \"no resuelve de forma inmediata celebrar el Congr",
+            "Reclusa condenada por asesinar al marido escapa de cárcel en Bruselas con ropa d",
+            "Los trabajadores extranjeros ganan peso en el mercado laboral español ante la fa"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Construir cuesta casi lo mismo en distintos barrios porteños, pero conviene hace"
+            "ANSES: cuándo cobro en dciembre 2026 si mi DNI termina en 5"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 94,
-      "aceptadas": 4,
+      "leidas": 93,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 84,
+          "cantidad": 62,
           "ejemplos": [
-            "ICE en Florida: Doral podría terminar el acuerdo 287(g) a pesar de no ser “Ciuda",
-            "River vs. Independiente, en vivo: el Millonario le gana 2-0 al Rojo y, por ahora",
-            "Temporal en la costa atlántica y alerta meteorológica por tormentas fuertes en l"
+            "Estanislao Bachrach reflexiona sobre el autoconocimiento y qué implica conocerse",
+            "Artemis II: las expectativas de Reid Wiseman para la próxima misión de la NASA y",
+            "Diálogo interno: Pilar Sordo detalla cómo puede ayudar a fortalecer la estabilid"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 12,
           "ejemplos": [
-            "Malvinas: un exjefe de la Armada de Chile pidió que haya presencia militar duran",
-            "La nueva geografía de los ingresos: nueve provincias ganan y el resto no recuper",
-            "Gabriel Pinto Cáceres, creador de la ingeniosa expendedora de carne: “A esta pri"
+            "Calendario Anses: cuándo cobro la AUH en noviembre 2026 si mi DNI termina en 0",
+            "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
+            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 7,
+          "ejemplos": [
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
+            "A cuánto llega la jubilación mínima en diciembre de 2026",
+            "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, q"
           ]
         }
       }
@@ -69,20 +77,20 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Un desquiciado a lo Marvel",
+            "A Boca no le entró ni la de Valencia y chau 2026",
+            "River pasó por arriba a Independiente con un Correa iluminado"
+          ]
+        },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
             "Eisenkot anunció que logró formar un nuevo Gobierno en Israel"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 4,
-          "ejemplos": [
-            "La histeria antiinmigrante y las embarazadas bajo el ICE",
-            "Milo J llega a River Plate: cómo conseguir las entradas y todo lo que hay que sa",
-            "Un desquiciado a lo Marvel"
           ]
         }
       }
@@ -90,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 14,
           "ejemplos": [
-            "Navidad anticipada en Córdoba: cuánto cuestan las carnes en el Mercado Norte",
-            "Un policía fue atropellado en Circunvalación cuando auxiliaba a un familiar",
-            "Argentina se mide con España por los cuartos de final del Mundial Sub 17"
+            "Aprueban en la Argentina una nueva alternativa de tratamiento para el mieloma mú",
+            "Una cordobesa creó una aplicación que reúne información útil de la ciudad",
+            "Rosario Central fue Ángel y corazón: venció 2-0 a Boca y jugará la final con Riv"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -121,14 +129,15 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
+            "Sorprender en un mundo que ya lo vio todo",
             "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a",
             "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%"
           ]
         },
         "muy vieja": {
-          "cantidad": 75,
+          "cantidad": 74,
           "ejemplos": [
             "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street",
             "Alivio fiscal por tormentas de granizo en Córdoba: hasta el 11 de diciembre hay ",
@@ -145,9 +154,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "¡Campeones! Los Pumas 7s derrotaron a Sudáfrica por 24-17",
-            "River e Independiente juegan en el Monumental por un lugar en la definición",
-            "Domingo con tiempo cálido en la antesala de una semana lluviosa"
+            "Lunes caluroso, húmedo e inestable en Córdoba: ¿Llegan las lluvias otra vez?",
+            "Rosario Central eliminó a Boca y enfrentará a River en la final del Clausura",
+            "El Real Betis le ganó al Atlético de Madrid por 6-5 en un partidazo"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -173,14 +182,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 5,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 7,
           "ejemplos": [
-            "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
-            "Desarrollan un “fatigómetro” para medir el cansancio de los trabajadores de turn",
-            "Miguel Ángel Toma: “El aparato de inteligencia argentino está destruido, somos u"
+            "Nuevocentro invertirá US$ 13 millones para ampliar el shopping y busca sumar a H",
+            "Volvieron los naranjitas, ahora en versión “blue”: sin chalecos, a escondidas y ",
+            "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -192,9 +201,9 @@
         "muy vieja": {
           "cantidad": 35,
           "ejemplos": [
-            "La justicia confirma que Oscar González mintió en sus bienes y será procesado po",
-            "Con amplia mayoría, la UEPC aceptó la oferta salarial del Gobierno de Córdoba",
-            "Verónica Sikora tensa la interna opositora y no descarta pelear por la Gobernaci"
+            "Anticipan un 2027 con menos crecimiento y demoras en la llegada de inversiones",
+            "Instituto, Talleres y Belgrano: el diciembre de los planetas desalineados",
+            "‘Cata’ Primo: “Queremos formar partede la historia grande de Talleres”"
           ]
         }
       }
