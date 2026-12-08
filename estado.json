@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T12:53:10-03:00",
+  "actualizado": "2026-12-08T19:13:34-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,47 +7,52 @@
       "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 98,
           "ejemplos": [
-            "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en",
-            "Millonarios vs. Deportivo Cali - EN VIVO Cuadrangulares Liga BetPlay: siga aquí ",
-            "Qué significa el círculo púrpura en los estados de WhatsApp y quiénes pueden ver"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Más cien dirigentes le agradecieron al Papa con una solicitada y lo convocaron a"
+            "Presidencia de la Corte podría no ser para Lenia Batres en 2027: Diputados van p",
+            "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Línea 8 del ",
+            "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 91,
+      "leidas": 86,
       "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 74,
+          "cantidad": 67,
           "ejemplos": [
-            "La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE",
-            "Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta",
-            "Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por s"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo ",
-            "El “dilema de la ambulancia”: por qué acelerar antes de 2027 podría salirle caro"
+            "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demiche",
+            "Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en ",
+            "Qué se sabe sobre la muerte de Romina, la turista argentina que había desapareci"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 5,
           "ejemplos": [
-            "Las provincias sin petróleo ni cobre buscan captar el derrame de Vaca Muerta y l",
-            "Caso $Libra: los damnificados redoblan la pelea judicial para evitar que queden ",
-            "Anuncio: Bayer acelera con la edición génica y ya tiene 34 características noved"
+            "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como c",
+            "Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si p",
+            "El fuerte cruce entre Marcela Pagano y Virginia Gallardo por un video de baile p"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sed"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno busca cambiar la ley de telecomunicaciones y abre la puerta a restri"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo "
           ]
         }
       }
@@ -73,11 +78,16 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "La casta atómica",
-            "De la Rúa no estaba solo en el helicóptero",
-            "Delcy Rodríguez habló sobre el secuestro de Maduro y dijo que fue “el principio "
+            "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El ",
+            "Cuando las Madres denunciaron la traición de Alfredo Astiz"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Alexandria Ocasio-Cortez anunció que competirá por el Senado en EE.UU. en 2028"
           ]
         }
       }
@@ -85,21 +95,28 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
-        "otro país": {
-          "cantidad": 2,
+        "titular sin tema de política/economía": {
+          "cantidad": 10,
           "ejemplos": [
-            "Las economías regionales y la pesca alcanzaron un récord de exportaciones",
-            "Lula anunció un nuevo ajuste fiscal en Brasil"
+            "Causa $Libra: las pruebas pendientes que ponen en discusión el cierre de la inve",
+            "El último fin de semana largo movilizó $399.290 millones y reunió a 1,5 millones",
+            "Una nena de tres años murió ahogada en el río San Antonio"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 15,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Advierten por tormentas, granizo y ráfagas de hasta 90 km/h durante el feriado",
-            "Feriado del 8 de diciembre: cómo funcionarán los servicios en Córdoba",
-            "Día de la Virgen: miles de fieles llegan a Luján para celebrar la Inmaculada Con"
+            "La Argentina de Milei sigue cayendo en los rankings mundiales sobre libertades c"
+          ]
+        },
+        "otro país": {
+          "cantidad": 4,
+          "ejemplos": [
+            "La ONU pidió revisar la sentencia contra el ex presidente Rafael Correa",
+            "Autorizan importar sin arancel 3.700 autos mexicanos, pero el acuerdo sigue fren",
+            "Una campaña navideña busca frenar el abandono animal en España"
           ]
         }
       }
@@ -107,7 +124,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 1,
@@ -116,7 +133,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 76,
+          "cantidad": 75,
           "ejemplos": [
             "Las ventas minoristas pyme cayeron 1,2% anual en noviembre",
             "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA",
@@ -128,22 +145,21 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 12,
           "ejemplos": [
-            "Atenas pasó por arriba a San Martín y consiguió un triunfazo en Corrientes",
-            "Messi, a corazón abierto: el dolor por la muerte de su papá y las dudas sobre su",
-            "Córdoba: realizaron un cordón sanitario para trasladar un corazón"
+            "River y Central ya conocen al árbitro de la final: ¿Cómo les fue?",
+            "Romina Lescano: hallan muerta a la turista en El Calafate",
+            "Un comisario dio positivo en alcoholemia tras un control vehicular en Circunvala"
           ]
         },
         "otro país": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Autos de México: importarán 3.700 vehículos sin arancel",
-            "Los Globos de Oro anunciaron sus nominados: “La Odisea ”encabeza la lista con nu",
-            "Gadi Eisenkot aseguró que llegó a un acuerdo para formar gobierno en Israel"
+            "Los Globos de Oro anunciaron sus nominados: “La Odisea ”encabeza la lista con nu"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -170,18 +186,18 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 19,
           "ejemplos": [
-            "\"Son unos culiados\": el descargo de La Mona a la política en Forja por el límite",
-            "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be",
-            "\"Si cerramos por arriba del 50%, lo veo muy positivo\": Mina Clavero proyecta su "
+            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi",
+            "Jeremías Negro, el arquero de City Bell que atajó 7 penales en un partido y supe",
+            "Cómo se descubrió que un estudiante de la UTN intentó ingresar a miles de correo"
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 25,
           "ejemplos": [
             "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
             "Bornoroni juega fuerte y lanza su operativo 2027 con Karina Milei y Juez",
