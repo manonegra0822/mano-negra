@@ -1,17 +1,17 @@
 {
-  "actualizado": "2026-12-08T19:13:34-03:00",
+  "actualizado": "2026-12-08T19:53:05-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 100,
           "ejemplos": [
-            "Presidencia de la Corte podría no ser para Lenia Batres en 2027: Diputados van p",
-            "¿Qué está pasando en el Metro y Metrobús hoy martes 8 de diciembre? Línea 8 del ",
-            "EN VIVO | Seguridad, narcotráfico y crimen en México hoy martes 8 de diciembre: "
+            "Avanza remodelación de la Línea 3 del Metro CDMX: Congreso garantiza presupuesto",
+            "Temblor en Perú hoy, martes 8 de diciembre EN VIVO: reportes de últimos sismos, ",
+            "Murió Allan Pérez, bajista de CODA, tras someterse a una delicada cirugía"
           ]
         }
       }
@@ -22,19 +22,19 @@
       "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 67,
+          "cantidad": 65,
           "ejemplos": [
-            "Champions League: Barcelona venció al City en un partidazo, Pochettino y Demiche",
-            "Tras una semana sin rastros, hallaron muerta a la turista que estaba perdida en ",
-            "Qué se sabe sobre la muerte de Romina, la turista argentina que había desapareci"
+            "Encontraron muerta a Romina, la turista argentina de 38 años que había desaparec",
+            "“Hay un cambio”: estas son las razones que levantan el ánimo en la costa atlánti",
+            "Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martí"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 7,
           "ejemplos": [
-            "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como c",
-            "Escándalo: detuvieron al jefe de una comisaría y a un sargento e investigan si p",
-            "El fuerte cruce entre Marcela Pagano y Virginia Gallardo por un video de baile p"
+            "Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celul",
+            "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóv",
+            "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como c"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -95,10 +95,10 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 9,
           "ejemplos": [
             "Causa $Libra: las pruebas pendientes que ponen en discusión el cierre de la inve",
             "El último fin de semana largo movilizó $399.290 millones y reunió a 1,5 millones",
@@ -127,13 +127,14 @@
       "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Secuestraron más de 30 mil dosis de drogas en un operativo desarrollado en Córdo",
             "Sorprender en un mundo que ya lo vio todo"
           ]
         },
         "muy vieja": {
-          "cantidad": 75,
+          "cantidad": 74,
           "ejemplos": [
             "Las ventas minoristas pyme cayeron 1,2% anual en noviembre",
             "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA",
@@ -148,25 +149,23 @@
       "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 14,
           "ejemplos": [
-            "River y Central ya conocen al árbitro de la final: ¿Cómo les fue?",
-            "Romina Lescano: hallan muerta a la turista en El Calafate",
-            "Un comisario dio positivo en alcoholemia tras un control vehicular en Circunvala"
+            "Barcelona venció al Manchester City de Enzo Fernández en un partidazo por la Cha",
+            "Talleres quiere dar el golpe ante Boca: se juega la final de Reserva",
+            "River y Central ya conocen al árbitro de la final: ¿Cómo les fue?"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Autos de México: importarán 3.700 vehículos sin arancel",
-            "Los Globos de Oro anunciaron sus nominados: “La Odisea ”encabeza la lista con nu"
+            "Autos de México: importarán 3.700 vehículos sin arancel"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Abonos Belgrano 2027: precios, fechas y prioridad de compra",
-            "Lunes con alertas: ya cayó granizo en distintos puntos de la provincia de Córdob"
+            "Abonos Belgrano 2027: precios, fechas y prioridad de compra"
           ]
         }
       }

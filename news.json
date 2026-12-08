@@ -1,89 +1,44 @@
 {
-  "actualizado": "2026-12-08T19:13:34-03:00",
+  "actualizado": "2026-12-08T19:53:05-03:00",
   "notas": [
     {
-      "id": "a7661e872d",
+      "id": "14f926f766",
       "seccion": "economia",
       "rel": 34.0,
       "relevancia": 34.0,
-      "fecha": "2026-12-08T18:20:02-03:00",
-      "hora": "18:20",
-      "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/",
+      "fecha": "2026-12-08T19:03:44-03:00",
+      "hora": "19:03",
+      "titulo": "El riesgo país perforó los 900 puntos y cerró en 898 unidades",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/riesgo-pais-puntos-acciones/",
       "acceso": "abierto",
-      "resumen": "Con el mercado local cerrado por el feriado, los bonos soberanos operan en el exterior con sustanciales subas. Los ADR de empresas argentinas, mientras tanto, muestran mayoría de bajas en Wall Street",
+      "resumen": "El indicador de JP Morgan bajó 53 puntos en una jornada marcada por la suba de los bonos argentinos en Wall Street y las declaraciones de Javier Milei sobre una posible recompra de deuda.",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/KGXRFLT4OBEWBP6B5ADIWLV7M4.jpg?auth=df258e3e825be956a0ea2f977e3777832777bc591c3f428c5e374a198b5793ca&smart=true&width=1920&height=1080",
-      "imagen_credito": "Infobae",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "El riesgo país perforó los 900 puntos y cerró en 898 unidades",
-          "url": "https://hoydia.com.ar/economia/riesgo-pais-puntos-acciones/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "91833cc9ce",
-      "seccion": "cordoba",
-      "rel": 30.2,
-      "relevancia": 30.2,
-      "fecha": "2026-12-07T19:34:10-03:00",
-      "hora": "19:34",
-      "titulo": "Milei encabezará un acto para celebrar la aprobación de la reforma del Banco Central",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/milei-encabezara-un-acto-para-celebrar-la-aprobacion-de-la-reforma-del-banco-central/",
-      "acceso": "abierto",
-      "resumen": "Será este miércoles y luego de que el Congreso sancionará los cambios a la Carta Orgánica. En el evento también participará el ministro Luis Caputo El presidente Javier Milei encabezará este miércoles un acto en la sede del Banco Central de la República Argentina (BCRA), en Reconquista 266, para celebrar la reforma de la Carta […]",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b1742250fcf9198286677c2/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Javier Milei encabezará un acto en el Banco Central para presentar la nueva Carta Orgánica",
-          "url": "https://www.cba24n.com.ar/argentina/javier-milei-encabezara-un-acto-en-el-banco-central-para-presentar-la-nueva-carta-organica_a6b173fb80fcf919828666124"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.017,
-        "x1": 0.32,
-        "y0": 0.006,
-        "y1": 0.522
-      }
-    },
-    {
-      "id": "190bd67cb4",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-08T16:50:29-03:00",
-      "hora": "16:50",
-      "titulo": "Milei sugirió la posibilidad de recomprar deuda",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/la-fed-definira-manana-la-tasa-de-interes-y-suma-presion-sobre-la-deuda-argentina-nid08122026/",
-      "acceso": "suscripcion",
-      "resumen": "Dijo que en un momento “llega a ser tan ridículo el precio que uno puede explorar hacer un rescate” y que esto haría “desaparecer el riesgo país”; en el mercado reclaman no haber salido a refinanciar vencimientos cuando el indicador…",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/2KFRGB7UKNERNBKTXXQG7KV4HE.png?auth=0f21938caff095700f9a7330e3baf7fc37c71daff329cd525b2bf0a3f1cf1b52&smart=true&width=830&height=445",
-      "imagen_credito": "La Nación",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-riesgo-pais-perforo-los-900-puntos-y-cerro-en-898-unidades-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
       "otros": [
         {
           "fuente": "Infobae",
-          "titulo": "\"Desaparece el riesgo país\": Milei abrió la puerta a recomprar deuda si continúa bajando el precio de los bonos",
-          "url": "https://www.infobae.com/economia/2026/12/08/desaparece-el-riesgo-pais-milei-abrio-la-puerta-a-recomprar-deuda-si-continua-bajando-el-precio-de-los-bonos/"
+          "titulo": "Cae el riesgo país y perfora la barrera de los 900 puntos tras los dichos de Milei sobre una posible recompra de bonos soberanos",
+          "url": "https://www.infobae.com/economia/2026/12/08/retrocede-el-riesgo-pais-pero-caen-las-acciones-argentinas-que-se-operan-en-nueva-york/"
+        },
+        {
+          "fuente": "La Nación",
+          "titulo": "El riesgo país tiene un leve retroceso, pero se consolida por encima de los 900 puntos",
+          "url": "https://www.lanacion.com.ar/economia/dolar/el-riesgo-pais-tiene-un-leve-retroceso-pero-se-consolida-por-encima-de-los-900-puntos-nid08122026/"
+        },
+        {
+          "fuente": "Infobae",
+          "titulo": "El riesgo país subió más de 25 puntos y las acciones argentinas cayeron en Wall Street",
+          "url": "https://www.infobae.com/economia/2026/12/07/las-acciones-de-empresas-argentinas-muestran-mayoria-de-bajas-en-nueva-york-y-sube-el-riesgo-pais/"
         }
       ],
       "dia": 0,
       "rostros": {
-        "x0": 0.391,
-        "x1": 0.554,
-        "y0": 0.148,
-        "y1": 0.423
+        "x0": 0.443,
+        "x1": 0.631,
+        "y0": 0.654,
+        "y1": 0.966
       }
     },
     {
@@ -130,57 +85,57 @@
       "rostros": null
     },
     {
-      "id": "c9b7fa75b1",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-07T19:23:50-03:00",
-      "hora": "19:23",
-      "titulo": "Polémica con la UCA por los datos de pobreza: qué dice la carta de profesores y alumnos que cuestiona la medición de Agustín Salvia",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/07/polemica-con-la-uca-por-los-datos-de-pobreza-que-dice-que-carta-de-profesores-y-alumnos-que-cuestiona-la-medicion-de-agustin-salvia/",
+      "id": "84536d8e1b",
+      "seccion": "cordoba",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-08T19:31:45-03:00",
+      "hora": "19:31",
+      "titulo": "Presupuesto 2027: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/presupuesto-2027-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo/",
       "acceso": "abierto",
-      "resumen": "Integrantes de la Universidad Católica Argentina pidieron al rector que adopte las estadísticas oficiales como referencia y no los que hace el Observatorio de la Deuda Social Argentina de la casa de estudios (ODSA-UCA)",
+      "resumen": "La Casa Rosada busca destrabar el dictamen en el Senado antes del jueves, frente al reclamo de $10 billones del CIN y los $11 billones votados en Diputados.",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/553ZAQCOERGJVIVEBNAU3MO3PI.jpg?auth=cc7e76fbdbc7b96583fab81657bd317c6b163323b5122de17e0a11bd8a58a297&smart=true&width=1280&height=720",
-      "imagen_credito": "Infobae",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/09/Santilli-se-reune-con-siete-gobernadores-para-negociar-apoyos-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
       "otros": [
         {
           "fuente": "La Nación",
-          "titulo": "Qué dice la carta de profesores y egresados de la UCA que cuestiona la medición de la pobreza de Agustín Salvia",
-          "url": "https://www.lanacion.com.ar/politica/que-dice-la-carta-de-profesores-y-egresados-de-la-uca-que-cuestiona-la-medicion-de-la-pobreza-de-nid07122026/"
+          "titulo": "Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
+          "url": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/"
         }
       ],
-      "dia": 1,
+      "dia": 0,
       "rostros": {
-        "x0": 0.353,
-        "x1": 0.596,
-        "y0": 0.098,
-        "y1": 0.508
+        "x0": 0.401,
+        "x1": 0.591,
+        "y0": 0.107,
+        "y1": 0.415
       }
     },
     {
-      "id": "5a1ddc850b",
-      "seccion": "argentina",
+      "id": "08935393b4",
+      "seccion": "cordoba",
       "rel": 21.9,
       "relevancia": 21.9,
-      "fecha": "2026-12-08T18:49:05-03:00",
-      "hora": "18:49",
-      "titulo": "Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que responde a Santiago Caputo al acto en el BCRA",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/tras-el-desplante-de-karina-milei-el-presidente-invito-a-la-agrupacion-militante-que-responde-a-nid08122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente les pidió a los referentes de Las Fuerzas del Cielo que movilicen a sus seguidores para el evento de mañana; el sábado habían sido marginados del encuentro de la Juventud de LLA en Rosario",
+      "fecha": "2026-12-08T19:18:08-03:00",
+      "hora": "19:18",
+      "titulo": "Tres “superdomingos”: la propuesta de Capitanich para la interna del peronismo",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/tres-superdomingos-la-propuesta-de-capitanich-para-la-interna-del-peronismo/",
+      "acceso": "abierto",
+      "resumen": "“Con Paso o sin Paso, en 2027 el peronismo tiene la capacidad y el desafío político de reorganizarse”, aseveró el ex gobernador de Chaco.",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7TIIICW2TFEXPCH7BFSKS6IQPU.jpeg?auth=7910eb200297cb3d9b952b632fbb24083da2cf657fb6855fae01cb119cdfea85&smart=true&width=2048&height=1188",
-      "imagen_credito": "La Nación",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Capitanich-optimized.webp",
+      "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.069,
-        "x1": 1.0,
-        "y0": 0.026,
-        "y1": 0.996
+        "x0": 0.344,
+        "x1": 0.614,
+        "y0": 0.009,
+        "y1": 0.398
       }
     },
     {
@@ -198,7 +153,13 @@
       "impacto": null,
       "imagen": "https://www.infobae.com/resizer/v2/23R2RXT3MNHMBK7EF3PLBSHU7Q.png?auth=ca31b190c126a91824cafb3c04efe2e322dbc4ba91d52233998a0caae7ef4373&smart=true&width=2752&height=1536",
       "imagen_credito": "Infobae",
-      "otros": [],
+      "otros": [
+        {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "Milei habló de una recompra de deuda: “Con US$30.000 millones desaparecería el riesgo país”",
+          "url": "https://hoydia.com.ar/economia/milei-recompra-deuda-riesgo-pais/"
+        }
+      ],
       "dia": 0,
       "rostros": {
         "x0": 0.306,
@@ -318,34 +279,34 @@
       "rostros": null
     },
     {
-      "id": "628f67eb89",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-07T19:32:07-03:00",
-      "hora": "19:32",
-      "titulo": "El riesgo país subió más de 25 puntos y las acciones argentinas cayeron en Wall Street",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/07/las-acciones-de-empresas-argentinas-muestran-mayoria-de-bajas-en-nueva-york-y-sube-el-riesgo-pais/",
-      "acceso": "abierto",
-      "resumen": "Los ADR retrocedieron en su mayoría, mientras el indicador de J.P. Morgan avanzó 3,03% hasta los 951 puntos básicos. El Merval cerró con bajas en pesos y en dólares",
+      "id": "5a1ddc850b",
+      "seccion": "argentina",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-08T18:49:05-03:00",
+      "hora": "18:49",
+      "titulo": "Tras el desplante de Karina Milei, el Presidente invitó a la agrupación militante que responde a Santiago Caputo al acto en el BCRA",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/tras-el-desplante-de-karina-milei-el-presidente-invito-a-la-agrupacion-militante-que-responde-a-nid08122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente les pidió a los referentes de Las Fuerzas del Cielo que movilicen a sus seguidores para el evento de mañana; el sábado habían sido marginados del encuentro de la Juventud de LLA en Rosario",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/AGRXK2ZUTNHE3MNLKHBJ3UYTRI.JPG?auth=b4fca521efb42b459a6ccb70253641c58361f78bb2d0f736756f0db13e2ef920&smart=true&width=5805&height=3870",
-      "imagen_credito": "Infobae",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/7TIIICW2TFEXPCH7BFSKS6IQPU.jpeg?auth=7910eb200297cb3d9b952b632fbb24083da2cf657fb6855fae01cb119cdfea85&smart=true&width=2048&height=1188",
+      "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 1,
+      "dia": 0,
       "rostros": {
-        "x0": 0.121,
-        "x1": 0.42,
-        "y0": 0.144,
-        "y1": 0.472
+        "x0": 0.069,
+        "x1": 1.0,
+        "y0": 0.026,
+        "y1": 0.996
       }
     },
     {
       "id": "6680ec3953",
       "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
+      "rel": 21.7,
+      "relevancia": 21.7,
       "fecha": "2026-12-08T17:48:26-03:00",
       "hora": "17:48",
       "titulo": "El oficialismo acelera firma del dictamen del acuerdo entre Argentina y Estados Unidos",
@@ -368,8 +329,8 @@
     {
       "id": "7b4c252f25",
       "seccion": "economia",
-      "rel": 21.8,
-      "relevancia": 21.8,
+      "rel": 21.7,
+      "relevancia": 21.7,
       "fecha": "2026-12-08T17:48:03-03:00",
       "hora": "17:48",
       "titulo": "El Banco Central hace equilibrio para tratar de evitar presiones sobre las tasas",
@@ -387,8 +348,8 @@
     {
       "id": "d7ac467225",
       "seccion": "argentina",
-      "rel": 21.7,
-      "relevancia": 21.7,
+      "rel": 21.6,
+      "relevancia": 21.6,
       "fecha": "2026-12-08T17:33:37-03:00",
       "hora": "17:33",
       "titulo": "Milei redobló su ataque contra el periodismo y apuntó contra Nelson Castro por una opinión sobre Malvinas",
@@ -409,23 +370,28 @@
       }
     },
     {
-      "id": "3745878435",
+      "id": "190bd67cb4",
       "seccion": "economia",
       "rel": 21.5,
       "relevancia": 21.5,
-      "fecha": "2026-12-08T16:31:24-03:00",
-      "hora": "16:31",
-      "titulo": "Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este año con el poder de compra",
+      "fecha": "2026-12-08T16:50:29-03:00",
+      "hora": "16:50",
+      "titulo": "Milei sugirió la posibilidad de recomprar deuda",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-y-cuando-se-cobrara-este-mes-con-aguinaldo-y-que-paso-este-ano-con-el-nid08122026/",
+      "url": "https://www.lanacion.com.ar/economia/la-fed-definira-manana-la-tasa-de-interes-y-suma-presion-sobre-la-deuda-argentina-nid08122026/",
       "acceso": "suscripcion",
-      "resumen": "Desde mañana y hasta el miércoles 23 se percibirán los haberes con un reajuste de 2,17%; en 2026, los ingresos subieron por movilidad un 33,1%, pero para los ingresos más bajos el alza fue de entre 25,6% y 27,5%, por…",
+      "resumen": "Dijo que en un momento “llega a ser tan ridículo el precio que uno puede explorar hacer un rescate” y que esto haría “desaparecer el riesgo país”; en el mercado reclaman no haber salido a refinanciar vencimientos cuando el indicador…",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/R3OD2IOP6JAQPBNZJQOO32JT2M.jpeg?auth=cbbe8f0d5db06ee412b75d59822fa6210552359bf5a6ec136b24911d46f0c43d&smart=true&width=640&height=428",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/2KFRGB7UKNERNBKTXXQG7KV4HE.png?auth=0f21938caff095700f9a7330e3baf7fc37c71daff329cd525b2bf0a3f1cf1b52&smart=true&width=830&height=445",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.391,
+        "x1": 0.554,
+        "y0": 0.148,
+        "y1": 0.423
+      }
     },
     {
       "id": "69c453f4f1",
@@ -452,10 +418,29 @@
       }
     },
     {
-      "id": "672eb24fa9",
-      "seccion": "argentina",
+      "id": "3745878435",
+      "seccion": "economia",
       "rel": 21.4,
       "relevancia": 21.4,
+      "fecha": "2026-12-08T16:31:24-03:00",
+      "hora": "16:31",
+      "titulo": "Jubilaciones de Anses: cuánto y cuándo se cobrará este mes, con aguinaldo, y qué pasó este año con el poder de compra",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/jubilaciones-de-anses-cuanto-y-cuando-se-cobrara-este-mes-con-aguinaldo-y-que-paso-este-ano-con-el-nid08122026/",
+      "acceso": "suscripcion",
+      "resumen": "Desde mañana y hasta el miércoles 23 se percibirán los haberes con un reajuste de 2,17%; en 2026, los ingresos subieron por movilidad un 33,1%, pero para los ingresos más bajos el alza fue de entre 25,6% y 27,5%, por…",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/R3OD2IOP6JAQPBNZJQOO32JT2M.jpeg?auth=cbbe8f0d5db06ee412b75d59822fa6210552359bf5a6ec136b24911d46f0c43d&smart=true&width=640&height=428",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "672eb24fa9",
+      "seccion": "argentina",
+      "rel": 21.3,
+      "relevancia": 21.3,
       "fecha": "2026-12-08T15:27:48-03:00",
       "hora": "15:27",
       "titulo": "La encuesta que mira el peronismo: empate técnico, segunda vuelta y la condición básica para volver al poder",
@@ -478,8 +463,8 @@
     {
       "id": "8c760e927c",
       "seccion": "argentina",
-      "rel": 21.4,
-      "relevancia": 21.4,
+      "rel": 21.2,
+      "relevancia": 21.2,
       "fecha": "2026-12-08T15:22:07-03:00",
       "hora": "15:22",
       "titulo": "Una federación docente se desmarca del frente sindical y activa un paro contra la gestión de Kicillof",
@@ -502,8 +487,8 @@
     {
       "id": "9e07504ecc",
       "seccion": "cordoba",
-      "rel": 21.3,
-      "relevancia": 21.3,
+      "rel": 21.2,
+      "relevancia": 21.2,
       "fecha": "2026-12-08T15:10:43-03:00",
       "hora": "15:10",
       "titulo": "El Presidente volvió a criticar a la UCA y la acusó de “manipulación política”",
@@ -526,8 +511,8 @@
     {
       "id": "32192257fd",
       "seccion": "economia",
-      "rel": 21.3,
-      "relevancia": 21.3,
+      "rel": 21.2,
+      "relevancia": 21.2,
       "fecha": "2026-12-08T15:05:47-03:00",
       "hora": "15:05",
       "titulo": "Tres años de Milei: los 10 peores indicadores que dejó su plan económico",
@@ -550,8 +535,8 @@
     {
       "id": "7a41315030",
       "seccion": "argentina",
-      "rel": 21.2,
-      "relevancia": 21.2,
+      "rel": 21.1,
+      "relevancia": 21.1,
       "fecha": "2026-12-08T14:34:51-03:00",
       "hora": "14:34",
       "titulo": "Otra acción del gobierno de Milei perjudica el reclamo por Malvinas",
@@ -598,8 +583,8 @@
     {
       "id": "535208d8c5",
       "seccion": "economia",
-      "rel": 21.0,
-      "relevancia": 21.0,
+      "rel": 20.9,
+      "relevancia": 20.9,
       "fecha": "2026-12-08T13:20:34-03:00",
       "hora": "13:20",
       "titulo": "Milei y la economía imaginaria: “La calle está que revienta por todos lados”",
@@ -617,8 +602,8 @@
     {
       "id": "c9d8bb2d67",
       "seccion": "cordoba",
-      "rel": 20.9,
-      "relevancia": 20.9,
+      "rel": 20.8,
+      "relevancia": 20.8,
       "fecha": "2026-12-08T12:32:56-03:00",
       "hora": "12:32",
       "titulo": "Martín Llaryora anunciará medidas para el sistema científico y tecnológico de Córdoba",
@@ -706,31 +691,12 @@
       }
     },
     {
-      "id": "22ff90faa4",
-      "seccion": "economia",
-      "rel": 20.2,
-      "relevancia": 20.2,
-      "fecha": "2026-12-07T20:51:52-03:00",
-      "hora": "20:51",
-      "titulo": "Presupuesto: Santilli negocia más fondos con los rectores, pero depende del aval de Caputo y el acuerdo está lejos",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/presupuesto-santilli-negocia-mas-fondos-con-los-rectores-pero-depende-del-aval-de-caputo-y-el-nid07122026/",
-      "acceso": "suscripcion",
-      "resumen": "El número que baraja el oficialismo es de $9 billones, por debajo de los $10 billones que reclaman desde el Consejo Interuniversitario Nacional y los $11 billones que aprobó la oposición en Diputados; la mira en Economía",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/W3YUFR4F6NEQHCGONC2OMCESAE.jpeg?auth=5b27cc156c359b9b33307d02525e55ae87d7dc934ebb46920f5a9ba5a042185a&smart=true&width=839&height=560",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
       "id": "e305e86968",
       "seccion": "argentina",
       "rel": 19.9,
       "relevancia": 19.9,
-      "fecha": "2026-12-08T18:50:00-03:00",
-      "hora": "18:50",
+      "fecha": "2026-12-08T19:20:00-03:00",
+      "hora": "19:20",
       "titulo": "Javier Milei y sus medidas, en vivo: “Si yo tuviera que invertir, lo haría en el sector del entretenimiento”, dijo el Presidente",
       "fuente": "La Nación",
       "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-si-yo-tuviera-que-invertir-lo-haria-en-el-sector-del-nid08122026/",
@@ -751,8 +717,8 @@
     {
       "id": "d7279e828f",
       "seccion": "economia",
-      "rel": 19.7,
-      "relevancia": 19.7,
+      "rel": 19.6,
+      "relevancia": 19.6,
       "fecha": "2026-12-08T17:33:53-03:00",
       "hora": "17:33",
       "titulo": "Se desarma un mito: bajan las retenciones y la recaudación se mantiene en niveles elevados",
@@ -766,49 +732,6 @@
       "otros": [],
       "dia": 0,
       "rostros": null
-    },
-    {
-      "id": "5e120881f1",
-      "seccion": "economia",
-      "rel": 19.7,
-      "relevancia": 19.7,
-      "fecha": "2026-12-08T11:54:05-03:00",
-      "hora": "11:54",
-      "titulo": "El riesgo país tiene un leve retroceso, pero se consolida por encima de los 900 puntos",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/dolar/el-riesgo-pais-tiene-un-leve-retroceso-pero-se-consolida-por-encima-de-los-900-puntos-nid08122026/",
-      "acceso": "suscripcion",
-      "resumen": "El índice elaborado por JP Morgan cae 13 unidades, hasta las 938; las acciones argentinas en Wall Street caen hasta 3%; la Bolsa local no opera por el feriado",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/DD4COVBT45F7XDCIGPOQSJEMIE.jpg?auth=c985c65778d6af84a70e680ec251704ee30bbd8b3da66b379a8382128509cd23&smart=true&width=4697&height=3131",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "5f4a991eb6",
-      "seccion": "argentina",
-      "rel": 17.5,
-      "relevancia": 17.5,
-      "fecha": "2026-12-08T16:24:39-03:00",
-      "hora": "16:24",
-      "titulo": "Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la editorial salió a hacer una aclaración",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/lilia-lemoine-dijo-que-se-uso-la-inteligencia-artificial-para-el-ultimo-libro-de-milei-y-la-nid08122026/",
-      "acceso": "suscripcion",
-      "resumen": "Andrés Mego, jefe de la empresa Hojas del Sur, emitió un comunicado luego de que la diputada dijera que “agentes de Claude” participaron de la confección de la publicación del Presidente",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/4ZOLE6YAEFCXHNHATGVGIXWO54.jpg?auth=08e6e79a5d7606e6706f204bc3d54d70f14bd0eb271c4b7464edb4fe11e6cd5f&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.129,
-        "x1": 0.899,
-        "y0": 0.174,
-        "y1": 0.719
-      }
     },
     {
       "id": "0e5e3e9542",
@@ -835,10 +758,34 @@
       }
     },
     {
-      "id": "c9179943ac",
-      "seccion": "cordoba",
+      "id": "5f4a991eb6",
+      "seccion": "argentina",
       "rel": 17.4,
       "relevancia": 17.4,
+      "fecha": "2026-12-08T16:24:39-03:00",
+      "hora": "16:24",
+      "titulo": "Lilia Lemoine dijo que se usó la inteligencia artificial para el último libro de Milei y la editorial salió a hacer una aclaración",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/lilia-lemoine-dijo-que-se-uso-la-inteligencia-artificial-para-el-ultimo-libro-de-milei-y-la-nid08122026/",
+      "acceso": "suscripcion",
+      "resumen": "Andrés Mego, jefe de la empresa Hojas del Sur, emitió un comunicado luego de que la diputada dijera que “agentes de Claude” participaron de la confección de la publicación del Presidente",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/4ZOLE6YAEFCXHNHATGVGIXWO54.jpg?auth=08e6e79a5d7606e6706f204bc3d54d70f14bd0eb271c4b7464edb4fe11e6cd5f&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.129,
+        "x1": 0.899,
+        "y0": 0.174,
+        "y1": 0.719
+      }
+    },
+    {
+      "id": "c9179943ac",
+      "seccion": "cordoba",
+      "rel": 17.3,
+      "relevancia": 17.3,
       "fecha": "2026-12-08T15:44:44-03:00",
       "hora": "15:44",
       "titulo": "La Municipalidad acerca trámites y servicios a distintos barrios de Córdoba",
@@ -861,8 +808,8 @@
     {
       "id": "e089442604",
       "seccion": "cordoba",
-      "rel": 16.8,
-      "relevancia": 16.8,
+      "rel": 16.7,
+      "relevancia": 16.7,
       "fecha": "2026-12-08T11:58:58-03:00",
       "hora": "11:58",
       "titulo": "“No se puede jugar con la vida”: obispos bonaerenses pidieron aprobar la ley contra la ludopatía",
@@ -880,8 +827,8 @@
     {
       "id": "96e732250d",
       "seccion": "cordoba",
-      "rel": 16.3,
-      "relevancia": 16.3,
+      "rel": 16.2,
+      "relevancia": 16.2,
       "fecha": "2026-12-08T08:52:00-03:00",
       "hora": "08:52",
       "titulo": "Presupuesto 2027: negocian contrarreloj un acuerdo por los fondos para universidades",
@@ -919,6 +866,74 @@
         "y0": 0.152,
         "y1": 0.65
       }
+    },
+    {
+      "id": "8724ac8145",
+      "seccion": "cordoba",
+      "rel": 13.8,
+      "relevancia": 13.8,
+      "fecha": "2026-12-08T18:46:56-03:00",
+      "hora": "18:46",
+      "titulo": "Milei vuelve a atacar a la prensa: “Los periodistas tienen que pagar por el daño que causan”",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/milei-vuelve-a-atacar-a-la-prensa-los-periodistas-tienen-que-pagar-por-el-dano-que-causan/",
+      "acceso": "abierto",
+      "resumen": "Así lo expresó en una entrevista radial, donde sin embargo aseguró que no está en contra de la libertad de expresión.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-prensa-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.039,
+        "x1": 0.21,
+        "y0": 0.754,
+        "y1": 0.964
+      }
+    },
+    {
+      "id": "b547e9a99a",
+      "seccion": "cordoba",
+      "rel": 9.2,
+      "relevancia": 9.2,
+      "fecha": "2026-12-08T15:22:56-03:00",
+      "hora": "15:22",
+      "titulo": "Forja: la Municipalidad cruzó a La Mona y aseguró que autorizó el aforo que pidió la productora",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/forja-la-municipalidad-cruzo-a-la-mona-y-aseguro-que-autorizo-el-aforo-que-pidio-la-productora-a4TPV4G6FYDH",
+      "acceso": "abierto",
+      "resumen": "Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/6a67964e811e-carlos-mona-jimenez.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "09c02ba421",
+      "seccion": "cordoba",
+      "rel": 33.4,
+      "relevancia": -466.6,
+      "fecha": "2026-12-07T07:24:51-03:00",
+      "hora": "07:24",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este lunes 7 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-lunes-7-de-diciembre-aAvbN7B6AEwI",
+      "acceso": "abierto",
+      "resumen": "Este viernes 27 de noviembre el dólar oficial en el Banco Nación se vende a $1.645 y cotiza a $1.645para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/5494110d4943-pesos-argentinos-y-dolares-2351999.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 8 de diciembre, minuto a minuto",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid08122026/"
+        }
+      ],
+      "dia": 1,
+      "rostros": null
     }
   ],
   "opinion": []
