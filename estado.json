@@ -1,17 +1,23 @@
 {
-  "actualizado": "2026-12-08T07:52:58-03:00",
+  "actualizado": "2026-12-08T12:53:10-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 97,
           "ejemplos": [
-            "Ante el juez los detenidos por la muerte de un hombre que defendía a una mujer e",
-            "Vuelven a casa los ocho marineros indios del buque Med Emre siniestrado en Ibiza",
-            "¡El doble de potencia y la mitad de consumo! Changan Automobile presenta tres nu"
+            "Mon Laferte, Kenia Os y Yuridia: las mujeres más escuchadas en Spotify México en",
+            "Millonarios vs. Deportivo Cali - EN VIVO Cuadrangulares Liga BetPlay: siga aquí ",
+            "Qué significa el círculo púrpura en los estados de WhatsApp y quiénes pueden ver"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Más cien dirigentes le agradecieron al Papa con una solicitada y lo convocaron a"
           ]
         }
       }
@@ -19,40 +25,29 @@
     {
       "medio": "La Nación",
       "leidas": 91,
-      "aceptadas": 7,
+      "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 71,
+          "cantidad": 74,
           "ejemplos": [
-            "Cuándo se arma el árbol de Navidad en la Argentina en 2026 y cuál es su signific",
-            "El legado que DeSantis quiere dejar a los republicanos para extender las polític",
-            "Las soñadas vacaciones de Benjamín Vicuña con sus hijos y su novia: montañas rus"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 10,
-          "ejemplos": [
-            "Detectan $1241 millones “de origen incierto” de la empresa que lavaría dinero de",
-            "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóv",
-            "¿Cómo terminás el año? Cuatro perfiles para descubrir qué tan bien están tus fin"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Milei vs. Lula: tambalea el Mercosur"
+            "La isla del Caribe que empieza a recibir inmigrantes deportados por el ICE",
+            "Calor y lluvias en AMBA: cuándo llegan las tormentas, qué zonas entran en alerta",
+            "Un exjugador de Manchester City cuestionó la titularidad de Enzo Fernández por s"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Pablo Quirno solicitó que el proyecto de Ley de Soberanía Nacional se vote “de m"
+            "Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo ",
+            "El “dilema de la ambulancia”: por qué acelerar antes de 2027 podría salirle caro"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 4,
           "ejemplos": [
-            "Macri viajó a Abu Dhabi, habló con el presidente de Emiratos y encabezará un act"
+            "Las provincias sin petróleo ni cobre buscan captar el derrame de Vaca Muerta y l",
+            "Caso $Libra: los damnificados redoblan la pelea judicial para evitar que queden ",
+            "Anuncio: Bayer acelera con la edición génica y ya tiene 34 características noved"
           ]
         }
       }
@@ -62,18 +57,12 @@
       "leidas": 10,
       "aceptadas": 0,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 10,
           "ejemplos": [
+            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico",
             "Lo que cuentan las deudas",
-            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ",
-            "De la nueva ocupación militar de Haití a las denuncias por el genocidio palestin"
+            "Femicidio de Cecilia Basaldúa: la querella exige identificar sus restos y determ"
           ]
         }
       }
@@ -81,13 +70,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
             "La casta atómica",
-            "De la Rúa no estaba solo en el helicóptero"
+            "De la Rúa no estaba solo en el helicóptero",
+            "Delcy Rodríguez habló sobre el secuestro de Maduro y dijo que fue “el principio "
           ]
         }
       }
@@ -97,18 +87,19 @@
       "leidas": 20,
       "aceptadas": 3,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 16,
+        "otro país": {
+          "cantidad": 2,
           "ejemplos": [
-            "Inauguran el hospital veterinario municipal con guardia gratuita las 24 horas",
-            "Una fuerte granizada sorprendió a automovilistas en las Altas Cumbres",
-            "Más de 50 dirigentes firmaron una solicitada para agradecer la visita del Papa a"
+            "Las economías regionales y la pesca alcanzaron un récord de exportaciones",
+            "Lula anunció un nuevo ajuste fiscal en Brasil"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 15,
           "ejemplos": [
-            "Lula anunció un nuevo ajuste fiscal en Brasil"
+            "Advierten por tormentas, granizo y ráfagas de hasta 90 km/h durante el feriado",
+            "Feriado del 8 de diciembre: cómo funcionarán los servicios en Córdoba",
+            "Día de la Virgen: miles de fieles llegan a Luján para celebrar la Inmaculada Con"
           ]
         }
       }
@@ -116,21 +107,20 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Sorprender en un mundo que ya lo vio todo",
-            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a"
+            "Sorprender en un mundo que ya lo vio todo"
           ]
         },
         "muy vieja": {
-          "cantidad": 74,
+          "cantidad": 76,
           "ejemplos": [
-            "Milei arengó a la militancia a “dar la batalla hasta el último día de 2031”",
-            "La OCDE recortó la proyección de crecimiento para Argentina, ahora apenas a 0,8%",
-            "Bajó el riesgo país y las acciones argentinas rebotaron hasta 8% en Wall Street"
+            "Las ventas minoristas pyme cayeron 1,2% anual en noviembre",
+            "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA",
+            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a"
           ]
         }
       }
@@ -141,23 +131,25 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 12,
           "ejemplos": [
-            "La cordobesa Luciana Moyano ganó el M15 de Lima: venció a Lizarazo",
-            "Chery Q eléctrico: inicia la preventa oficial en Argentina",
-            "Interior de Córdoba: un hombre murió tras el ataque de un enjambre de abejas"
+            "Atenas pasó por arriba a San Martín y consiguió un triunfazo en Corrientes",
+            "Messi, a corazón abierto: el dolor por la muerte de su papá y las dudas sobre su",
+            "Córdoba: realizaron un cordón sanitario para trasladar un corazón"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
+            "Autos de México: importarán 3.700 vehículos sin arancel",
             "Los Globos de Oro anunciaron sus nominados: “La Odisea ”encabeza la lista con nu",
             "Gadi Eisenkot aseguró que llegó a un acuerdo para formar gobierno en Israel"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Abonos Belgrano 2027: precios, fechas y prioridad de compra",
             "Lunes con alertas: ya cayó granizo en distintos puntos de la provincia de Córdob"
           ]
         }
@@ -181,15 +173,15 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
+            "\"Son unos culiados\": el descargo de La Mona a la política en Forja por el límite",
             "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be",
-            "\"Si cerramos por arriba del 50%, lo veo muy positivo\": Mina Clavero proyecta su ",
-            "Un programa conocido versión salteña: la provincia norteña lanzó el PreSalta"
+            "\"Si cerramos por arriba del 50%, lo veo muy positivo\": Mina Clavero proyecta su "
           ]
         },
         "muy vieja": {
-          "cantidad": 30,
+          "cantidad": 29,
           "ejemplos": [
             "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
             "Bornoroni juega fuerte y lanza su operativo 2027 con Karina Milei y Juez",
