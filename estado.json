@@ -1,52 +1,53 @@
 {
-  "actualizado": "2026-12-09T07:53:01-03:00",
+  "actualizado": "2026-12-09T12:52:56-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 97,
           "ejemplos": [
-            "Muere Jeremy Leven, guionista de El diario de Noa y director de Don Juan DeMarco",
-            "Ucrania controla sólo el 8 % de Donetsk y el 15 % de Zaporiyia, según el Estado ",
-            "Escándalo por la filtración de un audio en el grupo privado de Fluminense: la cr"
+            "Francina Armengol, presidenta de la gestora del PSOE, promete defender “con uñas",
+            "La empresa privada salvadoreña proyecta un plan económico centrado en industrias",
+            "Cintia Cossio podría ser explusada de ‘La Mansión VIP 2’ tras ‘mechonear’ a otra"
           ]
         },
-        "sin ancla argentina": {
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Bienes Personales 2026: qué hacer con los dólares antes de fin de año para pagar"
+            "Giro en la crisis de Celulosa Argentina: la Justicia frenó la quiebra de su fore"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 82,
-      "aceptadas": 6,
+      "leidas": 91,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 72,
+          "cantidad": 68,
           "ejemplos": [
-            "ATE anunció un paro en 24 aeropuertos del país por 15 días",
-            "Estaba con sus hermanos en la casa, entraron a robar y se metió en el armario pa",
-            "Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores"
+            "María Susini se suma a MasterChef Celebrity: cuándo y con quiénes competirá",
+            "Qué dice el informe preliminar de la autopsia al cuerpo de Romina, la turista en",
+            "A qué hora llegan las tormentas a Buenos Aires hoy, miércoles 9 de diciembre"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 9,
           "ejemplos": [
-            "El INTA: 70 años de transformaciones",
-            "David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina ",
-            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1"
+            "Un ciberataque paralizó parte de las operaciones de un gigante de la maquinaria ",
+            "El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa",
+            "Cuánto gana el personal de la Policía Federal Argentina en diciembre 2026"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acer"
+            "Presupuesto universitario: el Gobierno les envió una propuesta económica a los r",
+            "El Gobierno oficializó el llamado a licitación para la remodelación de la estaci"
           ]
         }
       }
@@ -56,8 +57,15 @@
       "leidas": 10,
       "aceptadas": 0,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "¿De quién es el título? Lo que dejó la colación de FAMAF",
+            "Que no sea peor que el anterior"
+          ]
+        },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 8,
           "ejemplos": [
             "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico",
             "Lo que cuentan las deudas",
@@ -72,11 +80,16 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "La patrulla destructiva de Quirno",
-            "Más turistas, menos gastos",
-            "Diciembre transgresor"
+            "La muerte del hincha encontrado en su casa 15 años después"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Trágico temporal en Paraguay: al menos ocho muertos, calles bloqueadas y corte m"
           ]
         }
       }
@@ -84,20 +97,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 17,
           "ejemplos": [
-            "La Plaza San Martín se prepara para el encendido del Árbol de Navidad",
-            "ATE anunció medidas de fuerza en aeropuertos entre el 15 y el 31 de diciembre",
-            "Órbita: cómo la borra de café se transforma en objetos de diseño"
+            "Tres equipos de Córdoba participarán de los lanzamientos de satélites CANSAT",
+            "Alpine subió cuatro lugares en el orden de boxes de la F1 para 2027",
+            "Trágico temporal en Paraguay: al menos ocho muertos en Asunción y el centro del "
           ]
         },
-        "otro país": {
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno redobla sus críticas a Lula Da Silva y reclama poder negociar por af"
+            "Homenaje a Santucho en ATE y proyecto de LLA por víctimas del ERP"
           ]
         }
       }
@@ -105,22 +118,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 11,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 10,
           "ejemplos": [
-            "Cuáles son los empleos más expuestos a la automatización",
-            "Cooperativas bonaerenses planean 47 parques solares comunitarios",
-            "Con 20 mil trabajadores registrados en Córdoba, la Cámara Cordobesa de Empresas "
+            "ATE anunció medidas de fuerza en aeropuertos entre el 15 y el 31 de diciembre",
+            "La Anses llega a Despeñaderos con un operativo móvil de atención hasta el vierne",
+            "Casi 70% de los consumidores afirma que las compras en línea se llevan parte de "
           ]
         },
         "muy vieja": {
-          "cantidad": 62,
+          "cantidad": 55,
           "ejemplos": [
+            "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur",
             "Sorprender en un mundo que ya lo vio todo",
-            "Las ventas minoristas pyme cayeron 1,2% anual en noviembre",
-            "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA"
+            "Las ventas minoristas pyme cayeron 1,2% anual en noviembre"
           ]
         }
       }
@@ -128,14 +141,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 20,
           "ejemplos": [
-            "Córdoba: rescatan a un jinete y su caballo tras caer a un pozo negro",
-            "Córdoba, en \"alerta naranja“: lluvias y tormentas antes de una tarde de sol",
-            "Cinco localidades, con cortes de luz en Córdoba este miércoles"
+            "Diluvio en una localidad del interior: uno por uno, los lugares donde más llovió",
+            "La Reserva de Talleres, con día, hora y sede confirmados para el Trofeo de Campe",
+            "La muerte de un rockero"
           ]
         }
       }
@@ -155,22 +168,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 5,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 20,
           "ejemplos": [
-            "Mercado inmobiliario en Córdoba: la oferta de alquileres creció más del 50% y la",
-            "Encontraron en buen estado de salud a los seis pescadores que estaban desapareci",
-            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi"
+            "\"Uno de cada dos locales se encuentran vacíos\": persiste la crisis en las galerí",
+            "Con glifosato y sin aval ambiental: la Justicia acortó la prohibición de fumigar",
+            "Causa Bomberos: el tribunal dictará mañana el veredicto sobre los 10 acusados en"
           ]
         },
         "muy vieja": {
-          "cantidad": 26,
+          "cantidad": 22,
           "ejemplos": [
-            "Nuevocentro invertirá US$ 13 millones para ampliar el shopping y busca sumar a H",
-            "El dólar en Córdoba: cuánto cotiza este lunes 7 de diciembre",
-            "Cuánto pesca Llaryora entre los votantes de Milei, el PRO y la UCR"
+            "Impulsado por el show de Milo J y eventos serranos, el turismo en Córdoba creció",
+            "Leandro Iglesias palpitó la final de Talleres ante Boca: “No es fácil, pero sí s",
+            "\"Todos los encuentros han sido individuales\": la fiscal descartó una asociación "
           ]
         }
       }
