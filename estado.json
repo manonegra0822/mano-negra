@@ -1,58 +1,52 @@
 {
-  "actualizado": "2026-12-08T19:53:05-03:00",
+  "actualizado": "2026-12-09T07:53:01-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 98,
           "ejemplos": [
-            "Avanza remodelación de la Línea 3 del Metro CDMX: Congreso garantiza presupuesto",
-            "Temblor en Perú hoy, martes 8 de diciembre EN VIVO: reportes de últimos sismos, ",
-            "Murió Allan Pérez, bajista de CODA, tras someterse a una delicada cirugía"
+            "Muere Jeremy Leven, guionista de El diario de Noa y director de Don Juan DeMarco",
+            "Ucrania controla sólo el 8 % de Donetsk y el 15 % de Zaporiyia, según el Estado ",
+            "Escándalo por la filtración de un audio en el grupo privado de Fluminense: la cr"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Bienes Personales 2026: qué hacer con los dólares antes de fin de año para pagar"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 86,
-      "aceptadas": 11,
+      "leidas": 82,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 65,
+          "cantidad": 72,
           "ejemplos": [
-            "Encontraron muerta a Romina, la turista argentina de 38 años que había desaparec",
-            "“Hay un cambio”: estas son las razones que levantan el ánimo en la costa atlánti",
-            "Paredes y Merentiel quedaron en medio de una pelea en una panchería en San Martí"
+            "ATE anunció un paro en 24 aeropuertos del país por 15 días",
+            "Estaba con sus hermanos en la casa, entraron a robar y se metió en el armario pa",
+            "Oriana Sabatini se hizo un radical cambio de look e impactó a sus seguidores"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 3,
           "ejemplos": [
-            "Ofrece US$10 millones: un grupo inversor propone reactivar una maderera de Celul",
-            "“Las puertas sí se abren”: tiene 25 años, no heredó un campo y busca que más jóv",
-            "Mariano Balbarrey, de la cerveza en un cuartito a un acuerdo inédito: “Es como c"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Denuncian que tiraron una bomba molotov y prendieron fuego las puertas de la sed"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno busca cambiar la ley de telecomunicaciones y abre la puerta a restri"
+            "El INTA: 70 años de transformaciones",
+            "David Vélez, CEO de Nubank: “Queremos ingresar a otros países de América Latina ",
+            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 1"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Martín Gana, consultor, sobre empresas del agro con dificultades: “Lo llamativo "
+            "Presupuesto universitario: el Gobierno evalúa flexibilizar sus números y se acer"
           ]
         }
       }
@@ -78,16 +72,11 @@
       "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
-            "Encontraron muerta a Romina Soledad Lescano Díaz, la turista desaparecida en El ",
-            "Cuando las Madres denunciaron la traición de Alfredo Astiz"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Alexandria Ocasio-Cortez anunció que competirá por el Senado en EE.UU. en 2028"
+            "La patrulla destructiva de Quirno",
+            "Más turistas, menos gastos",
+            "Diciembre transgresor"
           ]
         }
       }
@@ -98,25 +87,17 @@
       "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 13,
           "ejemplos": [
-            "Causa $Libra: las pruebas pendientes que ponen en discusión el cierre de la inve",
-            "El último fin de semana largo movilizó $399.290 millones y reunió a 1,5 millones",
-            "Una nena de tres años murió ahogada en el río San Antonio"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La Argentina de Milei sigue cayendo en los rankings mundiales sobre libertades c"
+            "La Plaza San Martín se prepara para el encendido del Árbol de Navidad",
+            "ATE anunció medidas de fuerza en aeropuertos entre el 15 y el 31 de diciembre",
+            "Órbita: cómo la borra de café se transforma en objetos de diseño"
           ]
         },
         "otro país": {
-          "cantidad": 4,
+          "cantidad": 1,
           "ejemplos": [
-            "La ONU pidió revisar la sentencia contra el ex presidente Rafael Correa",
-            "Autorizan importar sin arancel 3.700 autos mexicanos, pero el acuerdo sigue fren",
-            "Una campaña navideña busca frenar el abandono animal en España"
+            "El Gobierno redobla sus críticas a Lula Da Silva y reclama poder negociar por af"
           ]
         }
       }
@@ -124,21 +105,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 4,
+      "aceptadas": 11,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 7,
           "ejemplos": [
-            "Secuestraron más de 30 mil dosis de drogas en un operativo desarrollado en Córdo",
-            "Sorprender en un mundo que ya lo vio todo"
+            "Cuáles son los empleos más expuestos a la automatización",
+            "Cooperativas bonaerenses planean 47 parques solares comunitarios",
+            "Con 20 mil trabajadores registrados en Córdoba, la Cámara Cordobesa de Empresas "
           ]
         },
         "muy vieja": {
-          "cantidad": 74,
+          "cantidad": 62,
           "ejemplos": [
+            "Sorprender en un mundo que ya lo vio todo",
             "Las ventas minoristas pyme cayeron 1,2% anual en noviembre",
-            "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA",
-            "YPF congeló el precio de las garrafas y lanza descuentos de 10% a través de su a"
+            "El Senado frenó el pliego del juez Rafecas y seguirá al frente de la causa AFA"
           ]
         }
       }
@@ -146,26 +128,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 18,
           "ejemplos": [
-            "Barcelona venció al Manchester City de Enzo Fernández en un partidazo por la Cha",
-            "Talleres quiere dar el golpe ante Boca: se juega la final de Reserva",
-            "River y Central ya conocen al árbitro de la final: ¿Cómo les fue?"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Autos de México: importarán 3.700 vehículos sin arancel"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Abonos Belgrano 2027: precios, fechas y prioridad de compra"
+            "Córdoba: rescatan a un jinete y su caballo tras caer a un pozo negro",
+            "Córdoba, en \"alerta naranja“: lluvias y tormentas antes de una tarde de sol",
+            "Cinco localidades, con cortes de luz en Córdoba este miércoles"
           ]
         }
       }
@@ -185,22 +155,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 6,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
-            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi",
-            "Jeremías Negro, el arquero de City Bell que atajó 7 penales en un partido y supe",
-            "Cómo se descubrió que un estudiante de la UTN intentó ingresar a miles de correo"
+            "Mercado inmobiliario en Córdoba: la oferta de alquileres creció más del 50% y la",
+            "Encontraron en buen estado de salud a los seis pescadores que estaban desapareci",
+            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi"
           ]
         },
         "muy vieja": {
-          "cantidad": 25,
+          "cantidad": 26,
           "ejemplos": [
-            "DNI para robots: crean en Córdoba un registro para humanoides en Sudamérica",
-            "Bornoroni juega fuerte y lanza su operativo 2027 con Karina Milei y Juez",
-            "Según la intención de voto, el llaryorismo estaría sacando ventaja"
+            "Nuevocentro invertirá US$ 13 millones para ampliar el shopping y busca sumar a H",
+            "El dólar en Córdoba: cuánto cotiza este lunes 7 de diciembre",
+            "Cuánto pesca Llaryora entre los votantes de Milei, el PRO y la UCR"
           ]
         }
       }
