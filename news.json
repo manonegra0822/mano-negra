@@ -1,80 +1,100 @@
 {
-  "actualizado": "2026-12-09T19:52:55-03:00",
+  "actualizado": "2026-12-10T07:53:00-03:00",
   "notas": [
     {
-      "id": "e0c1a640d8",
-      "seccion": "economia",
-      "rel": 57.4,
-      "relevancia": 57.4,
-      "fecha": "2026-12-09T14:15:00-03:00",
-      "hora": "14:15",
-      "titulo": "Promulgan la Reforma de la Carta Orgánica del Banco Central de la República Argentina",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/leyes-y-comentarios/promulgan-la-reforma-de-la-carta-organica-del-banco-central-de-la-republica-argentina/",
-      "acceso": "abierto",
-      "resumen": "Entre otras cuestiones, la norma concentrar su mandato en preservar el valor de la moneda. Prohíbe prestarle al Gobierno nacional, provincias, CABA y municipios y ratifica que las reservas no pueden embargarse, pero autoriza a usar activos externos como garantía en operaciones propias de banca central. Habilita colocar activos externos en depósitos, instrumentos líquidos, oro […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/11/BCRA-jpg.webp",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "Milei promulga la reforma de la carta orgánica del Banco Central en plan de campaña",
-          "url": "https://hoydia.com.ar/politica/milei-promulga-la-reforma-de-la-carta-organica-del-banco-central-en-plan-de-campana/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "22502e697c",
+      "id": "8f3c67c75f",
       "seccion": "economia",
       "rel": 34.0,
       "relevancia": 34.0,
-      "fecha": "2026-12-09T19:50:18-03:00",
-      "hora": "19:50",
-      "titulo": "Milei quitó el cartel de entrada del Banco Central y volvió a polarizar con el kirchnerismo: “Es un cepo a la decadencia”",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/09/javier-milei-quito-el-cartel-de-entrada-del-banco-central-era-el-sindrome-de-la-corrupcion/",
+      "fecha": "2026-12-09T23:41:10-03:00",
+      "hora": "23:41",
+      "titulo": "Milei quitó el cartel de entrada del Banco Central y aprovechó para cargar contra el kirchnerismo",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-quito-el-cartel-de-entrada-del-banco-central-y-aprovecho-para-cargar-contra-el-kirchnerismo/",
       "acceso": "abierto",
-      "resumen": "El Presidente encabezó el acto y eliminó las letras de la Carta Orgánica que había modificado Cristina Fernández durante su segunda presidencia. “Estamos poniendo fin a una etapa que le costó a los argentinos una inflación acumulada de 13 trillones de puntos porcentuales”",
+      "resumen": "Encabezó el acto y eliminó las letras de la Carta Orgánica que había modificado Cristina Fernández durante su segunda presidencia. “Estamos poniendo fin a una etapa que le costó a los argentinos una inflación acumulada de 13 trillones de puntos porcentuales” El presidente Javier Milei encabezó un acto en la sede del Banco Central de […]",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/OGHSNQ5ECBDG7BLINRMZUCYQWA.png?auth=5df69938f7b33848570b280a8958e1b5a5ea053cef095a40d8a8197c16e203fa&smart=true&width=1920&height=1080",
-      "imagen_credito": "Infobae",
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/ZZO3OKXW6ZG5XHFWIRMW425QMU.jpeg?auth=9917c67025b6fda8571220e3c8b14fdb780d4ec7300222a084099a23f7857822&smart=true&width=2560&height=2154",
+      "imagen_credito": "Página/12",
+      "otros": [
+        {
+          "fuente": "Página/12",
+          "titulo": "En vez de cerrar el Banco Central, bajó un cartel",
+          "url": "https://www.pagina12.com.ar/2026/12/10/en-vez-de-cerrar-el-banco-central-bajo-un-cartel/"
+        },
+        {
+          "fuente": "Infobae",
+          "titulo": "Milei quitó el cartel de entrada del Banco Central y volvió a polarizar con el kirchnerismo: “Es un cepo a la decadencia”",
+          "url": "https://www.infobae.com/politica/2026/12/09/javier-milei-quito-el-cartel-de-entrada-del-banco-central-era-el-sindrome-de-la-corrupcion/"
+        },
+        {
+          "fuente": "Infobae",
+          "titulo": "Así fue el momento en el que Javier Milei y su gabinete quitaron el cartel de entrada del Banco Central: el eufórico festejo",
+          "url": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.034,
+        "x1": 0.189,
+        "y0": 0.214,
+        "y1": 0.422
+      }
+    },
+    {
+      "id": "c6dce357d9",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-10T07:17:26-03:00",
+      "hora": "07:17",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este jueves 10 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-jueves-10-de-diciembre-aDOzm5J7W4EF",
+      "acceso": "abierto",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.650 y cotiza a $1.600 para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/413b1c16ec53-0.webp",
+      "imagen_credito": "Perfil",
       "otros": [
         {
           "fuente": "La Nación",
-          "titulo": "Milei quitó la placa del ingreso al BCRA y apuntó contra el kirchnerismo: “Le ponemos un cepo a la decadencia”",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-encabeza-un-acto-para-celebrar-la-reforma-de-la-carta-organica-del-bcra-nid09122026/"
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 10 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid10122026/"
         }
       ],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "c09f94b5d5",
-      "seccion": "economia",
+      "id": "5c714bb8a0",
+      "seccion": "argentina",
       "rel": 33.9,
       "relevancia": 33.9,
-      "fecha": "2026-12-09T18:07:42-03:00",
-      "hora": "18:07",
-      "titulo": "La UCA define una respuesta a las críticas de Milei a Salvia y la medición de la pobreza",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/la-uca-define-una-respuesta-a-las-criticas-de-milei-a-salvia-y-la-medicion-de-la-pobreza/",
-      "acceso": "abierto",
-      "resumen": "El Consejo Superior de la universidad se reúne este viernes para fijar postura sobre el director del Observatorio de la Deuda Social, cuestionado por el jefe de Estado. Su informe estimó la pobreza urbana en el 43,4% de la población.",
+      "fecha": "2026-12-10T04:10:22-03:00",
+      "hora": "04:10",
+      "titulo": "Javier Milei volvió a cuestionar a Salvia y a la UCA por el informe de la medición de la pobreza",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-volvio-a-cuestionar-a-salvia-y-a-la-iglesia-por-el-informe-de-la-medicion-de-la-pobreza-nid10122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente dijo en su cuenta de X que el estudio realizado por la casa de estudios tiene “precariedad técnica”",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/JJ74PZZAJJGIVDTDSUFKB4OQQU.jpg?auth=77c6821cdcf0412e711848f8a659aedad90d916abb58416b2a0f4a3821696841&smart=true&width=1920&height=1078",
-      "imagen_credito": "Infobae",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/HVNLLDMZQZBMNO42UVWMMD73X4.jpg?auth=8b3cc235d346b6799ed3904ae5694d67dc2df282dfe4546bd922dc31f644b3d3&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [
         {
-          "fuente": "Infobae",
-          "titulo": "Milei saludó a militantes antes del acto en el BCRA y volvió a criticar la medición de pobreza de la UCA: “Salvia no puede justificar los números que tiene”",
-          "url": "https://www.infobae.com/politica/2026/12/09/milei-salio-de-casa-rosada-a-saludar-a-los-militantes-y-celebro-la-reforma-del-banco-central-se-acabo-la-estafa-de-los-politicos/"
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "La UCA define una respuesta a las críticas de Milei a Salvia y la medición de la pobreza",
+          "url": "https://hoydia.com.ar/politica/la-uca-define-una-respuesta-a-las-criticas-de-milei-a-salvia-y-la-medicion-de-la-pobreza/"
         }
       ],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.336,
+        "x1": 0.71,
+        "y0": 0.232,
+        "y1": 0.794
+      }
     },
     {
       "id": "89bdb36aa3",
@@ -98,7 +118,7 @@
           "url": "https://www.lanacion.com.ar/politica/milei-hablo-en-casa-rosada-antes-del-acto-en-el-bcra-hoy-se-cierra-el-grifo-fiscal-nid09122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.191,
         "x1": 0.419,
@@ -109,8 +129,8 @@
     {
       "id": "d5c0631766",
       "seccion": "cordoba",
-      "rel": 33.5,
-      "relevancia": 33.5,
+      "rel": 31.5,
+      "relevancia": 31.5,
       "fecha": "2026-12-09T19:49:10-03:00",
       "hora": "19:49",
       "titulo": "Ley Fede: aprobaron la capacitación obligatoria sobre autismo",
@@ -128,7 +148,7 @@
           "url": "https://www.perfil.com/cordoba/cordoba-aprobo-la-ley-fede-a-quienes-alcanza-la-capacitacion-obligatoria-en-autismo-aPBu67m7tX29"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 0.977,
@@ -137,29 +157,28 @@
       }
     },
     {
-      "id": "a0820d2431",
-      "seccion": "cordoba",
-      "rel": 33.5,
-      "relevancia": 33.5,
-      "fecha": "2026-12-09T07:25:25-03:00",
-      "hora": "07:25",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 9 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-lunes-7-de-diciembre-a4D1D7F7ZtfS",
-      "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.645 y cotiza a $1.595 para la compra. Leer más",
+      "id": "4cd1916221",
+      "seccion": "economia",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-10T07:36:46-03:00",
+      "hora": "07:36",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Le ponemos un cepo a la decadencia”, dijo el mandatario durante el acto en el BCRA",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-le-ponemos-un-cepo-a-la-decadencia-dijo-el-mandatario-durante-el-nid10122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/f7ac588519b7-dolares-2318780.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 9 de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid09122026/"
-        }
-      ],
+      "imagen": "https://resizer.glanacion.com/resizer/v2/7AC6VDAXIRBM3LPGQODDNUISWU.jpg?auth=e244c6f4f3992d75abe372bde02265b66194321102fb3f6a47c52b22d3922ca5&smart=true&width=2000&height=1334",
+      "imagen_credito": "La Nación",
+      "otros": [],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.304,
+        "x1": 0.493,
+        "y0": 0.526,
+        "y1": 0.809
+      }
     },
     {
       "id": "95bdfbbcc2",
@@ -177,7 +196,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/H4Y34YP2EFDLZMX27UGNVYRIYY.jpg?auth=d6651845465e9c8ca685454c7d1c74c993f8e8f71752b5d17517d3680a05ee78&smart=true&width=1200&height=800",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.403,
         "x1": 0.636,
@@ -201,8 +220,32 @@
       "imagen": "https://www.infobae.com/resizer/v2/UC7IVQNC5REIRMME5HBAFDISYE.jpeg?auth=c855af0fef06a8477624852fa5934db221067ecfbe13a098fd48ad74ec60d12d&smart=true&width=1536&height=1023",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
+    },
+    {
+      "id": "c28514e972",
+      "seccion": "cordoba",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-10T07:33:02-03:00",
+      "hora": "07:33",
+      "titulo": "Consumo en rojo en Córdoba: cerraron 334 comercios en los últimos tres meses y las ventas de alimentos cayeron 8,5%",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/consumo-en-rojo-en-cordoba-cerraron-334-comercios-en-los-ultimos-tres-meses-y-las-ventas-de-alimentos-cayeron-85-a38Ys0O4O2wi",
+      "acceso": "abierto",
+      "resumen": "De acuerdo con el relevamiento del IETSE, los precios subieron 1,91% en noviembre y acumulan 28,7% en 2026, con una Canasta Básica Total de $2.154.892. El 58,5% de las familias cordobesas no logró cubrir plenamente sus necesidades alimentarias y cuatro de cada diez adultos redujeron porciones. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/a97ae7f76fa8-images-2.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.54,
+        "x1": 0.723,
+        "y0": 0.006,
+        "y1": 0.309
+      }
     },
     {
       "id": "66909b4be9",
@@ -220,36 +263,12 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/7EEAMAPWSJCWNOXZ33Y256CKJQ.JPG?auth=0f38146aa23476794d0f661a2514116a4bf2fadf14c555385262f7f0b2e991bc&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.436,
         "x1": 0.941,
         "y0": 0.058,
         "y1": 0.89
-      }
-    },
-    {
-      "id": "5a8dcc9804",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-09T19:20:00-03:00",
-      "hora": "19:20",
-      "titulo": "Javier Milei y sus medidas, en vivo: el Presidente calificó la medición de la UCA sobre la pobreza de “precaria” y “poco seria”",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-que-la-medicion-de-la-pobreza-de-la-uca-es-un-nid09122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/FAKHHSH5WNAXNIVQTORKSOOXUM.JPG?auth=f420ac09e4ab86dca1bf7174f419e5d55468df624538aa59e57c5870a4478f48&smart=true&width=1970&height=1314",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.293,
-        "x1": 0.657,
-        "y0": 0.234,
-        "y1": 0.781
       }
     },
     {
@@ -268,51 +287,13 @@
       "imagen": "https://www.infobae.com/resizer/v2/LJEOCRVUEZEDXITSVSQF2CYCNU.jpg?auth=1498c2c2b5cb5fc5748b512c8fc7552ba808a4ffda352af9ecf13fa1e2124bf6&smart=true&width=1920&height=1080",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.734,
         "x1": 0.871,
         "y0": 0.327,
         "y1": 0.549
       }
-    },
-    {
-      "id": "8f423fdc16",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-09T19:15:09-03:00",
-      "hora": "19:15",
-      "titulo": "Milei hizo un show bochornoso en el BCRA y arrancó las letras de la vieja Carta Orgánica",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/09/milei-hizo-un-show-bochornoso-en-el-bcra-y-arranco-las-letras-de-la-vieja-carta-organica/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente retiró letra por letra la inscripción que establecía entre las funciones del Banco Central promover el empleo, el desarrollo económico y la equidad social. Lo celebró a los saltos junto a Luis Caputo, Federico Sturzenegger y Santiago Bausili.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/DIVNULQD4BBKNMXW227IMCQ764.jpg?auth=7e6801602af6d46bfc567c2a2d0dc4609a431d7a04d991eaba6bf8d4d533b4c0&smart=true&width=1518&height=1012",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "c0214b2581",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-09T19:13:52-03:00",
-      "hora": "19:13",
-      "titulo": "Así fue el momento en el que Javier Milei y su gabinete quitaron el cartel de entrada del Banco Central: el eufórico festejo",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/09/asi-fue-el-momento-en-el-que-javier-milei-y-su-gabinete-quitaron-el-cartel-de-entrada-del-banco-central-el-euforico-festejo/",
-      "acceso": "abierto",
-      "resumen": "Bajo una intensa tormenta, el Presidente aseguró que la modificación de la Carta Orgánica pone fin a “una estafa de 91 años” que generó una inflación acumulada de casi 13 trillones de puntos porcentuales. Luis Caputo, Federico Sturzenegger y Santiago Bausili lo acompañaron en la celebración",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/OGHSNQ5ECBDG7BLINRMZUCYQWA.png?auth=5df69938f7b33848570b280a8958e1b5a5ea053cef095a40d8a8197c16e203fa&smart=true&width=1920&height=1080",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "346db4c782",
@@ -330,7 +311,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Emiliano-Yacobitti-e1796854807282-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.307,
         "x1": 0.615,
@@ -354,7 +335,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/L7G2LDSIAVHFTCCIB2TUYAKNZI.jpg?auth=723494c89ea5cc18866bd4c84a601e417977e22efe9dc2b566de157f1486c9e7&smart=true&width=2547&height=1432",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -373,38 +354,8 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/EmprendeMas-Principal-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "4c8ff75ae2",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-08T20:21:29-03:00",
-      "hora": "20:21",
-      "titulo": "Milei habló de una recompra de deuda: “Con US$30.000 millones desaparecería el riesgo país”",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/milei-recompra-deuda-riesgo-pais/",
-      "acceso": "abierto",
-      "resumen": "El Presidente planteó que el Gobierno podría rescatar bonos si sus precios caen lo suficiente. Economía negocia garantías con organismos internacionales para conseguir financiamiento a menor tasa.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-hablo-de-una-recompra-de-deuda-Con-US_30.000-millones-desapareceria-el-riesgo-pais-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [
-        {
-          "fuente": "Infobae",
-          "titulo": "Qué es una recompra de deuda, cuántos dólares necesitaría y cómo es que puede bajar al riesgo país",
-          "url": "https://www.infobae.com/economia/2026/12/08/que-es-una-recompra-de-deuda-cuantos-dolares-necesitaria-y-como-es-que-puede-bajar-al-riesgo-pais/"
-        }
-      ],
       "dia": 1,
-      "rostros": {
-        "x0": 0.41,
-        "x1": 0.631,
-        "y0": 0.118,
-        "y1": 0.451
-      }
+      "rostros": null
     },
     {
       "id": "b6b5a2d9af",
@@ -422,7 +373,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/AUTCNB3S5VGXRKPOHDMBDO2U34.jpg?auth=aa007f1fb929dbee6fa3d657298b6fc6611809e0e474a3991012b63b172e310b&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -441,7 +392,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/XEJEDW2FBNGGFFW5IYYJXE76C4.jpg?auth=949421d055602a32ce18dca0cbb993e45848172cd1f564d3cea1f55d2b07ff18&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.093,
         "x1": 0.954,
@@ -465,7 +416,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/Z5RMGAROEZHZTJVKKT5NYBD54I.JPG?auth=5c925211193be16b8d76458568d08345264ea0c0349b1a96dcc88ac37676a8bd&smart=true&width=2000&height=1334",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -484,7 +435,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/R3OD2IOP6JAQPBNZJQOO32JT2M.jpeg?auth=cbbe8f0d5db06ee412b75d59822fa6210552359bf5a6ec136b24911d46f0c43d&smart=true&width=640&height=428",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -503,7 +454,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/VWKJVM4SZRCEFOAHDECRUSIDV4.jpg?auth=3cd1965e3824aada9374e844555f8fdcfedce879599a8840727d38949786c4c9&smart=true&width=960&height=640",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -528,60 +479,12 @@
           "url": "https://www.pagina12.com.ar/2026/12/08/tres-anos-de-milei-los-10-peores-indicadores-que-dejo-su-plan-economico/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.42,
         "x1": 0.637,
         "y0": 0.695,
         "y1": 1.0
-      }
-    },
-    {
-      "id": "1cd8603200",
-      "seccion": "cordoba",
-      "rel": 21.6,
-      "relevancia": 21.6,
-      "fecha": "2026-12-09T17:19:33-03:00",
-      "hora": "17:19",
-      "titulo": "El impacto económico del conflicto entre Milei y Lula",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/el-impacto-economico-del-conflicto-entre-milei-y-lula_a6b19b72baf7af01c6c769c8e",
-      "acceso": "abierto",
-      "resumen": "El conflicto político y comercial entre Javier Milei y Luiz Inácio Lula da Silva trasciende lo diplomático y amenaza directamente el esquema aduanero.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b19b78baf7af01c6c769ed4/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.346,
-        "x1": 0.48,
-        "y0": 0.159,
-        "y1": 0.376
-      }
-    },
-    {
-      "id": "b4aa4d43d9",
-      "seccion": "cordoba",
-      "rel": 21.6,
-      "relevancia": 21.6,
-      "fecha": "2026-12-09T17:12:24-03:00",
-      "hora": "17:12",
-      "titulo": "Adopción en Argentina: el Gobierno lanzó un plan nacional para digitalizar trámites y agilizar los registros",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/leyes-y-comentarios/adopcion-en-argentina-el-gobierno-lanzo-un-plan-nacional-para-digitalizar-tramites-y-agilizar-los-registros/",
-      "acceso": "abierto",
-      "resumen": "Ante una crisis estructural en el sistema de adopción argentino —donde apenas existen 1.000 legajos de aspirantes disponibles frente a 21.000 niños, niñas y adolescentes institucionalizados—, el Ministerio de Justicia oficializó la creación del Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos. La norma dispone una simplificación de […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/DH-Dia-Mundial-Adopcion.jpg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.794,
-        "x1": 0.941,
-        "y0": 0.436,
-        "y1": 0.657
       }
     },
     {
@@ -600,7 +503,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/GFVHRA3NZNDVPDZWMP5YLJ66NQ.jpeg?auth=9d2a4e769ec6ce324534968ff7ea92a06710dc65caaa9466fdfe926bee3b7f15&smart=true&width=999&height=749",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.224,
         "x1": 0.634,
@@ -624,12 +527,36 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/OHT2GODF3VEQDND2RPJWM2VWC4.jpg?auth=6e69f1c5dd923afc832911465ccbf6b5298d8c150a2a051387e66796def44701&smart=true&width=3000&height=2000",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.476,
         "x1": 0.676,
         "y0": 0.247,
         "y1": 0.547
+      }
+    },
+    {
+      "id": "a7fa37fbb0",
+      "seccion": "economia",
+      "rel": 21.5,
+      "relevancia": 21.5,
+      "fecha": "2026-12-10T05:02:00-03:00",
+      "hora": "05:02",
+      "titulo": "Las acciones argentinas en Wall Street pierden hasta el 60% de su valor en 2026",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/negocios/las-acciones-argentinas-en-wall-street-pierden-hasta-el-60-de-su-valor-en-2026/",
+      "acceso": "abierto",
+      "resumen": "El balance de las acciones de empresas argentinas que cotizan en Wall Street bajo la modalidad de ADR (American Depositary Receipts) arroja un saldo marcadamente negativo en 2026. A tres semanas de concluir el año, varios papeles acumulan caídas de hasta casi el 60%, en un escenario que contrasta con las expectativas de comienzos de […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2022/07/Wall-Street.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.284,
+        "x1": 0.434,
+        "y0": 0.355,
+        "y1": 0.599
       }
     },
     {
@@ -648,7 +575,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/6LOSZLY7XZAYFPQ55XAENUPRAQ.jfif?auth=08a55268ae4e3411f90fec1abb64d81ee631d0b936dd73dd344c6153fc48991f&smart=true&width=894&height=596",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.084,
         "x1": 0.991,
@@ -657,143 +584,76 @@
       }
     },
     {
-      "id": "c7516f1ed3",
-      "seccion": "cordoba",
-      "rel": 21.4,
-      "relevancia": 21.4,
-      "fecha": "2026-12-09T16:27:15-03:00",
-      "hora": "16:27",
-      "titulo": "La Legislatura de Córdoba debate el Presupuesto 2027",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/la-legislatura-de-cordoba-debate-el-presupuesto-2027_a6b19a9efaf7af01c6c761a7a",
-      "acceso": "abierto",
-      "resumen": "El proyecto contempla bajas en el impuesto inmobiliario, el impuesto automotor y el impuesto sobre los ingresos brutos, entre otros puntos de la planificación económica provincial.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b19aa98af7af01c6c76214b/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "La Legislatura debate este miércoles el Presupuesto 2027, con rebajas de impuestos",
-          "url": "https://hoydia.com.ar/politica/cordoba/la-legislatura-debate-este-miercoles-el-presupuesto-2027-con-rebajas-de-impuestos/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "88820dcd8c",
-      "seccion": "economia",
-      "rel": 21.0,
-      "relevancia": 21.0,
-      "fecha": "2026-12-09T01:53:27-03:00",
-      "hora": "01:53",
-      "titulo": "La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/la-iglesia-prepara-una-respuesta-a-la-ofensiva-de-milei-contra-el-indice-de-pobreza-de-la-uca-nid08122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Consejo Superior de la universidad analizará el viernes los cuestionamientos del Gobierno y los ataques al sociólogo e investigador Agustín Salvia, director del Observatorio de la Deuda Social Argentina; los obispos esperarán ese pronunciamiento",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7MBI4IKBWRF2XOPXJHONZNZ6RA.jpg?auth=30406a538848413420e76cf7fe8870e8b3917d0073f5780b25eae7feaaac87f8&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.24,
-        "x1": 0.686,
-        "y0": 0.039,
-        "y1": 0.665
-      }
-    },
-    {
-      "id": "886b766a0f",
+      "id": "116d0df256",
       "seccion": "argentina",
       "rel": 21.0,
       "relevancia": 21.0,
-      "fecha": "2026-12-09T01:45:39-03:00",
-      "hora": "01:45",
-      "titulo": "Cristina Kirchner salió al balcón de San José 1111 para saludar a la militancia y mostró la tobillera electrónica",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/cristina-kirchner-salio-al-balcon-de-san-jose-1111-para-saludar-a-la-militancia-y-mostro-la-nid08122026/",
+      "fecha": "2026-12-10T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Milei cree que la Iglesia lo opera con la pobreza",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/10/milei-cree-que-la-iglesia-lo-opera-con-la-pobreza/",
       "acceso": "suscripcion",
-      "resumen": "La exmandataria se mostró efusiva al saludar a sus seguidores donde cumple su prisión domiciliaria",
+      "resumen": "Especulan con ideólogos que aceleran la crítica e influyen en Salvia. Le apuntan al Arzobispo García Cuerva. La casa de estudios salió a agradecerle a Lavagna el apoyo y el firmante más importante de la carta que filtró el Gobierno…",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/P6RD3BV5XZFHVAZ5YCAEF7Z3XA.jpg?auth=98a509612f26abfa008b87660f08ff2d8098325634b92d7e106b0f825259a4f4&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GUYGKZJVGMYTMNRVMQ3TIYJSGY.jpg?auth=7328745cea19f921325af2960138aaadc1b67e46e78f7e24069cd3b039efcd66&smart=true&width=838&height=558",
+      "imagen_credito": "Página/12",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "La Iglesia prepara una respuesta a la ofensiva de Milei contra el índice de pobreza de la UCA",
+          "url": "https://www.lanacion.com.ar/politica/la-iglesia-prepara-una-respuesta-a-la-ofensiva-de-milei-contra-el-indice-de-pobreza-de-la-uca-nid08122026/"
+        }
+      ],
       "dia": 0,
       "rostros": {
-        "x0": 0.083,
-        "x1": 0.31,
-        "y0": 0.052,
-        "y1": 0.393
+        "x0": 0.334,
+        "x1": 0.723,
+        "y0": 0.144,
+        "y1": 0.727
       }
     },
     {
-      "id": "70700cfe88",
-      "seccion": "economia",
+      "id": "c5fd1e46dc",
+      "seccion": "cordoba",
       "rel": 20.8,
       "relevancia": 20.8,
-      "fecha": "2026-12-09T12:49:00-03:00",
-      "hora": "12:49",
-      "titulo": "El Gobierno prepara el terreno para enfrentar la última licitación de deuda del año",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/el-gobierno-prepara-el-terreno-para-enfrentar-la-ultima-licitacion-de-deuda-del-ano/",
+      "fecha": "2026-12-10T00:45:33-03:00",
+      "hora": "00:45",
+      "titulo": "\"Aliada\" del PJ agitó el tablero político y encendió las alarmas opositoras por una reforma electoral",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/aliada-del-pj-agito-el-tablero-politico-y-encendio-las-alarmas-opositoras-por-una-reforma-electoral-aPbeC1I2tZNH",
       "acceso": "abierto",
-      "resumen": "La Secretaría de Finanzas, a cargo de Federico Furiase, tendrá que presentar el menú de los instrumentos con los que prevé renovar vencimientos por aproximadamente $15 billones. En él se ofrecerán letras y bonos capitalizables en pesos y vinculados al dólar. Se trata de la última licitación de deuda que afrontará el Gobierno durante el […]",
+      "resumen": "El proyecto de Graciela Bisotto encendió las alarmas opositoras por una eventual reforma electoral antes de fin de año. Gvozdenovich amenaza con sanciones partidarias, mientras radicales, juecistas y el PRO anticipan su rechazo. El peronismo niega estar detrás de la iniciativa, pero deja abierta la discusión. Leer más",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/12/Ministerio-de-Economia.jpg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/16c93048e774-sesion-n2158.webp",
+      "imagen_credito": "Perfil",
       "otros": [],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "1356cbfc26",
+      "id": "dc58481d40",
       "seccion": "cordoba",
-      "rel": 20.7,
-      "relevancia": 20.7,
-      "fecha": "2026-12-09T11:58:30-03:00",
-      "hora": "11:58",
-      "titulo": "¿Reforma del Código Electoral en Córdoba?: las sospechas y los reclamos de la oposición",
+      "rel": 20.5,
+      "relevancia": 20.5,
+      "fecha": "2026-12-09T22:41:08-03:00",
+      "hora": "22:41",
+      "titulo": "Llaryora consiguió gobernabilidad con la UCR, pero la oposición cuestionó el modelo de gasto y la deuda",
       "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/reforma-del-codigo-electoral-en-cordoba-las-sospechas-y-los-reclamos-de-la-oposicion-amRrk5z3qsiZ",
+      "url": "https://www.perfil.com/cordoba/llaryora-consiguio-gobernabilidad-con-la-ucr-pero-la-oposicion-cuestiono-el-modelo-de-gasto-y-la-deuda-a4KSb0t10gv9",
       "acceso": "abierto",
-      "resumen": "Entre los cambios en estudio figura el recorte del plazo para convocar a elecciones. Desde la oposición, la legisladora radical Brenda Austin y la presidenta del Frente Renovador en Córdoba, Tania Kyshakevych, advierten que se busca \"cambiar las reglas\". Leer más",
+      "resumen": "El apoyo en general de la UCR no desactivó la disputa por el modelo económico de Llaryora. Mientras el PJ reivindicó el alivio fiscal, el equilibrio de las cuentas públicas y la inversión social, la oposición cuestionó el endeudamiento, el tamaño del Estado y el alcance real de los anuncios tributarios. Leer más",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/081d26c64fd2-branda-y-tania.webp",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/adb4918da04e-img20261209220244.webp",
       "imagen_credito": "Perfil",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
-        "x0": 0.136,
-        "x1": 0.871,
-        "y0": 0.087,
-        "y1": 0.633
-      }
-    },
-    {
-      "id": "75fa6dc029",
-      "seccion": "economia",
-      "rel": 20.7,
-      "relevancia": 20.7,
-      "fecha": "2026-12-09T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "El drama no es la UCA, es el INDEC intervenido",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/08/el-drama-no-es-la-uca-es-el-indec-intervenido/",
-      "acceso": "suscripcion",
-      "resumen": "Desde inicios del 2025 Hacienda controló, por orden presidencial, el freno a la actualización del índice de inflación, que llevó a la renuncia de Lavagna, quien en estas horas salió a cruzar a Milei por criticar a la UCA.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GE3DQZTBMUYTMMBVMRSDSODFGA.jpg?auth=d914a4aaf3a37eebd30a779b4433e7180869c8dcc9438691f8d31d987db88a5d&smart=true&width=2058&height=1367",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.331,
-        "x1": 0.604,
-        "y0": 0.074,
-        "y1": 0.485
+        "x0": 0.474,
+        "x1": 0.634,
+        "y0": 0.792,
+        "y1": 1.0
       }
     },
     {
@@ -812,94 +672,89 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6a93032d5f1c6e5aef933054/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "6c5cbff229",
+      "id": "18cd8d26e8",
       "seccion": "economia",
       "rel": 20.3,
       "relevancia": 20.3,
-      "fecha": "2026-12-09T09:49:00-03:00",
-      "hora": "09:49",
-      "titulo": "Lula se diferencia más de Milei: implementa un ajuste fiscal, pero grava a los grandes capitales",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/lula-se-diferencia-mas-de-milei-implementa-un-ajuste-fiscal-pero-grava-a-los-grandes-capitales/",
+      "fecha": "2026-12-09T21:27:54-03:00",
+      "hora": "21:27",
+      "titulo": "Los precios de Nissan en Argentina bajan hasta 11 millones",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba-motor/los-precios-de-nissan-en-argentina-bajan-hasta-11-millones_a6b19ee61af7af01c6c78ba11",
       "acceso": "abierto",
-      "resumen": "El mandatario brasileño busca reducir el déficit de las cuentas públicas con impuestos a las multinacionales tecnológicas y a los bancos, entre otros",
+      "resumen": "Tras asumir la representación de Nissan en Argentina, Grupo Simpa reestructuró la gama con rebajas de hasta 11 millones de pesos y un sincericidio comercial.",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/08/04082026-lula-y-milei-2297859.jpg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b19f10baf7af01c6c78cd91/720.jpeg",
+      "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "3a12d3931c",
+      "id": "806f185022",
       "seccion": "cordoba",
-      "rel": 20.3,
-      "relevancia": 20.3,
-      "fecha": "2026-12-09T09:43:00-03:00",
-      "hora": "09:43",
-      "titulo": "Bajo el gobierno de Milei, la Argentina desciende en un ranking que mide las libertades cívicas",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/bajo-el-gobierno-de-milei-la-argentina-desciende-en-un-ranking-que-mide-las-libertades-civicas/",
-      "acceso": "abierto",
-      "resumen": "La Argentina retrocedió de 59 a 51 puntos en el índice de CIVICUS Monitor y se mantuvo en la categoría de espacio cívico Obstruido. Según el informe, el 88,9% de los incidentes relevados fueron atribuidos a agentes del Estado. Bajo el gobierno de Milei, la Argentina desciende en un ranking que mide las libertades cívicasVaya […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/JUBILADO.webp",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "2b334e468f",
-      "seccion": "economia",
-      "rel": 20.1,
-      "relevancia": 20.1,
-      "fecha": "2026-12-09T08:30:27-03:00",
-      "hora": "08:30",
-      "titulo": "Jubilaciones: cuánto se cobraría hoy con las fórmulas de Macri, Fernández y Milei",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/jubilaciones-cuanto-se-cobraria-hoy-con-las-formulas-de-macri-fernandez-y-milei-an1XR8w9uNhD",
-      "acceso": "abierto",
-      "resumen": "Un estudio de Focus Market simuló la evolución de los haberes mínimos desde 2018 y encontró diferencias superiores a los $200.000 entre los distintos mecanismos de movilidad. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/93f63c79173d-0.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.153,
-        "x1": 0.321,
-        "y0": 0.068,
-        "y1": 0.346
-      }
-    },
-    {
-      "id": "03ed78d1aa",
-      "seccion": "cordoba",
-      "rel": 20.1,
-      "relevancia": 20.1,
-      "fecha": "2026-12-08T20:19:17-03:00",
-      "hora": "20:19",
-      "titulo": "Caputo salió en defensa de Milei y cuestionó al periodismo tras sus ataques a la prensa",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-09T21:11:35-03:00",
+      "hora": "21:11",
+      "titulo": "El Senado reanuda el debate del acuerdo comercial entre Argentina y Estados Unidos",
       "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/caputo-milei-ataque-prensa/",
+      "url": "https://hoydia.com.ar/politica/nacional/el-senado-reanuda-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/",
       "acceso": "abierto",
-      "resumen": "El ministro respondió a las críticas del periodista de CNN Andrés Oppenheimer y sostuvo que los medios buscan formar opinión en lugar de informar.",
+      "resumen": "La comisión de Relaciones Exteriores se reunirá a las 17 y si la Libertad Avanza logra dictamen se incluirá en el temario de la sesión del 17 de diciembre.",
       "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Caputo-salio-en-defensa-de-Milei-y-cuestiono-al-periodismo-tras-sus-ataques-a-la-prensa-optimized.jpeg",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/08/El-Bloque-de-La-Libertad-Avanza-en-el-Senado-expreso-su-respaldo-total-a-Francisco-Paoltroni-1-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "ace5a73860",
+      "seccion": "cordoba",
+      "rel": 20.1,
+      "relevancia": 20.1,
+      "fecha": "2026-12-09T20:32:33-03:00",
+      "hora": "20:32",
+      "titulo": "Milei encabezó el acto de reforma del BCRA y clamó: “Carta Orgánica kirchnerista, ¡afuera!”",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/milei-encabezo-el-acto-de-reforma-del-bcra-y-clamo-carta-organica-kirchnerista-afuera/",
+      "acceso": "abierto",
+      "resumen": "“Estamos poniendo fin a una estafa de 91 años que costó una inflación de casi 13 trillones de puntos\", aseveró el jefe de Estado.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-banco-central-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
       "dia": 1,
       "rostros": {
-        "x0": 0.399,
-        "x1": 0.669,
-        "y0": 0.2,
-        "y1": 0.588
+        "x0": 0.443,
+        "x1": 0.776,
+        "y0": 0.209,
+        "y1": 0.555
       }
+    },
+    {
+      "id": "8f423fdc16",
+      "seccion": "economia",
+      "rel": 19.9,
+      "relevancia": 19.9,
+      "fecha": "2026-12-09T19:15:09-03:00",
+      "hora": "19:15",
+      "titulo": "Milei hizo un show bochornoso en el BCRA y arrancó las letras de la vieja Carta Orgánica",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/09/milei-hizo-un-show-bochornoso-en-el-bcra-y-arranco-las-letras-de-la-vieja-carta-organica/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente retiró letra por letra la inscripción que establecía entre las funciones del Banco Central promover el empleo, el desarrollo económico y la equidad social. Lo celebró a los saltos junto a Luis Caputo, Federico Sturzenegger y Santiago Bausili.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/PD3M7ZY5NFB7ZMUU7NIPB27TDI.jpg?auth=c44393058614ccdeedee457f521ce3417fed6fcbaa112168902735973eda0685&smart=true&width=3827&height=2551",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
     },
     {
       "id": "9fa79fc48f",
@@ -917,12 +772,160 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Jubilados-marcha-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.017,
         "x1": 0.147,
         "y0": 0.497,
         "y1": 0.684
+      }
+    },
+    {
+      "id": "b37a30bf03",
+      "seccion": "cordoba",
+      "rel": 19.7,
+      "relevancia": 19.7,
+      "fecha": "2026-12-10T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "La Municipalidad destrabó finalmente el proyecto de Bugliotti, ahora para crear un centro comercial en el ex Orfeo",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/la-municipalidad-destrabo-finalmente-el-proyecto-de-bugliotti-ahora-para-crear-un-centro-comercial-en-el-ex-orfeo/",
+      "acceso": "abierto",
+      "resumen": "Envió al Concejo Deliberante una iniciativa que habilita los diferentes cambios solicitados por el empresario. Como el texto difiere del original que ya había sido aprobado por el cuerpo deliberativo, el proyecto que ayer fue abordado en comisión pasó para su eventual aval para la semana próxima. La idea del empresario es desarrollar un shopping […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-09-at-23.34.27.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "1cd8603200",
+      "seccion": "cordoba",
+      "rel": 19.6,
+      "relevancia": 19.6,
+      "fecha": "2026-12-09T17:19:33-03:00",
+      "hora": "17:19",
+      "titulo": "El impacto económico del conflicto entre Milei y Lula",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/el-impacto-economico-del-conflicto-entre-milei-y-lula_a6b19b72baf7af01c6c769c8e",
+      "acceso": "abierto",
+      "resumen": "El conflicto político y comercial entre Javier Milei y Luiz Inácio Lula da Silva trasciende lo diplomático y amenaza directamente el esquema aduanero.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b19b78baf7af01c6c769ed4/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.346,
+        "x1": 0.48,
+        "y0": 0.159,
+        "y1": 0.376
+      }
+    },
+    {
+      "id": "b4aa4d43d9",
+      "seccion": "cordoba",
+      "rel": 19.6,
+      "relevancia": 19.6,
+      "fecha": "2026-12-09T17:12:24-03:00",
+      "hora": "17:12",
+      "titulo": "Adopción en Argentina: el Gobierno lanzó un plan nacional para digitalizar trámites y agilizar los registros",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/leyes-y-comentarios/adopcion-en-argentina-el-gobierno-lanzo-un-plan-nacional-para-digitalizar-tramites-y-agilizar-los-registros/",
+      "acceso": "abierto",
+      "resumen": "Ante una crisis estructural en el sistema de adopción argentino —donde apenas existen 1.000 legajos de aspirantes disponibles frente a 21.000 niños, niñas y adolescentes institucionalizados—, el Ministerio de Justicia oficializó la creación del Plan Nacional de Fortalecimiento Estratégico del Sistema Registral de Aspirantes a Guarda con Fines Adoptivos. La norma dispone una simplificación de […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/DH-Dia-Mundial-Adopcion.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.794,
+        "x1": 0.941,
+        "y0": 0.436,
+        "y1": 0.657
+      }
+    },
+    {
+      "id": "c7516f1ed3",
+      "seccion": "cordoba",
+      "rel": 19.4,
+      "relevancia": 19.4,
+      "fecha": "2026-12-09T16:27:15-03:00",
+      "hora": "16:27",
+      "titulo": "La Legislatura de Córdoba debate el Presupuesto 2027",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/la-legislatura-de-cordoba-debate-el-presupuesto-2027_a6b19a9efaf7af01c6c761a7a",
+      "acceso": "abierto",
+      "resumen": "El proyecto contempla bajas en el impuesto inmobiliario, el impuesto automotor y el impuesto sobre los ingresos brutos, entre otros puntos de la planificación económica provincial.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b19aa98af7af01c6c76214b/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "e0c1a640d8",
+      "seccion": "economia",
+      "rel": 19.1,
+      "relevancia": 19.1,
+      "fecha": "2026-12-09T14:15:00-03:00",
+      "hora": "14:15",
+      "titulo": "Promulgan la Reforma de la Carta Orgánica del Banco Central de la República Argentina",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/leyes-y-comentarios/promulgan-la-reforma-de-la-carta-organica-del-banco-central-de-la-republica-argentina/",
+      "acceso": "abierto",
+      "resumen": "Entre otras cuestiones, la norma concentrar su mandato en preservar el valor de la moneda. Prohíbe prestarle al Gobierno nacional, provincias, CABA y municipios y ratifica que las reservas no pueden embargarse, pero autoriza a usar activos externos como garantía en operaciones propias de banca central. Habilita colocar activos externos en depósitos, instrumentos líquidos, oro […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/11/BCRA-jpg.webp",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "70700cfe88",
+      "seccion": "economia",
+      "rel": 18.8,
+      "relevancia": 18.8,
+      "fecha": "2026-12-09T12:49:00-03:00",
+      "hora": "12:49",
+      "titulo": "El Gobierno prepara el terreno para enfrentar la última licitación de deuda del año",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/el-gobierno-prepara-el-terreno-para-enfrentar-la-ultima-licitacion-de-deuda-del-ano/",
+      "acceso": "abierto",
+      "resumen": "La Secretaría de Finanzas, a cargo de Federico Furiase, tendrá que presentar el menú de los instrumentos con los que prevé renovar vencimientos por aproximadamente $15 billones. En él se ofrecerán letras y bonos capitalizables en pesos y vinculados al dólar. Se trata de la última licitación de deuda que afrontará el Gobierno durante el […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/12/Ministerio-de-Economia.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "2455e6023f",
+      "seccion": "argentina",
+      "rel": 18.7,
+      "relevancia": 18.7,
+      "fecha": "2026-12-10T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Los rectores no se bajan, el gobierno camina al veto",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/10/los-rectores-no-se-bajan-el-gobierno-camina-al-veto/",
+      "acceso": "suscripcion",
+      "resumen": "Con Patricia Bullrich en la negociación, Casa Rosada intentó convencer ofreciendo 9.3 billones. El Consejo Interuniversitario consideró “insuficiente” la propuesta.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/S6ZDHTNWQNHV7PYRDUXRUXMRCY.jpg?auth=0bea9091166e3cc9c84508e7b17b32ef8466a21e60c525e893e212dabe2ebf5c&smart=true&width=3333&height=2228",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.396,
+        "x1": 0.587,
+        "y0": 0.0,
+        "y1": 0.272
       }
     }
   ],

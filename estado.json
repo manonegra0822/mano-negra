@@ -1,59 +1,48 @@
 {
-  "actualizado": "2026-12-09T19:52:55-03:00",
+  "actualizado": "2026-12-10T07:53:00-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 4,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 100,
           "ejemplos": [
-            "La Concacaf definirá sus seis cupos para la Copa América de 2028 mediante la Cop",
-            "Acusan a cantante de 'La Bella Luz', Deyvis Paredes, de agresión verbal contra l",
-            "Casademont Zaragoza iguala su mejor arranque con exhibición de un estelar Trae B"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "“En dosis”: cómo planea el Gobierno activar el swap con China si no consigue USD"
+            "El Girona quiere hacer valer el factor Fontajau para alimentar el sueño de la Co",
+            "Brad Smith (Microsoft) alerta de agentes de IA que ya ya se comunican en un idio",
+            "La multinacional OpenAI comunica incidencias con algunos de sus productos más po"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 13,
+      "leidas": 90,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 61,
+          "cantidad": 58,
           "ejemplos": [
-            "Son exrugbiers y crearon una herramienta para prevenir el abandono deportivo juv",
-            "Monitor en tiempo real del avance de El Niño en plena alerta naranja",
-            "Leandro Paredes quedó en medio de una pelea en una panchería en San Martín"
+            "Murió una monja que había salido de excursión al río con un grupo de niñas en Có",
+            "¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana",
+            "Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 12,
           "ejemplos": [
-            "“Hallazgo central”: pata de gallina le pelea el primer puesto al sorgo de Alepo ",
-            "El Niño: trasladaron 482 bovinos de cinco familias productoras en Formosa",
-            "Sorpresa con El Niño: anticipan dos semanas con temperaturas sofocantes y fuerte"
+            "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
+            "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
+            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 8,
           "ejemplos": [
-            "Sturzenegger publicó un largo cuestionamiento a los números de la UCA sobre la p",
-            "Sobreseyeron a los activistas de Greenpeace que saltaron las rejas del Congreso "
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno aclaró que activará “por tramos” el swap con China, en caso de ser n"
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
+            "A cuánto llega la jubilación mínima en diciembre de 2026",
+            "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, q"
           ]
         }
       }
@@ -83,14 +72,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 3,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Otro papelón de Quirno: Chile denunció incursiones militares argentinas y reveló",
-            "Eisenkot busca remover a Netanyahu tras pactar con un partido ultraortodoxo",
-            "Monteoliva echó a un funcionario por sus comentarios racistas y su “defensa” fue"
+            "“Me devuelven los derechos políticos, me presento a elecciones y los venzo”"
           ]
         }
       }
@@ -100,18 +87,18 @@
       "leidas": 20,
       "aceptadas": 6,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 13,
+          "ejemplos": [
+            "Por amor a Tita / Hasta cinco por día",
+            "Córdoba Viva: una app con canales navegables, tránsito en vivo y agenda cultural",
+            "Taxistas advierten por la reducción de controles policiales y piden mayor seguri"
+          ]
+        },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
             "La mayor compra de un gigante: 14.500 millones de dólares por una firma de refri"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 13,
-          "ejemplos": [
-            "Córdoba se suma a una colecta regional de sangre: días, horarios y puntos de don",
-            "Qué vehículos roban más y en qué horario, según el mapa del delito automotor en ",
-            "Las estaciones de servicio cerrarán ocho horas en Navidad y Año Nuevo"
           ]
         }
       }
@@ -119,18 +106,24 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 21,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 24,
           "ejemplos": [
-            "Convocaron a inscripciones para listas de síndicos de categorías A y B en Río Cu",
-            "Vacunatorio VIP: la Justicia postergó las declaraciones de Eduardo e Hilde Duhal",
-            "Accesos indebidos a cuentas de estudiantes de la UNC: dictaron la preventiva del"
+            "El Día de los Derechos Humanos y la Declaración Universal",
+            "Consideran “indicio grave” de paternidad que demandado y abuelos se hayan negado",
+            "Abuela consiguió que ambos padres paguen alimentos a una nieta"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Arajet y Air Europa firman alianza para conectar Europa y Américas mediante nuev"
           ]
         },
         "muy vieja": {
-          "cantidad": 51,
+          "cantidad": 34,
           "ejemplos": [
             "Milei encabezará un acto para celebrar la aprobación de la reforma del Banco Cen",
             "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur",
@@ -142,14 +135,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 16,
           "ejemplos": [
-            "Epec informó sobre cinco cortes de luz programados para este jueves en Córdoba",
-            "UEPC informó que el martes 22 de diciembre se pagará el adicional extraordinario",
-            "Lo declararon padre de una niña de 8 años, luego de no haber asistido a la prueb"
+            "Córdoba: buscan a una niña y una monja que fueron arrastradas por el río",
+            "Con humedad y lluvias en el horizonte, cómo sigue el tiempo en Córdoba",
+            "Celia Rico Clavellino presentará su película “La buena letra” en el Cineclub Mun"
           ]
         }
       }
@@ -169,18 +162,24 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 9,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 18,
           "ejemplos": [
-            "Caso Oscar González: la querella recurrió al TSJ para que anule la condena a tre",
-            "\"Uno de cada dos locales se encuentran vacíos\": persiste la crisis en las galerí",
-            "Con glifosato y sin aval ambiental: la Justicia acortó la prohibición de fumigar"
+            "El Niño en Córdoba: a qué hora podrían llegar las lluvias este jueves y cómo seg",
+            "Diez años, doce vinos y una identidad propia: La Matilde celebra su historia en ",
+            "Grupo Betania se anticipa a un 2027 desafiante y sale a buscar financiamiento al"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El futuro del Orfeo, otra vez en duda: Bugliotti no consigue socio para el centr"
           ]
         },
         "muy vieja": {
-          "cantidad": 26,
+          "cantidad": 18,
           "ejemplos": [
             "\"El 2027 podría repetir el 2026\": Un economista anticipa una economía gemela par",
             "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be",
