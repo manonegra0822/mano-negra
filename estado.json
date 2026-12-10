@@ -1,48 +1,60 @@
 {
-  "actualizado": "2026-12-10T07:53:00-03:00",
+  "actualizado": "2026-12-10T12:53:03-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 99,
           "ejemplos": [
-            "El Girona quiere hacer valer el factor Fontajau para alimentar el sueño de la Co",
-            "Brad Smith (Microsoft) alerta de agentes de IA que ya ya se comunican en un idio",
-            "La multinacional OpenAI comunica incidencias con algunos de sus productos más po"
+            "Putin no pone fecha final a la guerra y anuncia un despliegue de armamento en Ka",
+            "El submarino S-82 'Narciso Monturiol' completa los hitos de seguridad y avanza h",
+            "Abren juicio formal contra cinco personas acusadas de asesinar a dos panaderos y"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
-      "aceptadas": 12,
+      "leidas": 87,
+      "aceptadas": 10,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 58,
+          "cantidad": 62,
           "ejemplos": [
-            "Murió una monja que había salido de excursión al río con un grupo de niñas en Có",
-            "¿Adelanto del verano? Inesperado boom de viajes a Chile durante el fin de semana",
-            "Un policía de Jujuy se acercó a un auto y comenzó a disparar: mató a un hombre e"
+            "La compra de autos en cuotas crece en la Argentina, aunque sigue la deuda en el ",
+            "Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya c",
+            "El incómodo presente de Vinicius en Real Madrid: de figura indiscutida a suplent"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 12,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Calendario SUAF: cuándo cobro la Asignación Familiar de diciembre 2026",
-            "Anses: cuándo cobro en diciembre 2026 según el número de DNI",
-            "Calendario AUH de Anses: cuándo se cobra la Asignación Universal por Hijo en dic"
+            "Expectativa: el Gobierno abrió la inscripción para la cuota de 20.000 toneladas "
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 8,
+          "cantidad": 3,
           "ejemplos": [
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
-            "A cuánto llega la jubilación mínima en diciembre de 2026",
-            "La hora de limpieza en el servicio doméstico en diciembre 2026: cuánto cobran, q"
+            "La inflación en la Ciudad desaceleró al 1,6% en noviembre",
+            "Patricia Bullrich convocó a los rectores por los fondos a las universidades, per",
+            "En ocho de once meses de 2026, el precio de la carne vacuna subió menos que la i"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 10,
+          "ejemplos": [
+            "El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sob",
+            "Organizaciones civiles advierten por una “ola de cancelación de voces críticas”",
+            "Amazon prueba con robots en sus camionetas de reparto para acelerar la entrega d"
           ]
         }
       }
@@ -72,12 +84,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 3,
       "descartadas": {
-        "otro país": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
           "ejemplos": [
-            "“Me devuelven los derechos políticos, me presento a elecciones y los venzo”"
+            "Los cuatro payasos patéticos y el apogeo de la estupidez",
+            "Hallaron sin vida a una monja y a una nena de 8 años arrastradas por la crecida ",
+            "Calles anegadas, árboles caídos y destrozos: cómo afectó el temporal al AMBA"
           ]
         }
       }
@@ -85,20 +99,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 16,
           "ejemplos": [
-            "Por amor a Tita / Hasta cinco por día",
-            "Córdoba Viva: una app con canales navegables, tránsito en vivo y agenda cultural",
-            "Taxistas advierten por la reducción de controles policiales y piden mayor seguri"
+            "Buscan familias para dos chicos de 11 y 14 años a través del Registro Único de A",
+            "La vuelta a la Democracia: qué se recordó y qué se calló en 1983",
+            "Hallaron asesinada a una mujer en Misiones y hay dos detenidos"
           ]
         },
-        "otro país": {
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "La mayor compra de un gigante: 14.500 millones de dólares por una firma de refri"
+            "El Programa del Sol abre este viernes un espacio gratuito de orientación sobre s"
           ]
         }
       }
@@ -106,14 +120,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 21,
+      "aceptadas": 22,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 24,
+          "cantidad": 26,
           "ejemplos": [
-            "El Día de los Derechos Humanos y la Declaración Universal",
-            "Consideran “indicio grave” de paternidad que demandado y abuelos se hayan negado",
-            "Abuela consiguió que ambos padres paguen alimentos a una nieta"
+            "Confirman a Brügge en el Consejo de la Magistratura y anticipan que judicializar",
+            "Matar para delinquir. La lógica del homicidio criminis causae",
+            "El Día de los Derechos Humanos y la Declaración Universal"
           ]
         },
         "otro país": {
@@ -123,11 +137,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 34,
+          "cantidad": 31,
           "ejemplos": [
+            "Presupuesto 2027: negocian contrarreloj un acuerdo por los fondos para universid",
             "Milei encabezará un acto para celebrar la aprobación de la reforma del Banco Cen",
-            "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur",
-            "Sorprender en un mundo que ya lo vio todo"
+            "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur"
           ]
         }
       }
@@ -135,14 +149,26 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 16,
           "ejemplos": [
-            "Córdoba: buscan a una niña y una monja que fueron arrastradas por el río",
-            "Con humedad y lluvias en el horizonte, cómo sigue el tiempo en Córdoba",
-            "Celia Rico Clavellino presentará su película “La buena letra” en el Cineclub Mun"
+            "“Mi hija volvió a nacer”: el relato de la mamá de una de las nenas rescatada en ",
+            "Cortan el tránsito en Bv. Los Granaderos por obras de Aguas Cordobesas",
+            "Presentan en Córdoba el Plan de Prevención de Incendios Forestales para el noroe"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La inesperada pelea entre Lewis Hamilton y Elon Musk por la pobreza infantil"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Las Leonas comenzaron la Pro League en Córdoba con una victoria ante China"
           ]
         }
       }
@@ -162,14 +188,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 26,
           "ejemplos": [
-            "El Niño en Córdoba: a qué hora podrían llegar las lluvias este jueves y cómo seg",
-            "Diez años, doce vinos y una identidad propia: La Matilde celebra su historia en ",
-            "Grupo Betania se anticipa a un 2027 desafiante y sale a buscar financiamiento al"
+            "Córdoba inaugura el primer hospital veterinario de urgencias: funcionará con ate",
+            "Jabugo amplía su negocio gourmet, potencia los regalos empresariales y proyecta ",
+            "Una excursión, una crecida repentina y un intento de rescate fatal: la tragedia "
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -179,11 +205,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 9,
           "ejemplos": [
+            "\"Son unos culiados\": el descargo de La Mona a la política en Forja por el límite",
             "\"El 2027 podría repetir el 2026\": Un economista anticipa una economía gemela par",
-            "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be",
-            "\"Si cerramos por arriba del 50%, lo veo muy positivo\": Mina Clavero proyecta su "
+            "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be"
           ]
         }
       }
