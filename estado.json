@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-10T12:53:03-03:00",
+  "actualizado": "2026-12-10T19:53:06-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,54 +7,67 @@
       "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 96,
           "ejemplos": [
-            "Putin no pone fecha final a la guerra y anuncia un despliegue de armamento en Ka",
-            "El submarino S-82 'Narciso Monturiol' completa los hitos de seguridad y avanza h",
-            "Abren juicio formal contra cinco personas acusadas de asesinar a dos panaderos y"
+            "La denuncia de Alianza Lima tras final ida con Universitario: “Un dirigente inva",
+            "Imelda Tuñón se disculpa con los medios tras dejarlos plantados en su festejo y ",
+            "España captura a tres integrantes de la Pandilla 18 por el asesinato del hondure"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "El Gobierno dictaminó el Presupuesto 2027 en el Senado y logró un acuerdo por lo",
+            "Conflicto universitario: cómo se logró destrabar la negociación entre los rector"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El acuerdo comercial con EEUU se dictaminó en el Senado, pero faltan blindar los"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 10,
+      "leidas": 82,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 61,
           "ejemplos": [
-            "La compra de autos en cuotas crece en la Argentina, aunque sigue la deuda en el ",
-            "Luis Miguel en la Argentina: se agotó la preventa para sus shows en Vélez y ya c",
-            "El incómodo presente de Vinicius en Real Madrid: de figura indiscutida a suplent"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Expectativa: el Gobierno abrió la inscripción para la cuota de 20.000 toneladas "
+            "Los 8 jugadores que no seguirán en Boca: las decisiones de Arruabarrena antes de",
+            "Europa League: los golazos del Diablito Echeverri y Nicolás González y el jugado",
+            "Pilar Sordo reflexiona sobre cómo tomar conciencia de la muerte cambia nuestra f"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: estaba investigado"
+            "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por pr"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 5,
           "ejemplos": [
-            "La inflación en la Ciudad desaceleró al 1,6% en noviembre",
-            "Patricia Bullrich convocó a los rectores por los fondos a las universidades, per",
-            "En ocho de once meses de 2026, el precio de la carne vacuna subió menos que la i"
+            "El dólar bajo presión: volvió a tener una leve suba hasta nuevos máximos del año",
+            "Villarruel se desmarcó del Gobierno y habilitó dos bonos de fin de año para los ",
+            "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerd"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno denunciará penalmente a directivos de cinco petroleras por la explot"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 7,
           "ejemplos": [
-            "El Consejo Superior de la UCA se reúne hoy y podría adelantar una definición sob",
-            "Organizaciones civiles advierten por una “ola de cancelación de voces críticas”",
-            "Amazon prueba con robots en sus camionetas de reparto para acelerar la entrega d"
+            "Vista inauguró en Vaca Muerta el primer campus petrolero de alto rendimiento ins",
+            "Hoteles, restaurantes, comercios y empresas de construcción, los más expuestos a",
+            "Más livianos, resistentes y respirables: cómo son los modernos trajes de protecc"
           ]
         }
       }
@@ -84,14 +97,25 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 2,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 3,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Los cuatro payasos patéticos y el apogeo de la estupidez",
-            "Hallaron sin vida a una monja y a una nena de 8 años arrastradas por la crecida ",
-            "Calles anegadas, árboles caídos y destrozos: cómo afectó el temporal al AMBA"
+            "Gadi Eisenkot se convirtió en el nuevo primer ministro de Israel"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Los socios del silencio",
+            "Ricardo Forster: “Para esta generación, el futuro es una distopía”"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Murió el jefe del PAMI de Santa Cruz investigado por presuntas coimas"
           ]
         }
       }
@@ -99,20 +123,27 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 6,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 16,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 2,
           "ejemplos": [
-            "Buscan familias para dos chicos de 11 y 14 años a través del Registro Único de A",
-            "La vuelta a la Democracia: qué se recordó y qué se calló en 1983",
-            "Hallaron asesinada a una mujer en Misiones y hay dos detenidos"
+            "Líderes mundiales felicitaron a Eisenkot tras asumir como primer ministro de Isr",
+            "Extraña muerte de un funcionario del Pami de Santa Cruz tras caer de un sexto pi"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "titular sin tema de política/economía": {
+          "cantidad": 11,
+          "ejemplos": [
+            "Entre la crítica social y la risa, las salas comienzan a despedir el año",
+            "Navi Pillay recibió el Nobel de la Paz y lanzó duras críticas contra Trump",
+            "Ante las presiones oficiales, Salvia aseveró: “De ninguna manera voy a renunciar"
+          ]
+        },
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El Programa del Sol abre este viernes un espacio gratuito de orientación sobre s"
+            "Gadi Eisenkot se convirtió en primer ministro de Israel"
           ]
         }
       }
@@ -120,28 +151,29 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 22,
+      "aceptadas": 25,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 26,
-          "ejemplos": [
-            "Confirman a Brügge en el Consejo de la Magistratura y anticipan que judicializar",
-            "Matar para delinquir. La lógica del homicidio criminis causae",
-            "El Día de los Derechos Humanos y la Declaración Universal"
-          ]
-        },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Gadi Eisenkot es el nuevo primer ministro de Israel",
             "Arajet y Air Europa firman alianza para conectar Europa y Américas mediante nuev"
           ]
         },
-        "muy vieja": {
-          "cantidad": 31,
+        "titular sin tema de política/economía": {
+          "cantidad": 28,
           "ejemplos": [
-            "Presupuesto 2027: negocian contrarreloj un acuerdo por los fondos para universid",
-            "Milei encabezará un acto para celebrar la aprobación de la reforma del Banco Cen",
-            "Milei volvió a cargar contra Lula y complica la dinámica del Mercosur"
+            "El TSJ amplía la figura de asistente instructor de oralidad a las Defensorías Ci",
+            "Abogados: la Defensoría General de la Nación convoca a concursos",
+            "La SRT reglamentó el trámite de allanamiento para multas a ART y empleadores aut"
+          ]
+        },
+        "muy vieja": {
+          "cantidad": 25,
+          "ejemplos": [
+            "Secuestraron más de 30 mil dosis de drogas en un operativo desarrollado en Córdo",
+            "El Presidente volvió a criticar a la UCA y la acusó de “manipulación política”",
+            "Presupuesto 2027: negocian contrarreloj un acuerdo por los fondos para universid"
           ]
         }
       }
@@ -149,26 +181,26 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 11,
           "ejemplos": [
-            "“Mi hija volvió a nacer”: el relato de la mamá de una de las nenas rescatada en ",
-            "Cortan el tránsito en Bv. Los Granaderos por obras de Aguas Cordobesas",
-            "Presentan en Córdoba el Plan de Prevención de Incendios Forestales para el noroe"
+            "Alquilar en Córdoba: un estudio indica que la población inquilina tiene entre 28",
+            "“Bufón”: una propuesta teatral cordobesa que desafía al público desde el humor y",
+            "EPEC confirmó cortes en Córdoba capital y en localidades del interior para este "
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "La inesperada pelea entre Lewis Hamilton y Elon Musk por la pobreza infantil"
+            "Gadi Eisenkot se convirtió en primer ministro de Israel"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Las Leonas comenzaron la Pro League en Córdoba con una victoria ante China"
+            "Hallaron muerto a un funcionario de PAMI investigado por corrupción en Santa Cru"
           ]
         }
       }
@@ -188,28 +220,29 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 14,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 26,
           "ejemplos": [
-            "Córdoba inaugura el primer hospital veterinario de urgencias: funcionará con ate",
-            "Jabugo amplía su negocio gourmet, potencia los regalos empresariales y proyecta ",
-            "Una excursión, una crecida repentina y un intento de rescate fatal: la tragedia "
+            "Una generación sin casa propia: el 75,8% de los inquilinos cordobeses son hijos ",
+            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex",
+            "\"Fomenta más el escrache antes que la mejora escolar\": cuestionan la difusión de"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad",
             "El futuro del Orfeo, otra vez en duda: Bugliotti no consigue socio para el centr"
           ]
         },
         "muy vieja": {
           "cantidad": 9,
           "ejemplos": [
-            "\"Son unos culiados\": el descargo de La Mona a la política en Forja por el límite",
-            "\"El 2027 podría repetir el 2026\": Un economista anticipa una economía gemela par",
-            "\"La gente va llegando sin reserva\": cómo se mueve el turismo en Villa General Be"
+            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi",
+            "Forja: la Municipalidad cruzó a La Mona y aseguró que autorizó el aforo que pidi",
+            "Jeremías Negro, el arquero de City Bell que atajó 7 penales en un partido y supe"
           ]
         }
       }
