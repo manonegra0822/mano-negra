@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-11T07:53:11-03:00",
+  "actualizado": "2026-12-11T12:53:11-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,42 +7,46 @@
       "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 99,
           "ejemplos": [
-            "La influencer Cristina Cerqueiras anuncia que padece cáncer de cérvix dos meses ",
-            "La Cámara de Representantes de EEUU cuestiona otra vez las competencias de Trump",
-            "Grand Theft Auto VI se alza con el GOTY en The Game Awards 2026 y suma ocho prem"
+            "La mujer acusada de un fraude de USD 177 millones al IRS quedó en libertad tras ",
+            "Refuerzan la búsqueda de 15 pescadores en la costa de Brasil tras un naufragio",
+            "Sergio Mayer revela el consejo que dio a Luis de Llano sobre Sasha Sokol y por e"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "“El dinero está”: un senador de LLA explicó de dónde saldrán los $1,9 billones a"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 4,
+      "leidas": 88,
+      "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 74,
+          "cantidad": 69,
           "ejemplos": [
-            "Lali estuvo en Otro día perdido y Mario Pergolini le hizo un insólito regalo de ",
-            "Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado ",
-            "La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deport"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 3,
-          "ejemplos": [
-            "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerd",
-            "Carlos Rosenkrantz lanzó un duro reproche al Consejo de la Magistratura y volvió",
-            "Bullrich se refirió al acuerdo entre el Gobierno y las universidades por el pres"
+            "Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su",
+            "Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: l",
+            "Mimi Maura: de cómo es trabajar con su ex tocar con su hijo en el escenario y re"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 7,
           "ejemplos": [
-            "Puja por SanCor: se suspendió la venta de la láctea en medio de una pulseada por",
-            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
-            "La inquietud por el traspaso de la Justicia a la Ciudad recorrió la recepción de"
+            "La Justicia avaló que un exjuez federal condenado por sobornos pase los fines de",
+            "El Reino Unido prepara medidas de represalia contra la Argentina por las sancion",
+            "Con Starlink, ciberseguridad y boyas nuevas, arrancó el plan de modernización de"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno oficializó un préstamo del BID de hasta US$400 millones para mejorar"
           ]
         }
       }
@@ -53,14 +57,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "¿De quién es el título? Lo que dejó la colación de FAMAF",
-            "Que no sea peor que el anterior"
+            "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
+            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas",
+            "¿De quién es el título? Lo que dejó la colación de FAMAF"
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 6,
           "ejemplos": [
             "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico",
             "Lo que cuentan las deudas",
@@ -72,19 +77,13 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 2,
           "ejemplos": [
             "Los socios del silencio",
-            "Piolar es un deporte nacional"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La Legislatura otorgó más poder de acción para los operativos en el espacio públ"
+            "“A los peronegros hay que piolarlos”"
           ]
         }
       }
@@ -92,27 +91,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 10,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 18,
           "ejemplos": [
-            "Tres días para disfrutar del diseño cordobés con música, cine y gastronomía",
-            "Tapa 11-12-26",
-            "Disney+ estrenará una serie documental sobre la vida y el imperio de Calvin Klei"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Las Leonas aplastaron 4 a 1 a Gran Bretaña y son líderes de la League Pro",
-            "El oficialismo logró dictamen para el Acuerdo de Comercio con Estados Unidos"
+            "Rugby cordobés: uno por uno, todos los campeones de la temporada 2026",
+            "Juan Martín González se metió entre los mejores terceras líneas del mundo",
+            "La Justicia desestimó 530 demandas por lesiones cerebrales contra las autoridade"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Líderes mundiales felicitaron a Eisenkot tras asumir como primer ministro de Isr"
+            "Super Rugby Pacific y Roblox, una alianza que despertó preocupación por la segur"
           ]
         }
       }
@@ -120,20 +112,21 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 20,
+      "aceptadas": 18,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Bel",
             "Pronósticos que tranquilizan a la Casa Rosada"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 29,
+          "cantidad": 27,
           "ejemplos": [
+            "Germán Giuliani: el régimen de Delcy Rodríguez condenó a 30 años de prisión al a",
             "Lexus abre su segundo concesionario en el país y el primero en Córdoba, de la ma",
-            "Sobre el derecho comparado",
-            "Víctimas serán escuchadas antes de resolver salidas transitorias de condenado po"
+            "Sobre el derecho comparado"
           ]
         },
         "otro país": {
@@ -144,11 +137,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 28,
+          "cantidad": 31,
           "ejemplos": [
-            "Llaryora, en una encrucijada clave: ¿cómo afrontar paritarias XXL con una recaud",
-            "Cuáles son los empleos más expuestos a la automatización",
-            "Grupo Betania emite US$1,3 millón para fondear nuevos proyectos"
+            "El Gobierno prepara el terreno para enfrentar la última licitación de deuda del ",
+            "ATE anunció medidas de fuerza en aeropuertos entre el 15 y el 31 de diciembre",
+            "La Anses llega a Despeñaderos con un operativo móvil de atención hasta el vierne"
           ]
         }
       }
@@ -156,26 +149,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "Córdoba: detienen a dos personas mientras robaban en un auto incendiado",
-            "Córdoba pasa el fin de semana entre humedad y advertencias por tormentas",
-            "Tres motos de 250 cc por menos de $7 millones: CFMoto lanzó una nueva línea en A"
+            "Desde Córdoba al mundo: invitan a un torneo de ajedrez navideño y gratuito",
+            "Talleres va por la gloria ante Boca: una noche para hacer historia en La Boutiqu",
+            "Córdoba: despiden a Uma y a la monja María en el Oratorio Mariano de Argüello"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Gadi Eisenkot se convirtió en primer ministro de Israel"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Hallaron muerto a un funcionario de PAMI investigado por corrupción en Santa Cru"
+            "Israel después de Netanyahu: un cambio de gobierno, ¿un cambio de rumbo?"
           ]
         }
       }
@@ -195,14 +182,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 25,
+          "cantidad": 24,
           "ejemplos": [
-            "Tormentas en Córdoba: qué zonas están bajo alerta amarilla y cómo estará el tiem",
-            "Una generación sin casa propia: el 75,8% de los inquilinos cordobeses son hijos ",
-            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex"
+            "Crecientes en Córdoba: las recomendaciones de Bomberos para evitar tragedias en ",
+            "\"Más que un incremento, fue dejar de caer\": el diagnóstico de la Cámara de la Co",
+            "Dana Oyarzabal: “El ambientalismo se ve como separado de la producción de empleo"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -213,11 +200,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 14,
           "ejemplos": [
-            "Mercado inmobiliario en Córdoba: la oferta de alquileres creció más del 50% y la",
-            "El dólar en Córdoba: cuánto cotiza este miércoles 9 de diciembre",
-            "El PJ lleva el Presupuesto de Llaryora al recinto y el juecismo prepara su ofens"
+            "\"Uno de cada dos locales se encuentran vacíos\": persiste la crisis en las galerí",
+            "Con glifosato y sin aval ambiental: la Justicia acortó la prohibición de fumigar",
+            "¿Reforma del Código Electoral en Córdoba?: las sospechas y los reclamos de la op"
           ]
         }
       }
