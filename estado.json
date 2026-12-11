@@ -1,73 +1,48 @@
 {
-  "actualizado": "2026-12-10T19:53:06-03:00",
+  "actualizado": "2026-12-11T07:53:11-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 100,
           "ejemplos": [
-            "La denuncia de Alianza Lima tras final ida con Universitario: “Un dirigente inva",
-            "Imelda Tuñón se disculpa con los medios tras dejarlos plantados en su festejo y ",
-            "España captura a tres integrantes de la Pandilla 18 por el asesinato del hondure"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 2,
-          "ejemplos": [
-            "El Gobierno dictaminó el Presupuesto 2027 en el Senado y logró un acuerdo por lo",
-            "Conflicto universitario: cómo se logró destrabar la negociación entre los rector"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El acuerdo comercial con EEUU se dictaminó en el Senado, pero faltan blindar los"
+            "La influencer Cristina Cerqueiras anuncia que padece cáncer de cérvix dos meses ",
+            "La Cámara de Representantes de EEUU cuestiona otra vez las competencias de Trump",
+            "Grand Theft Auto VI se alza con el GOTY en The Game Awards 2026 y suma ocho prem"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 82,
-      "aceptadas": 7,
+      "leidas": 85,
+      "aceptadas": 4,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 61,
+          "cantidad": 74,
           "ejemplos": [
-            "Los 8 jugadores que no seguirán en Boca: las decisiones de Arruabarrena antes de",
-            "Europa League: los golazos del Diablito Echeverri y Nicolás González y el jugado",
-            "Pilar Sordo reflexiona sobre cómo tomar conciencia de la muerte cambia nuestra f"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Murió Maximiliano Kruger, funcionario del PAMI de Santa Cruz: investigado por pr"
+            "Lali estuvo en Otro día perdido y Mario Pergolini le hizo un insólito regalo de ",
+            "Corte total en la autopista Illia: volcó un camión con remolque y quedó cruzado ",
+            "La venezolana de 19 años con permiso de trabajo hasta 2030 que podría ser deport"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 5,
+          "cantidad": 3,
           "ejemplos": [
-            "El dólar bajo presión: volvió a tener una leve suba hasta nuevos máximos del año",
-            "Villarruel se desmarcó del Gobierno y habilitó dos bonos de fin de año para los ",
-            "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerd"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno denunciará penalmente a directivos de cinco petroleras por la explot"
+            "El Gobierno logró dictaminar el presupuesto en el Senado tras llegar a un acuerd",
+            "Carlos Rosenkrantz lanzó un duro reproche al Consejo de la Magistratura y volvió",
+            "Bullrich se refirió al acuerdo entre el Gobierno y las universidades por el pres"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 4,
           "ejemplos": [
-            "Vista inauguró en Vaca Muerta el primer campus petrolero de alto rendimiento ins",
-            "Hoteles, restaurantes, comercios y empresas de construcción, los más expuestos a",
-            "Más livianos, resistentes y respirables: cómo son los modernos trajes de protecc"
+            "Puja por SanCor: se suspendió la venta de la láctea en medio de una pulseada por",
+            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 3",
+            "La inquietud por el traspaso de la Justicia a la Ciudad recorrió la recepción de"
           ]
         }
       }
@@ -97,25 +72,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Gadi Eisenkot se convirtió en el nuevo primer ministro de Israel"
-          ]
-        },
         "titular sin tema de política/economía": {
           "cantidad": 2,
           "ejemplos": [
             "Los socios del silencio",
-            "Ricardo Forster: “Para esta generación, el futuro es una distopía”"
+            "Piolar es un deporte nacional"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Murió el jefe del PAMI de Santa Cruz investigado por presuntas coimas"
+            "La Legislatura otorgó más poder de acción para los operativos en el espacio públ"
           ]
         }
       }
@@ -123,27 +92,27 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 10,
       "descartadas": {
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Líderes mundiales felicitaron a Eisenkot tras asumir como primer ministro de Isr",
-            "Extraña muerte de un funcionario del Pami de Santa Cruz tras caer de un sexto pi"
-          ]
-        },
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 7,
           "ejemplos": [
-            "Entre la crítica social y la risa, las salas comienzan a despedir el año",
-            "Navi Pillay recibió el Nobel de la Paz y lanzó duras críticas contra Trump",
-            "Ante las presiones oficiales, Salvia aseveró: “De ninguna manera voy a renunciar"
+            "Tres días para disfrutar del diseño cordobés con música, cine y gastronomía",
+            "Tapa 11-12-26",
+            "Disney+ estrenará una serie documental sobre la vida y el imperio de Calvin Klei"
           ]
         },
         "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Las Leonas aplastaron 4 a 1 a Gran Bretaña y son líderes de la League Pro",
+            "El oficialismo logró dictamen para el Acuerdo de Comercio con Estados Unidos"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Gadi Eisenkot se convirtió en primer ministro de Israel"
+            "Líderes mundiales felicitaron a Eisenkot tras asumir como primer ministro de Isr"
           ]
         }
       }
@@ -151,8 +120,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 25,
+      "aceptadas": 20,
       "descartadas": {
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Pronósticos que tranquilizan a la Casa Rosada"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 29,
+          "ejemplos": [
+            "Lexus abre su segundo concesionario en el país y el primero en Córdoba, de la ma",
+            "Sobre el derecho comparado",
+            "Víctimas serán escuchadas antes de resolver salidas transitorias de condenado po"
+          ]
+        },
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
@@ -160,20 +143,12 @@
             "Arajet y Air Europa firman alianza para conectar Europa y Américas mediante nuev"
           ]
         },
-        "titular sin tema de política/economía": {
+        "muy vieja": {
           "cantidad": 28,
           "ejemplos": [
-            "El TSJ amplía la figura de asistente instructor de oralidad a las Defensorías Ci",
-            "Abogados: la Defensoría General de la Nación convoca a concursos",
-            "La SRT reglamentó el trámite de allanamiento para multas a ART y empleadores aut"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 25,
-          "ejemplos": [
-            "Secuestraron más de 30 mil dosis de drogas en un operativo desarrollado en Córdo",
-            "El Presidente volvió a criticar a la UCA y la acusó de “manipulación política”",
-            "Presupuesto 2027: negocian contrarreloj un acuerdo por los fondos para universid"
+            "Llaryora, en una encrucijada clave: ¿cómo afrontar paritarias XXL con una recaud",
+            "Cuáles son los empleos más expuestos a la automatización",
+            "Grupo Betania emite US$1,3 millón para fondear nuevos proyectos"
           ]
         }
       }
@@ -181,14 +156,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 13,
           "ejemplos": [
-            "Alquilar en Córdoba: un estudio indica que la población inquilina tiene entre 28",
-            "“Bufón”: una propuesta teatral cordobesa que desafía al público desde el humor y",
-            "EPEC confirmó cortes en Córdoba capital y en localidades del interior para este "
+            "Córdoba: detienen a dos personas mientras robaban en un auto incendiado",
+            "Córdoba pasa el fin de semana entre humedad y advertencias por tormentas",
+            "Tres motos de 250 cc por menos de $7 millones: CFMoto lanzó una nueva línea en A"
           ]
         },
         "otro país": {
@@ -223,11 +198,11 @@
       "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 25,
           "ejemplos": [
+            "Tormentas en Córdoba: qué zonas están bajo alerta amarilla y cómo estará el tiem",
             "Una generación sin casa propia: el 75,8% de los inquilinos cordobeses son hijos ",
-            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex",
-            "\"Fomenta más el escrache antes que la mejora escolar\": cuestionan la difusión de"
+            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -238,11 +213,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 10,
           "ejemplos": [
-            "Cuentas libertarias salieron a respaldar el reclamo de La Mona Jiménez con la mi",
-            "Forja: la Municipalidad cruzó a La Mona y aseguró que autorizó el aforo que pidi",
-            "Jeremías Negro, el arquero de City Bell que atajó 7 penales en un partido y supe"
+            "Mercado inmobiliario en Córdoba: la oferta de alquileres creció más del 50% y la",
+            "El dólar en Córdoba: cuánto cotiza este miércoles 9 de diciembre",
+            "El PJ lleva el Presupuesto de Llaryora al recinto y el juecismo prepara su ofens"
           ]
         }
       }
