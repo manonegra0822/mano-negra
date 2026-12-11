@@ -1,52 +1,66 @@
 {
-  "actualizado": "2026-12-11T12:53:11-03:00",
+  "actualizado": "2026-12-11T19:53:13-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 97,
           "ejemplos": [
-            "La mujer acusada de un fraude de USD 177 millones al IRS quedó en libertad tras ",
-            "Refuerzan la búsqueda de 15 pescadores en la costa de Brasil tras un naufragio",
-            "Sergio Mayer revela el consejo que dio a Luis de Llano sobre Sasha Sokol y por e"
+            "Pasarela galáctica: las siluetas que llevaron el espacio a la moda y siguen vige",
+            "Colima registra sismo de 4.0 de intensidad en Tecomán",
+            "Prisión preventiva para detenidos por el asesinato de un excandidato a prefecto "
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "“El dinero está”: un senador de LLA explicó de dónde saldrán los $1,9 billones a"
+            "Licitación clave: el Gobierno renovó más del 90% de los vencimientos de deuda e "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
+      "leidas": 90,
       "aceptadas": 11,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 69,
+          "cantidad": 63,
           "ejemplos": [
-            "Wallis Simpson, la mujer que desafió a la Corona y por la que un rey abdicó a su",
-            "Hay alerta amarilla por tormentas y nevadas para este viernes 11 de diciembre: l",
-            "Mimi Maura: de cómo es trabajar con su ex tocar con su hijo en el escenario y re"
+            "Murió Carlos “Pantera” Rodríguez, arquero del Boca campeón del 81′ con Maradona",
+            "Se retira Hugo Lloris, arquero campeón del mundo que atajó en la final ante la A",
+            "A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 9,
           "ejemplos": [
-            "La Justicia avaló que un exjuez federal condenado por sobornos pase los fines de",
-            "El Reino Unido prepara medidas de represalia contra la Argentina por las sancion",
-            "Con Starlink, ciberseguridad y boyas nuevas, arrancó el plan de modernización de"
+            "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
+            "“El argentino comió nuestra carne toda la vida”: la ambiciosa apuesta de Herefor",
+            "Lijo rechazó el pedido de Spagnuolo para anular la causa Andis"
           ]
         },
         "sin ancla argentina": {
+          "cantidad": 5,
+          "ejemplos": [
+            "Licitación de deuda: el Gobierno no renovó el total de lo que le vence y liberar",
+            "El Banco Central no compró reservas en siete de las últimas 13 ruedas",
+            "Villarruel publicó un fuerte mensaje contra Lemoine tras una acusación por el au"
+          ]
+        },
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno oficializó un préstamo del BID de hasta US$400 millones para mejorar"
+            "Euforia en el sector energético: la producción petrolera llegó al millón de barr"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno anunció que trabaja para lograr el regreso de Germán Giuliani a la A"
           ]
         }
       }
@@ -77,13 +91,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Los socios del silencio",
-            "“A los peronegros hay que piolarlos”"
+            "Emiliano Yacobitti fue electo como nuevo rector de la UBA"
           ]
         }
       }
@@ -91,14 +104,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 13,
           "ejemplos": [
-            "Rugby cordobés: uno por uno, todos los campeones de la temporada 2026",
-            "Juan Martín González se metió entre los mejores terceras líneas del mundo",
-            "La Justicia desestimó 530 demandas por lesiones cerebrales contra las autoridade"
+            "La Justicia consideró que los audios atribuidos a Spagnuolo carecen de relevanci",
+            "Talleres le gana 1-0 a Boca y definen el título del Clausura femenino en La Bout",
+            "De Las Pastillas del Abuelo a Mercadazo: más de 50 planes para el fin de semana"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -112,21 +125,21 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 18,
+      "aceptadas": 19,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 30,
+          "ejemplos": [
+            "La producción de petróleo en el país tocó un récord histórico",
+            "Cordoba lanza nueva convocatoria para reconocimiento artístico",
+            "“$LIBRA”: confirmaron el apartamiento de las querellas"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 2,
           "ejemplos": [
             "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Bel",
             "Pronósticos que tranquilizan a la Casa Rosada"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 27,
-          "ejemplos": [
-            "Germán Giuliani: el régimen de Delcy Rodríguez condenó a 30 años de prisión al a",
-            "Lexus abre su segundo concesionario en el país y el primero en Córdoba, de la ma",
-            "Sobre el derecho comparado"
           ]
         },
         "otro país": {
@@ -137,11 +150,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 31,
+          "cantidad": 27,
           "ejemplos": [
-            "El Gobierno prepara el terreno para enfrentar la última licitación de deuda del ",
-            "ATE anunció medidas de fuerza en aeropuertos entre el 15 y el 31 de diciembre",
-            "La Anses llega a Despeñaderos con un operativo móvil de atención hasta el vierne"
+            "Convocaron a inscripciones para listas de síndicos de categorías A y B en Río Cu",
+            "Vacunatorio VIP: la Justicia postergó las declaraciones de Eduardo e Hilde Duhal",
+            "Adopción en Argentina: el Gobierno lanzó un plan nacional para digitalizar trámi"
           ]
         }
       }
@@ -149,20 +162,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 17,
           "ejemplos": [
-            "Desde Córdoba al mundo: invitan a un torneo de ajedrez navideño y gratuito",
-            "Talleres va por la gloria ante Boca: una noche para hacer historia en La Boutiqu",
-            "Córdoba: despiden a Uma y a la monja María en el Oratorio Mariano de Argüello"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Israel después de Netanyahu: un cambio de gobierno, ¿un cambio de rumbo?"
+            "Feria GONG: más de medio centenar de artistas de la provincia exponen en Casa Ca",
+            "Causa Andis: Lijo desestimó los audios atribuidos a Spagnuolo, pero rechazó la n",
+            "Franco Bartolacci: “Este acuerdo abre una puerta, pero tenemos un optimismo caut"
           ]
         }
       }
@@ -182,14 +189,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 10,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 24,
+          "cantidad": 25,
           "ejemplos": [
-            "Crecientes en Córdoba: las recomendaciones de Bomberos para evitar tragedias en ",
-            "\"Más que un incremento, fue dejar de caer\": el diagnóstico de la Cámara de la Co",
-            "Dana Oyarzabal: “El ambientalismo se ve como separado de la producción de empleo"
+            "Más de 4 millones de argentinos viven con migraña y la mayoría demora una década",
+            "Instituto anunció la continuidad del técnico Diego Flores",
+            "Crecientes en Córdoba: las recomendaciones de Bomberos para evitar tragedias en "
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -200,11 +207,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 10,
           "ejemplos": [
-            "\"Uno de cada dos locales se encuentran vacíos\": persiste la crisis en las galerí",
-            "Con glifosato y sin aval ambiental: la Justicia acortó la prohibición de fumigar",
-            "¿Reforma del Código Electoral en Córdoba?: las sospechas y los reclamos de la op"
+            "Córdoba aprobó la Ley Fede: a quiénes alcanza la capacitación obligatoria en aut",
+            "Caso Oscar González: la querella recurrió al TSJ para que anule la condena a tre",
+            "El fiscal dictó la prisión preventiva de Martín Hevia, investigado por ingresar "
           ]
         }
       }
