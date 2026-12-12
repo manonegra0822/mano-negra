@@ -1,53 +1,61 @@
 {
-  "actualizado": "2026-12-12T07:52:54-03:00",
+  "actualizado": "2026-12-12T12:53:02-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 96,
           "ejemplos": [
-            "El Congreso recibe 4.740 visitantes en el primer día de sus Jornadas de Puertas ",
-            "Prisión sin fianza para 6 detenidos por el secuestro de un hombre en la AP-7 en ",
-            "Última hora del regreso de Carles Puigdemont, en directo: el avión aterriza en B"
+            "‘Meyolotl’: la cineasta mexicana ganadora de un Emmy que cuenta el arraigo de la",
+            "Pese a la amenaza de guerra con Irán, el Guggenheim Abu Dhabi abrió sus puertas ",
+            "Papa León XIV envía mensaje por la Virgen de Guadalupe: “Dios no espera que seam"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Detalles de la salida de Jorge Faurie de la embajada argentina en Chile en medio",
+            "Manual de sobrevivencia: el nuevo recurso del magnate argentino que se prepara e"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 5,
+      "leidas": 83,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 65,
+          "cantidad": 58,
           "ejemplos": [
-            "Efemérides del 12 de diciembre: ¿qué pasó un día como hoy?",
-            "Komorebi: el fenómeno que aparece cuando cambia la luz del jardín",
-            "Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista"
+            "El video del emocionante momento en el que Saturnino apareció frente al mural qu",
+            "La felicidad de Nicole Neumann por los egresos de sus hijas Indiana y Sienna: “¡",
+            "Tras el extraño episodio en su casa, Fernández Díaz reveló otros hechos sugestiv"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 13,
           "ejemplos": [
-            "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vil",
             "Alan Faena: los secretos del “antilocation” que se convirtió en una marca global",
-            "Antes del brindis, una retrospectiva"
+            "Hugo Moyano les gira dinero a las empresas de su esposa a través de fideicomisos",
+            "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vil"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 4,
+          "ejemplos": [
+            "El procurador le recomendó a la Corte Suprema fallar en contra de los jubilados ",
+            "El Banco Central no compró reservas en siete de las últimas trece ruedas",
+            "Recomiendan asegurar precios para la cosecha de soja"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Recomiendan asegurar precios para la cosecha de soja",
-            "El oficialismo convocó a una megasesión el miércoles para tratar la suspensión d"
           ]
         }
       }
@@ -77,15 +85,21 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 4,
-      "aceptadas": 1,
+      "leidas": 6,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
-            "Inglaterra tomará represalias y peligra el oro argentino",
             "Ojo con Lamelas",
+            "Inglaterra tomará represalias y peligra el oro argentino",
             "¿Otra mejilla? No."
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Serbia: más de 1.300 heridos y siete muertos por una explosión en un complejo in"
           ]
         }
       }
@@ -96,17 +110,11 @@
       "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 14,
           "ejemplos": [
-            "Farmear Laburo: la segunda edición convocó a más de 6 mil jóvenes",
-            "La Justicia consideró que los audios atribuidos a Spagnuolo carecen de relevanci",
-            "Talleres dejó escapar el título ante Boca en los minutos finales y terminó subca"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Super Rugby Pacific y Roblox, una alianza que despertó preocupación por la segur"
+            "Violencia digital: el 69% de las mujeres sufrió agresiones en internet",
+            "Tras casi cuatro años, terminó la construcción de un centro infantil en Río Cuar",
+            "Licitan la venta de dos centrales térmicas que aportan entre 8% y 10% de la ener"
           ]
         }
       }
@@ -114,14 +122,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 15,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 18,
           "ejemplos": [
+            "El tiempo en la provincia: alertas por lluvias, tormentas dominicales y calor en",
             "La producción de petróleo en el país tocó un récord histórico",
-            "Cordoba lanza nueva convocatoria para reconocimiento artístico",
-            "“$LIBRA”: confirmaron el apartamiento de las querellas"
+            "Cordoba lanza nueva convocatoria para reconocimiento artístico"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -138,11 +146,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 44,
+          "cantidad": 46,
           "ejemplos": [
-            "La Municipalidad destrabó finalmente el proyecto de Bugliotti, ahora para crear ",
-            "“La desinversión acentuará la recesión”",
-            "Matar para delinquir. La lógica del homicidio criminis causae"
+            "El Gobierno designó a once nuevos fiscales y a cinco defensores públicos",
+            "Universidades consideran “insuficiente” la oferta del Gobierno y tensan la negoc",
+            "Confirman a Brügge en el Consejo de la Magistratura y anticipan que judicializar"
           ]
         }
       }
@@ -150,14 +158,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 15,
           "ejemplos": [
-            "Qué hacer en Córdoba: una agenda con música, teatro, tango y propuestas para tod",
-            "Carmina Burana: una obra monumental vuelve a sonar en Córdoba",
-            "El Chaqueño Palavecino celebrará su cumpleaños con un recital gratuito en Cosquí"
+            "El demoledor nocaut de Martin Bakole que dejó a Deontay Wilder contra las cuerda",
+            "Entre abucheos y una pelea sin brillo, Anthony Joshua venció a Tyson Fury y conq",
+            "Dendritas del futuro"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -189,28 +197,29 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 10,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 16,
           "ejemplos": [
-            "Gustavo Gotti: “Viví elmejor año de mi carrera”",
-            "River-Rosario Central: una final con historia y destino cordobés",
-            "Más de 4 millones de argentinos viven con migraña y la mayoría demora una década"
+            "Cohousing en Córdoba: crece la demanda de los +60, pero las opciones de vivienda",
+            "Celular al volante: una distracción cada cuatro minutos en esquinas",
+            "Gustavo Gotti: “Viví elmejor año de mi carrera”"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Cuestionar el silencio: el sector cultural cordobés reclama planificación a larg",
             "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad"
           ]
         },
         "muy vieja": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Tragedia en el río Anisacate: encontraron sin vida a la niña de 9 años arrastrad",
-            "Consumo en rojo en Córdoba: cerraron 334 comercios en los últimos tres meses y l",
-            "El Niño en Córdoba: a qué hora podrían llegar las lluvias este jueves y cómo seg"
+            "Córdoba consolida su red de parques industriales y apunta a los 100 predios en 2",
+            "Córdoba inauguró el primer hospital veterinario de urgencias: funcionará con ate",
+            "Jabugo amplía su negocio gourmet, potencia los regalos empresariales y proyecta "
           ]
         }
       }
