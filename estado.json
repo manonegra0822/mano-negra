@@ -1,61 +1,58 @@
 {
-  "actualizado": "2026-12-12T12:53:02-03:00",
+  "actualizado": "2026-12-12T19:52:59-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 98,
           "ejemplos": [
-            "‘Meyolotl’: la cineasta mexicana ganadora de un Emmy que cuenta el arraigo de la",
-            "Pese a la amenaza de guerra con Irán, el Guggenheim Abu Dhabi abrió sus puertas ",
-            "Papa León XIV envía mensaje por la Virgen de Guadalupe: “Dios no espera que seam"
+            "México rechaza acusaciones de EEUU sobre su política industrial y defiende su so",
+            "Universitario vs Perú Sub 19 EN VIVO HOY: punto a punto del partido por fecha 10",
+            "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Detalles de la salida de Jorge Faurie de la embajada argentina en Chile en medio",
-            "Manual de sobrevivencia: el nuevo recurso del magnate argentino que se prepara e"
+            "Récord histórico: agroindustria, energía y minería ingresaron más de USD 53.000 "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 83,
+      "leidas": 85,
       "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 58,
+          "cantidad": 73,
           "ejemplos": [
-            "El video del emocionante momento en el que Saturnino apareció frente al mural qu",
-            "La felicidad de Nicole Neumann por los egresos de sus hijas Indiana y Sienna: “¡",
-            "Tras el extraño episodio en su casa, Fernández Díaz reveló otros hechos sugestiv"
+            "Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak,la final, en vivo",
+            "River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: el minuto a",
+            "La increíble situación que falló Sebastián Driussi y que le impidió a River pone"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 1,
           "ejemplos": [
-            "Alan Faena: los secretos del “antilocation” que se convirtió en una marca global",
-            "Hugo Moyano les gira dinero a las empresas de su esposa a través de fideicomisos",
-            "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vil"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "El procurador le recomendó a la Corte Suprema fallar en contra de los jubilados ",
-            "El Banco Central no compró reservas en siete de las últimas trece ruedas",
-            "Recomiendan asegurar precios para la cosecha de soja"
+            "Stella Maris Cvjetanovic es abogada y escribana y dejó todo para regresar a un o"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio"
+            "Los primeros indicios refuerzan la hipótesis del suicidio en la muerte del funci",
+            "En otro choque con el Gobierno, la Iglesia alertó sobre la privatización del ser"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Elecciones en 2027 y la economía de acá en más",
+            "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobr"
           ]
         }
       }
@@ -86,20 +83,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
-            "Ojo con Lamelas",
-            "Inglaterra tomará represalias y peligra el oro argentino",
-            "¿Otra mejilla? No."
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Serbia: más de 1.300 heridos y siete muertos por una explosión en un complejo in"
+            "River vs Rosario Central hoy en vivo por la final del Torneo Clausura: el partid",
+            "Avalancha, corridas y caos en el ingreso de los hinchas de River al estadio",
+            "Ojo con Lamelas"
           ]
         }
       }
@@ -107,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 16,
           "ejemplos": [
-            "Violencia digital: el 69% de las mujeres sufrió agresiones en internet",
-            "Tras casi cuatro años, terminó la construcción de un centro infantil en Río Cuar",
-            "Licitan la venta de dos centrales térmicas que aportan entre 8% y 10% de la ener"
+            "River y Rosario Central disputan la final del Torneo Clausura",
+            "La despedida de Carlos Tevez sumó dos nuevos invitados históricos: todos los con",
+            "Apartan a ocho trabajadores de un instituto de menores en Lomas de Zamora tras d"
           ]
         }
       }
@@ -122,14 +113,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 13,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 18,
           "ejemplos": [
-            "El tiempo en la provincia: alertas por lluvias, tormentas dominicales y calor en",
-            "La producción de petróleo en el país tocó un récord histórico",
-            "Cordoba lanza nueva convocatoria para reconocimiento artístico"
+            "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
+            "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
+            "Remate judicial y prendario de vehículos Fiat: ofrecen unidades Cronos, Argo, St"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -139,18 +130,12 @@
             "Pronósticos que tranquilizan a la Casa Rosada"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Gadi Eisenkot es el nuevo primer ministro de Israel"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 46,
+          "cantidad": 51,
           "ejemplos": [
-            "El Gobierno designó a once nuevos fiscales y a cinco defensores públicos",
-            "Universidades consideran “insuficiente” la oferta del Gobierno y tensan la negoc",
-            "Confirman a Brügge en el Consejo de la Magistratura y anticipan que judicializar"
+            "Gadi Eisenkot es el nuevo primer ministro de Israel",
+            "El TSJ amplía la figura de asistente instructor de oralidad a las Defensorías Ci",
+            "Abogados: la Defensoría General de la Nación convoca a concursos"
           ]
         }
       }
@@ -158,26 +143,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 19,
           "ejemplos": [
-            "El demoledor nocaut de Martin Bakole que dejó a Deontay Wilder contra las cuerda",
-            "Entre abucheos y una pelea sin brillo, Anthony Joshua venció a Tyson Fury y conq",
-            "Dendritas del futuro"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Villa María confirmó las fechas del 59º Festival Internacional de Peñas"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Nissan Frontier Pro PHEV: cómo es la pick up híbrida enchufable que desembarca e"
+            "Toyota presentó la nueva Hilux en Argentina: cuánto cuesta y qué trae",
+            "Ya funciona el Hospital de Urgencias Veterinarias Municipal: atenderá a perros y",
+            "Once muertos y cientos de heridos en la explosión de una fábrica en Serbia"
           ]
         }
       }
@@ -197,10 +170,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 17,
+      "aceptadas": 19,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 14,
           "ejemplos": [
             "Cohousing en Córdoba: crece la demanda de los +60, pero las opciones de vivienda",
             "Celular al volante: una distracción cada cuatro minutos en esquinas",
@@ -208,18 +181,17 @@
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Cuestionar el silencio: el sector cultural cordobés reclama planificación a larg",
-            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad"
+            "Cuestionar el silencio: el sector cultural cordobés reclama planificación a larg"
           ]
         },
         "muy vieja": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "Córdoba consolida su red de parques industriales y apunta a los 100 predios en 2",
-            "Córdoba inauguró el primer hospital veterinario de urgencias: funcionará con ate",
-            "Jabugo amplía su negocio gourmet, potencia los regalos empresariales y proyecta "
+            "Una generación sin casa propia: el 75,8% de los inquilinos cordobeses son hijos ",
+            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad",
+            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex"
           ]
         }
       }
