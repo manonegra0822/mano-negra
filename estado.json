@@ -1,66 +1,53 @@
 {
-  "actualizado": "2026-12-11T19:53:13-03:00",
+  "actualizado": "2026-12-12T07:52:54-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Pasarela galáctica: las siluetas que llevaron el espacio a la moda y siguen vige",
-            "Colima registra sismo de 4.0 de intensidad en Tecomán",
-            "Prisión preventiva para detenidos por el asesinato de un excandidato a prefecto "
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Licitación clave: el Gobierno renovó más del 90% de los vencimientos de deuda e "
+            "El Congreso recibe 4.740 visitantes en el primer día de sus Jornadas de Puertas ",
+            "Prisión sin fianza para 6 detenidos por el secuestro de un hombre en la AP-7 en ",
+            "Última hora del regreso de Carles Puigdemont, en directo: el avión aterriza en B"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 90,
-      "aceptadas": 11,
+      "leidas": 85,
+      "aceptadas": 5,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 63,
+          "cantidad": 65,
           "ejemplos": [
-            "Murió Carlos “Pantera” Rodríguez, arquero del Boca campeón del 81′ con Maradona",
-            "Se retira Hugo Lloris, arquero campeón del mundo que atajó en la final ante la A",
-            "A qué hora llegan las lluvias a Buenos Aires hoy, según el SMN"
+            "Efemérides del 12 de diciembre: ¿qué pasó un día como hoy?",
+            "Komorebi: el fenómeno que aparece cuando cambia la luz del jardín",
+            "Pepe Chatruc, en boca de todos: su romance oculto con una conocida periodista"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 12,
           "ejemplos": [
-            "Vacunos: cierre de semana en positivo en el Mercado Agroganadero de Cañuelas",
-            "“El argentino comió nuestra carne toda la vida”: la ambiciosa apuesta de Herefor",
-            "Lijo rechazó el pedido de Spagnuolo para anular la causa Andis"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 5,
-          "ejemplos": [
-            "Licitación de deuda: el Gobierno no renovó el total de lo que le vence y liberar",
-            "El Banco Central no compró reservas en siete de las últimas 13 ruedas",
-            "Villarruel publicó un fuerte mensaje contra Lemoine tras una acusación por el au"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Euforia en el sector energético: la producción petrolera llegó al millón de barr"
+            "“Mi situación ya está al límite”: robos, pumas y miles de guanacos tienen en vil",
+            "Alan Faena: los secretos del “antilocation” que se convirtió en una marca global",
+            "Antes del brindis, una retrospectiva"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno anunció que trabaja para lograr el regreso de Germán Giuliani a la A"
+            "Opinión. Retenciones: un candado legal en la Organización Mundial del Comercio"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Recomiendan asegurar precios para la cosecha de soja",
+            "El oficialismo convocó a una megasesión el miércoles para tratar la suspensión d"
           ]
         }
       }
@@ -90,13 +77,15 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 5,
+      "leidas": 4,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 3,
           "ejemplos": [
-            "Emiliano Yacobitti fue electo como nuevo rector de la UBA"
+            "Inglaterra tomará represalias y peligra el oro argentino",
+            "Ojo con Lamelas",
+            "¿Otra mejilla? No."
           ]
         }
       }
@@ -109,9 +98,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 13,
           "ejemplos": [
+            "Farmear Laburo: la segunda edición convocó a más de 6 mil jóvenes",
             "La Justicia consideró que los audios atribuidos a Spagnuolo carecen de relevanci",
-            "Talleres le gana 1-0 a Boca y definen el título del Clausura femenino en La Bout",
-            "De Las Pastillas del Abuelo a Mercadazo: más de 50 planes para el fin de semana"
+            "Talleres dejó escapar el título ante Boca en los minutos finales y terminó subca"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -125,10 +114,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 19,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 30,
+          "cantidad": 18,
           "ejemplos": [
             "La producción de petróleo en el país tocó un récord histórico",
             "Cordoba lanza nueva convocatoria para reconocimiento artístico",
@@ -143,18 +132,17 @@
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Gadi Eisenkot es el nuevo primer ministro de Israel",
-            "Arajet y Air Europa firman alianza para conectar Europa y Américas mediante nuev"
+            "Gadi Eisenkot es el nuevo primer ministro de Israel"
           ]
         },
         "muy vieja": {
-          "cantidad": 27,
+          "cantidad": 44,
           "ejemplos": [
-            "Convocaron a inscripciones para listas de síndicos de categorías A y B en Río Cu",
-            "Vacunatorio VIP: la Justicia postergó las declaraciones de Eduardo e Hilde Duhal",
-            "Adopción en Argentina: el Gobierno lanzó un plan nacional para digitalizar trámi"
+            "La Municipalidad destrabó finalmente el proyecto de Bugliotti, ahora para crear ",
+            "“La desinversión acentuará la recesión”",
+            "Matar para delinquir. La lógica del homicidio criminis causae"
           ]
         }
       }
@@ -162,14 +150,26 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 14,
           "ejemplos": [
-            "Feria GONG: más de medio centenar de artistas de la provincia exponen en Casa Ca",
-            "Causa Andis: Lijo desestimó los audios atribuidos a Spagnuolo, pero rechazó la n",
-            "Franco Bartolacci: “Este acuerdo abre una puerta, pero tenemos un optimismo caut"
+            "Qué hacer en Córdoba: una agenda con música, teatro, tango y propuestas para tod",
+            "Carmina Burana: una obra monumental vuelve a sonar en Córdoba",
+            "El Chaqueño Palavecino celebrará su cumpleaños con un recital gratuito en Cosquí"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Villa María confirmó las fechas del 59º Festival Internacional de Peñas"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Nissan Frontier Pro PHEV: cómo es la pick up híbrida enchufable que desembarca e"
           ]
         }
       }
@@ -189,29 +189,28 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 25,
+          "cantidad": 23,
           "ejemplos": [
-            "Más de 4 millones de argentinos viven con migraña y la mayoría demora una década",
-            "Instituto anunció la continuidad del técnico Diego Flores",
-            "Crecientes en Córdoba: las recomendaciones de Bomberos para evitar tragedias en "
+            "Gustavo Gotti: “Viví elmejor año de mi carrera”",
+            "River-Rosario Central: una final con historia y destino cordobés",
+            "Más de 4 millones de argentinos viven con migraña y la mayoría demora una década"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad",
-            "El futuro del Orfeo, otra vez en duda: Bugliotti no consigue socio para el centr"
+            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad"
           ]
         },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 16,
           "ejemplos": [
-            "Córdoba aprobó la Ley Fede: a quiénes alcanza la capacitación obligatoria en aut",
-            "Caso Oscar González: la querella recurrió al TSJ para que anule la condena a tre",
-            "El fiscal dictó la prisión preventiva de Martín Hevia, investigado por ingresar "
+            "Tragedia en el río Anisacate: encontraron sin vida a la niña de 9 años arrastrad",
+            "Consumo en rojo en Córdoba: cerraron 334 comercios en los últimos tres meses y l",
+            "El Niño en Córdoba: a qué hora podrían llegar las lluvias este jueves y cómo seg"
           ]
         }
       }
