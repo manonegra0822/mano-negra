@@ -1,58 +1,48 @@
 {
-  "actualizado": "2026-12-12T19:52:59-03:00",
+  "actualizado": "2026-12-13T07:52:58-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 100,
           "ejemplos": [
-            "México rechaza acusaciones de EEUU sobre su política industrial y defiende su so",
-            "Universitario vs Perú Sub 19 EN VIVO HOY: punto a punto del partido por fecha 10",
-            "Un jurado condenó por asesinato a un joven de 20 años acusado también de matar a"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Récord histórico: agroindustria, energía y minería ingresaron más de USD 53.000 "
+            "“El sonido de un hueso roto más fuerte”: la dramática definición de una pelea de",
+            "Adif prevé realizar este lunes la inspección ocular a coches siniestrados del tr",
+            "El PP no pondrá obstáculos a que PNV y CC formen grupo en el Congreso por sus la"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 7,
+      "leidas": 88,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 73,
+          "cantidad": 74,
           "ejemplos": [
-            "Abierto de Palermo: La Natividad-La Dolfina vs. La Zeta-Kazak,la final, en vivo",
-            "River vs. Rosario Central, EN VIVO por la final del Torneo Clausura: el minuto a",
-            "La increíble situación que falló Sebastián Driussi y que le impidió a River pone"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Stella Maris Cvjetanovic es abogada y escribana y dejó todo para regresar a un o"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Los primeros indicios refuerzan la hipótesis del suicidio en la muerte del funci",
-            "En otro choque con el Gobierno, la Iglesia alertó sobre la privatización del ser"
+            "Milei, entre la grieta, el bolsillo y el efecto Barbra Streisand",
+            "Al menos 30 personas detenidas tras masivas protestas en Tel Aviv a favor y en c",
+            "Hay alerta naranja y amarilla por tormentas para este domingo 13 de diciembre: l"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "Elecciones en 2027 y la economía de acá en más",
-            "Sergio Massa envió al Grupo de Puebla un mensaje hecho con IA para advertir sobr"
+            "Saldos a favor: las provincias les deben a contribuyentes miles de millones de p",
+            "Crece el reclamo por transparentar el nombramiento de jueces frente a una fuerte",
+            "Qué previsiones de crecimiento manejan los economistas para 2027 y cómo empujar "
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 4,
+          "ejemplos": [
+            "Lijo acumula causas de alto impacto político y mantiene su ilusión de llegar a l",
+            "Las facturas de Real Central: gastó $550 millones en una agencia de Porsche, una",
+            "Andrés López: “Se está haciendo una destrucción de capacidades productivas proba"
           ]
         }
       }
@@ -82,15 +72,14 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 3,
+      "leidas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "River vs Rosario Central hoy en vivo por la final del Torneo Clausura: el partid",
-            "Avalancha, corridas y caos en el ingreso de los hinchas de River al estadio",
-            "Ojo con Lamelas"
+            "River, el campeón que llegó justo a tiempo",
+            "River festejó en el campo minado de La Plata"
           ]
         }
       }
@@ -98,14 +87,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "River y Rosario Central disputan la final del Torneo Clausura",
-            "La despedida de Carlos Tevez sumó dos nuevos invitados históricos: todos los con",
-            "Apartan a ocho trabajadores de un instituto de menores en Lomas de Zamora tras d"
+            "Detuvieron a un hombre que circulaba en una camioneta con pedido de secuestro",
+            "Fede Vigevani llega a Córdoba: quién es y por qué millones de chicos lo siguen",
+            "El techo verde del Centro Cultural Córdoba se puede recorrer en 360° desde el ce"
           ]
         }
       }
@@ -113,10 +102,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 9,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 11,
           "ejemplos": [
             "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
             "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
@@ -124,18 +113,17 @@
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Bel",
-            "Pronósticos que tranquilizan a la Casa Rosada"
+            "El Gobierno inició el proceso de privatización de las termoeléctricas Manuel Bel"
           ]
         },
         "muy vieja": {
-          "cantidad": 51,
+          "cantidad": 62,
           "ejemplos": [
-            "Gadi Eisenkot es el nuevo primer ministro de Israel",
-            "El TSJ amplía la figura de asistente instructor de oralidad a las Defensorías Ci",
-            "Abogados: la Defensoría General de la Nación convoca a concursos"
+            "Equiparación salarial: sin acuerdo con el Gobierno, Magistrados pidió a la Cámar",
+            "Pronósticos que tranquilizan a la Casa Rosada",
+            "Lexus abre su segundo concesionario en el país y el primero en Córdoba, de la ma"
           ]
         }
       }
@@ -148,9 +136,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
-            "Toyota presentó la nueva Hilux en Argentina: cuánto cuesta y qué trae",
-            "Ya funciona el Hospital de Urgencias Veterinarias Municipal: atenderá a perros y",
-            "Once muertos y cientos de heridos en la explosión de una fábrica en Serbia"
+            "Belgrano y River tendrán otro duelo decisivo: cuándo será la final",
+            "River gritó campeón ante Rosario Central: ganó por penales y se quedó con el Cla",
+            "Toyota presentó la nueva Hilux en Argentina: cuánto cuesta y qué trae"
           ]
         }
       }
@@ -170,28 +158,28 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 19,
+      "aceptadas": 18,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 18,
           "ejemplos": [
-            "Cohousing en Córdoba: crece la demanda de los +60, pero las opciones de vivienda",
-            "Celular al volante: una distracción cada cuatro minutos en esquinas",
-            "Gustavo Gotti: “Viví elmejor año de mi carrera”"
+            "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
+            "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
+            "La abogada de Pinsiroli asegura que “hay que investigar desde que se creó el COy"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Cuestionar el silencio: el sector cultural cordobés reclama planificación a larg"
+            "El sector cultural cordobés reclama planificación a largo plazo frente al \"event"
           ]
         },
         "muy vieja": {
-          "cantidad": 16,
+          "cantidad": 13,
           "ejemplos": [
-            "Una generación sin casa propia: el 75,8% de los inquilinos cordobeses son hijos ",
-            "La intendenta Contini promete que instalará sirenas: “A mí me atraviesa, soy mad",
-            "Causa Bomberos: Gustavo Folli fue condenado a 6 años, 2 meses de prisión y el ex"
+            "Radiografía PyME: el 42,1% de los directivos recortó sus propios ingresos y cae ",
+            "El dólar en Córdoba: cuánto cotiza este viernes 11 de diciembre",
+            "Tormentas en Córdoba: qué zonas están bajo alerta amarilla y cómo estará el tiem"
           ]
         }
       }
