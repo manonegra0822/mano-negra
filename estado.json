@@ -1,47 +1,48 @@
 {
-  "actualizado": "2026-12-14T07:53:03-03:00",
+  "actualizado": "2026-12-14T12:53:04-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 99,
           "ejemplos": [
-            "La llamativa actitud de Wanda Nara durante el bautismo del hijo de Maxi López y ",
-            "El nuevo álbum de Astérix, firmado por Fabcaro y Didier Conrad, se publicará el ",
-            "Ciudad Rodrigo (Salamanca) gana el concurso de iluminación navideña de Ferrero R"
+            "Minsa advierte que Lima tendrá una nueva ola de dengue en enero y amplía los dis",
+            "La ciudad de Nueva York instalará 2.900 pantallas digitales en paradas de autobu",
+            "Así se vio la espectacular lluvia de estrellas Gemínidas en El Salvador"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
-      "aceptadas": 8,
+      "leidas": 93,
+      "aceptadas": 19,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 76,
+          "cantidad": 55,
           "ejemplos": [
-            "Luciano Nakis es el nuevo presidente de Independiente: se impuso a Gastón Gaudio",
-            "Ferrari anunció la renuncia de Fred Vasseur como jefe de equipo de Fórmula 1",
-            "Cuáles son los signos del Zodíaco menos meticulosos y qué tienen todos ellos en "
+            "Rusia anunció que activó el misil nuclear Sarmat y crecen los temores de un ataq",
+            "Sánchez y Feijóo inician una tensa transición en España con una primera señal de",
+            "Así quedó la tabla de posiciones de la Pro League 2026-2027, con las Leonas y tr"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 15,
           "ejemplos": [
-            "Fecha de cobro de Anses: el calendario de pagos para este lunes 14 de diciembre",
-            "Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e"
+            "Con 14 años de carrera científica, creó una empresa que busca cambiar el tratami",
+            "Pablo Moyano criticó el paro de cuatro horas de la CGT: “Es una tomada de pelo”",
+            "En pleno centro porteño: se registraron valores destacados y una venta ágil en u"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
-            "El Gobierno oficializó la designación de Fernando Subirats como interventor de l",
-            "Bullrich y Santilli: de la cooperación mutua a la desconfianza, el trasfondo de ",
-            "Días de frenesí oficialista para cerrar mejor el año"
+            "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
+            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
+            "A cuánto llega la jubilación mínima en diciembre de 2026"
           ]
         }
       }
@@ -52,14 +53,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
+            "La memoria afectiva de los diciembres argentinos",
             "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
             "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas"
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 7,
           "ejemplos": [
             "¿De quién es el título? Lo que dejó la colación de FAMAF",
             "Que no sea peor que el anterior",
@@ -71,13 +73,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El juguete rabioso",
-            "La motosierra deja a la ciencia argentina al borde del knock out"
+            "El juguete rabioso"
           ]
         }
       }
@@ -85,21 +86,26 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 13,
           "ejemplos": [
-            "Skate cordobés: una nueva generación toma impulso",
-            "Modo final: Belgrano inicia una semana clave en busca de otro título",
-            "Atenas barrió a Argentino de Junín y llegó a su tercera victoria en fila por Lig"
+            "Verano 2027: drones con inteligencia artificial vigilarán las rutas bonaerenses",
+            "Un ingresante de la UTN cayó desde un segundo piso y fue trasladado al Urgencias",
+            "Hallaron sin vida en el río Dulce al policía de Córdoba que era buscado en Santi"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Feroz interna entre Ulises Bueno y Magui Olave tras un show en Córdoba"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Luciano Nakis venció a Gastón Gaudio y es el nuevo presidente de Independiente",
-            "El nuevo gobierno de Israel anunció un giro en su política exterior"
+            "El Gobierno ordenó avanzar con la inscripción de seis organizaciones en el regis"
           ]
         }
       }
@@ -107,22 +113,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 2,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 17,
           "ejemplos": [
-            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por",
-            "La importancia de la prueba en los hechos de violencia digital contra las mujere",
-            "¿Por qué una justicia restaurativa?: lo que cambia, lo que aprendemos y lo que n"
+            "Air Europa amplía su oferta para fin de año con más de 16.800 plazas adicionales",
+            "Arredo abrió su primer local en Villa María y prepara su llegada a Villa Allende",
+            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por"
           ]
         },
         "muy vieja": {
-          "cantidad": 62,
+          "cantidad": 57,
           "ejemplos": [
+            "El tiempo en la provincia: alertas por lluvias, tormentas dominicales y calor en",
             "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
-            "La producción de petróleo en el país tocó un récord histórico",
-            "Cordoba lanza nueva convocatoria para reconocimiento artístico"
+            "La producción de petróleo en el país tocó un récord histórico"
           ]
         }
       }
@@ -130,19 +136,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 13,
           "ejemplos": [
-            "Continúan las lluvias y la humedad en jornadas de más de 30º en Córdoba",
-            "Las Leonas cerraron un 2026 inolvidable con puntaje ideal tras vencer 1-0 a Gran",
-            "Un hombre de 70 años quedó atrapado en su auto bajo el agua en Río Cuarto y fue "
+            "Belgrano-River en Córdoba: horario, entradas y lo que hay que saber del Trofeo d",
+            "La ANMAT prohibió la venta de un alcohol desinfectante",
+            "Quién es Martín Landaluce, la nueva joya del tenis español que conquistó las Nex"
           ]
         },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Crisis en Ferrari: se fue Fred Vasseur y la interna entre Hamilton y Leclerc que",
             "Luciano Nakis es el nuevo presidente de Independiente"
           ]
         }
@@ -163,28 +170,28 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 11,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 12,
-          "ejemplos": [
-            "Después de la condena a Gustavo Folli, Alejandro Mercado se sienta en el banquil",
-            "El Niño en Córdoba: cómo estará el clima este lunes 14 de diciembre",
-            "Barrio Juniors festejó sus 80 años con fuerte presencia oficial y fondos para su"
-          ]
-        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El sector cultural cordobés reclama planificación a largo plazo frente al \"event"
+            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 17,
+          "ejemplos": [
+            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante",
+            "Bronquiolitis: aprobaron un nuevo anticuerpo monoclonal para proteger a los reci",
+            "Empresario del Año 2026: adquirí tus entradas para ser parte de la gran noche de"
           ]
         },
         "muy vieja": {
-          "cantidad": 25,
+          "cantidad": 21,
           "ejemplos": [
-            "Slavinsky: “La estabilidad en la Argentina se llama dólar y la distracción le fu",
-            "Melchor López: “Ningún gobierno planificó la estrategia económica pensando desde",
-            "De Loredo confronta con el modelo de Llaryora y presiona a Juez y Bornoroni por "
+            "Violencia digital: ocho de cada 10 mujeres la sufren pero el 91% no denuncia por",
+            "Mario Riorda: “El Gobierno tiene poco para vender, pero mucho para polarizar”",
+            "“Naranjitas blue”: surgen más reclamos de vecinos y el Gobierno pide denunciar a"
           ]
         }
       }
