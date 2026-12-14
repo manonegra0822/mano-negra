@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-13T19:53:13-03:00",
+  "actualizado": "2026-12-14T07:53:03-03:00",
   "notas": [
     {
       "id": "5208c50d3b",
       "seccion": "cordoba",
-      "rel": 32.9,
-      "relevancia": 32.9,
+      "rel": 42.9,
+      "relevancia": 42.9,
       "fecha": "2026-12-13T13:27:37-03:00",
       "hora": "13:27",
       "titulo": "Milei viajó a Estados Unidos para participar de la cumbre del G20",
@@ -18,23 +18,53 @@
       "imagen_credito": "Cba24n",
       "otros": [
         {
-          "fuente": "Cba24n",
-          "titulo": "Javier Milei inició su viaje a Estados Unidos para participar de la cumbre del G20",
-          "url": "https://www.cba24n.com.ar/argentina/javier-milei-inicio-su-viaje-a-estados-unidos-para-participar-de-la-cumbre-del-g20_a6b1ee4803a88230664e2c0da"
-        },
-        {
           "fuente": "Hoy Día Córdoba",
           "titulo": "Milei viajó a Miami para participar del G20 y mantener un nuevo encuentro con Donald Trump",
           "url": "https://hoydia.com.ar/politica/nacional/milei-viajo-a-miami-para-participar-del-g20-y-mantener-un-nuevo-encuentro-con-donald-trump/"
+        },
+        {
+          "fuente": "Cba24n",
+          "titulo": "Javier Milei inició su viaje a Estados Unidos para participar de la cumbre del G20",
+          "url": "https://www.cba24n.com.ar/argentina/javier-milei-inicio-su-viaje-a-estados-unidos-para-participar-de-la-cumbre-del-g20_a6b1ee4803a88230664e2c0da"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.394,
         "x1": 0.784,
         "y0": 0.095,
         "y1": 0.93
       }
+    },
+    {
+      "id": "5f3e69e254",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-14T07:31:40-03:00",
+      "hora": "07:31",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este lunes 14 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-lunes-14-de-diciembre-aC7tg6u8bpMe",
+      "acceso": "abierto",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.655 y cotiza a $1.605 para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/a117721caf20-dolares-2327709.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 14 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid14122026/"
+        },
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-13-de-diciembre-nid13122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "10bb01e32e",
@@ -58,6 +88,25 @@
           "url": "https://www.pagina12.com.ar/2026/12/13/abuchearon-a-patricia-bullrich-cuando-fue-a-votar-como-socia-de-independiente/"
         }
       ],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "7e0d84145d",
+      "seccion": "cordoba",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-14T07:37:29-03:00",
+      "hora": "07:37",
+      "titulo": "El “globo de ensayo” de Bisotto y el antecedente Nicolás: la oposición en alerta por la jugada del PJ",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-globo-de-ensayo-de-bisotto-y-el-antecedente-nicolas-la-oposicion-en-alerta-por-la-jugada-del-pj-aXad66V83sE7",
+      "acceso": "abierto",
+      "resumen": "El Presupuesto 2027 llegará a su instancia definitiva en la sesión del 22 de diciembre, pero la reforma electoral amenaza con robarse el protagonismo parlamentario. La oposición advierte sobre una maniobra del oficialismo para aprovechar proyectos ajenos, cambiar las reglas de juego y condicionar el armado opositor. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/755b76ac4995-sesion-oposicion-ley-de-emergencia-de-la-caja.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
       "dia": 0,
       "rostros": null
     },
@@ -77,7 +126,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/SZBDVXUUPJCUDLRVGVG7YO3JYE.jpg?auth=a7c9012ac60592ed8753a69191ad2c02b096d428b9a0beb2b96c517b641d298e&smart=true&width=2000&height=1125",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.399,
         "x1": 0.86,
@@ -101,12 +150,36 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/images-2026-12-13T121205.693-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.497,
         "x1": 0.668,
         "y0": 0.714,
         "y1": 0.972
+      }
+    },
+    {
+      "id": "489eb9cb03",
+      "seccion": "cordoba",
+      "rel": 21.8,
+      "relevancia": 21.8,
+      "fecha": "2026-12-14T06:37:34-03:00",
+      "hora": "06:37",
+      "titulo": "Córdoba: Martín Llaryora anuncia que adelanta el pago del aguinaldo",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/cordoba--martin-llaryora-anuncia-que-adelanta-el-pago-del-aguinaldo_a6b1fb00d7382cb207af7b24a",
+      "acceso": "abierto",
+      "resumen": "El gobernador realiza un acto este lunes, anticipando la fecha de acreditación de la cuota del Salario Anual Complementario para empleados públicos provinciales.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6a282d01b255c07e802e7b36/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.367,
+        "x1": 0.549,
+        "y0": 0.099,
+        "y1": 0.399
       }
     },
     {
@@ -125,7 +198,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/YXDZGJE5WFAXJGZJRYTGMORF7E.jpeg?auth=cb895a58c7ed7fce21f84db4502ae3a06ee33d2af416a51c504eec908c06a19d&smart=true&width=4160&height=2773",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.267,
         "x1": 0.889,
@@ -149,13 +222,56 @@
       "imagen": "https://www.infobae.com/resizer/v2/G5UOBRGGFRFZVCW2ZVF627HLAY.png?auth=ce3ed09424beb38206d7402f270dcd439c644fddd58ba6008bac230b34bd1a87&smart=true&width=956&height=561",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.317,
         "x1": 0.597,
         "y0": 0.255,
         "y1": 0.716
       }
+    },
+    {
+      "id": "a0bae53952",
+      "seccion": "argentina",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-14T06:19:29-03:00",
+      "hora": "06:19",
+      "titulo": "El Gobierno pone en juego sus proyectos prioritarios en una maratón de sesiones en el Congreso",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-pone-en-juego-sus-proyectos-prioritarios-en-una-maraton-de-sesiones-en-el-congreso-nid14122026/",
+      "acceso": "suscripcion",
+      "resumen": "Diputados debatirá el miércoles la suspensión de las PASO, la ley Malvinas y el régimen de biocombustibles; el Senado buscará convalidar el presupuesto 2027 con los cambios acordados con las universidades y el Súper RIGI; intensa actividad en comisiones",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/JDZQONTJCZDXNPSFYV62MDU4SU.jpg?auth=446a5dec428517d2b50dc4795dd1e99889b06048a039cd78ddcc5b4cba698f8c&smart=true&width=497&height=331",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.115,
+        "x1": 0.74,
+        "y0": 0.281,
+        "y1": 0.649
+      }
+    },
+    {
+      "id": "abf51351d7",
+      "seccion": "cordoba",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-14T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Llaryora testea el mercado con una salida de fin de año para rollear deuda",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/llaryora-testea-el-mercado-con-una-salida-de-fin-de-ano-para-rollear-deuda/",
+      "acceso": "abierto",
+      "resumen": "La Provincia saldrá esta semana a ofrecer dos instrumentos, uno en pesos y otro en dólares. La idea es sondear el paño en un momento de tasas altas y con un mercado muy volátil. Intuyen que las condiciones no variarán sustancialmente en el corto plazo. El Banco Central autorizó la colocación la semana pasada. El […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2024/01/Centro-Civico.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "12d4b8e6e4",
@@ -173,7 +289,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/DQCWV2KTJBFQXNO2NFHZC2E434.jpg?auth=302bdd58f09dac5b2e72183fe4be74162ed5545ca1c05c5acde2882c429225f9&smart=true&width=1200&height=802",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.087,
         "x1": 0.424,
@@ -197,7 +313,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/NGW3KLLVOVC4JLEBHSO2FNY47A.jpg?auth=d487f8aa426b75fc67434ecea2f47db5a870969919d1f2baa843df0d218479ce&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.601,
         "x1": 0.78,
@@ -221,7 +337,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Toloza-paz-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.326,
         "x1": 0.557,
@@ -245,36 +361,12 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/luis-caputo-y-karina-milei.avif",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.346,
         "x1": 0.809,
         "y0": 0.027,
         "y1": 0.495
-      }
-    },
-    {
-      "id": "f3dbe7a494",
-      "seccion": "economia",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-13T06:18:00-03:00",
-      "hora": "06:18",
-      "titulo": "Dólar hoy y dólar blue hoy: a cuánto cotiza este domingo 13 de diciembre",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-hoy-a-cuanto-cotiza-este-domingo-13-de-diciembre-nid13122026/",
-      "acceso": "suscripcion",
-      "resumen": "La cotización de la moneda estadounidense se mantiene igual que el último día hábil; cómo fue el comportamiento de la divisa informal y los dólares financieros",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/CJIIXWR5DBACRAR67SPZP446CE.png?auth=4e03d168b399d8b0c482bfa87d84845ab22d13a8bc67887d80296f3ce2fd36ad&smart=true&width=1264&height=848",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.464,
-        "x1": 0.619,
-        "y0": 0.624,
-        "y1": 0.855
       }
     },
     {
@@ -293,26 +385,74 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3WWSIP4CU5C4VC3JFNSJNADLU4.jpg?auth=06e45d2ca1e88e0388ad8fcbd0c505562b1eb866ae76374342fa1d720c24a2d0&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "0e5369fe32",
+      "id": "68f69a5ba2",
       "seccion": "argentina",
-      "rel": 21.1,
-      "relevancia": 21.1,
-      "fecha": "2026-12-13T07:28:28-03:00",
-      "hora": "07:28",
-      "titulo": "El futuro de la economía: seis balas de plata para que la apuesta de Milei sobreviva a las elecciones",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-14T00:04:51-03:00",
+      "hora": "00:04",
+      "titulo": "Patricia Bullrich advirtió: “Hay que atender mucho el metro cuadrado”",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/el-futuro-de-la-economia-seis-balas-de-plata-para-que-la-apuesta-de-milei-sobreviva-a-las-elecciones-nid13122026/",
+      "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-advirtio-hay-que-atender-mucho-el-metro-cuadrado-nid13122026/",
       "acceso": "suscripcion",
-      "resumen": "Grandes proyectos de inversiones que ya están en marcha y son defendidos hasta por gobernadores opositores podrían llevar a un futuro gobierno de otro signo a conservar parte de las reglas económicas del actual; la orden de Caputo para transitar…",
+      "resumen": "La jefa del bloque oficialista en el Senado destacó la importancia de escuchar a la sociedad; también analizó el reordenamiento del kirchnerismo de la mano de Sergio Massa, Axel Kicillof, Cristina Kirchner, y los comicios en Independiente",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/K6UOKQPDJ5GFBFN2YQ2A3WRKBA.jpg?auth=47088066a4c27648adec73605e2c52aa0dee122fbdb8ee2ff8ae84aac9cd666a&smart=true&width=2000&height=1333",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/NBNCQ3WCDBFF5AHZDFMV56Y3WM.jpg?auth=aad948db7b7b05090a7f63b641deff10f33e30a8e323e755ce0495914f662a6b&smart=true&width=821&height=549",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
+      "rostros": {
+        "x0": 0.26,
+        "x1": 0.613,
+        "y0": 0.126,
+        "y1": 0.654
+      }
+    },
+    {
+      "id": "1d900e0d44",
+      "seccion": "economia",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-14T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Milei encara su viaje número 20 por EE.UU: cuánto lleva gastado y qué dicen los datos oficiales sobre las giras",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/13/milei-encara-su-viaje-numero-20-por-eeuu-cuanto-lleva-gastado-y-que-dicen-los-datos-oficiales-sobre-las-giras/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente buscará un nuevo contacto con Donald Trump, que ya salvó el plan económico más de una vez. Aunque prometió austeridad, las excursiones por el país del norte costaron alrededor de 3,5 millones de dólares.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GNRDMODDGU4DCNTCG5RDKZDEGQ.jpg?auth=cf8c87923bd0a478bc57ba2adea93a93c8c817062de5dbed8765008abe72260a&smart=true&width=1920&height=1280",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.363,
+        "x1": 0.52,
+        "y0": 0.071,
+        "y1": 0.307
+      }
+    },
+    {
+      "id": "e861a9c408",
+      "seccion": "cordoba",
+      "rel": 20.6,
+      "relevancia": 20.6,
+      "fecha": "2026-12-13T23:29:34-03:00",
+      "hora": "23:29",
+      "titulo": "Llaryora adelanta el aguinaldo a los estatales cordobeses para impulsar las ventas de Navidad",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/llaryora-adelanta-el-aguinaldo-a-los-estatales-cordobeses-para-impulsar-las-ventas-de-navidad-ahwy83A1kDtQ",
+      "acceso": "abierto",
+      "resumen": "El gobernador anunciará este lunes la modificación del cronograma de pago del segundo medio aguinaldo. La Provincia analiza depositarlo el 17 o el 18 de diciembre, en respuesta al pedido de las cámaras comerciales para inyectar dinero en el consumo antes de las fiestas. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/47263203fa45-centro-de-cordoba.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
       "rostros": null
     },
     {
@@ -331,7 +471,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/HVQKK6OPRZAGLPXELZT3PPPM6Q.jpg?auth=a25af3a7c89db86b13ece03397b9247ebbb1b6420f9d30b4ba36eef724ba36da&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.357,
         "x1": 0.633,
@@ -355,12 +495,84 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b1e96013a88230664e04305/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.339,
         "x1": 0.717,
         "y0": 0.21,
         "y1": 0.867
+      }
+    },
+    {
+      "id": "3d7166e9c7",
+      "seccion": "cordoba",
+      "rel": 20.1,
+      "relevancia": 20.1,
+      "fecha": "2026-12-13T20:39:34-03:00",
+      "hora": "20:39",
+      "titulo": "Sin cambiar la música, la juventud peronista se moviliza por la reelección de Llaryora",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/sin-cambiar-la-musica-la-juventud-peronista-se-moviliza-por-la-reeleccion-de-llaryora-absiI1X93QqK",
+      "acceso": "abierto",
+      "resumen": "Jóvenes dirigentes de diferentes sindicatos cordobeses realizaron un acto en el club Unión Eléctrica para respaldar la continuidad del gobernador en 2027. El espacio busca consolidar una estructura política y gremial con trabajadores de entre 25 y 35 años. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/8c230ad20129-juventud-peronista-por-milei.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.077,
+        "x1": 0.707,
+        "y0": 0.08,
+        "y1": 0.587
+      }
+    },
+    {
+      "id": "373e5fca62",
+      "seccion": "argentina",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-14T07:51:00-03:00",
+      "hora": "07:51",
+      "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/S2SJQPL4NVEV3MBST7WPU6RT6A.jpg?auth=afe59687212a85b778ff3480d279f18901a7d5c193728d2aa187ebf538636a39&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.044,
+        "x1": 0.809,
+        "y0": 0.251,
+        "y1": 0.517
+      }
+    },
+    {
+      "id": "4003da3943",
+      "seccion": "cordoba",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-13T20:04:25-03:00",
+      "hora": "20:04",
+      "titulo": "A 3 años de la llegada de Milei al poder: ¿Qué tan libertaria sigue siendo Córdoba?",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/a-3-anos-de-la-llegada-de-milei-al-poder-que-tan-libertaria-sigue-siendo-cordoba-arMaS8r8l8SQ",
+      "acceso": "abierto",
+      "resumen": "Una encuesta analizó si la provincia mediterránea sigue siendo el principal bastión electoral del Presidente. La encuesta de Explanas también preguntó que calificación le pondrían al \"león\". Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/59b466b25c77-caratula-explanans.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.006,
+        "x1": 0.509,
+        "y0": 0.703,
+        "y1": 1.0
       }
     },
     {
@@ -379,7 +591,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/PTIXEEXBLZBC7FBP36Z7YBQIIE.jpg?auth=58c48b2be6e07c7ea1217af317c5ae0c18737b8f121ffa461d5cd59b1aa03afd&smart=true&width=1920&height=1278",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.166,
         "x1": 0.417,
@@ -403,36 +615,12 @@
       "imagen": "https://www.infobae.com/resizer/v2/U22MIHWSHFB6FIEI4CXIFEVHXM.JPG?auth=92b21cc2d8e9c9989e54e92a6f81922db409967b2ae6f3b16416e6cf9eeefd4c&smart=true&width=6500&height=4643",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.331,
         "x1": 0.761,
         "y0": 0.046,
         "y1": 0.392
-      }
-    },
-    {
-      "id": "02fc436a80",
-      "seccion": "argentina",
-      "rel": 19.9,
-      "relevancia": 19.9,
-      "fecha": "2026-12-13T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "La guerra santa consolidó la crisis de Milei",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/13/la-guerra-santa-consolido-la-crisis-de-milei/",
-      "acceso": "suscripcion",
-      "resumen": "El Observatorio de la Deuda de la UCA dobla la apuesta y asegura que el problema no son las cifras, sino “la situación social”, y creen que el choque con Milei es un vuelto político de la visita crítica del…",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/VY2Z4UBXXJB6NOKC6MS5MUZRGY.jpg?auth=1d7c698f95700ab6677363a341b80fd3e0ae15628ca38326f481ecafe6ccee76&smart=true&width=1488&height=993",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.014,
-        "x1": 0.839,
-        "y0": 0.143,
-        "y1": 1.0
       }
     },
     {
@@ -451,7 +639,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/C6VYTN4BJVF47BKTQKVGQKWIKQ.JPG?auth=e382e85743d761d0f61a5949e3ba30eb727fd6e75813ce38e311f51d1a8fb547&smart=true&width=3000&height=2000",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.73,
         "x1": 0.86,
@@ -475,7 +663,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/ZPXZZLUQMFC2JMDEZXJSFB7QDQ.jpg?auth=da6df7c6ad9d20e6359c2b558fcc007b09a46fcef6669e897a31dbc611e074b4&smart=true&width=4054&height=2703",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.347,
         "x1": 0.799,
@@ -484,76 +672,23 @@
       }
     },
     {
-      "id": "925efe1e83",
-      "seccion": "cordoba",
-      "rel": 19.2,
-      "relevancia": 19.2,
-      "fecha": "2026-12-12T20:00:08-03:00",
-      "hora": "20:00",
-      "titulo": "“El Gobierno le debe una disculpa a la UCA: el Indec también muestra que la pobreza subió”",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/el-gobierno-le-debe-una-disculpa-a-la-uca-el-indec-tambien-muestra-que-la-pobreza-subio/",
-      "acceso": "abierto",
-      "resumen": "Entrevista a Adrián Moneta Pizarro, titular de la cátedra de Econometría de Ciencias Económicas y director del proyecto de pobreza multidimensional en Córdoba.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Adrian-Moneta-Pizarro-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.283,
-        "x1": 0.636,
-        "y0": 0.137,
-        "y1": 0.667
-      }
-    },
-    {
-      "id": "7a7bf4bc67",
+      "id": "4e996b177c",
       "seccion": "argentina",
-      "rel": 19.0,
-      "relevancia": 19.0,
-      "fecha": "2026-12-13T13:46:48-03:00",
-      "hora": "13:46",
-      "titulo": "La foto con Donald Trump, prioridad para el presidente Javier Milei en su paso por el G20",
+      "rel": 19.1,
+      "relevancia": 19.1,
+      "fecha": "2026-12-14T02:20:49-03:00",
+      "hora": "02:20",
+      "titulo": "El Gobierno promulgó la Ley de Inviolabilidad de la Propiedad Privada",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/la-foto-con-donald-trump-prioridad-para-el-presidente-javier-milei-en-su-paso-por-el-g20-nid13122026/",
+      "url": "https://www.lanacion.com.ar/politica/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada-nid14122026/",
       "acceso": "suscripcion",
-      "resumen": "Desde el Gobierno califican de “inevitable” algún cruce entre ambos mandatarios, aunque no está prevista una reunión bilateral formal",
+      "resumen": "El Poder Ejecutivo oficializó la ley 27.831 en el Boletín Oficial, que establece mayores herramientas para avanzar con expropiaciones y desalojos tanto en las ciudades como en los sectores rurales",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/KUBOWK2BLFC3TCKLXSUD3LVNKE.JPG?auth=64157691030fe12f40e126444bcf58ad31dbf972b23994981a9b70725c6bc2d8&smart=true&width=1297&height=973",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/3FFR3QGCIRARRA3E62PB452OWQ.jpg?auth=e1ea0fd94533d42e402f872afbfacc19a4ed53f03b19378f65d483017a2c7377&smart=true&width=6000&height=4000",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.53,
-        "x1": 1.0,
-        "y0": 0.0,
-        "y1": 0.393
-      }
-    },
-    {
-      "id": "c851a8e189",
-      "seccion": "economia",
-      "rel": 18.7,
-      "relevancia": 18.7,
-      "fecha": "2026-12-13T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "Nueva Carta Orgánica del BCRA: entre la épica y la dominancia fiscal",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/nueva-carta-organica-del-bcra-entre-la-epica-y-la-dominancia-fiscal-nid13122026/",
-      "acceso": "suscripcion",
-      "resumen": "Los cambios que fijan un límite al financiamiento monetario al Tesoro, después del abuso de las gestiones anteriores, van en la buena dirección de reconstruir la credibilidad de la entidad; pero el riesgo es volver a poner el carro delante…",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/3L7KQXKLLZC5JD52ETJGT5BACU.jpg?auth=063af223a71caebc5696850dde89dacf8f124ee280b02d8bdabd7805018732ed&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.373,
-        "x1": 0.661,
-        "y0": 0.316,
-        "y1": 0.749
-      }
+      "rostros": null
     },
     {
       "id": "e2745bc54d",
@@ -571,36 +706,12 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3PYU4FLHX5B3LLJGLYJFPGNLTI.jpg?auth=ee180d70b3012f97898c9ead1325f49328ad4b16384288802a065037ad726097&smart=true&width=1536&height=863",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.086,
         "x1": 0.906,
         "y0": 0.055,
         "y1": 0.404
-      }
-    },
-    {
-      "id": "e3645338f7",
-      "seccion": "argentina",
-      "rel": 16.5,
-      "relevancia": 16.5,
-      "fecha": "2026-12-12T22:50:00-03:00",
-      "hora": "22:50",
-      "titulo": "La trampa que venció Milei, la trampa que le espera",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/la-trampa-que-vencio-milei-la-trampa-que-le-espera-nid12122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente ingresó en el último tramo de su gestión con un fuerte desgaste, pero competitivo; sin representar lo mismo que en 2023, tiene el desafío de reconectar con una sociedad desconcertada",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/3L7KQXKLLZC5JD52ETJGT5BACU.jpg?auth=063af223a71caebc5696850dde89dacf8f124ee280b02d8bdabd7805018732ed&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.373,
-        "x1": 0.661,
-        "y0": 0.316,
-        "y1": 0.749
       }
     },
     {
@@ -619,7 +730,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-Gobierno-no-cubrio-el-total-de-los-vencimientos-y-libero-14-billones-al-mercado.avif",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.174,
         "x1": 0.42,
@@ -643,7 +754,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/PSNZFSU7TBBXDP66NGNWS7Z7RI.JPG?auth=52876944b33d12de42eab298e76851137a80e411eff4046d91bd119dbc214b14&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -662,7 +773,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/TNFCSGU2I5EPZFJ5KWAQN3WI7A.jpeg?auth=fe7cb5bdf3d743915d7f7e3222cbf9d4e547ddc91a694f28197fe39629a9fecc&smart=true&width=1600&height=1138",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -681,51 +792,46 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/DRN5O4AYHJFS7HV5N44CLBJSDA.jpg?auth=4229f93d5a2236c6f8bb6757f39363b69ab96ba49597579174ec223d5af086b6&smart=true&width=7446&height=4965",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "8e3dc91d56",
-      "seccion": "cordoba",
-      "rel": 13.9,
-      "relevancia": 13.9,
-      "fecha": "2026-12-13T19:19:05-03:00",
-      "hora": "19:19",
-      "titulo": "El Gobierno se prepara para enfrentar una semana crucial en el Parlamento",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/el-gobierno-se-prepara-para-enfrentar-una-semana-crucial-en-el-parlamento/",
-      "acceso": "abierto",
-      "resumen": "El miércoles jugará una de las últimas partidas importantes en la Cámara baja para aprobar la Ley Malvinas, la reforma electoral y el nuevo régimen de Biocombustibles.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/10/joo4kvmbwucqhrhrbccp-optimized.jpg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "eb55e6b1c7",
+      "id": "d349740b66",
       "seccion": "argentina",
-      "rel": 13.7,
-      "relevancia": 13.7,
-      "fecha": "2026-12-13T18:21:05-03:00",
-      "hora": "18:21",
-      "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
+      "rel": 14.7,
+      "relevancia": 14.7,
+      "fecha": "2026-12-14T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Solo en Off | Después del espaldarazo de Milei, los celestiales buscan “premios consuelo” en las listas",
       "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
+      "url": "https://www.lanacion.com.ar/politica/solo-en-off-despues-del-espaldarazo-de-milei-los-celestiales-buscan-premios-consuelo-en-las-listas-nid14122026/",
       "acceso": "suscripcion",
-      "resumen": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
+      "resumen": "Francos se acerca al Presidente y Carrió se enoja con algunos lilitos; Alberto Fernández promueve a Quintela",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true&width=849&height=566",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/B2EMARWPXJEIRBZ3FN5WF3TBQY.jpg?auth=749ddfb128e8c62a4f95444bb4a52f200c614de1061e1d9314d1862202afb91d&smart=true&width=5001&height=3334",
       "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.679,
-        "x1": 0.879,
-        "y0": 0.037,
-        "y1": 0.371
-      }
+      "rostros": null
+    },
+    {
+      "id": "6b2ed86eb0",
+      "seccion": "argentina",
+      "rel": 14.7,
+      "relevancia": 14.7,
+      "fecha": "2026-12-14T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "El Gobierno y un proyecto para entregar la soberanía de las vías navegables",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/13/el-gobierno-y-un-proyecto-para-entregar-la-soberania-de-las-vias-navegables/",
+      "acceso": "suscripcion",
+      "resumen": "La ley que impulsa Sturzenegger permite que barcos de cualquier país hagan cabotaje libremente en los ríos y mares del país, incluso sin restricciones entre Ushuaia y Malvinas.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GM2WCNLGMJRWCNZVMYYTAZTCMI.jpg?auth=3f873a39bfa55491d0fd185e7a88051cc7d5050abdc588b3ef15e1376a2522b6&smart=true&width=1000&height=667",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "c91e75bd1a",
@@ -743,7 +849,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/K3I25QBI6BAI7BOO4DGKOGDITE.jpg?auth=e3c70fcb214652c1f84880de4f3b8cb3f0a845625b5016906e8488a73448b6cf&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.244,
         "x1": 0.436,
@@ -752,185 +858,68 @@
       }
     },
     {
-      "id": "434eea7014",
+      "id": "b0e22bebdd",
       "seccion": "economia",
       "rel": 12.7,
       "relevancia": 12.7,
-      "fecha": "2026-12-13T00:01:00-03:00",
+      "fecha": "2026-12-14T00:01:00-03:00",
       "hora": "00:01",
-      "titulo": "La controversia sobre la medición de la pobreza",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/la-controversia-sobre-la-medicion-de-la-pobreza-nid13122026/",
+      "titulo": "Una estafa de 55 mil millones de dólares",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/14/una-estafa-de-55-mil-millones-de-dolares/",
       "acceso": "suscripcion",
-      "resumen": "Las mediciones del Indec y del ODSA de la UCA no son directamente comparables; lo relevante es que ambas series se han movido en la misma dirección a lo largo del tiempo, y que hay motivos para pensar que el…",
+      "resumen": "El medio no publica un extracto de esta nota. Se puede leer completa en el enlace.",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/TDTUCHLA2FAMBA5QCFKJ2LD4J4.jpg?auth=f07d8c766c62159681f12b47c1b7e10b4baa1c19a6e93866f375a3c652bce97f&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/J777N3JVDRGTBPVU35CVEHCKQI.jpg?auth=b880f1d5b256e2d5177110bff777c680880c56072553538a7dfd14b0696fd180&smart=true&width=1276&height=850",
+      "imagen_credito": "Página/12",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.383,
-        "x1": 0.514,
-        "y0": 0.21,
-        "y1": 0.408
+        "x0": 0.099,
+        "x1": 0.479,
+        "y0": 0.0,
+        "y1": 0.545
       }
     },
     {
-      "id": "8e7c87beeb",
-      "seccion": "cordoba",
-      "rel": 12.2,
-      "relevancia": 12.2,
-      "fecha": "2026-12-12T20:53:33-03:00",
-      "hora": "20:53",
-      "titulo": "Qué lectura hacen en el deloredismo del acto de Bornoroni y la foto con Karina Milei",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/que-lectura-hacen-en-el-deloredismo-del-acto-de-bornoroni-y-la-foto-con-karina-milei-aNmps6n5ckpu",
-      "acceso": "abierto",
-      "resumen": "En el entorno de Rodrigo de Loredo aseguran que, pese a llevar un año intentando sumar jefes comunales de la UCR, el armado libertario no logró hacer pie en el interior y eso se vio reflejado en el acto de Atenas. Sostienen que Bornoroni tiene la \"marca\", pero el radicalismo conserva la estructura territorial y la negociación sigue abierta Leer más",
+      "id": "eb55e6b1c7",
+      "seccion": "argentina",
+      "rel": 12.6,
+      "relevancia": 12.6,
+      "fecha": "2026-12-13T23:36:00-03:00",
+      "hora": "23:36",
+      "titulo": "“Primera opción”: el presidente de Toyota habló de la nueva Hilux para el campo, el mercado y los planes para 2027",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/campo/primera-opcion-el-presidente-de-toyota-hablo-de-la-nueva-hilux-para-el-campo-el-mercado-y-los-planes-nid13122026/",
+      "acceso": "suscripcion",
+      "resumen": "En el lanzamiento de la novena generación de la pickup, Gustavo Salinas, titular de la empresa en la Argentina, se refirió al producto y a la realidad del mercado",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/a46a736d6437-karina-borno-2.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/RG3JVLR3GNFNFLQSBFPWFOSRN4.jpg?auth=7714054ab641c3d955cd4594ef84eb48fe31c476f7aa2e0d67b34edaf89640c7&smart=true&width=849&height=566",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 1,
-      "rostros": null
+      "rostros": {
+        "x0": 0.679,
+        "x1": 0.879,
+        "y0": 0.037,
+        "y1": 0.371
+      }
     },
     {
-      "id": "5af621aaed",
-      "seccion": "economia",
+      "id": "8e3dc91d56",
+      "seccion": "cordoba",
       "rel": 11.9,
       "relevancia": 11.9,
-      "fecha": "2026-12-13T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "Lo que hay detrás del respaldo de la UCA a Salvia y al Observatorio de la Deuda Social",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/12/lo-que-hay-detras-del-respaldo-de-la-uca-a-salvia-y-al-observatorio-de-la-deuda-social/",
-      "acceso": "suscripcion",
-      "resumen": "La reacción de Milei contra el OSDA fue la devolución del cachetazo simbólico que le significó la visita papal y su mensaje eclesial.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/VXSXEDQPMVBOJI3Z5KASQQTC4E.jpg?auth=bf6a7b7396a30ab9d6becabce2e4ba9a2d796040a79eac6aebbf4805592a4c9c&smart=true&width=731&height=487",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "dc9c6d051f",
-      "seccion": "cordoba",
-      "rel": 42.5,
-      "relevancia": -457.5,
-      "fecha": "2026-12-12T15:38:30-03:00",
-      "hora": "15:38",
-      "titulo": "Karina Milei anunció que Gabriel Bornoroni será el candidato de La Libertad Avanza a gobernador de Córdoba",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/politica/bornoroni-candidato-de-lla-a-gobernador-de-cordoba-aVzTX5E7H2B5",
+      "fecha": "2026-12-13T19:19:05-03:00",
+      "hora": "19:19",
+      "titulo": "El Gobierno se prepara para enfrentar una semana crucial en el Parlamento",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/el-gobierno-se-prepara-para-enfrentar-una-semana-crucial-en-el-parlamento/",
       "acceso": "abierto",
-      "resumen": "La secretaria general de la Presidencia lo confirmó en un acto partidario. Córdoba se suma a Tucumán, donde el oficialismo ya lanzó a Lisandro Catalán. Leer más",
+      "resumen": "El miércoles jugará una de las últimas partidas importantes en la Cámara baja para aprobar la Ley Malvinas, la reforma electoral y el nuevo régimen de Biocombustibles.",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/50294861e74f-proyecto-nuevo-2026-12-12t152148747.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Karina Milei anunció que Gabriel Bornoroni será candidato a gobernador",
-          "url": "https://www.cba24n.com.ar/cordoba/karina-milei-anuncio-que-gabriel-bornoroni-sera-candidato-a-gobernador-_a6b1d738053d65efa966c2352"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.633,
-        "x1": 0.784,
-        "y0": 0.216,
-        "y1": 0.463
-      }
-    },
-    {
-      "id": "8262d35775",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": -478.1,
-      "fecha": "2026-12-12T16:40:21-03:00",
-      "hora": "16:40",
-      "titulo": "Dirigentes de América Latina reclaman por los derechos políticos de Cristina Kirchner",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/12/dirigentes-de-america-latina-reclaman-por-los-derechos-politicos-de-cristina-kirchner/",
-      "acceso": "suscripcion",
-      "resumen": "El texto lleva la firma de más de un centenar de líderes del continente, entre los que están expresidentes de Ecuador, Colombia y Honduras. Solicitan que el Comité de DD.HH.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/JEJU32CJGJCG3FTEXKSBWGDL4M.jpg?auth=04e3c51b9693d53b79498c957708148dfd4565807049f9a304a56ed2a0218389&smart=true&width=6000&height=4000",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "Infobae",
-          "titulo": "Referentes de América Latina pidieron a la ONU una definición sobre los derechos políticos de Cristina Kirchner",
-          "url": "https://www.infobae.com/politica/2026/12/12/referentes-de-america-latina-pidieron-a-la-onu-una-definicion-sobre-los-derechos-politicos-de-cristina-kirchner/"
-        }
-      ],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "06f2e8cd56",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": -478.1,
-      "fecha": "2026-12-12T12:07:50-03:00",
-      "hora": "12:07",
-      "titulo": "La Argentina se encareció en dólares en septiembre y consolidó las comunicaciones más caras de América Latina",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/la-argentina-se-encarecio-en-dolares-en-septiembre-y-consolido-las-comunicaciones-mas-caras-de-nid12122026/",
-      "acceso": "suscripcion",
-      "resumen": "Un informe privado detalló que el país registró su segunda suba consecutiva en moneda estadounidense, aunque se mantuvo levemente por debajo del promedio regional; la indumentaria y los restaurantes lideran los valores de la zona",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/XFHSZRJLQZFNRDXLB4A7MLG3CE.JPG?auth=3f0d8fde06dfdce73c609552fb06700040a2eb28c91809cddde66ea1b657d67b&smart=true&width=2000&height=1335",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.323,
-        "x1": 0.54,
-        "y0": 0.381,
-        "y1": 0.707
-      }
-    },
-    {
-      "id": "b3db8274e3",
-      "seccion": "argentina",
-      "rel": 21.3,
-      "relevancia": -478.7,
-      "fecha": "2026-12-12T15:39:18-03:00",
-      "hora": "15:39",
-      "titulo": "Recompra de deuda: en qué consiste y cómo ven los especialistas esta posible medida del Gobierno",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/recompra-de-deuda-en-que-consiste-y-como-ven-los-especialistas-esta-posible-medida-del-gobierno-nid12122026/",
-      "acceso": "suscripcion",
-      "resumen": "El presidente Javier Milei sugirió la posibilidad de “hacer un rescate” de los bonos soberanos, que fueron castigados en los últimos meses; el antecedente de Ecuador",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/LH66TQ2FQRGCLDV5WEJRUCFJ5I.JPG?auth=aad1a46c1aa2ffaf29526fcbf74003f12d0c24d9e34f9ff8b5fa5adb230c5679&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.421,
-        "x1": 0.606,
-        "y0": 0.163,
-        "y1": 0.44
-      }
-    },
-    {
-      "id": "1e32e468f1",
-      "seccion": "economia",
-      "rel": 21.2,
-      "relevancia": -478.8,
-      "fecha": "2026-12-12T07:47:23-03:00",
-      "hora": "07:47",
-      "titulo": "Las tasas de la polémica. Nueve claves sobre los caminos rurales de la provincia de Buenos Aires",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/campo/las-tasas-de-la-polemica-nueve-claves-sobre-los-caminos-de-la-provincia-de-buenos-aires-nid12122026/",
-      "acceso": "suscripcion",
-      "resumen": "Caminos Rurales Las tasas de la polémica Nueve claves sobre los caminos de la provincia de Buenos Aires Unos 103 de los 135 municipios bonaerenses cobran la tasa vial rural.",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/PIABVSQIAFB37GWN67UHO5G7MU.jpg?auth=84124108f0633f43a0a4dced839e8c8a267d1e9445cc1f91a6267cddff404b32&smart=true&width=960&height=640",
-      "imagen_credito": "La Nación",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/10/joo4kvmbwucqhrhrbccp-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
       "dia": 1,
       "rostros": null

@@ -1,60 +1,47 @@
 {
-  "actualizado": "2026-12-13T19:53:13-03:00",
+  "actualizado": "2026-12-14T07:53:03-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Alianza Lima 0-0 Universitario EN VIVO HOY: minuto a minuto del partido en Matut",
-            "Cancillería colombiana felicitó a Gadi Eisenkot como nuevo primer ministro de Is",
-            "Santa Fe vs. Atlético Bucaramanga EN VIVO: titulares confirmadas, siga el minuto"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Qué pasará con el dólar, la inflación y la economía después de las elecciones pr"
+            "La llamativa actitud de Wanda Nara durante el bautismo del hijo de Maxi López y ",
+            "El nuevo álbum de Astérix, firmado por Fabcaro y Didier Conrad, se publicará el ",
+            "Ciudad Rodrigo (Salamanca) gana el concurso de iluminación navideña de Ferrero R"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 94,
-      "aceptadas": 11,
+      "leidas": 89,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 70,
+          "cantidad": 76,
           "ejemplos": [
-            "Confirman un segundo caso de sarampión en Neuquén y refuerzan la alerta sanitari",
-            "Independiente elige presidente entre cinco listas y con una participación histór",
-            "Adrián Pallares anunció quiénes lo acompañarán en su nuevo programa tras separar"
+            "Luciano Nakis es el nuevo presidente de Independiente: se impuso a Gastón Gaudio",
+            "Ferrari anunció la renuncia de Fred Vasseur como jefe de equipo de Fórmula 1",
+            "Cuáles son los signos del Zodíaco menos meticulosos y qué tienen todos ellos en "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 2,
           "ejemplos": [
-            "A 16 meses del escándalo en la Andis, el organismo que debe penalizar la carteli",
-            "El desafío oculto en Vaca Muerta que puede afectar el boom del sector",
-            "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El mal tercer año de nuestros gobiernos tiene una misma raíz"
+            "Fecha de cobro de Anses: el calendario de pagos para este lunes 14 de diciembre",
+            "Un imperio a los 44 años: empezó con cuatro empleados, compró campos, camiones e"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 3,
           "ejemplos": [
-            "El incómodo momento que vivió Patricia Bullrich al ir a votar a Independiente: “",
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
-            "A cuánto llega la jubilación mínima en diciembre de 2026"
+            "El Gobierno oficializó la designación de Fernando Subirats como interventor de l",
+            "Bullrich y Santilli: de la cooperación mutua a la desconfianza, el trasfondo de ",
+            "Días de frenesí oficialista para cerrar mejor el año"
           ]
         }
       }
@@ -84,20 +71,13 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "El juguete rabioso",
-            "La motosierra deja a la ciencia argentina al borde del knock out",
-            "La consagración que lo tuvo todo en La Plata"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Netanyahu llamó a intensificar las protestas contra el gobierno de Eisenkot"
+            "La motosierra deja a la ciencia argentina al borde del knock out"
           ]
         }
       }
@@ -105,26 +85,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 16,
           "ejemplos": [
-            "Un adolescente permanece en grave estado tras recibir un disparo en el rostro",
-            "Seis militares murieron en un ataque con drones explosivos en Colombia",
-            "Córdoba amplió a 36 los centros de vacunación contra el dengue"
+            "Skate cordobés: una nueva generación toma impulso",
+            "Modo final: Belgrano inicia una semana clave en busca de otro título",
+            "Atenas barrió a Argentino de Junín y llegó a su tercera victoria en fila por Lig"
           ]
         },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Luciano Nakis venció a Gastón Gaudio y es el nuevo presidente de Independiente",
             "El nuevo gobierno de Israel anunció un giro en su política exterior"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Fuerte denuncia contra Santiago Caputo de LLA de Santa Cruz por la muerte de Vel"
           ]
         }
       }
@@ -135,19 +110,19 @@
       "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 16,
           "ejemplos": [
-            "Abrió el Hospital de Urgencias Veterinarias Municipal en barrio San Vicente: ate",
-            "El mercado asiático impulsa el comercio exterior argentino: ventas agroindustria",
-            "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y"
+            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por",
+            "La importancia de la prueba en los hechos de violencia digital contra las mujere",
+            "¿Por qué una justicia restaurativa?: lo que cambia, lo que aprendemos y lo que n"
           ]
         },
         "muy vieja": {
-          "cantidad": 72,
+          "cantidad": 62,
           "ejemplos": [
+            "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
             "La producción de petróleo en el país tocó un récord histórico",
-            "Cordoba lanza nueva convocatoria para reconocimiento artístico",
-            "“$LIBRA”: confirmaron el apartamiento de las querellas"
+            "Cordoba lanza nueva convocatoria para reconocimiento artístico"
           ]
         }
       }
@@ -160,37 +135,22 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Chevrolet presentó una nueva SUV de siete asientos: cómo es la Captiva XL 2027",
-            "Clima en Córdoba: la semana arranca con 28 grados y la temperatura subirá día a ",
-            "Alerta por la Araña: Julián Álvarez suma otro problema en el cierre del año"
+            "Continúan las lluvias y la humedad en jornadas de más de 30º en Córdoba",
+            "Las Leonas cerraron un 2026 inolvidable con puntaje ideal tras vencer 1-0 a Gran",
+            "Un hombre de 70 años quedó atrapado en su auto bajo el agua en Río Cuarto y fue "
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Las Leonas golearon a China en Córdoba y llegan invictas al cierre de la Pro Lea"
+            "Luciano Nakis es el nuevo presidente de Independiente"
           ]
         }
       }
     },
     {
       "medio": "Bunker Media",
-      "sitemap_bytes": 113037
-    },
-    {
-      "medio": "Bunker Media",
-      "leidas": 13,
-      "aceptadas": 5,
-      "descartadas": {
-        "muy vieja": {
-          "cantidad": 8,
-          "ejemplos": [
-            "Roca y Brügge juraron por sus cargos en el Consejo de la Magistratura",
-            "En la causa Bomberos, le dieron seis años a Folli y dos y medio en suspenso a Ma",
-            "Presupuesto: la UCR acompañó a Llaryora en el recinto"
-          ]
-        }
-      }
+      "error": "no se pudo leer el feed (HTTP Error 403: Forbidden)"
     },
     {
       "medio": "Punto a Punto",
@@ -206,11 +166,11 @@
       "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 12,
           "ejemplos": [
-            "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
-            "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
-            "La abogada de Pinsiroli asegura que “hay que investigar desde que se creó el COy"
+            "Después de la condena a Gustavo Folli, Alejandro Mercado se sienta en el banquil",
+            "El Niño en Córdoba: cómo estará el clima este lunes 14 de diciembre",
+            "Barrio Juniors festejó sus 80 años con fuerte presencia oficial y fondos para su"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -220,11 +180,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 27,
+          "cantidad": 25,
           "ejemplos": [
-            "Más de 4 millones de argentinos viven con migraña y la mayoría demora una década",
-            "El libreto que teme la oposición: cómo el oficialismo podría cambiar el Código E",
-            "Villa Giardino, escala de la reconstrucción radical: Negri quiere una UCR protag"
+            "Slavinsky: “La estabilidad en la Argentina se llama dólar y la distracción le fu",
+            "Melchor López: “Ningún gobierno planificó la estrategia económica pensando desde",
+            "De Loredo confronta con el modelo de Llaryora y presiona a Juez y Bornoroni por "
           ]
         }
       }
