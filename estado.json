@@ -1,48 +1,61 @@
 {
-  "actualizado": "2026-12-14T12:53:04-03:00",
+  "actualizado": "2026-12-14T19:53:08-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 95,
           "ejemplos": [
-            "Minsa advierte que Lima tendrá una nueva ola de dengue en enero y amplía los dis",
-            "La ciudad de Nueva York instalará 2.900 pantallas digitales en paradas de autobu",
-            "Así se vio la espectacular lluvia de estrellas Gemínidas en El Salvador"
+            "Sémper afirma que el Gobierno de Sánchez ha tratado a inmigrantes como \"paqueter",
+            "Así fue el deslumbrante look de Taylor Swift en su cumpleaños: minivestido Prada",
+            "La Armada peruana incorpora dos buques logísticos construidos con cooperación su"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina: IA, ",
+            "Nuevo conflicto en el Hospital Garrahan: las autoridades denunciaron un sabotaje"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Adcap Asset Management designó a Bind como depositaria de diez fondos comunes de"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 93,
-      "aceptadas": 19,
+      "leidas": 89,
+      "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 55,
+          "cantidad": 65,
           "ejemplos": [
-            "Rusia anunció que activó el misil nuclear Sarmat y crecen los temores de un ataq",
-            "Sánchez y Feijóo inician una tensa transición en España con una primera señal de",
-            "Así quedó la tabla de posiciones de la Pro League 2026-2027, con las Leonas y tr"
+            "Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde ",
+            "En el día de su debut, una unidad del trambús se prendió fuego en Caballito",
+            "Matt Damon, a los 56 años: “Se trata simplemente del lugar donde decidís echar r"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 12,
           "ejemplos": [
-            "Con 14 años de carrera científica, creó una empresa que busca cambiar el tratami",
-            "Pablo Moyano criticó el paro de cuatro horas de la CGT: “Es una tomada de pelo”",
-            "En pleno centro porteño: se registraron valores destacados y una venta ágil en u"
+            "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Vars",
+            "Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural her",
+            "Rio Tinto redobla su apuesta en el país y aumenta su participación en un megapro"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 4,
+          "cantidad": 3,
           "ejemplos": [
-            "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
-            "El Gobierno oficializó un monto adicional: de cuánto es la Tarjeta Alimentar en ",
-            "A cuánto llega la jubilación mínima en diciembre de 2026"
+            "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
+            "Mercados: el riesgo país volvió a subir y superó los 950 puntos, mientras que la",
+            "El campo ya juega las elecciones de 2027: la ganadería sostiene el ánimo del agr"
           ]
         }
       }
@@ -78,7 +91,7 @@
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "El juguete rabioso"
+            "Un colectivo del nuevo TramBus se incendió durante su primer día de servicio"
           ]
         }
       }
@@ -86,26 +99,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 8,
           "ejemplos": [
-            "Verano 2027: drones con inteligencia artificial vigilarán las rutas bonaerenses",
-            "Un ingresante de la UTN cayó desde un segundo piso y fue trasladado al Urgencias",
-            "Hallaron sin vida en el río Dulce al policía de Córdoba que era buscado en Santi"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Feroz interna entre Ulises Bueno y Magui Olave tras un show en Córdoba"
+            "Buscan a un joven que se arrojó al río desde un puente colgante en Villa Yacanto",
+            "Intelectuales, periodistas y académicos llaman a un acto en defensa de la libert",
+            "Putin defendió la ofensiva en Ucrania durante su intervención virtual en el G20"
           ]
         },
         "otro país": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "El Gobierno ordenó avanzar con la inscripción de seis organizaciones en el regis"
+            "Trump defendió los aranceles y Xi cuestionó el proteccionismo comercial",
+            "Lula cuestionó los aranceles de Trump y advirtió sobre sus efectos"
           ]
         }
       }
@@ -113,22 +121,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 6,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Air Europa amplía su oferta para fin de año con más de 16.800 plazas adicionales",
-            "Arredo abrió su primer local en Villa María y prepara su llegada a Villa Allende",
-            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por"
+            "El TSJ fijó los turnos de Oficiales de Justicia para causas urgentes y violencia",
+            "Córdoba digitaliza el Libro de Inspección laboral y elimina trámites desde febre",
+            "Quiénes cobran este martes 15 de diciembre en Anses: jubilados, asignaciones y e"
           ]
         },
         "muy vieja": {
-          "cantidad": 57,
+          "cantidad": 53,
           "ejemplos": [
-            "El tiempo en la provincia: alertas por lluvias, tormentas dominicales y calor en",
-            "El riesgo país de la Argentina cerró la semana en 940 puntos básicos",
-            "La producción de petróleo en el país tocó un récord histórico"
+            "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
+            "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
+            "Remate judicial y prendario de vehículos Fiat: ofrecen unidades Cronos, Argo, St"
           ]
         }
       }
@@ -136,21 +144,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 11,
           "ejemplos": [
-            "Belgrano-River en Córdoba: horario, entradas y lo que hay que saber del Trofeo d",
-            "La ANMAT prohibió la venta de un alcohol desinfectante",
-            "Quién es Martín Landaluce, la nueva joya del tenis español que conquistó las Nex"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Crisis en Ferrari: se fue Fred Vasseur y la interna entre Hamilton y Leclerc que",
-            "Luciano Nakis es el nuevo presidente de Independiente"
+            "En las escuelas primarias de Córdoba se dictarán Lengua y Matemática los cinco d",
+            "Pau Candi presenta \"Sintonía Fina Libro\" con una semana más de preventa",
+            "Búsqueda en El Durazno: se lanzó al río y desapareció"
           ]
         }
       }
@@ -161,7 +162,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -170,28 +171,29 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 12,
       "descartadas": {
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+        "titular sin tema de política/economía": {
+          "cantidad": 19,
           "ejemplos": [
+            "Fuerte demanda en el debut del Hospital de Urgencias Veterinarias: atendió 224 c",
+            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio",
+            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima ",
             "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo"
           ]
         },
-        "titular sin tema de política/economía": {
+        "muy vieja": {
           "cantidad": 17,
           "ejemplos": [
-            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante",
-            "Bronquiolitis: aprobaron un nuevo anticuerpo monoclonal para proteger a los reci",
-            "Empresario del Año 2026: adquirí tus entradas para ser parte de la gran noche de"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 21,
-          "ejemplos": [
+            "Karina Milei anunció que Gabriel Bornoroni será el candidato de La Libertad Avan",
             "Violencia digital: ocho de cada 10 mujeres la sufren pero el 91% no denuncia por",
-            "Mario Riorda: “El Gobierno tiene poco para vender, pero mucho para polarizar”",
-            "“Naranjitas blue”: surgen más reclamos de vecinos y el Gobierno pide denunciar a"
+            "Mario Riorda: “El Gobierno tiene poco para vender, pero mucho para polarizar”"
           ]
         }
       }
