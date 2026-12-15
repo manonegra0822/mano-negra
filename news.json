@@ -1,41 +1,96 @@
 {
-  "actualizado": "2026-12-14T19:53:08-03:00",
+  "actualizado": "2026-12-15T07:52:57-03:00",
   "notas": [
     {
-      "id": "63e0c2cdfb",
+      "id": "149022b52a",
       "seccion": "cordoba",
-      "rel": 45.1,
-      "relevancia": 45.1,
-      "fecha": "2026-12-14T14:41:00-03:00",
-      "hora": "14:41",
-      "titulo": "Milei posó cerca de Trump y ya participa en la sesión del G20",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/milei-poso-cerca-de-trump-y-ya-participa-en-la-sesion-del-g20/",
+      "rel": 34.0,
+      "relevancia": 34.0,
+      "fecha": "2026-12-15T07:21:27-03:00",
+      "hora": "07:21",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este martes 15 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-martes-15-de-diciembre-aTyou7V9pxsg",
       "acceso": "abierto",
-      "resumen": "El presidente Javier Milei participó de la ceremonia de apertura de la Cumbre del G20 que se desarrollará entre este lunes 14 y el martes 15 de diciembre en la ciudad de Miami, Estados Unidos. El mandatario fue recibido por la jefa de protocolo de Estados Unidos, Monica Crowley, en el complejo Trump National Doral […]",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.655 y cotiza a $1.605 para la compra. Leer más",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b2035cad876731296a52feb/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/7c98d84a6ca6-0.webp",
+      "imagen_credito": "Perfil",
       "otros": [
         {
-          "fuente": "Cba24n",
-          "titulo": "Javier Milei posó cerca de Donald Trump en el comienzo de la Cumbre del G-20 en Miami",
-          "url": "https://www.cba24n.com.ar/internacionales/javier-milei-poso-cerca-de-donald-trump-en-el-comienzo-de-la-cumbre-del-g-20-en-miami_a6b1fe795bdebf14ce6163fb5"
-        },
-        {
           "fuente": "La Nación",
-          "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/"
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 15 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid15122026/"
         }
       ],
       "dia": 0,
       "rostros": null
     },
     {
+      "id": "10359d2909",
+      "seccion": "argentina",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-15T07:30:00-03:00",
+      "hora": "07:30",
+      "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente expone en dos sesiones y participa del cierre de la cumbre",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-el-mandatario-dijo-en-el-g20-que-hay-que-correr-al-estado-del-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/PLESAA3GNBFYVKRKVUMYMPHSII.jpg?auth=d6e7ed4f67cd21c105170e55d80a46f243e90607a0cd2e0daaac65d7240edeb8&smart=true&width=2048&height=1365",
+      "imagen_credito": "La Nación",
+      "otros": [
+        {
+          "fuente": "Cba24n",
+          "titulo": "Javier Milei arribó a la Cumbre del G-20 en Miami",
+          "url": "https://www.cba24n.com.ar/internacionales/javier-milei-arribo-a-la-cumbre-del-g-20-en-miami_a6b1fe795bdebf14ce6163fb5"
+        }
+      ],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.36,
+        "x1": 0.637,
+        "y0": 0.382,
+        "y1": 0.798
+      }
+    },
+    {
+      "id": "b07d8431e3",
+      "seccion": "argentina",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-15T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Lula abraza a Cristina y le cierra la puerta a Milei",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/14/lula-abraza-a-cristina-y-le-cierra-la-puerta-a-milei/",
+      "acceso": "suscripcion",
+      "resumen": "La exmandataria valora el gesto de respaldo, aunque no podrá viajar por las restricciones judiciales. Kicillof y Massa también estarán presentes. En medio de la crisis diplomática, ningún funcionario del gobierno argentino fue invitado.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GMZTQNTFGRSTQZBYMMYWGNBZHE.jpg?auth=06fa360827898fb1aae99f7490b8d9dc32c08db55263aefa15825ea6311b88ae&smart=true&width=1439&height=1026",
+      "imagen_credito": "Página/12",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la jura de su nuevo mandato",
+          "url": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.039,
+        "x1": 0.859,
+        "y0": 0.082,
+        "y1": 0.617
+      }
+    },
+    {
       "id": "8d40b105cf",
       "seccion": "economia",
-      "rel": 44.9,
-      "relevancia": 44.9,
+      "rel": 32.7,
+      "relevancia": 32.7,
       "fecha": "2026-12-14T13:19:33-03:00",
       "hora": "13:19",
       "titulo": "Caputo se reúne con Bessent en la cumbre del G20",
@@ -51,19 +106,9 @@
           "fuente": "Página/12",
           "titulo": "Caputo se reúne con Scott Bessent en el G20 a la espera de más dinero del FMI",
           "url": "https://www.pagina12.com.ar/2026/12/14/caputo-se-reune-con-scott-bessent-en-el-g20-a-la-espera-de-mas-dinero-del-fmi/"
-        },
-        {
-          "fuente": "Cba24n",
-          "titulo": "Luis Caputo se reunirá con Scott Bessent en medio de negociaciones de otro swap",
-          "url": "https://www.cba24n.com.ar/internacionales/luis-caputo-se-reunira-con-scott-bessent-en-medio-de-negociaciones-de-otro-swap_a6b203bfcd876731296a563dd"
-        },
-        {
-          "fuente": "La Nación",
-          "titulo": "Señal de EE.UU. en la cumbre del G20: Caputo se reunirá con Bessent mañana",
-          "url": "https://www.lanacion.com.ar/economia/senal-de-eeuu-en-el-g20-caputo-se-reunira-con-bessent-manana-nid14122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.263,
         "x1": 0.719,
@@ -72,10 +117,40 @@
       }
     },
     {
+      "id": "13a234c144",
+      "seccion": "cordoba",
+      "rel": 31.4,
+      "relevancia": 31.4,
+      "fecha": "2026-12-14T17:41:21-03:00",
+      "hora": "17:41",
+      "titulo": "Atentado contra Cristina Fernández: la Cámara de Casación define si agrava las condenas",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/atentado-contra-cristina-fernandez--la-camara-de-casacion-define-si-agrava-las-condenas_a6b20519dd876731296a64e1f",
+      "acceso": "abierto",
+      "resumen": "Una audiencia clave en la Cámara Federal de Casación Penal para determinar si se agravan las condenas por el atentado contra la expresidenta Cristina Fernández de Kirchner.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2051cbd876731296a64fb4/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [
+        {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "Atentado contra Cristina Kirchner: Casación define si agrava las condenas",
+          "url": "https://hoydia.com.ar/politica/nacional/atentado-contra-cristina-kirchner-casacion-define-si-agrava-las-condenas/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.231,
+        "x1": 0.511,
+        "y0": 0.194,
+        "y1": 0.614
+      }
+    },
+    {
       "id": "a4cc475407",
       "seccion": "cordoba",
-      "rel": 44.7,
-      "relevancia": 44.7,
+      "rel": 30.3,
+      "relevancia": 30.3,
       "fecha": "2026-12-14T09:44:00-03:00",
       "hora": "09:44",
       "titulo": "La Provincia adelantará el pago del aguinaldo a los estatales para impulsar las ventas de fin de año",
@@ -84,28 +159,23 @@
       "acceso": "abierto",
       "resumen": "El Gobierno de Córdoba anunciará este lunes la medida, que busca dinamizar el consumo durante las fiestas navideñas. Se analiza depositar el Sueldo Anual Complementario el 17 o 18 de diciembre, en respuesta a un pedido de Fedecom y la Cámara de Comercio de Córdoba",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b2005c4d876731296a2ebbd/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/47263203fa45-centro-de-cordoba.webp",
+      "imagen_credito": "Perfil",
       "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Adelanto del aguinaldo a estatales en Córdoba: el pedido de los comerciantes para impulsar las ventas",
-          "url": "https://www.cba24n.com.ar/cordoba/adelanto-del-aguinaldo-a-estatales-en-cordoba--el-pedido-de-los-comerciantes-para-impulsar-las-ventas-_a6b200053d876731296a2678b"
-        },
         {
           "fuente": "Perfil",
           "titulo": "Llaryora adelanta el aguinaldo a los estatales cordobeses para impulsar las ventas de Navidad",
           "url": "https://www.perfil.com/cordoba/llaryora-adelanta-el-aguinaldo-a-los-estatales-cordobeses-para-impulsar-las-ventas-de-navidad-ahwy83A1kDtQ"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
       "id": "a877e0213c",
       "seccion": "cordoba",
-      "rel": 41.2,
-      "relevancia": 41.2,
+      "rel": 27.6,
+      "relevancia": 27.6,
       "fecha": "2026-12-14T16:36:04-03:00",
       "hora": "16:36",
       "titulo": "Oficializan la Ley de Inviolabilidad a la Propiedad Privada",
@@ -123,7 +193,7 @@
           "url": "https://www.cba24n.com.ar/argentina/el-gobierno-promulgo-la-ley-de-inviolabilidad-de-la-propiedad-privada--cambios-en-desalojos_a6b204c1dd876731296a60fd1"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.453,
         "x1": 0.73,
@@ -132,148 +202,51 @@
       }
     },
     {
-      "id": "edfce5c57b",
-      "seccion": "argentina",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-14T19:09:38-03:00",
-      "hora": "19:09",
-      "titulo": "En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la jura de su nuevo mandato",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/",
-      "acceso": "suscripcion",
-      "resumen": "La expresidenta no podrá asistir porque está detenida y no tendrá autorización de la Justicia; el presidente de Brasil sigue sin convocar a su par argentino; en cambio van Massa y Kicillof",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/ZFPYLROEOJEDRFUGELTV2WL24E.JPG?auth=239d29178fffaf08abd31fef4d9f9fbdd529694007e6aa0041795f0627d7c4a3&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "Página/12",
-          "titulo": "Lula invitó a Cristina y Máximo Kirchner a su ceremonia de asunción",
-          "url": "https://www.pagina12.com.ar/2026/12/14/lula-invito-a-cristina-y-maximo-kirchner-a-su-ceremonia-de-asuncion/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.517,
-        "x1": 0.7,
-        "y0": 0.144,
-        "y1": 0.418
-      }
-    },
-    {
-      "id": "4df874baed",
+      "id": "d7c75cd490",
       "seccion": "cordoba",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-14T12:11:00-03:00",
-      "hora": "12:11",
-      "titulo": "Javier Milei arribó a la Cumbre del G-20 en Miami",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/internacionales/javier-milei-arribo-a-la-cumbre-del-g-20-en-miami_a6b1fe795bdebf14ce6163fb5",
-      "acceso": "abierto",
-      "resumen": "El presidente argentino arribó pasadas las 12 (hora argentina). El encuentro abordará las disputas comerciales, la invasión de Ucrania, la seguridad energética y la situación en Medio Oriente.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b2009e0d876731296a34ed3/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Javier Milei participa del acto inaugural de la cumbre del G20 y se cruzará con Donald Trump",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-participa-del-acto-inaugural-de-la-cumbre-del-g20-y-se-cruzara-con-donald-trump-nid14122026/"
-        },
-        {
-          "fuente": "La Nación",
-          "titulo": "Javier Milei en la cumbre del G20 EN VIVO: el Presidente llegó a Miami con una agenda de seis días y una cena con Donald Trump",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-presidente-llego-a-miami-con-una-agenda-de-seis-dias-y-nid14122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.429,
-        "x1": 0.841,
-        "y0": 0.128,
-        "y1": 0.385
-      }
-    },
-    {
-      "id": "5f3e69e254",
-      "seccion": "cordoba",
-      "rel": 33.6,
-      "relevancia": 33.6,
-      "fecha": "2026-12-14T07:31:40-03:00",
-      "hora": "07:31",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este lunes 14 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-lunes-14-de-diciembre-aC7tg6u8bpMe",
-      "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.655 y cotiza a $1.605 para la compra. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/a117721caf20-dolares-2327709.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este lunes 14 de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid14122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "ca0407d64a",
-      "seccion": "cordoba",
-      "rel": 33.4,
-      "relevancia": 33.4,
-      "fecha": "2026-12-14T11:05:44-03:00",
-      "hora": "11:05",
-      "titulo": "Luis Juez: “La candidatura en Córdoba la vamos a decidir en Córdoba, lo de Karina fue una expresión de deseo”",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/luis-juez-la-candidatura-en-cordoba-la-vamos-a-decidir-en-cordoba-lo-de-karina-fue-una-expresion-de-deseo-aIKgg6k07jz0",
-      "acceso": "abierto",
-      "resumen": "El senador nacional de La Libertad Avanza se refirió a la posibilidad de que Gabriel Bornoroni sea el candidato a gobernador en 2027, luego de que Karina Milei expresara su preferencia por el diputado cordobés. Juez dijo que le gustaría competir, pero pidió priorizar la construcción de una alianza opositora. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/574eb34f9426-261212420.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Luis Juez insistió en que la candidatura a la gobernación se decidirá en Córdoba",
-          "url": "https://www.cba24n.com.ar/cordoba/luis-juez-insistio-en-que-la-candidatura-a-la-gobernacion-se-decidira-en-cordoba_a6b204246d876731296a5a333"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "dd77f5a40b",
-      "seccion": "cordoba",
-      "rel": 31.4,
-      "relevancia": 31.4,
-      "fecha": "2026-12-14T16:16:39-03:00",
-      "hora": "16:16",
-      "titulo": "Atentado contra Cristina Kirchner: Casación define si agrava las condenas",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-15T07:41:57-03:00",
+      "hora": "07:41",
+      "titulo": "Bornoroni candidato: el golpe que sacudió a Juez y reordenó el tablero en Córdoba",
       "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/atentado-contra-cristina-kirchner-casacion-define-si-agrava-las-condenas/",
+      "url": "https://hoydia.com.ar/opinion/bornoroni-candidato-el-golpe-que-sacudio-a-juez-y-reordeno-el-tablero-en-cordoba/",
       "acceso": "abierto",
-      "resumen": "Esta semana habrá una audiencia para escuchar a las partes. Los fiscales piden que se aumente la pena a Fernando Sabag Montiel y Brenda Uliarte por alevosía y violencia de género.",
+      "resumen": "La campaña comenzó en Córdoba con una decisión que se tomó en Buenos Aires. En el Panal ya trazan los primeros pasos y De Loredo deberá recuperar protagonismo.",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b2051cbd876731296a64fb4/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Atentado contra Cristina Fernández: la Cámara de Casación define si agrava las condenas",
-          "url": "https://www.cba24n.com.ar/argentina/atentado-contra-cristina-fernandez--la-camara-de-casacion-define-si-agrava-las-condenas_a6b20519dd876731296a64e1f"
-        }
-      ],
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/bornoroni-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.231,
-        "x1": 0.511,
-        "y0": 0.194,
-        "y1": 0.614
+        "x0": 0.136,
+        "x1": 0.886,
+        "y0": 0.012,
+        "y1": 0.366
+      }
+    },
+    {
+      "id": "7904605054",
+      "seccion": "argentina",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-15T07:35:39-03:00",
+      "hora": "07:35",
+      "titulo": "Tras el acuerdo Argentina-EEUU, el gobierno de Trump financiará con USD 3.500 millones un proyecto de IA en La Patagonia",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/15/tras-el-acuerdo-argentina-eeuu-el-gobierno-de-trump-financiara-con-usd-3500-millones-un-proyecto-de-ia-en-la-patagonia/",
+      "acceso": "abierto",
+      "resumen": "La empresa de Marcelo Mindlin y el fondo de inversión Kaszek construirán un complejo de procesamiento de datos en el sur del país. El financiamiento clave que vendrá de Estados Unidos",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/M6NJUTTPUZBQFMQPRRZPDLJV4I.JPG?auth=8a68df3575a78070a69405ba168e33c67429f74ff45c9e678cfd9e127c20f481&smart=true&width=4000&height=2667",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.139,
+        "x1": 0.396,
+        "y0": 0.161,
+        "y1": 0.547
       }
     },
     {
@@ -292,32 +265,46 @@
       "imagen": "https://www.infobae.com/resizer/v2/XOTZ2QBTB5BFPO7EBV4CN4Z724.jpg?auth=b302b3d1ae27cac0008c6910360fb74dcc6b4ede7a41b3bf5bf8711663690bb4&smart=true&width=1280&height=855",
       "imagen_credito": "Infobae",
       "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "38a0fdcb0b",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-15T07:30:12-03:00",
+      "hora": "07:30",
+      "titulo": "Paritaria oficial: cuánto cobran los cocineros en diciembre de 2026 con el aumento y el aguinaldo",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/paritaria-oficial-cuanto-cobran-los-cocineros-en-diciembre-de-2026-con-el-aumento-y-el-aguinaldo-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "La segunda categoría de trabajadores recibe un ajuste salarial en el último mes del año; cuál es la fecha límite para el cobro del aguinaldo",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/TGJPFJTFQZBSDFJQNEWWH4CYLM.jpg?auth=25957c0543d0f79a5bbb9c0c1bf4881ca0fd2d644f20f517c2dc2467b32b09e7&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "7596e76da7",
-      "seccion": "cordoba",
+      "id": "ceb8cf7e93",
+      "seccion": "economia",
       "rel": 21.9,
       "relevancia": 21.9,
-      "fecha": "2026-12-14T19:15:46-03:00",
-      "hora": "19:15",
-      "titulo": "Histórico dirigente radical apuntó contra Karina Milei tras el acto en Atenas: \"Vinieron a dividir\"",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/historico-dirigente-radical-apunto-contra-karina-milei-tras-el-acto-en-atenas-vinieron-a-dividir-aVVsh3G4KFQ1",
-      "acceso": "abierto",
-      "resumen": "El legislador provincial Miguel Nicolás cuestionó con dureza la decisión de la conducción nacional de La Libertad Avanza de ungir a Gabriel Bornoroni como candidato a gobernador, denunció falta de diálogo con los socios locales como Luis Juez y deslizó la sospecha de un acuerdo político con Martín Llaryora. Leer más",
+      "fecha": "2026-12-15T07:29:18-03:00",
+      "hora": "07:29",
+      "titulo": "Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 3, con aumento y aguinaldo",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-la-jubilacion-de-diciembre-si-mi-dni-termina-en-3-con-aumento-y-aguinaldo-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "El organismo previsional paga las jubilaciones a los DNI terminados en 3 en fechas diferentes, según cobren el haber mínimo, superior o una pensión",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/5848b8e7794a-casa-radical-gde.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/YQ6SMT4ZDRAQRKUWUEQG2LVCGE.jpg?auth=0476c529a5f4a6e9ae205010c67f3d2f83117d3f57be6e8c18c22f9e32b78339&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.56,
-        "x1": 0.81,
-        "y0": 0.627,
-        "y1": 0.946
-      }
+      "rostros": null
     },
     {
       "id": "40bb782939",
@@ -335,7 +322,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/DPJB6UTLRJEJDLWCFALK7QNEPQ.jpeg?auth=e931d5aa5490f8bba2793aa1c091897722dc64fb4e807f0ca9767a870cfca82d&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.253,
         "x1": 0.52,
@@ -359,7 +346,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Un-informe-de-BBC-News-Brasil-revelo-que-la-cantidad-de-argentinos-que-establecieron-su-residencia-en-Brasil-se-duplico-durante-el-gobierno-de-Javier-Milei-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.629,
         "x1": 0.901,
@@ -383,38 +370,8 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/YPF-y-Shell-presentaran-al-RIGI-una-inversion-de-US-23.000-millones-para-Vaca-Muerta-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "d071d574a3",
-      "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-14T18:38:22-03:00",
-      "hora": "18:38",
-      "titulo": "Bullrich advirtió sobre la economía cotidiana: «Hay que atender mucho el metro cuadrado»",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/bullrich-advirtio-sobre-la-economia-cotidiana-hay-que-atender-mucho-el-metro-cuadrado/",
-      "acceso": "abierto",
-      "resumen": "La jefa del bloque oficialista en el Senado pidió evitar el error de Macri en 2019, reclamó crédito para las pymes y pronosticó que la oposición se unirá el año próximo.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-22-at-12.04.09-1-optimized.jpeg",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Patricia Bullrich advirtió: “Hay que atender mucho el metro cuadrado”",
-          "url": "https://www.lanacion.com.ar/politica/patricia-bullrich-advirtio-hay-que-atender-mucho-el-metro-cuadrado-nid13122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.327,
-        "x1": 0.903,
-        "y0": 0.179,
-        "y1": 0.663
-      }
     },
     {
       "id": "a8e2088fb1",
@@ -432,31 +389,31 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/XRSOSWTAIFHVVBJBBBSQV25G6U.jpg?auth=0f42e4bead83653bd49aa03a3d4067f9bfc8dc239b2b0f88776dd1e9ce897bee&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "489eb9cb03",
+      "id": "883ee1aa3e",
       "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-14T06:37:34-03:00",
-      "hora": "06:37",
-      "titulo": "Córdoba: Martín Llaryora anuncia que adelanta el pago del aguinaldo",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/cordoba--martin-llaryora-anuncia-que-adelanta-el-pago-del-aguinaldo_a6b1fb00d7382cb207af7b24a",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-15T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Llaryora volvió a la Corte, ahora para que Anses actualice los déficits ya auditados de la Caja",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/llaryora-volvio-a-la-corte-ahora-para-que-anses-actualice-los-deficits-ya-auditados-de-la-caja/",
       "acceso": "abierto",
-      "resumen": "El gobernador realiza un acto este lunes, anticipando la fecha de acreditación de la cuota del Salario Anual Complementario para empleados públicos provinciales.",
+      "resumen": "Reclama que el monto de $281 mil millones a valores históricos del rojo generado entre 2017 y 2024 sea indexado por movilidad previsional. De ser así, la deuda de Nación con Córdoba ascendería a $1,3 billón. No obstante, una definición no será inmediata. Aun con un fallo a favor, luego la Provincia debería negociar con […]",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6a282d01b255c07e802e7b36/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/ccd1690b-039e-40f8-9711-0d894f570a3a.jpeg",
+      "imagen_credito": "Comercio y Justicia",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.367,
-        "x1": 0.549,
-        "y0": 0.099,
-        "y1": 0.399
+        "x0": 0.067,
+        "x1": 1.0,
+        "y0": 0.07,
+        "y1": 0.381
       }
     },
     {
@@ -475,7 +432,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/HKR2NFNPZVHSZLLYUN5XJFFZ7Y.jpg?auth=a2102abe1435e2a774ffa122eecebe96eecde82e35beffa8792c02ef3fbd6c0e&smart=true&width=1565&height=1043",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 1.0,
@@ -499,7 +456,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Lula-y-CFK-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.32,
         "x1": 0.707,
@@ -523,7 +480,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/NREF5YO5RZC4RGBUHKGO7X5QUY.jpg?auth=3c0a019eb3cf3d8782d4488f37bd7e086885e63bcae0c818be7fe89094cd89be&smart=true&width=2048&height=1366",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.046,
         "x1": 0.943,
@@ -553,36 +510,12 @@
           "url": "https://hoydia.com.ar/politica/nacional/la-interna-entre-karina-milei-y-santiago-caputo-resurge/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.729,
         "x1": 0.926,
         "y0": 0.335,
         "y1": 0.631
-      }
-    },
-    {
-      "id": "a0bae53952",
-      "seccion": "argentina",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-14T06:19:29-03:00",
-      "hora": "06:19",
-      "titulo": "El Gobierno pone en juego sus proyectos prioritarios en una maratón de sesiones en el Congreso",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-pone-en-juego-sus-proyectos-prioritarios-en-una-maraton-de-sesiones-en-el-congreso-nid14122026/",
-      "acceso": "suscripcion",
-      "resumen": "Diputados debatirá el miércoles la suspensión de las PASO, la ley Malvinas y el régimen de biocombustibles; el Senado buscará convalidar el presupuesto 2027 con los cambios acordados con las universidades y el Súper RIGI; intensa actividad en comisiones",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/JDZQONTJCZDXNPSFYV62MDU4SU.jpg?auth=446a5dec428517d2b50dc4795dd1e99889b06048a039cd78ddcc5b4cba698f8c&smart=true&width=497&height=331",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.115,
-        "x1": 0.74,
-        "y0": 0.281,
-        "y1": 0.649
       }
     },
     {
@@ -601,7 +534,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/El-entorno-de-Kicillof-le-respondio-a-CFK-ante-la-posibilidad-de-una-candidatura-y-reivindico-las-Paso-optimized.webp",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.461,
         "x1": 0.841,
@@ -625,26 +558,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3WWSIP4CU5C4VC3JFNSJNADLU4.jpg?auth=06e45d2ca1e88e0388ad8fcbd0c505562b1eb866ae76374342fa1d720c24a2d0&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "b4f1b41319",
-      "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-14T16:56:24-03:00",
-      "hora": "16:56",
-      "titulo": "Milei defendió su política de desregulación y aseguró que “regular es condenar a la pobreza”",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/milei-defendio-su-politica-de-desregulacion-y-aseguro-que-regular-es-condenar-a-una-sociedad-a-la-pobreza/",
-      "acceso": "abierto",
-      "resumen": "El Presidente argentino expuso en el panel “Crecimiento y desregulación” de la cumbre regional. Su protagonismo en la \"foto de familia\" del encuentro.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-G20-1024x683-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -663,7 +577,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/WB5WUAT7LZCPTPC5TUAWQXXR5Q.JPG?auth=56d6303d1f94fc41e4466c6b344d68924e0779f2b40fe1ce08fc0ea2e18a4eff&smart=true&width=1600&height=1066",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.33,
         "x1": 0.666,
@@ -672,27 +586,27 @@
       }
     },
     {
-      "id": "3e7c99af93",
-      "seccion": "argentina",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-14T16:39:51-03:00",
-      "hora": "16:39",
-      "titulo": "Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/milei-reivindico-su-gestion-en-el-g20-hay-que-correr-al-estadio-del-medio-nid14122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente elogió el proceso de “desregulación” de su gobierno y sostuvo que la Argentina “es un ejemplo”; “El empresario es un benefactor social”, agregó",
+      "id": "b84a328e98",
+      "seccion": "cordoba",
+      "rel": 21.4,
+      "relevancia": 21.4,
+      "fecha": "2026-12-15T04:12:00-03:00",
+      "hora": "04:12",
+      "titulo": "Tucumán, Formosa y el límite republicano: la Corte Suprema ante las elecciones de 2027",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/profesionales/tucuman-formosa-y-el-limite-republicano-la-corte-suprema-ante-las-elecciones-de-2027/",
+      "acceso": "abierto",
+      "resumen": "Columna de Opinión Por Cristian Altavilla* Con el calendario electoral de 2027 en marcha, la Corte Suprema de Justicia de la Nación dio una señal institucional contundente. El 4 de diciembre de 2026, con las firmas de Horacio Rosatti, Carlos Rosenkrantz y Ricardo Lorenzetti, declaró su competencia originaria en “Cambia Tucumán y otros” (CSJ 3063/2026), […]",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/4XAAALXLVVAXZF2SQKKJECTKX4.JPG?auth=aa6259531e5786ed5856ff7caa91fd92e3a0f4ea4513058392bd6079f0ec61e6&smart=true&width=2000&height=1334",
-      "imagen_credito": "La Nación",
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/Elecciones.jpeg",
+      "imagen_credito": "Comercio y Justicia",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.317,
-        "x1": 0.614,
-        "y0": 0.198,
-        "y1": 0.588
+        "x0": 0.296,
+        "x1": 0.55,
+        "y0": 0.331,
+        "y1": 0.712
       }
     },
     {
@@ -711,27 +625,32 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b1fdc6d7382cb207af9b096/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "aaf927adf2",
-      "seccion": "cordoba",
+      "id": "3e7c99af93",
+      "seccion": "argentina",
       "rel": 21.3,
       "relevancia": 21.3,
-      "fecha": "2026-12-14T15:34:36-03:00",
-      "hora": "15:34",
-      "titulo": "Llaryora elevó a $1 millón la jubilación mínima de Córdoba, un 91% más que la nacional",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/llaryora-elevo-a-1-millon-la-jubilacion-minima-de-cordoba-un-91-mas-que-la-nacional-aV5Nv3r02Den",
-      "acceso": "abierto",
-      "resumen": "El gobernador anunció un Plan de Reparación que contempla la suspensión del diferimiento y del artículo 58. El nuevo haber mínimo cordobés será casi el doble del que paga ANSES, incluso contabilizando el bono nacional de $70.000. Leer más",
+      "fecha": "2026-12-15T03:50:47-03:00",
+      "hora": "03:50",
+      "titulo": "Milei reivindicó su gestión en el G20: “Hay que correr al Estado del medio”",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/milei-reivindico-su-gestion-en-el-g20-hay-que-correr-al-estadio-del-medio-nid14122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Presidente elogió el proceso de “desregulación” de su gobierno y sostuvo que la Argentina “es un ejemplo”; “El empresario es un benefactor social”, agregó",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/68b9b78de239-jubilados.jpg",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/4XAAALXLVVAXZF2SQKKJECTKX4.JPG?auth=aa6259531e5786ed5856ff7caa91fd92e3a0f4ea4513058392bd6079f0ec61e6&smart=true&width=2000&height=1334",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.317,
+        "x1": 0.614,
+        "y0": 0.198,
+        "y1": 0.588
+      }
     },
     {
       "id": "59f62822ec",
@@ -749,7 +668,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b2024ded876731296a491ef/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.594,
         "x1": 0.844,
@@ -773,131 +692,45 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b200f33d876731296a38a0c/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "1ff24ea67a",
+      "id": "4b1204ce06",
       "seccion": "cordoba",
-      "rel": 20.6,
-      "relevancia": 20.6,
-      "fecha": "2026-12-14T11:37:16-03:00",
-      "hora": "11:37",
-      "titulo": "Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/encuesta-electoral-2027-cuanto-miden-milei-kicillof-massa-y-bullrich-rumbo-a-la-presidencia-a5l773D4a9XF",
+      "rel": 20.3,
+      "relevancia": 20.3,
+      "fecha": "2026-12-14T21:27:13-03:00",
+      "hora": "21:27",
+      "titulo": "Voto de migrantes en Córdoba: impulsan un proyecto para reducir requisitos",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/voto-de-migrantes-en-cordoba--impulsan-un-proyecto-para-reducir-requisitos_a6b20879fd876731296a862d2",
       "acceso": "abierto",
-      "resumen": "Un relevamiento nacional de casi 8.000 casos analizó la intención de voto para las próximas elecciones presidenciales. El estudio registró un empate técnico entre Milei y Kicillof en un eventual balotaje, mientras que Córdoba presenta diferencias significativas respecto del promedio nacional. Leer más",
+      "resumen": "El legislador oficialista Leonardo Limia explicó que la iniciativa alcanzaría a una población de unas 80 mil personas en la Provincia.",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/7222d866a57a-columbia-60.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b208817d876731296a86812/720.jpeg",
+      "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.27,
-        "x1": 0.974,
-        "y0": 0.064,
-        "y1": 0.519
-      }
+      "dia": 1,
+      "rostros": null
     },
     {
-      "id": "42fed2725b",
+      "id": "b4f1b41319",
       "seccion": "cordoba",
-      "rel": 20.5,
-      "relevancia": 20.5,
-      "fecha": "2026-12-14T10:36:15-03:00",
-      "hora": "10:36",
-      "titulo": "Un intendente radical del riñón de De Loredo se mete en el podio y Passerini pierde terreno",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/un-intendente-radical-del-rinon-de-de-loredo-se-mete-en-el-podio-y-passerini-pierde-terreno-azTDM8y1t6t6",
-      "acceso": "abierto",
-      "resumen": "Se publicó la nueva medición de mandatarios de Videns en Córdoba. En la previa a los armados de lista provinciales, todos los candidatos buscan posicionarse mejor ante sus vecinos. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/532278788f96-de-loredo-junto-a-carballo.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.281,
-        "x1": 0.696,
-        "y0": 0.077,
-        "y1": 0.564
-      }
-    },
-    {
-      "id": "3e4f233bc8",
-      "seccion": "argentina",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-14T07:59:00-03:00",
-      "hora": "07:59",
-      "titulo": "Cumbre del G20: Milei vuelve a verse con Trump en busca de más respaldo",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/14/cumbre-del-g20-en-miami-milei-vuelve-a-verse-con-trump-en-busca-de-mas-respaldo/",
-      "acceso": "suscripcion",
-      "resumen": "El presidente argentino participa de la cumbre que encabeza su gran aliado y sostén político y económico. Se volverá a ver cara a cara con Lula da Silva.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/COTCXLT6JFDILOKWZTJUWP575U.jpg?auth=eb2b395462bac1416bed9261c23c3ecc6a22d9e1a62659f05250a940df9193b4&smart=true&width=1200&height=801",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "fc7573f496",
-      "seccion": "economia",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-14T07:48:20-03:00",
-      "hora": "07:48",
-      "titulo": "El INDEC difunde esta semana la inflación de noviembre; consultoras estiman que quedará debajo del 2%",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-indec-difunde-esta-semana-la-inflacion-de-noviembre-consultoras-estiman-que-quedara-debajo-del-2-aXTSm3s734Tq",
-      "acceso": "abierto",
-      "resumen": "Los sondeos anticiparon que el rubro de los estacionales explicaría la moderación de los precios. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/335193c06020-inflac.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "7e0d84145d",
-      "seccion": "cordoba",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-14T07:37:29-03:00",
-      "hora": "07:37",
-      "titulo": "El “globo de ensayo” de Bisotto y el antecedente Nicolás: la oposición en alerta por la jugada del PJ",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-globo-de-ensayo-de-bisotto-y-el-antecedente-nicolas-la-oposicion-en-alerta-por-la-jugada-del-pj-aXad66V83sE7",
-      "acceso": "abierto",
-      "resumen": "El Presupuesto 2027 llegará a su instancia definitiva en la sesión del 22 de diciembre, pero la reforma electoral amenaza con robarse el protagonismo parlamentario. La oposición advierte sobre una maniobra del oficialismo para aprovechar proyectos ajenos, cambiar las reglas de juego y condicionar el armado opositor. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/755b76ac4995-sesion-oposicion-ley-de-emergencia-de-la-caja.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "02c75167c1",
-      "seccion": "economia",
       "rel": 19.9,
       "relevancia": 19.9,
-      "fecha": "2026-12-14T19:33:44-03:00",
-      "hora": "19:33",
-      "titulo": "Argentina y EE.UU. firmaron un acuerdo para impulsar inversiones en IA, energía nuclear y espacio",
+      "fecha": "2026-12-14T19:27:24-03:00",
+      "hora": "19:27",
+      "titulo": "Milei defendió su política de desregulación y aseguró que “regular es condenar a la pobreza”",
       "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/acuerdo-argentina-estados-unidos/",
+      "url": "https://hoydia.com.ar/politica/nacional/milei-defendio-su-politica-de-desregulacion-y-aseguro-que-regular-es-condenar-a-una-sociedad-a-la-pobreza/",
       "acceso": "abierto",
-      "resumen": "El memorando contempla cooperación en inteligencia artificial, energía nuclear y espacio. También podría facilitar proyectos de infraestructura con financiamiento de Eximbank por unos US$ 7.000 millones.",
+      "resumen": "El Presidente argentino expuso en el panel “Crecimiento y desregulación” de la cumbre regional. Su protagonismo en la \"foto de familia\" del encuentro.",
       "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Argentina-y-Estados-Unidos-firmaron-un-acuerdo-para-impulsar-inversiones-en-IA-energia-nuclear-y-espacio-optimized.jpg",
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-G20-1024x683-optimized.png",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -916,7 +749,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/N3P4U5K6NJCBHBLYAAPK73EWYQ.jpg?auth=35f6e38cf5a256983c6d7d9a814a2ce522afd68b416e941de5be40c36a444054&smart=true&width=1440&height=961",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.257,
         "x1": 0.46,
@@ -925,47 +758,181 @@
       }
     },
     {
-      "id": "abf51351d7",
+      "id": "7596e76da7",
       "seccion": "cordoba",
-      "rel": 19.7,
-      "relevancia": 19.7,
-      "fecha": "2026-12-14T06:00:00-03:00",
-      "hora": "06:00",
-      "titulo": "Llaryora testea el mercado con una salida de fin de año para rollear deuda",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/llaryora-testea-el-mercado-con-una-salida-de-fin-de-ano-para-rollear-deuda/",
+      "rel": 19.9,
+      "relevancia": 19.9,
+      "fecha": "2026-12-14T19:15:46-03:00",
+      "hora": "19:15",
+      "titulo": "Histórico dirigente radical apuntó contra Karina Milei tras el acto en Atenas: \"Vinieron a dividir\"",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/historico-dirigente-radical-apunto-contra-karina-milei-tras-el-acto-en-atenas-vinieron-a-dividir-aVVsh3G4KFQ1",
       "acceso": "abierto",
-      "resumen": "La Provincia saldrá esta semana a ofrecer dos instrumentos, uno en pesos y otro en dólares. La idea es sondear el paño en un momento de tasas altas y con un mercado muy volátil. Intuyen que las condiciones no variarán sustancialmente en el corto plazo. El Banco Central autorizó la colocación la semana pasada. El […]",
+      "resumen": "El legislador provincial Miguel Nicolás cuestionó con dureza la decisión de la conducción nacional de La Libertad Avanza de ungir a Gabriel Bornoroni como candidato a gobernador, denunció falta de diálogo con los socios locales como Luis Juez y deslizó la sospecha de un acuerdo político con Martín Llaryora. Leer más",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2024/01/Centro-Civico.jpg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/5848b8e7794a-casa-radical-gde.webp",
+      "imagen_credito": "Perfil",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
+      "rostros": {
+        "x0": 0.56,
+        "x1": 0.81,
+        "y0": 0.627,
+        "y1": 0.946
+      }
+    },
+    {
+      "id": "d071d574a3",
+      "seccion": "cordoba",
+      "rel": 19.8,
+      "relevancia": 19.8,
+      "fecha": "2026-12-14T18:46:22-03:00",
+      "hora": "18:46",
+      "titulo": "Bullrich advirtió sobre la economía cotidiana: «Hay que atender mucho el metro cuadrado»",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/bullrich-advirtio-sobre-la-economia-cotidiana-hay-que-atender-mucho-el-metro-cuadrado/",
+      "acceso": "abierto",
+      "resumen": "La jefa del bloque oficialista en el Senado pidió evitar el error de Macri en 2019, reclamó crédito para las pymes y pronosticó que la oposición se unirá el año próximo.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-22-at-12.04.09-1-optimized.jpeg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.327,
+        "x1": 0.903,
+        "y0": 0.179,
+        "y1": 0.663
+      }
+    },
+    {
+      "id": "aaf927adf2",
+      "seccion": "cordoba",
+      "rel": 19.3,
+      "relevancia": 19.3,
+      "fecha": "2026-12-14T15:34:36-03:00",
+      "hora": "15:34",
+      "titulo": "Llaryora elevó a $1 millón la jubilación mínima de Córdoba, un 91% más que la nacional",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/llaryora-elevo-a-1-millon-la-jubilacion-minima-de-cordoba-un-91-mas-que-la-nacional-aV5Nv3r02Den",
+      "acceso": "abierto",
+      "resumen": "El gobernador anunció un Plan de Reparación que contempla la suspensión del diferimiento y del artículo 58. El nuevo haber mínimo cordobés será casi el doble del que paga ANSES, incluso contabilizando el bono nacional de $70.000. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/68b9b78de239-jubilados.jpg",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "1d900e0d44",
-      "seccion": "economia",
-      "rel": 18.7,
-      "relevancia": 18.7,
-      "fecha": "2026-12-14T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "Milei encara su viaje número 20 por EE.UU: cuánto lleva gastado y qué dicen los datos oficiales sobre las giras",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/13/milei-encara-su-viaje-numero-20-por-eeuu-cuanto-lleva-gastado-y-que-dicen-los-datos-oficiales-sobre-las-giras/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente buscará un nuevo contacto con Donald Trump, que ya salvó el plan económico más de una vez. Aunque prometió austeridad, las excursiones por el país del norte costaron alrededor de 3,5 millones de dólares.",
+      "id": "63e0c2cdfb",
+      "seccion": "cordoba",
+      "rel": 19.1,
+      "relevancia": 19.1,
+      "fecha": "2026-12-14T14:41:00-03:00",
+      "hora": "14:41",
+      "titulo": "Milei posó cerca de Trump y ya participa en la sesión del G20",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-poso-cerca-de-trump-y-ya-participa-en-la-sesion-del-g20/",
+      "acceso": "abierto",
+      "resumen": "El presidente Javier Milei participó de la ceremonia de apertura de la Cumbre del G20 que se desarrollará entre este lunes 14 y el martes 15 de diciembre en la ciudad de Miami, Estados Unidos. El mandatario fue recibido por la jefa de protocolo de Estados Unidos, Monica Crowley, en el complejo Trump National Doral […]",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GNRDMODDGU4DCNTCG5RDKZDEGQ.jpg?auth=cf8c87923bd0a478bc57ba2adea93a93c8c817062de5dbed8765008abe72260a&smart=true&width=1920&height=1280",
-      "imagen_credito": "Página/12",
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/G20.jpeg",
+      "imagen_credito": "Comercio y Justicia",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
-        "x0": 0.363,
-        "x1": 0.52,
-        "y0": 0.071,
-        "y1": 0.307
+        "x0": 0.157,
+        "x1": 0.311,
+        "y0": 0.22,
+        "y1": 0.446
       }
+    },
+    {
+      "id": "1ff24ea67a",
+      "seccion": "cordoba",
+      "rel": 18.6,
+      "relevancia": 18.6,
+      "fecha": "2026-12-14T11:37:16-03:00",
+      "hora": "11:37",
+      "titulo": "Encuesta electoral 2027: cuánto miden Milei, Kicillof, Massa y Bullrich rumbo a la Presidencia",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/encuesta-electoral-2027-cuanto-miden-milei-kicillof-massa-y-bullrich-rumbo-a-la-presidencia-a5l773D4a9XF",
+      "acceso": "abierto",
+      "resumen": "Un relevamiento nacional de casi 8.000 casos analizó la intención de voto para las próximas elecciones presidenciales. El estudio registró un empate técnico entre Milei y Kicillof en un eventual balotaje, mientras que Córdoba presenta diferencias significativas respecto del promedio nacional. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/7222d866a57a-columbia-60.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.27,
+        "x1": 0.974,
+        "y0": 0.064,
+        "y1": 0.519
+      }
+    },
+    {
+      "id": "ca0407d64a",
+      "seccion": "cordoba",
+      "rel": 18.5,
+      "relevancia": 18.5,
+      "fecha": "2026-12-14T11:05:44-03:00",
+      "hora": "11:05",
+      "titulo": "Luis Juez: “La candidatura en Córdoba la vamos a decidir en Córdoba, lo de Karina fue una expresión de deseo”",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/luis-juez-la-candidatura-en-cordoba-la-vamos-a-decidir-en-cordoba-lo-de-karina-fue-una-expresion-de-deseo-aIKgg6k07jz0",
+      "acceso": "abierto",
+      "resumen": "El senador nacional de La Libertad Avanza se refirió a la posibilidad de que Gabriel Bornoroni sea el candidato a gobernador en 2027, luego de que Karina Milei expresara su preferencia por el diputado cordobés. Juez dijo que le gustaría competir, pero pidió priorizar la construcción de una alianza opositora. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/574eb34f9426-261212420.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "42fed2725b",
+      "seccion": "cordoba",
+      "rel": 18.5,
+      "relevancia": 18.5,
+      "fecha": "2026-12-14T10:36:15-03:00",
+      "hora": "10:36",
+      "titulo": "Un intendente radical del riñón de De Loredo se mete en el podio y Passerini pierde terreno",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/un-intendente-radical-del-rinon-de-de-loredo-se-mete-en-el-podio-y-passerini-pierde-terreno-azTDM8y1t6t6",
+      "acceso": "abierto",
+      "resumen": "Se publicó la nueva medición de mandatarios de Videns en Córdoba. En la previa a los armados de lista provinciales, todos los candidatos buscan posicionarse mejor ante sus vecinos. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/532278788f96-de-loredo-junto-a-carballo.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.281,
+        "x1": 0.696,
+        "y0": 0.077,
+        "y1": 0.564
+      }
+    },
+    {
+      "id": "02c75167c1",
+      "seccion": "economia",
+      "rel": 17.9,
+      "relevancia": 17.9,
+      "fecha": "2026-12-14T19:26:44-03:00",
+      "hora": "19:26",
+      "titulo": "Argentina y EE.UU. firmaron un acuerdo para impulsar inversiones en IA, energía nuclear y espacio",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/acuerdo-argentina-estados-unidos/",
+      "acceso": "abierto",
+      "resumen": "El memorando contempla cooperación en inteligencia artificial, energía nuclear y espacio. También podría facilitar proyectos de infraestructura con financiamiento de Eximbank por unos US$ 7.000 millones.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Argentina-y-Estados-Unidos-firmaron-un-acuerdo-para-impulsar-inversiones-en-IA-energia-nuclear-y-espacio-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
     }
   ],
   "opinion": []

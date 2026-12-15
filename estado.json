@@ -1,30 +1,23 @@
 {
-  "actualizado": "2026-12-14T19:53:08-03:00",
+  "actualizado": "2026-12-15T07:52:57-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 98,
           "ejemplos": [
-            "Sémper afirma que el Gobierno de Sánchez ha tratado a inmigrantes como \"paqueter",
-            "Así fue el deslumbrante look de Taylor Swift en su cumpleaños: minivestido Prada",
-            "La Armada peruana incorpora dos buques logísticos construidos con cooperación su"
+            "La cesta de Navidad actualiza la tradición: sin alcohol, \"al gusto\" y con una se",
+            "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heri",
+            "Desarrollan un nuevo método para identificar alteraciones genéticas vinculadas a"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Estados Unidos anunció un acuerdo de cooperación tecnológica con Argentina: IA, ",
-            "Nuevo conflicto en el Hospital Garrahan: las autoridades denunciaron un sabotaje"
-          ]
-        },
-        "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Adcap Asset Management designó a Bind como depositaria de diez fondos comunes de"
+            "El momento en el que Donald Trump y Xi Jinping escucharon juntos “Por una cabeza"
           ]
         }
       }
@@ -32,30 +25,35 @@
     {
       "medio": "La Nación",
       "leidas": 89,
-      "aceptadas": 9,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 65,
+          "cantidad": 73,
           "ejemplos": [
-            "Richard Gere, 77 años, sobre un municipio de Galicia: “Se parece al lugar donde ",
-            "En el día de su debut, una unidad del trambús se prendió fuego en Caballito",
-            "Matt Damon, a los 56 años: “Se trata simplemente del lugar donde decidís echar r"
+            "Claudia Sheinbaum, ante mexicanos en Miami: “Siempre estamos con ustedes, en los",
+            "Mariah Carey, cantante y compositora estadounidense: “He estado enamorada de la ",
+            "Liberaron a 141 presos políticos en Venezuela tras el indulto de Delcy Rodríguez"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 6,
           "ejemplos": [
-            "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Vars",
-            "Un violento temporal dañó cultivos, derribó silos y dejó un trabajador rural her",
-            "Rio Tinto redobla su apuesta en el país y aumenta su participación en un megapro"
+            "Fecha de cobro de Anses: el calendario de pagos para este martes 15 de diciembre",
+            "Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Ga",
+            "“Tuvimos un metro de agua”: susto por las lluvias en una importante región produ"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
-            "Mercados: el riesgo país volvió a subir y superó los 950 puntos, mientras que la",
-            "El campo ya juega las elecciones de 2027: la ganadería sostiene el ánimo del agr"
+            "El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuer",
+            "Hablemos de libertad: el control que el Gobierno no tolera"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Qué dijo el gobierno porteño sobre el incendio del nuevo trambús en Caballito: “"
           ]
         }
       }
@@ -86,12 +84,18 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "A la medida de los intereses de Trump: el Gobierno firmó un acuerdo tecnológico "
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Un colectivo del nuevo TramBus se incendió durante su primer día de servicio"
+            "TramBus: debut con fallas, una unidad incendiada y suspensión del servicio"
           ]
         }
       }
@@ -99,21 +103,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 10,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 12,
           "ejemplos": [
-            "Buscan a un joven que se arrojó al río desde un puente colgante en Villa Yacanto",
-            "Intelectuales, periodistas y académicos llaman a un acto en defensa de la libert",
-            "Putin defendió la ofensiva en Ucrania durante su intervención virtual en el G20"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Trump defendió los aranceles y Xi cuestionó el proteccionismo comercial",
-            "Lula cuestionó los aranceles de Trump y advirtió sobre sus efectos"
+            "Una mochila llena de kilómetros",
+            "El estremecedor testimonio de los argentinos deportados por ICE que llegaron a n",
+            "Tapa 15-12-26"
           ]
         }
       }
@@ -121,18 +118,18 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 10,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 28,
           "ejemplos": [
-            "El TSJ fijó los turnos de Oficiales de Justicia para causas urgentes y violencia",
-            "Córdoba digitaliza el Libro de Inspección laboral y elimina trámites desde febre",
-            "Quiénes cobran este martes 15 de diciembre en Anses: jubilados, asignaciones y e"
+            "Anatomía del hurto calamitoso",
+            "¿Cuáles son los usos que definen el lugar de la IA en la vida cotidiana?",
+            "Molinos desembarca con Mumm y amplía su apuesta por el negocio vitivinícola"
           ]
         },
         "muy vieja": {
-          "cantidad": 53,
+          "cantidad": 38,
           "ejemplos": [
             "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
             "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
@@ -144,14 +141,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 16,
           "ejemplos": [
-            "En las escuelas primarias de Córdoba se dictarán Lengua y Matemática los cinco d",
-            "Pau Candi presenta \"Sintonía Fina Libro\" con una semana más de preventa",
-            "Búsqueda en El Durazno: se lanzó al río y desapareció"
+            "Scania Super 11 litros: llega a Vaca Muerta con 350 CV",
+            "Cortes de luz de EPEC para este martes en Córdoba: qué barrios y localidades est",
+            "Calor en Córdoba: a cuánto llegará la máxima este martes y cómo estará en las si"
           ]
         }
       }
@@ -162,7 +159,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -174,11 +171,11 @@
       "aceptadas": 12,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 15,
           "ejemplos": [
+            "Belgrano prepara la final: ¿Longo o Hernandes?",
             "Fuerte demanda en el debut del Hospital de Urgencias Veterinarias: atendió 224 c",
-            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio",
-            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante"
+            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -189,11 +186,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 17,
+          "cantidad": 21,
           "ejemplos": [
-            "Karina Milei anunció que Gabriel Bornoroni será el candidato de La Libertad Avan",
-            "Violencia digital: ocho de cada 10 mujeres la sufren pero el 91% no denuncia por",
-            "Mario Riorda: “El Gobierno tiene poco para vender, pero mucho para polarizar”"
+            "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
+            "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
+            "La abogada de Pinsiroli asegura que “hay que investigar desde que se creó el COy"
           ]
         }
       }
