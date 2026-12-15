@@ -1,23 +1,24 @@
 {
-  "actualizado": "2026-12-15T07:52:57-03:00",
+  "actualizado": "2026-12-15T12:53:12-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 5,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 93,
           "ejemplos": [
-            "La cesta de Navidad actualiza la tradición: sin alcohol, \"al gusto\" y con una se",
-            "Dos aviones chocaron en la pista del aeropuerto JFK de Nueva York: hay tres heri",
-            "Desarrollan un nuevo método para identificar alteraciones genéticas vinculadas a"
+            "DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pes",
+            "Golpe a ‘Los Satanás’ en Bogotá: capturan a su presunto mensajero y a un sicario",
+            "Elección para nueva directora del IPN fue un proceso ejemplar, afirma SEGOB: cel"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "El momento en el que Donald Trump y Xi Jinping escucharon juntos “Por una cabeza"
+            "Canadá y Brasil abrirán una negociación comercial bilateral ante la \"lentitud de",
+            "Autorizaron la conducción autónoma de Tesla en Europa: qué impacto puede tener e"
           ]
         }
       }
@@ -25,35 +26,30 @@
     {
       "medio": "La Nación",
       "leidas": 89,
-      "aceptadas": 7,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 73,
+          "cantidad": 69,
           "ejemplos": [
-            "Claudia Sheinbaum, ante mexicanos en Miami: “Siempre estamos con ustedes, en los",
-            "Mariah Carey, cantante y compositora estadounidense: “He estado enamorada de la ",
-            "Liberaron a 141 presos políticos en Venezuela tras el indulto de Delcy Rodríguez"
+            "Colombia rompe relaciones con Cuba y Nicaragua y da 24 horas a sus diplomáticos ",
+            "Ofensiva contra las pandillas en Haití: la ONU registró casi 300 muertos en nuev",
+            "River vs. Belgrano: cuándo se juega el Trofeo de Campeones 2026"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 5,
           "ejemplos": [
-            "Fecha de cobro de Anses: el calendario de pagos para este martes 15 de diciembre",
-            "Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Ga",
-            "“Tuvimos un metro de agua”: susto por las lluvias en una importante región produ"
+            "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Vars",
+            "La empresa de US$5300 millones que desembarca en la Argentina",
+            "“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Ai"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
-            "El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuer",
-            "Hablemos de libertad: el control que el Gobierno no tolera"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Qué dijo el gobierno porteño sobre el incendio del nuevo trambús en Caballito: “"
+            "Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA",
+            "Investigan el giro de $260 millones de la AFA a una cuenta asociada a Chiqui Tap",
+            "El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuer"
           ]
         }
       }
@@ -66,17 +62,17 @@
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
-            "La memoria afectiva de los diciembres argentinos",
-            "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
-            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas"
+            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
+            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!",
+            "La memoria afectiva de los diciembres argentinos"
           ]
         },
         "muy vieja": {
           "cantidad": 7,
           "ejemplos": [
-            "¿De quién es el título? Lo que dejó la colación de FAMAF",
-            "Que no sea peor que el anterior",
-            "Las guerras del Opio: la historia de cuando Gran Bretaña utilizó el narcotráfico"
+            "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
+            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas",
+            "¿De quién es el título? Lo que dejó la colación de FAMAF"
           ]
         }
       }
@@ -84,7 +80,7 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "otro país": {
           "cantidad": 1,
@@ -93,9 +89,10 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "TramBus: debut con fallas, una unidad incendiada y suspensión del servicio"
+            "Descarriló el tren Rosario-Retiro: no hubo heridos",
+            "Tragedia en San Fernando: murió Ramiro, el nene baleado en un tiroteo"
           ]
         }
       }
@@ -103,14 +100,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 13,
           "ejemplos": [
-            "Una mochila llena de kilómetros",
-            "El estremecedor testimonio de los argentinos deportados por ICE que llegaron a n",
-            "Tapa 15-12-26"
+            "Calle por Calle: con 36 nuevas cuadras de pavimento, se completará la red vial d",
+            "Las piletas municipales abrieron la temporada de verano 2026-2027",
+            "Este martes se acredita el pago del Cuarto Mes de Licencia por Maternidad"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Llaryora aseguró que Córdoba tiene el menor nivel de homicidios en 20 años"
           ]
         }
       }
@@ -118,18 +121,18 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 14,
+      "aceptadas": 19,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 28,
+          "cantidad": 32,
           "ejemplos": [
-            "Anatomía del hurto calamitoso",
-            "¿Cuáles son los usos que definen el lugar de la IA en la vida cotidiana?",
-            "Molinos desembarca con Mumm y amplía su apuesta por el negocio vitivinícola"
+            "Turquía invernal y exótica: un viaje inédito por escenarios extraordinarios",
+            "Claro lanzó Geodata en Argentina, una solución que transforma la movilidad en in",
+            "ATE anunció paros en 24 aeropuertos hasta fin de año: qué pasará con los vuelos "
           ]
         },
         "muy vieja": {
-          "cantidad": 38,
+          "cantidad": 29,
           "ejemplos": [
             "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
             "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
@@ -146,9 +149,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 16,
           "ejemplos": [
-            "Scania Super 11 litros: llega a Vaca Muerta con 350 CV",
-            "Cortes de luz de EPEC para este martes en Córdoba: qué barrios y localidades est",
-            "Calor en Córdoba: a cuánto llegará la máxima este martes y cómo estará en las si"
+            "Corte total en la Costanera Norte de Córdoba por obras de EPEC: tramo afectado y",
+            "En su primer aniversario, el Hogar Don Bosco de barrio Alberdi inaugurará la pan",
+            "Belgrano-River: se mueve el horario de la final en el Kempes"
           ]
         }
       }
@@ -168,14 +171,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 22,
           "ejemplos": [
-            "Belgrano prepara la final: ¿Longo o Hernandes?",
-            "Fuerte demanda en el debut del Hospital de Urgencias Veterinarias: atendió 224 c",
-            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio"
+            "\"El vaso no está lleno, tenemos que seguir trabajando para mejorar\": Horacio Fer",
+            "Así será el nuevo shopping Orfeo Plaza: de mega recitales a mega tiendas",
+            "Córdoba eliminará el 10% de contribución municipal que se cobra en la factura de"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -186,7 +189,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 21,
+          "cantidad": 10,
           "ejemplos": [
             "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
             "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
