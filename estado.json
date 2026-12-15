@@ -1,55 +1,55 @@
 {
-  "actualizado": "2026-12-15T12:53:12-03:00",
+  "actualizado": "2026-12-15T19:53:12-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 93,
+          "cantidad": 96,
           "ejemplos": [
-            "DeepSeek admitió que entrenó su nuevo modelo con chips de Nvidia y de Huawei pes",
-            "Golpe a ‘Los Satanás’ en Bogotá: capturan a su presunto mensajero y a un sicario",
-            "Elección para nueva directora del IPN fue un proceso ejemplar, afirma SEGOB: cel"
+            "Flick: \"Estoy muy orgulloso de lo que ha hecho mi equipo hasta ahora\"",
+            "Trump acusa a México y Canadá de aprovecharse comercialmente de Estados Unidos a",
+            "Robert Downey Jr. recibe una estrella en el Paseo de la Fama de Hollywood, rodea"
           ]
         },
-        "titular sin tema de política/economía": {
+        "sin ancla argentina": {
           "cantidad": 2,
           "ejemplos": [
-            "Canadá y Brasil abrirán una negociación comercial bilateral ante la \"lentitud de",
-            "Autorizaron la conducción autónoma de Tesla en Europa: qué impacto puede tener e"
+            "Bullrich y aliados recibieron en el Senado a rectores universitarios y blindaron",
+            "El Banco Central realizó la mayor compra de dólares del mes y las reservas super"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
+      "leidas": 92,
       "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 69,
+          "cantidad": 62,
           "ejemplos": [
-            "Colombia rompe relaciones con Cuba y Nicaragua y da 24 horas a sus diplomáticos ",
-            "Ofensiva contra las pandillas en Haití: la ONU registró casi 300 muertos en nuev",
-            "River vs. Belgrano: cuándo se juega el Trofeo de Campeones 2026"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 5,
-          "ejemplos": [
-            "Megacompra de tierras: un importante grupo mendocino y el empresario Martín Vars",
-            "La empresa de US$5300 millones que desembarca en la Argentina",
-            "“Pérdidas de hasta US$650 millones”: advierten que las inundaciones en Buenos Ai"
+            "Calendario de feriados 2027 en Argentina: uno por uno, los días definidos y los ",
+            "Hallan el primer pulpo de aguas profundas con dos brazos reproductores: “Un even",
+            "Calendario mensual 2027 para imprimir en la Argentina"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
-            "Sturzenegger cuestionó a los bancos por las tasas de los plazos fijos UVA",
-            "Investigan el giro de $260 millones de la AFA a una cuenta asociada a Chiqui Tap",
-            "El Gobierno intimó a ATE y el gremio postergará por 48 horas las medidas de fuer"
+            "La deuda bruta se redujo en cerca de US$7000 millones en noviembre",
+            "El Banco Central compró US$101 millones y las reservas volvieron a superar los U",
+            "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 14,
+          "ejemplos": [
+            "Darío Toviggino: el hermano del tesorero de la AFA que dejó su nombre en una red",
+            "Un productor sufrió daños en 1000 hectáreas de arroz tras un temporal con graniz",
+            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 4"
           ]
         }
       }
@@ -80,19 +80,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
-        "otro país": {
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "A la medida de los intereses de Trump: el Gobierno firmó un acuerdo tecnológico "
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Descarriló el tren Rosario-Retiro: no hubo heridos",
-            "Tragedia en San Fernando: murió Ramiro, el nene baleado en un tiroteo"
+            "La shortlist de los Oscar 2027: quedó afuera “La virgen de la Tosquera”"
           ]
         }
       }
@@ -100,20 +93,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 10,
           "ejemplos": [
-            "Calle por Calle: con 36 nuevas cuadras de pavimento, se completará la red vial d",
-            "Las piletas municipales abrieron la temporada de verano 2026-2027",
-            "Este martes se acredita el pago del Cuarto Mes de Licencia por Maternidad"
+            "Puerto Pirámides y El Trapiche, entre los mejores pueblos turísticos del mundo",
+            "Detuvieron a un funcionario de Apross y a una médica por defraudación calificada",
+            "La nueva Hilux llega con versiones híbrida y eléctrica en medio del avance de la"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Llaryora aseguró que Córdoba tiene el menor nivel de homicidios en 20 años"
+            "Brasil, México y Canadá acordaron una alianza para ampliar el comercio regional"
           ]
         }
       }
@@ -121,22 +114,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 19,
+      "aceptadas": 22,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 32,
+          "cantidad": 33,
           "ejemplos": [
-            "Turquía invernal y exótica: un viaje inédito por escenarios extraordinarios",
-            "Claro lanzó Geodata en Argentina, una solución que transforma la movilidad en in",
-            "ATE anunció paros en 24 aeropuertos hasta fin de año: qué pasará con los vuelos "
+            "Córdoba elimina el vencimiento del Carnet de Manipulador de Alimentos",
+            "Casas particulares: la ARCA habilitó el Certificado Digital de Ingresos Laborale",
+            "Salta extendió el programa PreSalta hasta el 20 de diciembre"
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 25,
           "ejemplos": [
-            "Récord energético: Argentina alcanza el millón de barriles de petróleo por día y",
-            "La Anses confirmó quiénes cobran del 14 al 18 de diciembre: cronograma completo ",
-            "Remate judicial y prendario de vehículos Fiat: ofrecen unidades Cronos, Argo, St"
+            "Abrió el Hospital de Urgencias Veterinarias Municipal en barrio San Vicente: ate",
+            "Milei viajó a Estados Unidos para participar de la cumbre del G20",
+            "El mercado asiático impulsa el comercio exterior argentino: ventas agroindustria"
           ]
         }
       }
@@ -144,14 +137,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
+            "Epec confirmó una docena de cortes de luz para este miércoles en Córdoba",
             "Corte total en la Costanera Norte de Córdoba por obras de EPEC: tramo afectado y",
-            "En su primer aniversario, el Hogar Don Bosco de barrio Alberdi inaugurará la pan",
-            "Belgrano-River: se mueve el horario de la final en el Kempes"
+            "Pauny: no hay novedades sobre la venta de los tractores"
           ]
         }
       }
@@ -171,14 +164,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 22,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 22,
+          "cantidad": 21,
           "ejemplos": [
-            "\"El vaso no está lleno, tenemos que seguir trabajando para mejorar\": Horacio Fer",
             "Así será el nuevo shopping Orfeo Plaza: de mega recitales a mega tiendas",
-            "Córdoba eliminará el 10% de contribución municipal que se cobra en la factura de"
+            "Córdoba eliminará el 10% de contribución municipal que se cobra en la factura de",
+            "280 puestos menos de trabajo: marcharon contra el cierre de la Petroquímica de R"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -189,7 +182,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 5,
           "ejemplos": [
             "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
             "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
