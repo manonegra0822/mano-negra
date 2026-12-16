@@ -1,104 +1,124 @@
 {
-  "actualizado": "2026-12-15T19:53:12-03:00",
+  "actualizado": "2026-12-16T07:53:03-03:00",
   "notas": [
     {
-      "id": "ca8c41a93e",
-      "seccion": "cordoba",
-      "rel": 45.7,
-      "relevancia": 45.7,
-      "fecha": "2026-12-15T16:02:00-03:00",
-      "hora": "16:02",
-      "titulo": "Milei en el G20: “No vamos a regular la inteligencia artificial de manera preventiva",
+      "id": "ea749b7330",
+      "seccion": "economia",
+      "rel": 45.6,
+      "relevancia": 45.6,
+      "fecha": "2026-12-16T05:17:00-03:00",
+      "hora": "05:17",
+      "titulo": "El FMI aprobó la tercera revisión del acuerdo y habilitó un desembolso de US$900 millones",
       "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/milei-en-el-g20-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/",
+      "url": "https://comercioyjusticia.info/economia/el-fmi-aprobo-la-tercera-revision-del-acuerdo-y-habilito-un-desembolso-de-us900-millones/",
       "acceso": "abierto",
-      "resumen": "El presidente Javier Milei disertó por segunda vez en el marco de la cumbre del G20 en Miami, y sostuvo que no regulará la inteligencia artificial (IA), además de hacer una fuerte defensa de los avances de la tecnología. “Hace 150 años, la lámpara de Edison significó una tragedia para los vendedores de velas y […]",
+      "resumen": "El Directorio Ejecutivo del Fondo Monetario Internacional (FMI) aprobó ayer la tercera revisión del acuerdo con la Argentina y habilitó un desembolso inmediato de unos US$900 millones, en el marco del programa de Facilidades Extendidas (EFF) suscripto en abril de 2025. El organismo destacó el amplio sobrecumplimiento de la meta de reservas y los avances […]",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b219d6953ecbc5e0642c6e6/720.jpeg",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b21e26153ecbc5e0645d23d/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [
         {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "Milei anticipó que “no vamos a regular la Inteligencia Artificial” en Argentina",
-          "url": "https://hoydia.com.ar/politica/nacional/milei-anticipo-que-no-vamos-a-regular-la-inteligencia-artificial-de-manera-preventiva/"
-        },
-        {
           "fuente": "Cba24n",
-          "titulo": "Javier Milei en el G20: “No vamos a regular la IA de manera preventiva”",
-          "url": "https://www.cba24n.com.ar/argentina/javier-milei-en-el-g20---no-vamos-a-regular-la-ia-de-manera-preventiva-_a6b219bd253ecbc5e0642b534"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.5,
-        "x1": 0.737,
-        "y0": 0.0,
-        "y1": 0.372
-      }
-    },
-    {
-      "id": "2679e08780",
-      "seccion": "economia",
-      "rel": 45.5,
-      "relevancia": 45.5,
-      "fecha": "2026-12-15T12:24:18-03:00",
-      "hora": "12:24",
-      "titulo": "Inflación de noviembre: las consultoras prevén que volvió a perforar el piso del 2%",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/inflacion-de-noviembre-las-consultoras-preven-que-volvio-a-perforar-el-piso-del-2/",
-      "acceso": "abierto",
-      "resumen": "El dato oficial será difundido este martes 15 de diciembre por el Instituto Nacional de Estadística y Censos (Indec). La atención del mercado y del Gobierno estará puesta en confirmar si el Índice de Precios al Consumidor (IPC) logra alinearse nuevamente con las expectativas oficiales de perforar el piso del dos por ciento mensual. Si […]",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/BPNLJM7LMRFORACC3EK6BIM7JQ.png?auth=4264affddace4d4888d32c77e6ac0ad930e050fc9bf49a54c6b8ece05564bf0e&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Inflación de noviembre: cuál es el IPC acumulado y qué proyectan las consultoras para este año",
-          "url": "https://www.lanacion.com.ar/economia/inflacion-de-noviembre-cual-es-el-ipc-acumulado-y-que-proyectan-las-consultoras-para-este-ano-nid15122026/"
+          "titulo": "El FMI aprobó la tercera revisión del acuerdo con Argentina y girará US$ 900 millones",
+          "url": "https://www.cba24n.com.ar/argentina/el-fmi-aprobo-la-tercera-revision-del-acuerdo-con-argentina-y-girara-us--900-millones_a6b21e24753ecbc5e0645d1b3"
         },
         {
-          "fuente": "Perfil",
-          "titulo": "El INDEC difunde esta semana la inflación de noviembre; consultoras estiman que quedará debajo del 2%",
-          "url": "https://www.perfil.com/cordoba/el-indec-difunde-esta-semana-la-inflacion-de-noviembre-consultoras-estiman-que-quedara-debajo-del-2-aXTSm3s734Tq"
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "El FMI aprobó la tercera revisión y enviará US$900 millones a la Argentina",
+          "url": "https://hoydia.com.ar/economia/fmi-tercera-revision-giro/"
         }
       ],
       "dia": 0,
       "rostros": null
     },
     {
-      "id": "890ec36cd1",
+      "id": "c16d9b3ba0",
       "seccion": "economia",
       "rel": 43.3,
       "relevancia": 43.3,
-      "fecha": "2026-12-15T18:11:26-03:00",
-      "hora": "18:11",
-      "titulo": "Caputo calificó de “excelente” su reunión con Bessent en el G20",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/caputo-bessent-g20-reunion/",
-      "acceso": "abierto",
-      "resumen": "El Gobierno busca nuevas señales de apoyo de Estados Unidos ante los vencimientos de deuda de 2027, que superan los US$20.000 millones.",
+      "fecha": "2026-12-15T21:54:49-03:00",
+      "hora": "21:54",
+      "titulo": "Tras la reunión con Caputo, EE. UU. anunció la renovación del swap y que Scott Bessent vendría a la Argentina",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/luis-caputo-se-reunio-con-scott-bessent-en-el-g20-y-dijo-que-fue-excelente-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Gobierno logró una nueva señal de respaldo de la administración de Estados Unidos; ambos dialogaron en el marco de la cumbre del bloque en Doral",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/3VG3AVG7IZF2LFCUOK2MWR2T34.jpeg?auth=19280df3680745f87a1406b65f0def3b99346e65a1aff62f393ecae4b63d7e1b&smart=true&width=1206&height=854",
-      "imagen_credito": "Página/12",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/WNJ2K5DG3ZF2TCRMP5UYNKUXHE.jpg?auth=ce03c0e9cb8841ca2e0a5b7e5967003622e972011ec0ffcb7f6437a75d2779f6&smart=true&width=4096&height=2732",
+      "imagen_credito": "La Nación",
       "otros": [
         {
-          "fuente": "Página/12",
-          "titulo": "Terminó la reunión de Caputo con Bessent sin anuncios oficiales",
-          "url": "https://www.pagina12.com.ar/2026/12/15/termino-la-reunion-de-caputo-con-bessent-sin-anuncios-oficiales/"
-        },
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "Caputo calificó de “excelente” su reunión con Bessent en el G20",
+          "url": "https://hoydia.com.ar/economia/caputo-bessent-g20-reunion/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.29,
+        "x1": 0.696,
+        "y0": 0.097,
+        "y1": 0.478
+      }
+    },
+    {
+      "id": "1c11622313",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-16T07:26:49-03:00",
+      "hora": "07:26",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 16 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-miercoles-16-de-diciembre-a2BcZ6B4hr1q",
+      "acceso": "abierto",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.650 y cotiza a $1.600 para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/d6e409418d58-291126dolarnag.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
         {
-          "fuente": "Cba24n",
-          "titulo": "Caputo destacó el valor de la reunión con Bessent: “Más tarde daremos precisiones”",
-          "url": "https://www.cba24n.com.ar/internacionales/caputo-destaco-el-valor-de-la-reunion-con-bessent---mas-tarde-daremos-precisiones-_a6b218938bec67951343106e4"
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 16 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/"
         }
       ],
       "dia": 0,
       "rostros": {
-        "x0": 0.047,
-        "x1": 0.933,
-        "y0": 0.146,
-        "y1": 0.513
+        "x0": 0.339,
+        "x1": 0.559,
+        "y0": 0.208,
+        "y1": 0.578
+      }
+    },
+    {
+      "id": "f821c7ebb3",
+      "seccion": "economia",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-15T21:06:34-03:00",
+      "hora": "21:06",
+      "titulo": "En el Forum of the Americas del BID, Javier Milei dijo que “Argentina no necesita tomar deuda”",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/en-el-forum-of-the-americas-del-bid--javier-milei-dijo-que--argentina-no-necesita-tomar-deuda-_a6b21d34853ecbc5e0645435e",
+      "acceso": "abierto",
+      "resumen": "El mandatario nacional insistió en que su programa económico es exitoso y admitió que el proceso implica que haya sectores postergados.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b21d37f53ecbc5e064547df/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Javier Milei y sus medidas, EN VIVO: el mandatario sostuvo que la Argentina “no necesita tomar deuda”",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-en-la-cumbre-del-g20-en-vivo-el-mandatario-sostuvo-que-la-argentina-no-necesita-tomar-nid16122026/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.349,
+        "x1": 0.536,
+        "y0": 0.157,
+        "y1": 0.481
       }
     },
     {
@@ -123,7 +143,7 @@
           "url": "https://www.lanacion.com.ar/economia/las-acciones-argentinas-suben-hasta-5-en-wall-street-mientras-que-el-riesgo-pais-se-acerca-a-los-980-nid15122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 0.511,
@@ -132,95 +152,10 @@
       }
     },
     {
-      "id": "b07d8431e3",
-      "seccion": "argentina",
-      "rel": 33.9,
-      "relevancia": 33.9,
-      "fecha": "2026-12-15T00:01:00-03:00",
-      "hora": "00:01",
-      "titulo": "Lula abraza a Cristina y le cierra la puerta a Milei",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/14/lula-abraza-a-cristina-y-le-cierra-la-puerta-a-milei/",
-      "acceso": "suscripcion",
-      "resumen": "La exmandataria valora el gesto de respaldo, aunque no podrá viajar por las restricciones judiciales. Kicillof y Massa también estarán presentes. En medio de la crisis diplomática, ningún funcionario del gobierno argentino fue invitado.",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GMZTQNTFGRSTQZBYMMYWGNBZHE.jpg?auth=06fa360827898fb1aae99f7490b8d9dc32c08db55263aefa15825ea6311b88ae&smart=true&width=1439&height=1026",
-      "imagen_credito": "Página/12",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "En otra señal confrontativa con Milei, Lula invitó a Cristina Kirchner a la jura de su nuevo mandato",
-          "url": "https://www.lanacion.com.ar/politica/en-otro-gesto-confrontativo-con-milei-lula-invito-a-cristina-kirchner-a-la-asuncion-de-su-nuevo-nid14122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.039,
-        "x1": 0.859,
-        "y0": 0.082,
-        "y1": 0.617
-      }
-    },
-    {
-      "id": "149022b52a",
-      "seccion": "cordoba",
-      "rel": 33.6,
-      "relevancia": 33.6,
-      "fecha": "2026-12-15T07:21:27-03:00",
-      "hora": "07:21",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este martes 15 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-martes-15-de-diciembre-aTyou7V9pxsg",
-      "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.655 y cotiza a $1.605 para la compra. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/7c98d84a6ca6-0.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 15 de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid15122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "210689cece",
-      "seccion": "economia",
-      "rel": 33.5,
-      "relevancia": 33.5,
-      "fecha": "2026-12-15T16:59:01-03:00",
-      "hora": "16:59",
-      "titulo": "La inflación de noviembre fue del 1,5% y acumuló un 28,3% en lo que va del año",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/la-inflacion-de-noviembre-fue-del-15-y-acumulo-un-283-en-lo-que-va-del-ano/",
-      "acceso": "abierto",
-      "resumen": "Según el Indec, el mayor incremento del mes se dio en vivienda, agua, electricidad, gas y otros combustibles, con el 3,5%, a partir de los ajustes en las tarifas de gas",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b21862fbec679513430efc2/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "La inflación de noviembre fue del 1,5% y acumuló 31,9% en doce meses",
-          "url": "https://www.cba24n.com.ar/argentina/la-inflacion-de-noviembre-fue-del-1-5--y-acumulo-31-9--en-doce-meses_a6b218368bec679513430d8d7"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.487,
-        "x1": 0.74,
-        "y0": 0.554,
-        "y1": 0.983
-      }
-    },
-    {
       "id": "36f196cc0f",
       "seccion": "cordoba",
-      "rel": 31.4,
-      "relevancia": 31.4,
+      "rel": 29.4,
+      "relevancia": 29.4,
       "fecha": "2026-12-15T16:19:56-03:00",
       "hora": "16:19",
       "titulo": "Gvozdenovich cruzó a Carrizo y presiona a los radicales libertarios: “La UCR no será furgón de cola”",
@@ -238,79 +173,12 @@
           "url": "https://hoydia.com.ar/hoy-cordoba/gvozdenovich-cruzo-a-carrizo-y-advirtio-que-la-ucr-no-sera-furgon-de-cola-de-nadie/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.017,
         "x1": 0.811,
         "y0": 0.029,
         "y1": 0.701
-      }
-    },
-    {
-      "id": "25ec20eae0",
-      "seccion": "cordoba",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-15T19:51:28-03:00",
-      "hora": "19:51",
-      "titulo": "Con polémica, el oficialismo logró avanzar en la Ley de Ludopatía II en Diputados",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/con-polemica-el-oficialismo-logro-avanzar-en-la-ley-de-ludopatia-ii-en-diputados/",
-      "acceso": "abierto",
-      "resumen": "La iniciativa quedó en condiciones de ser tratada este miércoles en la Cámara baja. La oposición denuncia que contradice la norma aprobada en noviembre en el Senado.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Giudici-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.307,
-        "x1": 0.663,
-        "y0": 0.06,
-        "y1": 0.671
-      }
-    },
-    {
-      "id": "298f599c3a",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-15T19:50:42-03:00",
-      "hora": "19:50",
-      "titulo": "Argentina se encareció en dólares y tiene rubros hasta 51% más costosos que la región",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/argentina-volvio-a-encarecerse-en-dolares-y-tiene-rubros-hasta-51-mas-costosos-que-la-region/",
-      "acceso": "abierto",
-      "resumen": "De acuerdo con el Índice Mensual de Precios Relativos, el país acumuló en el último año un encarecimiento del 10,6% en dólares frente al promedio de América Latina.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Argentina-volvio-a-encarecerse-en-dolares-y-tiene-rubros-hasta-51-mas-costosos-que-la-region-optimized.webp",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "5b2abfa9bb",
-      "seccion": "cordoba",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-15T19:36:56-03:00",
-      "hora": "19:36",
-      "titulo": "El Gobierno Nacional se reunirá con la cúpula de la CGT el próximo 29 de diciembre",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/el-gobierno-nacional-se-reunira-con-la-cupula-de-la-cgt-el-proximo-29-de-diciembre_a6b21bfd053ecbc5e06445da9",
-      "acceso": "abierto",
-      "resumen": "El encuentro estará encabezado por la ministra de Capital Humano, Sandra Pettovello. Cabe recordar que el lunes 21 habrá un cese de actividades convocado por la central de trabajadores.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b21c0b853ecbc5e064466d5/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.304,
-        "x1": 0.473,
-        "y0": 0.607,
-        "y1": 0.884
       }
     },
     {
@@ -329,7 +197,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/LWUK6DCIARCTLDWNDGFR75G6LU.jpg?auth=96eeba06d1ea156e9dccff8ad1d0ac4c4e9dc7be41053bb7f21675d55389e96f&smart=true&width=1057&height=889",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.26,
         "x1": 0.69,
@@ -353,7 +221,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/CYYRJ46L6FA3VMN3XXCBRSZVNI.jpg?auth=354481d507ea6e9acc6070d919e9db732fcaffc0dba2b45f3ab428e8f8ff2031&smart=true&width=1920&height=1080",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -372,7 +240,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/FS7RP5WBQ5BNDFLNB24ZXG3KBQ.JPG?auth=4ab84c689aca54e6e60fd193f109111796f6d6581647effeec859d2132c26feb&smart=true&width=5166&height=3444",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.351,
         "x1": 0.549,
@@ -381,71 +249,47 @@
       }
     },
     {
-      "id": "d7c75cd490",
-      "seccion": "cordoba",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-15T07:41:57-03:00",
-      "hora": "07:41",
-      "titulo": "Bornoroni candidato: el golpe que sacudió a Juez y reordenó el tablero en Córdoba",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/opinion/bornoroni-candidato-el-golpe-que-sacudio-a-juez-y-reordeno-el-tablero-en-cordoba/",
+      "id": "964c74da9b",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-16T07:18:29-03:00",
+      "hora": "07:18",
+      "titulo": "Dólar, deuda, crisis externa y tensión electoral: qué riesgos identificó el FMI para la economía argentina",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/economia/2026/12/16/dolar-deuda-crisis-externa-y-tension-electoral-los-posibles-riesgos-que-identifico-el-fmi-de-cara-a-2027/",
       "acceso": "abierto",
-      "resumen": "La campaña comenzó en Córdoba con una decisión que se tomó en Buenos Aires. En el Panal ya trazan los primeros pasos y De Loredo deberá recuperar protagonismo.",
+      "resumen": "El staff report de la tercera revisión recorta la previsión de crecimiento para 2026 y suma entre las amenazas el contexto internacional y los préstamos en dólares a empresas sin cobertura cambiaria",
       "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/bornoroni-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
+      "imagen": "https://www.infobae.com/resizer/v2/N32EQVPJUSTQH4MTHLEVHCBPJA.jpg?auth=dc2e6799cfd7ead7a6454f5666db2b3b18bf02f9c1771e3c2783a05e3a5420ac&smart=true&width=5115&height=3156",
+      "imagen_credito": "Infobae",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.136,
-        "x1": 0.886,
-        "y0": 0.012,
-        "y1": 0.366
-      }
+      "rostros": null
     },
     {
-      "id": "7904605054",
-      "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-15T07:35:39-03:00",
-      "hora": "07:35",
-      "titulo": "Tras el acuerdo Argentina-EEUU, el gobierno de Trump financiará con USD 3.500 millones un proyecto de IA en La Patagonia",
+      "id": "a67d649c31",
+      "seccion": "economia",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-16T07:15:16-03:00",
+      "hora": "07:15",
+      "titulo": "Inflación, actividad económica y equilibrio fiscal: las principales proyecciones del FMI para la Argentina en 2027",
       "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/15/tras-el-acuerdo-argentina-eeuu-el-gobierno-de-trump-financiara-con-usd-3500-millones-un-proyecto-de-ia-en-la-patagonia/",
+      "url": "https://www.infobae.com/economia/2026/12/16/inflacion-actividad-economica-y-proyecciones-las-principales-proyecciones-del-fmi-para-la-argentina-en-2027/",
       "acceso": "abierto",
-      "resumen": "La empresa de Marcelo Mindlin y el fondo de inversión Kaszek construirán un complejo de procesamiento de datos en el sur del país. El financiamiento clave que vendrá de Estados Unidos",
+      "resumen": "El organismo internacional dio a conocer qué espera para la economía del país el próximo año. Mantuvo sin cambio la meta del superávit fiscal primario, pero recortó 10 puntos porcentuales la estimación de la inflación",
       "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/M6NJUTTPUZBQFMQPRRZPDLJV4I.JPG?auth=8a68df3575a78070a69405ba168e33c67429f74ff45c9e678cfd9e127c20f481&smart=true&width=4000&height=2667",
+      "imagen": "https://www.infobae.com/resizer/v2/4EY5LMSGJNFYBF6KAQKGIZVN7Q.JPG?auth=7a3dd3c841bde1ae257269d562c81dd511554a03f49dbefb2c57915f5c1d7349&smart=true&width=800&height=533",
       "imagen_credito": "Infobae",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.139,
-        "x1": 0.396,
-        "y0": 0.161,
-        "y1": 0.547
+        "x0": 0.657,
+        "x1": 0.876,
+        "y0": 0.305,
+        "y1": 0.633
       }
-    },
-    {
-      "id": "0d6b7ddbde",
-      "seccion": "cordoba",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-15T19:30:42-03:00",
-      "hora": "19:30",
-      "titulo": "Avances en proyectos aliados en la Cámara baja antes de una sesión clave",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/avances-en-proyectos-aliados-en-la-camara-baja-antes-de-una-sesion-clave/",
-      "acceso": "abierto",
-      "resumen": "Las iniciativas sobre Inversiones Relevantes y Mercado de Carbono fueron respaldadas por la Libertad Avanza y los dialoguistas y rechazadas por Unión por la Patria.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/Diputados-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "10359d2909",
@@ -463,7 +307,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/COWSORTNFZCW5O2RCXVFYOJMVM.jpg?auth=c18aa4b2f87f86fa1665125d70c6747d83934b2bab1bb8cdbc50b69241b89676&smart=true&width=1200&height=800",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -482,7 +326,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/NXNEVXOUB5AVVPWNG4XEPNY3JU.png?auth=cdd190062c06b3b3b0f228a58dd1818db4e13968acda950bd8ee704ce49531c1&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -501,7 +345,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/T4QBAYEBRRHS7IFAN34JKGQSVU.jpg?auth=84254b031709d1933d9a2769e86dac71587c15b5a8ca90e0ff1cc699ec43f644&smart=true&width=1920&height=1080",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.306,
         "x1": 0.914,
@@ -525,7 +369,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/KZUXPQ5RD5GUFGIGYEHW4ZVZ34.jpeg?auth=8232cd8418960f690b5c10ac99e2f5612f1658fd5a584452bff6e709f47d3646&smart=true&width=1600&height=1224",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.327,
         "x1": 0.583,
@@ -555,7 +399,7 @@
           "url": "https://www.infobae.com/politica/2026/12/15/tension-por-la-ruta-punta-arenas-malvinas-un-diputado-de-kast-pidio-que-se-retire-el-apoyo-de-chile-al-reclamo-argentino-por-las-islas/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.334,
         "x1": 0.691,
@@ -579,7 +423,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/LBIC6TYVXNACDGKJXW2I7IINN4.jpg?auth=4485454d0e7552971674af2fa5afa92861adb38d85db7043a6930a6a2d2566a6&smart=true&width=1199&height=799",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.279,
         "x1": 0.676,
@@ -603,74 +447,12 @@
       "imagen": "https://www.infobae.com/resizer/v2/I3JIB43XN5CIVLRINEUBUP5CME.jpg?auth=2006768b539ca6429c56694801601e7f006c3776fc92b53458f9baa8296b3555&smart=true&width=1280&height=854",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 1.0,
         "y0": 0.291,
         "y1": 0.538
-      }
-    },
-    {
-      "id": "38a0fdcb0b",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-15T07:30:12-03:00",
-      "hora": "07:30",
-      "titulo": "Paritaria oficial: cuánto cobran los cocineros en diciembre de 2026 con el aumento y el aguinaldo",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/paritaria-oficial-cuanto-cobran-los-cocineros-en-diciembre-de-2026-con-el-aumento-y-el-aguinaldo-nid15122026/",
-      "acceso": "suscripcion",
-      "resumen": "La segunda categoría de trabajadores recibe un ajuste salarial en el último mes del año; cuál es la fecha límite para el cobro del aguinaldo",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/TGJPFJTFQZBSDFJQNEWWH4CYLM.jpg?auth=25957c0543d0f79a5bbb9c0c1bf4881ca0fd2d644f20f517c2dc2467b32b09e7&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "ceb8cf7e93",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-15T07:29:18-03:00",
-      "hora": "07:29",
-      "titulo": "Anses: cuándo cobro la jubilación de diciembre si mi DNI termina en 3, con aumento y aguinaldo",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/anses-cuando-cobro-la-jubilacion-de-diciembre-si-mi-dni-termina-en-3-con-aumento-y-aguinaldo-nid15122026/",
-      "acceso": "suscripcion",
-      "resumen": "El organismo previsional paga las jubilaciones a los DNI terminados en 3 en fechas diferentes, según cobren el haber mínimo, superior o una pensión",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/YQ6SMT4ZDRAQRKUWUEQG2LVCGE.jpg?auth=0476c529a5f4a6e9ae205010c67f3d2f83117d3f57be6e8c18c22f9e32b78339&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "85ef9862b6",
-      "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-15T18:48:05-03:00",
-      "hora": "18:48",
-      "titulo": "La Corte Suprema falló sobre Ganancias en jubilaciones y dijo por qué aumentar los mínimos no es suficiente",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/la-corte-suprema-fallo-sobre-ganancias-en-jubilaciones-y-dijo-por-que-aumentar-los-minimos-no-es-suficiente-aRABK4o1N2NZ",
-      "acceso": "abierto",
-      "resumen": "El fallo comprende nueve expedientes, uno beneficia a un jubilado cordobés. El máximo tribunal señaló que aumentar los mínimos no exime de evaluar la edad, la salud y la vulnerabilidad de las personas mayores. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/7fc2010af902-jubilados.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.333,
-        "x1": 0.66,
-        "y0": 0.019,
-        "y1": 0.513
       }
     },
     {
@@ -689,7 +471,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/KG3VXLDQ4ZBTZPDL6M2Y3CKXNQ.JPG?auth=3b45116bd9c1325593b14e98cc43af7d68c22e03a2f9019f72ec5ecea816bdbd&smart=true&width=5245&height=3436",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.273,
         "x1": 0.894,
@@ -713,7 +495,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/TKAZSDR4JVHAXE2XRDMJXRFYKI.jpg?auth=05541605c3132c5cac4af67ee016aec65fa1c29805deb377ea5db572283d58c0&smart=true&width=1200&height=800",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.367,
         "x1": 0.963,
@@ -737,7 +519,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b214fe3bec67951342edffa/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -756,12 +538,36 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/XCATWMPHAZAERGFBPWOEDKDAHY.jpg?auth=aaae383f9d18653bc5939570ff4313cef5165bb236e25230ee1d54a6356d4bd7&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.056,
         "x1": 1.0,
         "y0": 0.206,
         "y1": 0.448
+      }
+    },
+    {
+      "id": "11393b4e5f",
+      "seccion": "cordoba",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-16T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Horas claves para UTA y para Passerini: presión paritaria y elecciones de alta tensión",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/horas-claves-para-uta-y-para-passerini-presion-paritaria-y-elecciones-de-alta-tension/",
+      "acceso": "abierto",
+      "resumen": "El gremio y la Fatap mantendrán hoy una nueva reunión en la cartera laboral para intentar cerrar un acuerdo salarial. En AMBA ya firmaron un alza de 10% para febrero y un bono de $300 mil. Esa misma mejora debe replicarse en el interior. Sin embargo, no hay mayores perspectivas de un pronto acuerdo. “Hay […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-15-at-22.30.15-1.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.171,
+        "x1": 0.816,
+        "y0": 0.203,
+        "y1": 0.802
       }
     },
     {
@@ -786,7 +592,7 @@
           "url": "https://hoydia.com.ar/economia/el-indec-difunde-la-inflacion-de-noviembre-con-proyecciones-por-debajo-del-2/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -805,7 +611,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/WUX7NYBYZBG67ESMIB4E7TCJ5Y.jpg?auth=d4869cc0e368466d27295846ab84b662c09a4f4539aa4868a545be3e35d38c56&smart=true&width=7360&height=4912",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -824,12 +630,42 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/65UBAZ2Z2ZGZPOZINRTBIQS7OE.jpg?auth=75f040fcbd65e42a69956c687042dd3d529c2b76be04460b13568a545bcf978c&smart=true&width=1276&height=850",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.337,
         "x1": 0.71,
         "y0": 0.182,
         "y1": 0.742
+      }
+    },
+    {
+      "id": "b7c5231149",
+      "seccion": "cordoba",
+      "rel": 21.5,
+      "relevancia": 21.5,
+      "fecha": "2026-12-15T20:44:24-03:00",
+      "hora": "20:44",
+      "titulo": "Por la suba en los servicios, la inflación de noviembre en Córdoba fue del 1,5%",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/por-la-suba-en-los-servicios-la-inflacion-de-noviembre-en-cordoba-fue-del-15-aR4Kr5u1aQIQ",
+      "acceso": "abierto",
+      "resumen": "El Índice de Precios al Consumidor provincial registró una suba interanual del 30,7%. Los servicios vinculados a la vivienda, las comunicaciones y el turismo impulsaron el aumento mensual. Córdoba mantiene una inflación acumulada inferior a la nacional. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/1ca17ce79f45-0.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "Cba24n",
+          "titulo": "La inflación en Córdoba fue del 1,5% en noviembre, la misma cifra que a nivel nacional",
+          "url": "https://www.cba24n.com.ar/cordoba/la-inflacion-en-cordoba-fue-del-1-5--en-noviembre--la-misma-cifra-que-a-nivel-nacional_a6b219446bec679513431834b"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.393,
+        "x1": 0.563,
+        "y0": 0.471,
+        "y1": 0.751
       }
     },
     {
@@ -848,7 +684,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/GZGHUSPKEBAQLPNEQZ62BZ3BBI.jpeg?auth=2214d2b5e8767bd3996c33eed562e4ffeabf558f564cd5e4cbc974044c4079f5&smart=true&width=1440&height=959",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.307,
         "x1": 0.587,
@@ -872,32 +708,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/K6JBKH7ODZCHTA3XGOTKIXNMXI.jpg?auth=e7a6eb55b8d9334c57e47b7d86043f25cafa77db4009cf3125e49c89f993a7d1&smart=true&width=936&height=628",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.25,
         "x1": 0.493,
         "y0": 0.126,
         "y1": 0.489
       }
-    },
-    {
-      "id": "5043b9ed49",
-      "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-15T16:42:21-03:00",
-      "hora": "16:42",
-      "titulo": "La inflación en Córdoba fue del 1,5% en noviembre, la misma cifra que a nivel nacional",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/la-inflacion-en-cordoba-fue-del-1-5--en-noviembre--la-misma-cifra-que-a-nivel-nacional_a6b219446bec679513431834b",
-      "acceso": "abierto",
-      "resumen": "El rubro que más aumentó fue Vivienda, agua, electricidad, gas y otros combustibles.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b2194b6bec67951343187b9/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "116527c7a1",
@@ -915,7 +732,7 @@
       "imagen": "https://srt-assets.tadevel-cdn.com/6b213617ea1463eb68fc6bf1/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -934,7 +751,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/UWSRJB5KEJAIVGYZ3BFRJLUZQY.jpg?auth=7002cbd375e39f4b83ac3999a2549e053920381945d5c177345bb3e328ef06ca&smart=true&width=1886&height=1257",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.2,
         "x1": 0.886,
@@ -943,27 +760,209 @@
       }
     },
     {
-      "id": "343612d1b8",
-      "seccion": "cordoba",
+      "id": "dc364d7b36",
+      "seccion": "economia",
       "rel": 21.3,
       "relevancia": 21.3,
-      "fecha": "2026-12-15T15:51:43-03:00",
-      "hora": "15:51",
-      "titulo": "“Acá están hablando los intendentes”: Torres reivindicó el respaldo municipal a los cambios electorales",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/aca-estan-hablando-los-intendentes-torres-reivindico-el-respaldo-municipal-a-los-cambios-electorales-aZimg9S0NxOa",
-      "acceso": "abierto",
-      "resumen": "Facundo Torres destacó el acompañamiento de representantes del radicalismo, el PRO, el peronismo, La Libertad Avanza y el vecinalismo. Los foros y agrupaciones que integran la Mesa Provincia-Municipios reclaman mayor autonomía para definir sus calendarios electorales y reducir los gastos de campaña. Leer más",
+      "fecha": "2026-12-16T03:38:30-03:00",
+      "hora": "03:38",
+      "titulo": "Caputo confirmó que analiza una recompra de deuda y que busca el respaldo de Estados Unidos",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/luis-caputo-destaco-la-relacion-fluida-con-eeuu-y-dijo-que-el-riesgo-pais-sube-por-y-el-lio-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "El ministro de Economía explicó que el Gobierno busca aprovechar el descuento al que cotizan los bonos argentinos; evitó precisar el monto de la eventual operación luego de su encuentro con Bessent",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/ef5cf9b84179-carta-a-los-legisladores.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/KLUL6VLTBVF2TN42UVF6BSBWRY.png?auth=25037a5c754a0d6abec2ca0d583e627aa3d09ad51621fdf770f6130fdd9d4b2a&smart=true&width=520&height=352",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.623,
-        "x1": 0.781,
-        "y0": 0.664,
-        "y1": 0.889
+        "x0": 0.306,
+        "x1": 0.734,
+        "y0": 0.147,
+        "y1": 0.782
+      }
+    },
+    {
+      "id": "ebc0ff6a95",
+      "seccion": "argentina",
+      "rel": 21.2,
+      "relevancia": 21.2,
+      "fecha": "2026-12-16T03:12:14-03:00",
+      "hora": "03:12",
+      "titulo": "Ruido interno en la SIDE: un diputado de Karina Milei postergó el aval a la gestión de 2025 que controló Santiago Caputo",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/ruido-interno-en-la-side-un-diputado-de-karina-milei-postergo-el-aval-a-la-gestion-de-2025-que-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "Alineado con la hermana presidencial, Pareja resistió la presión de algunos legisladores para aprobar el balance anual del organismo; la oposición pidió citar a Auguadra tras el centenar de despidos",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/W4PBX36O6ZAJZAOKBM4SLOGYS4.jpeg?auth=e1f2b2f4d182972ea9a17544012a222e9b3ad014b479c469737590b70b1f8b02&smart=true&width=1280&height=853",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.11,
+        "x1": 0.326,
+        "y0": 0.092,
+        "y1": 0.416
+      }
+    },
+    {
+      "id": "ed9d5946d1",
+      "seccion": "argentina",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-16T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Una alianza que llega para cambiar el mapa político regional",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/16/una-alianza-que-llega-para-cambiar-el-mapa-politico-regional/",
+      "acceso": "suscripcion",
+      "resumen": "La declaración trilateral, anticipada por Página/12, es la contracara del alineamiento de Milei con EE.UU. y un nuevo golpe al Mercosur. Pone en riesgo las exportaciones argentinas de autos y trigo a Brasil.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/I7SLZWWXS5F6XCAFG2HLYAH5QA.jpg?auth=548433a07a0980ac0b189ed1ab2c180a9a809a53164d7bc2a0eb054fb553b325&smart=true&width=1280&height=854",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.169,
+        "x1": 0.586,
+        "y0": 0.141,
+        "y1": 0.475
+      }
+    },
+    {
+      "id": "2513e9a294",
+      "seccion": "economia",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-16T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Caputo logró salvavidas para poder cruzar el 2027",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/16/caputo-logro-salvavidas-para-poder-cruzar-el-2027/",
+      "acceso": "suscripcion",
+      "resumen": "Tras la reunión con el ministro de Economía, fue Scott Bessent el encargado de anunciar el respaldo con el que se busca salvar al plan financiero de Milei del naufragio",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/KOUJGBMECBEOHBT7YFWDQGZ2XE.jpg?auth=ac5fee2c4b0b216dba8b7eac4c79279192b505479838664856e3fba6e58bcefc&smart=true&width=1460&height=974",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.267,
+        "x1": 0.706,
+        "y0": 0.017,
+        "y1": 0.427
+      }
+    },
+    {
+      "id": "4d7530a55e",
+      "seccion": "argentina",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-16T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Para entender la desinflación hay que escuchar a Bullrich, no a Milei",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/15/para-entender-la-desinflacion-hay-que-escuchar-a-bullrich-no-a-milei/",
+      "acceso": "suscripcion",
+      "resumen": "La senadora blanqueó que el mercado interno está caído y la plata no alcanza. Los números de INDEC sugieren mirar “Estacionales”. Los consultores advierten que en diciembre volverá al 2 por ciento.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/HBSTIZJRHE3TMMZQGY4WMZJTMQ.jpg?auth=5f53806263c9f55daf5ab49bb46fb7dc1b94f33e2eba0a689ea5c9a1a4cefa74&smart=true&width=3000&height=2000",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "894b4dec26",
+      "seccion": "argentina",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-16T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Suspensión de las PASO: El Gobierno se juega su quimera electoral en Diputados",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/16/suspension-de-las-paso-el-gobierno-se-juega-su-quimera-electoral-en-diputados/",
+      "acceso": "suscripcion",
+      "resumen": "Los Milei ponen a prueba su tesis de que la reforma política las allana el camino para 2027. Mientras, el peronismo enfrenta divisiones internas y busca alternativas para definir candidaturas.",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GAV5VMMDG5CUHETJX3AHJTQX6U.jpg?auth=b81a1e567523ae5bc2ec6a468f1b387ed95e63a97bdcbe6505f42fba602346e9&smart=true&width=2000&height=1335",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "cd671e7cfb",
+      "seccion": "economia",
+      "rel": 20.4,
+      "relevancia": 20.4,
+      "fecha": "2026-12-15T22:17:01-03:00",
+      "hora": "22:17",
+      "titulo": "El FMI advirtió que la debilidad económica podría presionar al dólar en 2027 y detalló el plan de intervención oficial",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/el-fmi-advirtio-que-la-debilidad-economica-podria-presionar-al-dolar-en-2027-y-detallo-el-plan-de-nid15122026/",
+      "acceso": "suscripcion",
+      "resumen": "El organismo detalló el programa de contingencia acordado con el Gobierno; los representantes argentinos pidieron no “correr el arco” ante un eventual cambio de foco de la acumulación de reservas al crecimiento económico",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/2G6ZZ7WJQVG4LMYHCQC2GBJDFM.JPG?auth=824f1fdb828ceb84236efc22d07141f8d6fbfdce1779b4c8579daff94acbad49&smart=true&width=1449&height=891",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.357,
+        "x1": 0.604,
+        "y0": 0.191,
+        "y1": 0.583
+      }
+    },
+    {
+      "id": "3f2b05b8f3",
+      "seccion": "cordoba",
+      "rel": 20.1,
+      "relevancia": 20.1,
+      "fecha": "2026-12-15T20:40:45-03:00",
+      "hora": "20:40",
+      "titulo": "Diferencias internas en la UCR Córdoba de cara a las elecciones de 2027",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/diferencias-internas-en-la-ucr-cordoba-de-cara-a-las-elecciones-de-2027_a6b21c95f53ecbc5e0644cbae",
+      "acceso": "abierto",
+      "resumen": "Recrudecen las diferencias al interior de la Unión Cívica Radical, especialmente en lo relativo a las potenciales alianzas con La Libertad Avanza.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b21c9a253ecbc5e0644cd24/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.125,
+        "x1": 0.766,
+        "y0": 0.056,
+        "y1": 0.384
+      }
+    },
+    {
+      "id": "fd5602e340",
+      "seccion": "cordoba",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-15T20:05:47-03:00",
+      "hora": "20:05",
+      "titulo": "Fondos universitarios: Bullrich y los rectores sellaron un acuerdo por $ 9,3 billones",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/fondos-universitarios-bullrich-y-los-rectores-sellaron-un-acuerdo-por-93-billones/",
+      "acceso": "abierto",
+      "resumen": "A 48 horas de votar el Presupuesto 2027 en el Senado, el oficialismo y el CIN fijaron la letra chica para garantizar $ 9,3 billones y evitar un veto de Milei.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/cumbre-Bullrich-con-senadores-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.607,
+        "x1": 0.764,
+        "y0": 0.533,
+        "y1": 0.79
       }
     }
   ],

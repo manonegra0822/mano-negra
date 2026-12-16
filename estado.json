@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-15T19:53:12-03:00",
+  "actualizado": "2026-12-16T07:53:03-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,49 +7,48 @@
       "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 97,
           "ejemplos": [
-            "Flick: \"Estoy muy orgulloso de lo que ha hecho mi equipo hasta ahora\"",
-            "Trump acusa a México y Canadá de aprovecharse comercialmente de Estados Unidos a",
-            "Robert Downey Jr. recibe una estrella en el Paseo de la Fama de Hollywood, rodea"
+            "La Federación Española de FQ reúne a 15 asociaciones de fibrosis quística para f",
+            "Dídac Plana será operado de una hernia cervical y Joao Victor estará ocho semana",
+            "Europa baja las exigencias de CO2 para las furgonetas de reparto y las flotas lo"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 2,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Bullrich y aliados recibieron en el Senado a rectores universitarios y blindaron",
-            "El Banco Central realizó la mayor compra de dólares del mes y las reservas super"
+            "La Justicia abrirá el celular del funcionario del PAMI de Santa Cruz que murió a"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 92,
-      "aceptadas": 12,
+      "leidas": 88,
+      "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 69,
           "ejemplos": [
-            "Calendario de feriados 2027 en Argentina: uno por uno, los días definidos y los ",
-            "Hallan el primer pulpo de aguas profundas con dos brazos reproductores: “Un even",
-            "Calendario mensual 2027 para imprimir en la Argentina"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "La deuda bruta se redujo en cerca de US$7000 millones en noviembre",
-            "El Banco Central compró US$101 millones y las reservas volvieron a superar los U",
-            "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%"
+            "Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuenci",
+            "Hay alerta amarilla por tormentas y lluvias para este miércoles 16 de diciembre:",
+            "El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relacione"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 5,
           "ejemplos": [
-            "Darío Toviggino: el hermano del tesorero de la AFA que dejó su nombre en una red",
-            "Un productor sufrió daños en 1000 hectáreas de arroz tras un temporal con graniz",
-            "Calendario Anses: cuándo cobro la AUH en diciembre 2026 si mi DNI termina en 4"
+            "Murieron 150 cerdos tras un incendio y las pérdidas son millonarias",
+            "Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Ga",
+            "Causa por la quinta de Pilar: la Justicia citó a indagatoria a los presuntos tes"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 5,
+          "ejemplos": [
+            "Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión d",
+            "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y dar",
+            "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%"
           ]
         }
       }
@@ -80,12 +79,18 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "La shortlist de los Oscar 2027: quedó afuera “La virgen de la Tosquera”"
+            "Las tierras de Mendoza son ajenas"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno va por la media sanción del proyecto de “Soberanía”, con los cambios"
           ]
         }
       }
@@ -98,15 +103,15 @@
         "titular sin tema de política/economía": {
           "cantidad": 10,
           "ejemplos": [
-            "Puerto Pirámides y El Trapiche, entre los mejores pueblos turísticos del mundo",
-            "Detuvieron a un funcionario de Apross y a una médica por defraudación calificada",
-            "La nueva Hilux llega con versiones híbrida y eléctrica en medio del avance de la"
+            "La Reserva de Talleres perdió el Trofeo de Campeones por penales ante Racing",
+            "Tapa 16-12-26",
+            "Viñeta de Diaz – 16-12-26"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Brasil, México y Canadá acordaron una alianza para ampliar el comercio regional"
+            "La nafta aumentó casi el doble que el petróleo internacional"
           ]
         }
       }
@@ -114,22 +119,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 22,
+      "aceptadas": 24,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 33,
           "ejemplos": [
-            "Córdoba elimina el vencimiento del Carnet de Manipulador de Alimentos",
-            "Casas particulares: la ARCA habilitó el Certificado Digital de Ingresos Laborale",
-            "Salta extendió el programa PreSalta hasta el 20 de diciembre"
+            "Córdoba redefine la formación docente 2027 para diversificar el perfil profesion",
+            "Ética, moral y solidaridad son valores y virtudes que dignifican al gobernante",
+            "Cobre, litio y agro multiplicarán el transporte de cargas y pondrán a prueba las"
           ]
         },
         "muy vieja": {
-          "cantidad": 25,
+          "cantidad": 23,
           "ejemplos": [
-            "Abrió el Hospital de Urgencias Veterinarias Municipal en barrio San Vicente: ate",
-            "Milei viajó a Estados Unidos para participar de la cumbre del G20",
-            "El mercado asiático impulsa el comercio exterior argentino: ventas agroindustria"
+            "Llaryora testea el mercado con una salida de fin de año para rollear deuda",
+            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por",
+            "La importancia de la prueba en los hechos de violencia digital contra las mujere"
           ]
         }
       }
@@ -142,9 +147,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Epec confirmó una docena de cortes de luz para este miércoles en Córdoba",
-            "Corte total en la Costanera Norte de Córdoba por obras de EPEC: tramo afectado y",
-            "Pauny: no hay novedades sobre la venta de los tractores"
+            "Avanzan las tormentas en Córdoba: calor, “alerta amarillo\" y advertencias",
+            "Detienen a un empleado y una médica por defraudación contra el Apross",
+            "El Palacio Ferreyra invita a viajar en el tiempo para descubrir la Navidad de co"
           ]
         }
       }
@@ -164,10 +169,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 22,
+      "aceptadas": 18,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 16,
           "ejemplos": [
             "Así será el nuevo shopping Orfeo Plaza: de mega recitales a mega tiendas",
             "Córdoba eliminará el 10% de contribución municipal que se cobra en la factura de",
@@ -182,11 +187,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 14,
           "ejemplos": [
-            "Miguel Hugo Vaca Narvaja: “Hemos podido romper con ese nefasto estatus de desapa",
-            "La “reina cripto” que desapareció con US$ 4.000 millones y hoy está entre las di",
-            "La abogada de Pinsiroli asegura que “hay que investigar desde que se creó el COy"
+            "El INDEC difunde esta semana la inflación de noviembre; consultoras estiman que ",
+            "El “globo de ensayo” de Bisotto y el antecedente Nicolás: la oposición en alerta",
+            "Después de la condena a Gustavo Folli, Alejandro Mercado se sienta en el banquil"
           ]
         }
       }
