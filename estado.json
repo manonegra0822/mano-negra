@@ -1,67 +1,54 @@
 {
-  "actualizado": "2026-12-16T17:09:54-03:00",
+  "actualizado": "2026-12-16T19:54:43-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
         "sección no permitida": {
           "cantidad": 95,
           "ejemplos": [
-            "Sinuano Día resultados de hoy miércoles 16 de diciembre: ganadores del último so",
-            "Así fue la primera alfombra roja del nuevo elenco de Harry Potter: de Hermione a",
-            "EN VIVO | Clima México hoy miércoles 16 de diciembre: frente frío 12 desata lluv"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Se agrava la crisis de una láctea de Santa Fe: fracasó la negociación que buscab"
+            "Juan Manuel Márquez reconoce que Canelo Álvarez sigue siendo la cara del boxeo m",
+            "Alianza Lima vs Deportivo Soan EN VIVO HOY: punto a punto del partido por la fec",
+            "Mirtha Legrand anunció su retiro de la TV: 10 vestidos que marcaron su estilo en"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El Banco Central efectuó la mayor compra de dólares en dos meses y suma casi USD",
-            "Los salarios registrados aumentaron 2,1% en octubre y perdieron contra la inflac"
+            "Uno por uno, así votaron los diputados la reforma política que suspendió las PAS"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 14,
+      "leidas": 83,
+      "aceptadas": 16,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 51,
+          "cantidad": 54,
           "ejemplos": [
-            "Menús ejecutivos desde $17.500 hasta $70.000: qué platos ofrecen y cuánto cuesta",
-            "Cuántas tazas de café se pueden tomar por día para no afectar al corazón",
-            "Julieta Poggio desfiló en Francia en representación de la Argentina en un evento"
+            "Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne",
+            "Cuti Romero marcó para Atlético de Madrid, que goleó gracias al ¡póker de goles ",
+            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 8,
           "ejemplos": [
-            "“Siento un choque eléctrico”: Manuel Ferrari, el hombre que busca agua debajo de",
-            "Vacunos: abundante oferta y bajas en el Mercado Agroganadero de Cañuelas",
-            "Cayó la confianza en la Justicia y acumula un retroceso de 9,2% en el último año"
+            "“Tiene tu don”: dejó abogacía y ahora busca agua con una cinta de acero",
+            "Oro verde: una empresa invirtió US$6 millones y quiere tener 2000 hectáreas de p",
+            "Fiebre aftosa: menos del 9% de la hacienda quedó bajo el nuevo esquema de vacuna"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 7,
+          "cantidad": 5,
           "ejemplos": [
-            "Mariel Fornoni: “Una elección ejecutiva es un plebiscito de gestión: el que gana",
-            "Los salarios privados registrados perdieron contra la inflación en octubre",
-            "La Justicia laboral falló a favor de Barrionuevo en su disputa con Pettovello po"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El riesgo país se acerca a los 900 puntos tras la renovación del swap con el Tes"
+            "Informe: el consumo de carne vacuna cayó a 44,4 kilos por habitante y marcó el n",
+            "Las repercusiones del arco político tras la aprobación de la ley que suspende la",
+            "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia pa"
           ]
         }
       }
@@ -92,19 +79,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "La Cámara de Casación confirmó el procesamiento de Spagnuolo",
-            "De informante de Estados Unidos a embajador en Chile: la trama oculta de Jorge O"
-          ]
-        },
-        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Sobera"
+            "La Cámara de Casación confirmó el procesamiento de Spagnuolo"
           ]
         }
       }
@@ -112,14 +92,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 10,
           "ejemplos": [
-            "Brasil estrenó una jornada laboral reducida que garantiza dos días de descanso s",
-            "Mundial 2030: la FIFA confirmó el reparto de plazas y amplió los cupos para Suda",
-            "Cuba anunció un indulto para 709 presos tras contactos con el papa León XIV"
+            "La industria volvió a operar por debajo del 60% de su capacidad instalada en oct",
+            "Chile fue elegido otra vez como el mejor destino de turismo de aventura del mund",
+            "Este jueves por la noche, habrá trabajos en la Estación Elevadora Sur de Aguas C"
           ]
         }
       }
@@ -127,7 +107,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 20,
+      "aceptadas": 21,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
@@ -136,7 +116,7 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 35,
+          "cantidad": 34,
           "ejemplos": [
             "El INTA suprimió 24 dependencias y creó una Gerencia de Inteligencia Estratégica",
             "Córdoba declaró la emergencia agropecuaria por granizo para productores frutihor",
@@ -146,9 +126,9 @@
         "muy vieja": {
           "cantidad": 24,
           "ejemplos": [
+            "El TSJ fijó los turnos de Oficiales de Justicia para causas urgentes y violencia",
             "Córdoba digitaliza el Libro de Inspección laboral y elimina trámites desde febre",
-            "Oficializan la Ley de Inviolabilidad a la Propiedad Privada",
-            "Reparación: la Provincia aumentó la jubilación mínima y bajó los aportes a la Ca"
+            "Oficializan la Ley de Inviolabilidad a la Propiedad Privada"
           ]
         }
       }
@@ -156,21 +136,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 11,
           "ejemplos": [
+            "La pelea de tránsito entre un colectivero y el conductor de una camioneta que te",
             "El Niño: noviembre fue el mes más lluvioso de los últimos cinco años en Córdoba",
-            "Fernando Rambaldi denunció amenazas de muerte: “Calera era una cueva de corrupci",
-            "Peugeot renovó la gama del 208 y modificó el precio de su versión más accesible"
+            "Fernando Rambaldi denunció amenazas de muerte: “Calera era una cueva de corrupci"
           ]
         },
         "otro país": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Estacionamiento para Belgrano-River: precios, reservas y sectores para cada hinc",
-            "Kudelka se va de Newell's y ya suena un candidato para reemplazarlo"
+            "Estacionamiento para Belgrano-River: precios, reservas y sectores para cada hinc"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -199,14 +178,13 @@
       "aceptadas": 16,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo",
-            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
+            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 20,
+          "cantidad": 19,
           "ejemplos": [
             "Casi tres de cada diez adolescentes cordobeses que apuestan online ya juegan de ",
             "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
@@ -220,11 +198,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 11,
+          "cantidad": 13,
           "ejemplos": [
-            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio",
-            "Llaryora elevó a $1 millón la jubilación mínima de Córdoba, un 91% más que la na",
-            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo"
+            "Histórico dirigente radical apuntó contra Karina Milei tras el acto en Atenas: \"",
+            "Fuerte demanda en el debut del Hospital de Urgencias Veterinarias: atendió 224 c",
+            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
           ]
         }
       }
