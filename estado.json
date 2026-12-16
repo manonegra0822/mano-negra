@@ -1,30 +1,30 @@
 {
-  "actualizado": "2026-12-16T12:53:07-03:00",
+  "actualizado": "2026-12-16T17:09:54-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 95,
           "ejemplos": [
-            "El Madrid debuta en Copa del Rey ante un Ávila que quiere salir con la \"cabeza a",
-            "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy 16 de diciembre: ni",
-            "Sujeto grabó con sus lentes a mujeres sin su consentimiento en Puebla y las publ"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 2,
-          "ejemplos": [
-            "El consumo de carne vacuna cayó 10,9% en el año y tocó el nivel más bajo de las ",
-            "Diputados, en vivo: hubo quórum y comenzó la sesión para debatir la suspensión d"
+            "Sinuano Día resultados de hoy miércoles 16 de diciembre: ganadores del último so",
+            "Así fue la primera alfombra roja del nuevo elenco de Harry Potter: de Hermione a",
+            "EN VIVO | Clima México hoy miércoles 16 de diciembre: frente frío 12 desata lluv"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "La producción local de autos perdió la mitad de su participación en tres años: l"
+            "Se agrava la crisis de una láctea de Santa Fe: fracasó la negociación que buscab"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "El Banco Central efectuó la mayor compra de dólares en dos meses y suma casi USD",
+            "Los salarios registrados aumentaron 2,1% en octubre y perdieron contra la inflac"
           ]
         }
       }
@@ -35,33 +35,33 @@
       "aceptadas": 14,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 56,
+          "cantidad": 51,
           "ejemplos": [
-            "PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa In",
-            "Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco",
-            "Israel reconoció que atacó por error un puesto de la ONU en Siria y anunció una "
+            "Menús ejecutivos desde $17.500 hasta $70.000: qué platos ofrecen y cuánto cuesta",
+            "Cuántas tazas de café se pueden tomar por día para no afectar al corazón",
+            "Julieta Poggio desfiló en Francia en representación de la Argentina en un evento"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 12,
           "ejemplos": [
-            "Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y",
-            "Ritondo habló antes del debate por la suspensión de las PASO: “El número está fi",
-            "Crearon un microscopio con IA que promete acelerar los diagnósticos de biopsias"
+            "“Siento un choque eléctrico”: Manuel Ferrari, el hombre que busca agua debajo de",
+            "Vacunos: abundante oferta y bajas en el Mercado Agroganadero de Cañuelas",
+            "Cayó la confianza en la Justicia y acumula un retroceso de 9,2% en el último año"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 4,
+          "cantidad": 7,
           "ejemplos": [
-            "Tres pasos para cuidar los pesos y las mejores inversiones para 2027",
-            "Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en l",
-            "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y dar"
+            "Mariel Fornoni: “Una elección ejecutiva es un plebiscito de gestión: el que gana",
+            "Los salarios privados registrados perdieron contra la inflación en octubre",
+            "La Justicia laboral falló a favor de Barrionuevo en su disputa con Pettovello po"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El riesgo país perfora los 900 puntos tras la renovación del swap con el Tesoro "
+            "El riesgo país se acerca a los 900 puntos tras la renovación del swap con el Tes"
           ]
         }
       }
@@ -92,18 +92,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "La Cámara de Casación confirmó el procesamiento de Spagnuolo",
+            "De informante de Estados Unidos a embajador en Chile: la trama oculta de Jorge O"
+          ]
+        },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
             "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Sobera"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Las tierras de Mendoza son ajenas"
           ]
         }
       }
@@ -111,20 +112,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 11,
           "ejemplos": [
-            "Belgrano cerró un año histórico para sus filiales y peñas",
-            "Vaca Muerta: crecer desde el inicio con tecnología",
-            "Investigan la muerte de un nene de 5 años en Traslasierra"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La nafta aumentó casi el doble que el petróleo internacional"
+            "Brasil estrenó una jornada laboral reducida que garantiza dos días de descanso s",
+            "Mundial 2030: la FIFA confirmó el reparto de plazas y amplió los cupos para Suda",
+            "Cuba anunció un indulto para 709 presos tras contactos con el papa León XIV"
           ]
         }
       }
@@ -132,22 +127,28 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 22,
+      "aceptadas": 20,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 34,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Marriott Buenos Aires Ezeiza Airport ofrece estacionamiento para todo el viaje a",
-            "La cena navideña aumentó un 25% interanual y se lleva hasta un 15% del ingreso d",
-            "Bessent ratificó el respaldo de Estados Unidos a la Argentina"
+            "Entró en vigencia la “Ley Joaquín”: exigen medidas de seguridad obligatorias par"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 35,
+          "ejemplos": [
+            "El INTA suprimió 24 dependencias y creó una Gerencia de Inteligencia Estratégica",
+            "Córdoba declaró la emergencia agropecuaria por granizo para productores frutihor",
+            "ITV en Córdoba: rigen los nuevos horarios de verano y confirman el cronograma po"
           ]
         },
         "muy vieja": {
           "cantidad": 24,
           "ejemplos": [
-            "Milei aterriza en Miami para el G20 y prepara un nuevo encuentro con Donald Trum",
-            "La Provincia adelantará el pago del aguinaldo a los estatales para impulsar las ",
-            "Air Europa amplía su oferta para fin de año con más de 16.800 plazas adicionales"
+            "Córdoba digitaliza el Libro de Inspección laboral y elimina trámites desde febre",
+            "Oficializan la Ley de Inviolabilidad a la Propiedad Privada",
+            "Reparación: la Provincia aumentó la jubilación mínima y bajó los aportes a la Ca"
           ]
         }
       }
@@ -155,26 +156,27 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 12,
           "ejemplos": [
-            "Dura sanción: General Paz Juniors perdió la serie y se quedó sin chances de asce",
-            "Floyd Mayweather pasó de ser el deportista mejor pagado del mundo a enfrentar un",
-            "Estafa con viaje de egresados en Córdoba: un gesto solidario salvó el sueño de 3"
+            "El Niño: noviembre fue el mes más lluvioso de los últimos cinco años en Córdoba",
+            "Fernando Rambaldi denunció amenazas de muerte: “Calera era una cueva de corrupci",
+            "Peugeot renovó la gama del 208 y modificó el precio de su versión más accesible"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Estacionamiento para Belgrano-River: precios, reservas y sectores para cada hinc",
+            "Kudelka se va de Newell's y ya suena un candidato para reemplazarlo"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Belgrano presentó sus nuevas camisetas Umbro 2027: modelos, precios y el estreno"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Kudelka se va de Newell's y ya suena un candidato para reemplazarlo"
           ]
         }
       }
@@ -196,12 +198,19 @@
       "leidas": 50,
       "aceptadas": 16,
       "descartadas": {
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo",
+            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 20,
           "ejemplos": [
+            "Casi tres de cada diez adolescentes cordobeses que apuestan online ya juegan de ",
             "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
-            "Córdoba Emprendedora: abrieron las inscripciones para acceder a stands gratuitos",
-            "Argentina ocupa el segundo lugar en fraude digital en América Latina: los deepfa"
+            "Córdoba Emprendedora: abrieron las inscripciones para acceder a stands gratuitos"
           ]
         },
         "otro país": {
@@ -210,18 +219,12 @@
             "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
-          ]
-        },
         "muy vieja": {
-          "cantidad": 12,
+          "cantidad": 11,
           "ejemplos": [
-            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo",
-            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante",
-            "Bronquiolitis: aprobaron un nuevo anticuerpo monoclonal para proteger a los reci"
+            "Casa propia: Villa María abrió la inscripción para comprar terrenos con servicio",
+            "Llaryora elevó a $1 millón la jubilación mínima de Córdoba, un 91% más que la na",
+            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo"
           ]
         }
       }
