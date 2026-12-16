@@ -1,54 +1,67 @@
 {
-  "actualizado": "2026-12-16T07:53:03-03:00",
+  "actualizado": "2026-12-16T12:53:07-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 96,
           "ejemplos": [
-            "La Federación Española de FQ reúne a 15 asociaciones de fibrosis quística para f",
-            "Dídac Plana será operado de una hernia cervical y Joao Victor estará ocho semana",
-            "Europa baja las exigencias de CO2 para las furgonetas de reparto y las flotas lo"
+            "El Madrid debuta en Copa del Rey ante un Ávila que quiere salir con la \"cabeza a",
+            "EN VIVO | La Mañanera de la presidenta Claudia Sheinbaum hoy 16 de diciembre: ni",
+            "Sujeto grabó con sus lentes a mujeres sin su consentimiento en Puebla y las publ"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "El consumo de carne vacuna cayó 10,9% en el año y tocó el nivel más bajo de las ",
+            "Diputados, en vivo: hubo quórum y comenzó la sesión para debatir la suspensión d"
+          ]
+        },
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "La Justicia abrirá el celular del funcionario del PAMI de Santa Cruz que murió a"
+            "La producción local de autos perdió la mitad de su participación en tres años: l"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 9,
+      "leidas": 85,
+      "aceptadas": 14,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 69,
+          "cantidad": 56,
           "ejemplos": [
-            "Cambian los horarios de los trenes: el Roca y el San Martín reducen su frecuenci",
-            "Hay alerta amarilla por tormentas y lluvias para este miércoles 16 de diciembre:",
-            "El CEO de Nvidia, Jensen Huang, admitió ante el Congreso de EE.UU. más relacione"
+            "PSG vs. Mamelodi Sundowns, en vivo: el minuto a minuto de la final de la Copa In",
+            "Las fotos del cumpleaños de Sarah Burlando, la hija de Barby Franco",
+            "Israel reconoció que atacó por error un puesto de la ONU en Siria y anunció una "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 10,
           "ejemplos": [
-            "Murieron 150 cerdos tras un incendio y las pérdidas son millonarias",
-            "Trump recibió a Xi Jinping en la cena en Mar-a-Lago con una canción de Carlos Ga",
-            "Causa por la quinta de Pilar: la Justicia citó a indagatoria a los presuntos tes"
+            "Este viernes llegan dos helicópteros Black Hawk comprados a los Estados Unidos y",
+            "Ritondo habló antes del debate por la suspensión de las PASO: “El número está fi",
+            "Crearon un microscopio con IA que promete acelerar los diagnósticos de biopsias"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 5,
+          "cantidad": 4,
           "ejemplos": [
-            "Diputados: con dudas sobre Malvinas, el Gobierno busca sancionar la suspensión d",
-            "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y dar",
-            "La inflación se desaceleró a 1,5% en noviembre y cerrará el año en torno al 30%"
+            "Tres pasos para cuidar los pesos y las mejores inversiones para 2027",
+            "Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en l",
+            "Luz verde del FMI: pidió al Gobierno seguir sumando dólares a las reservas y dar"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El riesgo país perfora los 900 puntos tras la renovación del swap con el Tesoro "
           ]
         }
       }
@@ -59,15 +72,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
+            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad",
             "Te serviré: las “mucamas de Dios” llegan a indagatoria",
-            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!",
-            "La memoria afectiva de los diciembres argentinos"
+            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!"
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 6,
           "ejemplos": [
             "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
             "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas",
@@ -81,16 +94,16 @@
       "leidas": 6,
       "aceptadas": 4,
       "descartadas": {
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El apriete al CELS y Amnistía Internacional antes del debate de la Ley de Sobera"
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
             "Las tierras de Mendoza son ajenas"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno va por la media sanción del proyecto de “Soberanía”, con los cambios"
           ]
         }
       }
@@ -98,14 +111,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 12,
           "ejemplos": [
-            "La Reserva de Talleres perdió el Trofeo de Campeones por penales ante Racing",
-            "Tapa 16-12-26",
-            "Viñeta de Diaz – 16-12-26"
+            "Belgrano cerró un año histórico para sus filiales y peñas",
+            "Vaca Muerta: crecer desde el inicio con tecnología",
+            "Investigan la muerte de un nene de 5 años en Traslasierra"
           ]
         },
         "otro país": {
@@ -119,22 +132,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 24,
+      "aceptadas": 22,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 33,
+          "cantidad": 34,
           "ejemplos": [
-            "Córdoba redefine la formación docente 2027 para diversificar el perfil profesion",
-            "Ética, moral y solidaridad son valores y virtudes que dignifican al gobernante",
-            "Cobre, litio y agro multiplicarán el transporte de cargas y pondrán a prueba las"
+            "Marriott Buenos Aires Ezeiza Airport ofrece estacionamiento para todo el viaje a",
+            "La cena navideña aumentó un 25% interanual y se lleva hasta un 15% del ingreso d",
+            "Bessent ratificó el respaldo de Estados Unidos a la Argentina"
           ]
         },
         "muy vieja": {
-          "cantidad": 23,
+          "cantidad": 24,
           "ejemplos": [
-            "Llaryora testea el mercado con una salida de fin de año para rollear deuda",
-            "Producen cannabis y estudian su uso medicinal y ahora piden que los indaguen por",
-            "La importancia de la prueba en los hechos de violencia digital contra las mujere"
+            "Milei aterriza en Miami para el G20 y prepara un nuevo encuentro con Donald Trum",
+            "La Provincia adelantará el pago del aguinaldo a los estatales para impulsar las ",
+            "Air Europa amplía su oferta para fin de año con más de 16.800 plazas adicionales"
           ]
         }
       }
@@ -142,14 +155,26 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 12,
           "ejemplos": [
-            "Avanzan las tormentas en Córdoba: calor, “alerta amarillo\" y advertencias",
-            "Detienen a un empleado y una médica por defraudación contra el Apross",
-            "El Palacio Ferreyra invita a viajar en el tiempo para descubrir la Navidad de co"
+            "Dura sanción: General Paz Juniors perdió la serie y se quedó sin chances de asce",
+            "Floyd Mayweather pasó de ser el deportista mejor pagado del mundo a enfrentar un",
+            "Estafa con viaje de egresados en Córdoba: un gesto solidario salvó el sueño de 3"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Belgrano presentó sus nuevas camisetas Umbro 2027: modelos, precios y el estreno"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Kudelka se va de Newell's y ya suena un candidato para reemplazarlo"
           ]
         }
       }
@@ -169,29 +194,34 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 18,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 20,
           "ejemplos": [
-            "Así será el nuevo shopping Orfeo Plaza: de mega recitales a mega tiendas",
-            "Córdoba eliminará el 10% de contribución municipal que se cobra en la factura de",
-            "280 puestos menos de trabajo: marcharon contra el cierre de la Petroquímica de R"
+            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
+            "Córdoba Emprendedora: abrieron las inscripciones para acceder a stands gratuitos",
+            "Argentina ocupa el segundo lugar en fraude digital en América Latina: los deepfa"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima ",
-            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo"
+            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 12,
           "ejemplos": [
-            "El INDEC difunde esta semana la inflación de noviembre; consultoras estiman que ",
-            "El “globo de ensayo” de Bisotto y el antecedente Nicolás: la oposición en alerta",
-            "Después de la condena a Gustavo Folli, Alejandro Mercado se sienta en el banquil"
+            "Dura acusación del presidente de Juniors: “Los jugadores de Villa Cubas simularo",
+            "Escala el conflicto entre Ulises Bueno y Magui Olave: la productora del cantante",
+            "Bronquiolitis: aprobaron un nuevo anticuerpo monoclonal para proteger a los reci"
           ]
         }
       }
