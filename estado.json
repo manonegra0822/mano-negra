@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-17T12:53:18-03:00",
+  "actualizado": "2026-12-17T19:53:10-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,54 +7,51 @@
       "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 96,
           "ejemplos": [
-            "Las fotos del telescopio espacial Nancy Grace Roman permiten navegar el cosmos e",
-            "En fotos: el año de los médicos que atienden emergencias alrededor del mundo",
-            "América Femenil agota los boletos para la final ante Rayadas: buscará romper réc"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La inflación perdió fuerza en todo el país: el ranking de las provincias y los r"
+            "Angie Rodríguez se retractó de acusar a Laura Sarabia: reconoció que no tenía pr",
+            "Todo lo que necesitas saber antes de ver ‘Avengers: Doomsday’: : X-Men, Cuatro F",
+            "Karen Martínez, esposa de Juanes, confesó por qué decidió perdonarle una infidel"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Ranking inmobiliario de América Latina: cuánto vale una propiedad en Buenos Aire"
+            "Corporación América Airports se quedó con el control total del aeropuerto de Bra"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 86,
-      "aceptadas": 15,
+      "leidas": 85,
+      "aceptadas": 14,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 62,
+          "cantidad": 67,
           "ejemplos": [
-            "Procesaron a “Roger”, el sádico narco que filmó las torturas de las víctimas del",
-            "El ministro de Transporte de la Provincia explicó cómo será la vigilancia de las",
-            "Estados Unidos busca prohibir los autos chinos hasta 2042 y pone en riesgo los n"
+            "A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN",
+            "Daniel López Rosetti y el balance de fin de año: “La vida es la administración d",
+            "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 6,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "Nicolás Mindlin: “Hay que terminar con la idea de que el mercado de capitales es",
-            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
-            "Adiós al Orb: World retiró sus operaciones presenciales en la Argentina"
+            "La embajada británica calificó de “inapropiado y ofensivo” el gesto del diputado"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 1,
           "ejemplos": [
-            "Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en l",
-            "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
-            "Ley Malvinas: uno por uno, cómo votaron los diputados el proyecto que penaliza l"
+            "Cocos hizo su primera emisión de una ON en dólares"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Un sí en Miami, un no en Buenos Aires y un lunes decisivo",
+            "Los exportadores advierten que “el Mercosur no se puede tirar por la ventana” y "
           ]
         }
       }
@@ -87,16 +84,11 @@
       "leidas": 6,
       "aceptadas": 4,
       "descartadas": {
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Diputados le dio media sanción al proyecto de soberanía nacional"
-          ]
-        },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Argentina no apoyó una resolución en la ONU para prevenir y eliminar la violenci"
+            "Casación hizo lugar al recurso de CFK: dejaron sin efecto las restricciones a la",
+            "Madres de Plaza de Mayo de Gualeguaychú fueron multadas por pintar pañuelos en h"
           ]
         }
       }
@@ -104,14 +96,27 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 11,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 15,
+        "otro país": {
+          "cantidad": 2,
           "ejemplos": [
-            "Vacunación antirrábica gratuita para perros y gatos: puntos de atención",
-            "Prorrogan hasta el 15 de marzo la preinscripción 2027 para terminar el primario ",
-            "De las ollas populares a Nochebuena: Alberdi prepara otra Navidad Digna"
+            "Burnham propone reemplazar la Cámara de los Lores por un Senado electo",
+            "Trump sufrió una contundente derrota en el Congreso por los archivos de Epstein"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El exarmador de LLA de Santa Cruz habló de la muerte de Krueger y denunció manej"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 6,
+          "ejemplos": [
+            "Un alud en Perú dejó 13 muertos y cuatro desaparecidos",
+            "Brasil, el Caribe y Europa lideran las preferencias de los argentinos para las v",
+            "Instituto pone a prueba su gran momento ante Platense: hora y TV"
           ]
         }
       }
@@ -119,14 +124,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 22,
+      "aceptadas": 23,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 43,
+          "cantidad": 44,
           "ejemplos": [
-            "Condenaron a prisión perpetua a la “descuartizadora de Guaymallén”",
-            "El año en que la felicidad de los argentinos quedó por el piso",
-            "Córdoba estuvo a la altura de su historia"
+            "Rentas prorrogó de forma excepcional el vencimiento del canon de la Terminal de ",
+            "Sube el valor de las sanciones por incumplimientos en riesgos del trabajo",
+            "La CNV modernizó el marco regulatorio de los fideicomisos financieros"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -136,11 +141,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 12,
           "ejemplos": [
-            "Gas propano: las productoras recibirán bonos electrónicos como compensación por ",
-            "Inflación de noviembre: las consultoras prevén que volvió a perforar el piso del",
-            "Turquía invernal y exótica: un viaje inédito por escenarios extraordinarios"
+            "Córdoba elimina el vencimiento del Carnet de Manipulador de Alimentos",
+            "Casas particulares: la ARCA habilitó el Certificado Digital de Ingresos Laborale",
+            "Aseguradoras: el cronograma de la SSN para estados contables, siniestros y emisi"
           ]
         }
       }
@@ -148,14 +153,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 11,
           "ejemplos": [
-            "“Navidad sin hambre”: gremios de Córdoba convocan a marchar el 21 de diciembre",
-            "Un colectivo con turistas argentinos chocó contra un camión en Brasil: hay dos m",
-            "Duna 3: un accidentado final para una épica trilogía que llega a las salas de Có"
+            "Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la ca",
+            "“Mi radio mágica”: historias que cobran vida sobre el escenario",
+            "Epifanía"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La ley de los archivos Epstein entra en vigor: Senado de EE.UU. rechaza el veto "
           ]
         }
       }
@@ -175,14 +186,21 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 18,
+      "aceptadas": 13,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 18,
+        "otro país": {
+          "cantidad": 2,
           "ejemplos": [
-            "Riquelme volvió a cruzar a Talleres por Pavón: “Lo lógico es que devuelvan la pl",
-            "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y muri",
-            "Escuelitas de verano: las colonias para chicos pueden costar hasta $2 millones"
+            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom",
+            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 23,
+          "ejemplos": [
+            "Ratifican el procesamiento del camarista Abel Sánchez Torres por abuso de autori",
+            "Alejandro Mercado se declaró inocente y arremetió contra el actual jefe y subjef",
+            "Federico Braun apuesta por Córdoba: La Anónima abrió su noveno supermercado en l"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -191,18 +209,12 @@
             "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 12,
+          "cantidad": 11,
           "ejemplos": [
-            "\"El vaso no está lleno, tenemos que seguir trabajando para mejorar\": el balance ",
-            "Una estrella y 3,5 millones de dólares, los premios para el ganador del Trofeo d",
-            "Emergencia fabril: los indicadores que muestran el deterioro de las pymes en 202"
+            "La Corte Suprema falló sobre Ganancias en jubilaciones y dijo por qué aumentar l",
+            "Gvozdenovich cruzó a Carrizo y presiona a los radicales libertarios: “La UCR no ",
+            "“Acá están hablando los intendentes”: Torres reivindicó el respaldo municipal a "
           ]
         }
       }
