@@ -1,58 +1,60 @@
 {
-  "actualizado": "2026-12-17T07:53:09-03:00",
+  "actualizado": "2026-12-17T12:53:18-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 95,
           "ejemplos": [
-            "El gobierno porteño recuperó cinco departamentos usurpados a metros de donde cum",
-            "Borrell dice que Feijóo tendrá que \"torear\" la disonancia entre el europeísmo de",
-            "Muñoz dice que con Feijóo \"no va a volver a ocurrir algo similar\" a 'Kitchen': \""
+            "Las fotos del telescopio espacial Nancy Grace Roman permiten navegar el cosmos e",
+            "En fotos: el año de los médicos que atienden emergencias alrededor del mundo",
+            "América Femenil agota los boletos para la final ante Rayadas: buscará romper réc"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Sin PASO ni veda, modificaciones en el financiamiento y en el debate: los cambio"
+            "La inflación perdió fuerza en todo el país: el ranking de las provincias y los r"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Ranking inmobiliario de América Latina: cuánto vale una propiedad en Buenos Aire"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 7,
+      "leidas": 86,
+      "aceptadas": 15,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 73,
+          "cantidad": 62,
           "ejemplos": [
-            "Hay alerta naranja y amarilla por tormentas y nevadas para este jueves 17 de dic",
-            "Resultados del Quini 6 del miércoles 16 de diciembre: cuáles fueron los números ",
-            "Efemérides del 17 de diciembre: ¿qué pasó un día como hoy?"
+            "Procesaron a “Roger”, el sádico narco que filmó las torturas de las víctimas del",
+            "El ministro de Transporte de la Provincia explicó cómo será la vigilancia de las",
+            "Estados Unidos busca prohibir los autos chinos hasta 2042 y pone en riesgo los n"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 6,
           "ejemplos": [
-            "Fecha de cobro de Anses: el calendario de pagos para este jueves 17 de diciembre"
+            "Nicolás Mindlin: “Hay que terminar con la idea de que el mercado de capitales es",
+            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
+            "Adiós al Orb: World retiró sus operaciones presenciales en la Argentina"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 6,
+          "cantidad": 3,
           "ejemplos": [
-            "Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles",
-            "Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley",
-            "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia pa"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Juan Sebastián Verón criticó la gestión de ‘Chiqui’ Tapia al frente del fútbol: "
+            "Patricia Bullrich, en WCD 2026: un repaso de su carrera, el rol de la mujer en l",
+            "$LIBRA: el fiscal de Casación presentó un recurso para llegar a la Corte",
+            "Ley Malvinas: uno por uno, cómo votaron los diputados el proyecto que penaliza l"
           ]
         }
       }
@@ -83,7 +85,7 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "otro país": {
           "cantidad": 1,
@@ -92,10 +94,9 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.",
-            "Pasear al perro"
+            "Argentina no apoyó una resolución en la ONU para prevenir y eliminar la violenci"
           ]
         }
       }
@@ -103,20 +104,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "El G20 de Trump y el regreso de la geopolítica de las grandes potencias",
-            "Albareda, el 22/02/27 / Otro pastor evangélico abusador",
-            "Proteccionistas rechazan la nueva ordenanza animal y se manifestaron en el Patio"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Fracasó un nuevo intento de nombrar al próximo secretario general de la ONU"
+            "Vacunación antirrábica gratuita para perros y gatos: puntos de atención",
+            "Prorrogan hasta el 15 de marzo la preinscripción 2027 para terminar el primario ",
+            "De las ollas populares a Nochebuena: Alberdi prepara otra Navidad Digna"
           ]
         }
       }
@@ -124,14 +119,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 24,
+      "aceptadas": 22,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 45,
+          "cantidad": 43,
           "ejemplos": [
-            "Una visita histórica con un fuerte mensaje a la clase política",
-            "De La Perla a La Haya, un año en los tribunales",
-            "El año en que la felicidad de los argentinos quedó por el piso"
+            "Condenaron a prisión perpetua a la “descuartizadora de Guaymallén”",
+            "El año en que la felicidad de los argentinos quedó por el piso",
+            "Córdoba estuvo a la altura de su historia"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -141,11 +136,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 10,
+          "cantidad": 14,
           "ejemplos": [
-            "Llaryora volvió a la Corte, ahora para que Anses actualice los déficits ya audit",
-            "Anatomía del hurto calamitoso",
-            "¿Cuáles son los usos que definen el lugar de la IA en la vida cotidiana?"
+            "Gas propano: las productoras recibirán bonos electrónicos como compensación por ",
+            "Inflación de noviembre: las consultoras prevén que volvió a perforar el piso del",
+            "Turquía invernal y exótica: un viaje inédito por escenarios extraordinarios"
           ]
         }
       }
@@ -153,14 +148,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 16,
           "ejemplos": [
-            "La vuelta al mundo en 80 fotos: un viaje por las geografías y culturas del plane",
-            "Córdoba: jueves sofocante concluye con un “alerta naranja” por tormentas",
-            "Cine Arte Córdoba renueva su cartelera con tres historias atravesadas por la mem"
+            "“Navidad sin hambre”: gremios de Córdoba convocan a marchar el 21 de diciembre",
+            "Un colectivo con turistas argentinos chocó contra un camión en Brasil: hay dos m",
+            "Duna 3: un accidentado final para una épica trilogía que llega a las salas de Có"
           ]
         }
       }
@@ -180,14 +175,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 17,
+      "aceptadas": 18,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 18,
           "ejemplos": [
-            "Un cambio en el mapa político cordobés: diez comunas se convierten en municipios",
-            "Casi tres de cada diez adolescentes cordobeses que apuestan online ya juegan de ",
-            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes "
+            "Riquelme volvió a cruzar a Talleres por Pavón: “Lo lógico es que devuelvan la pl",
+            "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y muri",
+            "Escuelitas de verano: las colonias para chicos pueden costar hasta $2 millones"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -203,11 +198,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 12,
           "ejemplos": [
-            "El dólar en Córdoba: cuánto cotiza este martes 15 de diciembre",
-            "El Niño en Córdoba: máxima de 30 grados para este martes 15 de diciembre",
-            "Menos corticoides y terapias más tempranas: las claves de las nuevas guías contr"
+            "\"El vaso no está lleno, tenemos que seguir trabajando para mejorar\": el balance ",
+            "Una estrella y 3,5 millones de dólares, los premios para el ganador del Trofeo d",
+            "Emergencia fabril: los indicadores que muestran el deterioro de las pymes en 202"
           ]
         }
       }
