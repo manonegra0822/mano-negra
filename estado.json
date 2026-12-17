@@ -1,54 +1,58 @@
 {
-  "actualizado": "2026-12-16T19:54:43-03:00",
+  "actualizado": "2026-12-17T07:53:09-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 97,
           "ejemplos": [
-            "Juan Manuel Márquez reconoce que Canelo Álvarez sigue siendo la cara del boxeo m",
-            "Alianza Lima vs Deportivo Soan EN VIVO HOY: punto a punto del partido por la fec",
-            "Mirtha Legrand anunció su retiro de la TV: 10 vestidos que marcaron su estilo en"
+            "El gobierno porteño recuperó cinco departamentos usurpados a metros de donde cum",
+            "Borrell dice que Feijóo tendrá que \"torear\" la disonancia entre el europeísmo de",
+            "Muñoz dice que con Feijóo \"no va a volver a ocurrir algo similar\" a 'Kitchen': \""
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Uno por uno, así votaron los diputados la reforma política que suspendió las PAS"
+            "Sin PASO ni veda, modificaciones en el financiamiento y en el debate: los cambio"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 83,
-      "aceptadas": 16,
+      "leidas": 88,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 54,
+          "cantidad": 73,
           "ejemplos": [
-            "Bandejas amarillas: qué significa ese color a la hora de elegir la mejor carne",
-            "Cuti Romero marcó para Atlético de Madrid, que goleó gracias al ¡póker de goles ",
-            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc"
+            "Hay alerta naranja y amarilla por tormentas y nevadas para este jueves 17 de dic",
+            "Resultados del Quini 6 del miércoles 16 de diciembre: cuáles fueron los números ",
+            "Efemérides del 17 de diciembre: ¿qué pasó un día como hoy?"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 1,
           "ejemplos": [
-            "“Tiene tu don”: dejó abogacía y ahora busca agua con una cinta de acero",
-            "Oro verde: una empresa invirtió US$6 millones y quiere tener 2000 hectáreas de p",
-            "Fiebre aftosa: menos del 9% de la hacienda quedó bajo el nuevo esquema de vacuna"
+            "Fecha de cobro de Anses: el calendario de pagos para este jueves 17 de diciembre"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 5,
+          "cantidad": 6,
           "ejemplos": [
-            "Informe: el consumo de carne vacuna cayó a 44,4 kilos por habitante y marcó el n",
-            "Las repercusiones del arco político tras la aprobación de la ley que suspende la",
+            "Por amplia mayoría, Diputados sancionó la nueva ley de biocombustibles",
+            "Bullrich celebró los triunfos legislativos del Gobierno en el Congreso: ¡Son ley",
             "Diputados aprobó la reforma que suspende las PASO y establece la Ficha Limpia pa"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Juan Sebastián Verón criticó la gestión de ‘Chiqui’ Tapia al frente del fútbol: "
           ]
         }
       }
@@ -79,12 +83,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 3,
       "descartadas": {
-        "titular sin tema de política/economía": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "La Cámara de Casación confirmó el procesamiento de Spagnuolo"
+            "Diputados le dio media sanción al proyecto de soberanía nacional"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Hasta los aliados de LLA dudan del acuerdo de libre comercio con EE.UU.",
+            "Pasear al perro"
           ]
         }
       }
@@ -92,14 +103,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 10,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 13,
           "ejemplos": [
-            "La industria volvió a operar por debajo del 60% de su capacidad instalada en oct",
-            "Chile fue elegido otra vez como el mejor destino de turismo de aventura del mund",
-            "Este jueves por la noche, habrá trabajos en la Estación Elevadora Sur de Aguas C"
+            "El G20 de Trump y el regreso de la geopolítica de las grandes potencias",
+            "Albareda, el 22/02/27 / Otro pastor evangélico abusador",
+            "Proteccionistas rechazan la nueva ordenanza animal y se manifestaron en el Patio"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Fracasó un nuevo intento de nombrar al próximo secretario general de la ONU"
           ]
         }
       }
@@ -107,28 +124,28 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 21,
+      "aceptadas": 24,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 45,
+          "ejemplos": [
+            "Una visita histórica con un fuerte mensaje a la clase política",
+            "De La Perla a La Haya, un año en los tribunales",
+            "El año en que la felicidad de los argentinos quedó por el piso"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Entró en vigencia la “Ley Joaquín”: exigen medidas de seguridad obligatorias par"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 34,
-          "ejemplos": [
-            "El INTA suprimió 24 dependencias y creó una Gerencia de Inteligencia Estratégica",
-            "Córdoba declaró la emergencia agropecuaria por granizo para productores frutihor",
-            "ITV en Córdoba: rigen los nuevos horarios de verano y confirman el cronograma po"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 24,
+          "cantidad": 10,
           "ejemplos": [
-            "El TSJ fijó los turnos de Oficiales de Justicia para causas urgentes y violencia",
-            "Córdoba digitaliza el Libro de Inspección laboral y elimina trámites desde febre",
-            "Oficializan la Ley de Inviolabilidad a la Propiedad Privada"
+            "Llaryora volvió a la Corte, ahora para que Anses actualice los déficits ya audit",
+            "Anatomía del hurto calamitoso",
+            "¿Cuáles son los usos que definen el lugar de la IA en la vida cotidiana?"
           ]
         }
       }
@@ -136,26 +153,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 12,
           "ejemplos": [
-            "La pelea de tránsito entre un colectivero y el conductor de una camioneta que te",
-            "El Niño: noviembre fue el mes más lluvioso de los últimos cinco años en Córdoba",
-            "Fernando Rambaldi denunció amenazas de muerte: “Calera era una cueva de corrupci"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Estacionamiento para Belgrano-River: precios, reservas y sectores para cada hinc"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Belgrano presentó sus nuevas camisetas Umbro 2027: modelos, precios y el estreno"
+            "La vuelta al mundo en 80 fotos: un viaje por las geografías y culturas del plane",
+            "Córdoba: jueves sofocante concluye con un “alerta naranja” por tormentas",
+            "Cine Arte Córdoba renueva su cartelera con tres historias atravesadas por la mem"
           ]
         }
       }
@@ -175,20 +180,20 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 17,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 17,
+          "ejemplos": [
+            "Un cambio en el mapa político cordobés: diez comunas se convierten en municipios",
+            "Casi tres de cada diez adolescentes cordobeses que apuestan online ya juegan de ",
+            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes "
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 19,
-          "ejemplos": [
-            "Casi tres de cada diez adolescentes cordobeses que apuestan online ya juegan de ",
-            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
-            "Córdoba Emprendedora: abrieron las inscripciones para acceder a stands gratuitos"
           ]
         },
         "otro país": {
@@ -198,11 +203,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 13,
+          "cantidad": 14,
           "ejemplos": [
-            "Histórico dirigente radical apuntó contra Karina Milei tras el acto en Atenas: \"",
-            "Fuerte demanda en el debut del Hospital de Urgencias Veterinarias: atendió 224 c",
-            "Comenzó el juicio y Alejandro Mercado insinuó su estrategia: haber sido víctima "
+            "El dólar en Córdoba: cuánto cotiza este martes 15 de diciembre",
+            "El Niño en Córdoba: máxima de 30 grados para este martes 15 de diciembre",
+            "Menos corticoides y terapias más tempranas: las claves de las nuevas guías contr"
           ]
         }
       }

@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-16T19:54:43-03:00",
+  "actualizado": "2026-12-17T07:53:09-03:00",
   "notas": [
     {
       "id": "106b728253",
@@ -38,7 +38,7 @@
           "url": "https://www.cba24n.com.ar/argentina/diputados-debate-la-suspension-de-las-paso_a6b22b6639e55ded276136c0d"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -73,43 +73,8 @@
           "url": "https://www.infobae.com/economia/2026/12/16/el-indec-confirmo-la-recesion-tecnica-la-economia-se-contrajo-16-en-el-tercer-trimestre/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "da15f62641",
-      "seccion": "cordoba",
-      "rel": 34.0,
-      "relevancia": 34.0,
-      "fecha": "2026-12-16T19:43:24-03:00",
-      "hora": "19:43",
-      "titulo": "Allanaron la casa y una inmobiliaria de un pariente de Néstor Kirchner por el caso del Pami de Santa Cruz",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/allanaron-la-casa-y-una-inmobiliaria-de-un-pariente-de-nestor-kirchner-por-el-caso-del-pami-de-santa-cruz/",
-      "acceso": "abierto",
-      "resumen": "Prefectura Naval allanó en Río Gallegos los inmuebles del arquitecto Rodrigo Kirchner, mencionado como presunto intermediario de las coimas en el organismo santacruceño, a una semana de la muerte de Velázquez Kruger.",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/HXLLT4NSF5CAVGHLLGROAH63XQ.jpeg?auth=af54fd630713b5a771f4558109acd955b7fe407ca3cb667909627d3d8de63e84&smart=true&width=1600&height=1200",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Allanan un domicilio y una inmobiliaria vinculada a un Kirchner por el escándalo del PAMI de Santa Cruz",
-          "url": "https://www.lanacion.com.ar/politica/sobornos-en-el-pami-de-santa-cruz-allanan-un-domicilio-y-una-inmobiliaria-vinculada-a-un-kirchner-nid16122026/"
-        },
-        {
-          "fuente": "Infobae",
-          "titulo": "PAMI de Santa Cruz: La Justicia Federal allana el domicilio y la inmobiliaria de Rodrigo Kirchner",
-          "url": "https://www.infobae.com/politica/2026/12/16/pami-de-santa-cruz-la-justicia-federal-allana-el-domicilio-y-la-inmobiliaria-de-rodrigo-kirchner/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.169,
-        "x1": 0.444,
-        "y0": 0.49,
-        "y1": 0.871
-      }
     },
     {
       "id": "d11196b33c",
@@ -133,13 +98,38 @@
           "url": "https://hoydia.com.ar/politica/nacional/lla-negocia-el-temario-de-la-sesion-de-este-jueves-que-tendra-como-eje-el-presupuesto-2027/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.64,
         "x1": 0.874,
         "y0": 0.098,
         "y1": 0.473
       }
+    },
+    {
+      "id": "6c4d4ac400",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-17T07:31:59-03:00",
+      "hora": "07:31",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este jueves 17 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-jueves-17-de-diciembre-aL5CY2l07Dc6",
+      "acceso": "abierto",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.645 y cotiza a $1.595 para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/7c98d84a6ca6-0.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este jueves 17 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid17122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "a90bdd7d07",
@@ -163,7 +153,7 @@
           "url": "https://www.lanacion.com.ar/politica/el-diputado-de-santa-cruz-que-acuso-a-santiago-caputo-por-la-crisis-en-el-pami-voto-en-contra-de-nid16122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.413,
         "x1": 0.671,
@@ -172,63 +162,52 @@
       }
     },
     {
-      "id": "1c11622313",
-      "seccion": "cordoba",
-      "rel": 33.6,
-      "relevancia": 33.6,
-      "fecha": "2026-12-16T07:26:49-03:00",
-      "hora": "07:26",
-      "titulo": "El dólar en Córdoba: cuánto cotiza este miércoles 16 de diciembre",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-miercoles-16-de-diciembre-a2BcZ6B4hr1q",
+      "id": "721df68843",
+      "seccion": "economia",
+      "rel": 29.6,
+      "relevancia": 29.6,
+      "fecha": "2026-12-16T20:05:22-03:00",
+      "hora": "20:05",
+      "titulo": "Devolverán descuentos realizados por Bancor al aguinaldo de estatales",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/hoy-cordoba/devolveran-los-descuentos-realizados-por-bancor-al-aguinaldo-de-estatales/",
       "acceso": "abierto",
-      "resumen": "El dólar oficial en el Banco Nación se vende a $1.650 y cotiza a $1.600 para la compra. Leer más",
+      "resumen": "Tras la denuncia de los afiliados, los gremios contactaron a la secretaría general de la Gobernación, que luego informó que la restitución de esos fondos se hará \"en las próximas horas\".",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/d6e409418d58-291126dolarnag.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b22f5679e55ded276160fdb/720.jpeg",
+      "imagen_credito": "Cba24n",
       "otros": [
         {
-          "fuente": "La Nación",
-          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este miércoles 16 de diciembre",
-          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid16122026/"
+          "fuente": "Cba24n",
+          "titulo": "Gremios aseguran que se reintegrarán los descuentos realizados por Bancor sobre los aguinaldos",
+          "url": "https://www.cba24n.com.ar/cordoba/gremios-aseguran-que-se-reintegraran-los-descuentos-realizados-por-bancor-sobre-los-aguinaldos_a6b22f5549e55ded276160efa"
         }
       ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.339,
-        "x1": 0.559,
-        "y0": 0.208,
-        "y1": 0.578
-      }
+      "dia": 1,
+      "rostros": null
     },
     {
-      "id": "ccc01b239d",
-      "seccion": "cordoba",
-      "rel": 31.7,
-      "relevancia": 31.7,
-      "fecha": "2026-12-16T18:04:02-03:00",
-      "hora": "18:04",
-      "titulo": "La UBA respaldó a Salvia y reprochó las descalificaciones de Milei",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/la-uba-respaldo-a-agustin-salvia-y-le-reprocho-las-descalificaciones-a-milei/",
-      "acceso": "abierto",
-      "resumen": "El Consejo Superior de la UBA rechazó los ataques del Presidente al director del Observatorio de la Deuda Social, que midió una pobreza de 43,4% en el tercer trimestre.",
+      "id": "981696853e",
+      "seccion": "argentina",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-17T07:41:00-03:00",
+      "hora": "07:41",
+      "titulo": "Javier Milei y sus medidas, EN VIVO: los festejos del oficialismo luego de sus victorias legislativas en el Congreso",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del Presidente, las reacciones de la oposición y las declaraciones de los funcionarios",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7MBI4IKBWRF2XOPXJHONZNZ6RA.jpg?auth=30406a538848413420e76cf7fe8870e8b3917d0073f5780b25eae7feaaac87f8&smart=true&width=2000&height=1333",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/CTIW25FRJFEBFJMNYOZWUVY64U.jpg?auth=a483cd483f06634923eee1c7619841e7ed07db07ad331d932f263fd33fa2ef84&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "La UBA expresó su respaldo a Agustín Salvia tras las críticas de Milei: “La ofensa no es un camino tolerable”",
-          "url": "https://www.lanacion.com.ar/politica/la-uba-expreso-su-respaldo-a-agustin-salvia-tras-las-criticas-de-milei-la-ofensa-no-es-un-camino-nid16122026/"
-        }
-      ],
+      "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.24,
-        "x1": 0.686,
-        "y0": 0.039,
-        "y1": 0.665
+        "x0": 0.107,
+        "x1": 0.329,
+        "y0": 0.019,
+        "y1": 0.352
       }
     },
     {
@@ -247,7 +226,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/MMNUPKARRRCK3MAYKDXUUX6X7E.jpg?auth=fce5f8870113d7d08630460fe9961ff096fe27cc20355aedd212f8358d25b1fc&smart=true&width=2000&height=1333",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.389,
         "x1": 0.569,
@@ -271,7 +250,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/VXVLGMVN6FAZ3GXC7PADPGBIWQ.JPG?auth=b515e37678b19b10504463d574cbc751c81300c3533e4816efa52a84c8e0873a&smart=true&width=5350&height=3567",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.214,
         "x1": 0.543,
@@ -280,52 +259,95 @@
       }
     },
     {
-      "id": "9a2b957478",
-      "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-16T19:38:11-03:00",
-      "hora": "19:38",
-      "titulo": "La paradoja de Milei: una recuperación que no llega al consumo y un gobierno todavía competitivo",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/la-paradoja-de-milei-una-recuperacion-que-no-llega-al-consumo-y-un-gobierno-todavia-competitivo-nid16122026/",
-      "acceso": "suscripcion",
-      "resumen": "A tres años del inicio de su gestión, el Presidente conserva posibilidades de reelección a pesar que la economía no dio los resultados esperados",
+      "id": "9e5fe71035",
+      "seccion": "cordoba",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-17T07:27:46-03:00",
+      "hora": "07:27",
+      "titulo": "Malvinas: con respaldo del “Cordobesismo”, cómo se votó la Ley de Soberanía",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/malvinas--con-respaldo-del--cordobesismo---como-se-voto-la-ley-de-soberania_a6b23ac39814c4eae107a8846",
+      "acceso": "abierto",
+      "resumen": "Cosechó un total de 138 votos positivos, 16 de los cuales aportó la provincia. ¿En contra? Fueron 110 legisladores, con críticas por el alcance de la norma.",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7DTDURITBNGL7G3U7A4IKX7DUE.jpg?auth=e41f4979a1764b60af14ce9b478b78f6a53be47487efc7e6a7bc8390bf281b03&smart=true&width=6720&height=4480",
-      "imagen_credito": "La Nación",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b23b7de814c4eae107aee6e/720.jpeg",
+      "imagen_credito": "Cba24n",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.387,
-        "x1": 0.69,
-        "y0": 0.086,
-        "y1": 0.541
+        "x0": 0.016,
+        "x1": 0.98,
+        "y0": 0.004,
+        "y1": 0.367
       }
     },
     {
-      "id": "f3b761cb92",
+      "id": "c80a80e288",
       "seccion": "argentina",
       "rel": 21.9,
       "relevancia": 21.9,
-      "fecha": "2026-12-16T19:30:36-03:00",
-      "hora": "19:30",
-      "titulo": "Bessent blanqueó que el swap con Milei forma parte del plan de Trump para controlar América Latina",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/16/bessent-blanqueo-que-el-swap-con-milei-forma-parte-del-plan-de-trump-para-controlar-america-latina/",
-      "acceso": "suscripcion",
-      "resumen": "El secretario del Tesoro de Estados Unidos vinculó el respaldo financiero a la Argentina con la estrategia de Washington para recuperar el control del hemisferio.",
+      "fecha": "2026-12-17T07:19:23-03:00",
+      "hora": "07:19",
+      "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/",
+      "acceso": "abierto",
+      "resumen": "La suspensión de las PASO, los cambios en la boleta única y la reducción de la publicidad estatal fueron celebrados por el oficialismo, que espera que el peronismo ordene su interna detrás de un candidato y apuesta a un escenario de polarización en 2027",
       "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/GB64JGMLEBBRPMXCTAVIYMSBHE.JPG?auth=2083bad73769aea1068613700278c7e4e69b94d3e62249d3f8d545f4f5ee460d&smart=true&width=4960&height=3307",
-      "imagen_credito": "Página/12",
+      "imagen": "https://www.infobae.com/resizer/v2/RENRGY7FI5BXRLWLF3VVPD77CI.jpeg?auth=5e050450ca1dada6bd8b968077e81df6656d709b1ce8da12a1a04ac0fc6203ce&smart=true&width=1600&height=1066",
+      "imagen_credito": "Infobae",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.184,
-        "x1": 0.753,
-        "y0": 0.116,
-        "y1": 0.781
+        "x0": 0.2,
+        "x1": 0.767,
+        "y0": 0.06,
+        "y1": 0.581
       }
+    },
+    {
+      "id": "4ecd22767e",
+      "seccion": "argentina",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-17T07:14:33-03:00",
+      "hora": "07:14",
+      "titulo": "Milei encara el 2027 con más oxígeno y ahora todos los ojos de la Casa Rosada están en las definiciones de Kicillof",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/",
+      "acceso": "abierto",
+      "resumen": "La suspensión de las PASO, la desaceleración de la inflación y los acuerdos con los gobernadores configuran un nuevo escenario para el Gobierno, que tiene como objetivo la reelección del Presidente",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/FTTSHOVBDNAXZMJZK4VVENE364.jpg?auth=f3af6c1127961e57533575668148cbac44ef9ef2801397e78a09b5730d6cc186&smart=true&width=8090&height=5393",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.393,
+        "x1": 0.869,
+        "y0": 0.369,
+        "y1": 0.627
+      }
+    },
+    {
+      "id": "9fdefadc98",
+      "seccion": "argentina",
+      "rel": 21.9,
+      "relevancia": 21.9,
+      "fecha": "2026-12-17T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "Milei, una pieza del plan de expansión de Trump",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/17/milei-una-pieza-del-plan-de-expansion-de-trump/",
+      "acceso": "suscripcion",
+      "resumen": "Scott Bessent, jefe del Departamento del Tesoro, admitió que el salvataje de Trump a Milei es parte de su plan para dominar el hemisferio. “Argentina es un socio clave en ese objetivo”",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/KEOHVJG5EBGNVODFBVMXC56LPA.jpg?auth=7d5bc33903ab897f19d07ac7291d122d28399e195632f88fb8ffa2560a36da70&smart=true&width=3333&height=2222",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "616234e0d5",
@@ -349,7 +371,7 @@
           "url": "https://www.lanacion.com.ar/politica/milei-celebro-la-baja-de-la-inflacion-con-un-video-hecho-con-ia-donde-debate-con-el-fantasma-de-la-nid15122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.02,
         "x1": 0.617,
@@ -373,7 +395,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hdc-113-fb4b8ce40b8a80dd-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.396,
         "x1": 0.659,
@@ -397,7 +419,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/SDWWUL7BWVHR7FLURGKFVZDO7I.png?auth=c32c3ff4253063d03860dbcf1404385211d147b6307e32bd55b9ad020b6b359d&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -416,55 +438,12 @@
       "imagen": "https://www.infobae.com/resizer/v2/4UUGCCC73RC47CPV3OW3QIAO4A.JPG?auth=7df745230ae427c4c7e97d0f21b335282e3f990f334ff420675955813467bbba&smart=true&width=5500&height=3669",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.221,
         "x1": 0.507,
         "y0": 0.165,
         "y1": 0.594
-      }
-    },
-    {
-      "id": "964c74da9b",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-16T07:18:29-03:00",
-      "hora": "07:18",
-      "titulo": "Dólar, deuda, crisis externa y tensión electoral: qué riesgos identificó el FMI para la economía argentina",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/16/dolar-deuda-crisis-externa-y-tension-electoral-los-posibles-riesgos-que-identifico-el-fmi-de-cara-a-2027/",
-      "acceso": "abierto",
-      "resumen": "El staff report de la tercera revisión recorta la previsión de crecimiento para 2026 y suma entre las amenazas el contexto internacional y los préstamos en dólares a empresas sin cobertura cambiaria",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/N32EQVPJUSTQH4MTHLEVHCBPJA.jpg?auth=dc2e6799cfd7ead7a6454f5666db2b3b18bf02f9c1771e3c2783a05e3a5420ac&smart=true&width=5115&height=3156",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "a67d649c31",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-16T07:15:16-03:00",
-      "hora": "07:15",
-      "titulo": "Inflación, actividad económica y equilibrio fiscal: las principales proyecciones del FMI para la Argentina en 2027",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/16/inflacion-actividad-economica-y-proyecciones-las-principales-proyecciones-del-fmi-para-la-argentina-en-2027/",
-      "acceso": "abierto",
-      "resumen": "El organismo internacional dio a conocer qué espera para la economía del país el próximo año. Mantuvo sin cambio la meta del superávit fiscal primario, pero recortó 10 puntos porcentuales la estimación de la inflación",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/4EY5LMSGJNFYBF6KAQKGIZVN7Q.JPG?auth=7a3dd3c841bde1ae257269d562c81dd511554a03f49dbefb2c57915f5c1d7349&smart=true&width=800&height=533",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.657,
-        "x1": 0.876,
-        "y0": 0.305,
-        "y1": 0.633
       }
     },
     {
@@ -483,7 +462,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/M2XLG6OFQFBEPA2QHPZFHIJ3BI.jpg?auth=a987aee20cd532df2c5b412822a51b229e4f9171a2a0aa8195fa7384e8a00224&smart=true&width=3687&height=2458",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.589,
         "x1": 0.85,
@@ -507,60 +486,12 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/BRJM3BBDOBBOXLROKJ2OGGCHJE.jpg?auth=02c3c445d9dfbbe1de2aa15226472194e7e6955439dec7c450c0336f78ae165e&smart=true&width=2498&height=1665",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.277,
         "x1": 0.83,
         "y0": 0.309,
         "y1": 0.661
-      }
-    },
-    {
-      "id": "fa33d3b45e",
-      "seccion": "cordoba",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-16T18:26:09-03:00",
-      "hora": "18:26",
-      "titulo": "El PJ blanqueó la reforma electoral y la sesión estalló por la furia de los jubilados",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-pj-blanqueo-la-reforma-electoral-y-la-sesion-estallo-por-la-furia-de-los-jubilados-a6trm6l31XOQ",
-      "acceso": "abierto",
-      "resumen": "Se terminaron los globos de ensayo: el proyecto oficialista tomó hoy estado parlamentario y dejó expuesta la letra chica de los cambios electorales rumbo a 2027. Antes, la protesta de jubilados y pensionados desató gritos, insultos y un cuarto intermedio ante la negativa a habilitar el debate previsional. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/2d3aa8db4fe0-whatsapp-image-2026-12-16-at-44228-pm.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.287,
-        "x1": 0.701,
-        "y0": 0.101,
-        "y1": 0.474
-      }
-    },
-    {
-      "id": "9a06e0939b",
-      "seccion": "economia",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-16T18:24:55-03:00",
-      "hora": "18:24",
-      "titulo": "El FMI alertó por los salarios y el empleo y postergó reformas hasta 2028",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/fmi-salarios-empleo-reformas/",
-      "acceso": "abierto",
-      "resumen": "El organismo señaló que la informalidad ronda el 45% y que los ingresos privados registrados están estancados. También proyectó el regreso a los mercados internacionales de deuda para 2028.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-FMI-alerto-por-los-salarios-y-el-empleo-y-postergo-reformas-hasta-2028.avif",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.379,
-        "x1": 0.643,
-        "y0": 0.18,
-        "y1": 0.577
       }
     },
     {
@@ -579,13 +510,143 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/XO67ROHCYRC3ZJ6QH3VXQ5ORPI.JPG?auth=281abcdda19667d6e1f2cffa197fb603e04f4097e526b5516585015fe435412c&smart=true&width=8109&height=5406",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.313,
         "x1": 0.597,
         "y0": 0.047,
         "y1": 0.474
       }
+    },
+    {
+      "id": "f9be55ba38",
+      "seccion": "cordoba",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T06:16:40-03:00",
+      "hora": "06:16",
+      "titulo": "El Senado cierra el año con el Presupuesto 2027, el Súper RIGI y el Acuerdo con Estados Unidos",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/el-senado-cierra-el-ano-con-el-presupuesto-2027-el-super-rigi-y-el-acuerdo-con-estados-unidos/",
+      "acceso": "abierto",
+      "resumen": "Los jefes de bloque acordaron en Labor Parlamentaria una sesión extraordinaria con modificaciones que devolverían las leyes a Diputados y un tratamiento parcial del pacto con Washington.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hdc-121-ff9d0bba88281a18-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Senado: el oficialismo buscará aprobar el Presupuesto y el súper RIGI, pero debió postergar el acuerdo comercial con EE.UU.",
+          "url": "https://www.lanacion.com.ar/politica/senado-el-oficialismo-buscara-aprobar-el-presupuesto-y-el-super-rigi-pero-debio-postergar-el-acuerdo-nid16122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "7459e76f5e",
+      "seccion": "cordoba",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T06:02:07-03:00",
+      "hora": "06:02",
+      "titulo": "Festejo en Córdoba por Biocombustibles: Diputados lo aprobó y es ley",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/festejo-en-cordoba-por-biocombustibles--diputados-lo-aprobo-y-es-ley_a6b2280ce9e55ded27610e8aa",
+      "acceso": "abierto",
+      "resumen": "El proyecto eleva los cortes obligatorios de bioetanol y biodiésel. El propio gobernador Llaryora había solicitado la necesidad de impulsar inversiones y generar nuevos puestos de trabajo.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2289609e55ded27611a362/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "48bc81788a",
+      "seccion": "argentina",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Tras la suspensión de las PASO, el peronismo tantea otra elección primaria para dirimir su interna",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/tras-la-suspension-de-las-paso-el-peronismo-tantea-otra-eleccion-primaria-para-dirimir-su-interna-nid17122026/",
+      "acceso": "suscripcion",
+      "resumen": "Se trata de la PASO bonaerense, que sigue en pie y podría realizarse en agosto; allí jugarán los candidatos de Kicillof, Massa, Cristina y Máximo Kirchner; el lanzamiento de Grabois",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/EAPHK745Z5DCLJDJOMH7FMNFU4.jpg?auth=a8d52ea3ade9b1751483abd2bf951674edd63bdddd5f06f7c2de95c9ab0baa25&smart=true&width=4167&height=2777",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.0,
+        "x1": 1.0,
+        "y0": 0.073,
+        "y1": 0.601
+      }
+    },
+    {
+      "id": "1578655576",
+      "seccion": "economia",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Milei y Caputo celebran aval de Bessent pero la realidad muestra otra cara: caen el empleo, la actividad y los salarios",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-y-caputo-celebran-aval-de-bessent-pero-la-realidad-muestra-otra-cara-caen-el-empleo-la-actividad-y-los-salarios/",
+      "acceso": "abierto",
+      "resumen": "El Presidente y su ministro de Economía ponderaron el renovado apoyo de EEUU a Argentina, traducido en un swap y la aprobación del FMI a la revisión de metas que incluyó un desembolso por US$900 millones. Sin embargo, salvo el dato de inflación de noviembre, ayer el Indec se encargó de mostrar las materias pendientes […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/bessent_caputo_g20.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.261,
+        "x1": 0.681,
+        "y0": 0.068,
+        "y1": 0.521
+      }
+    },
+    {
+      "id": "b77e61fdde",
+      "seccion": "economia",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T05:52:00-03:00",
+      "hora": "05:52",
+      "titulo": "Inocentes por adhesión: el impacto de las leyes de inocencia fiscal",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/anuario/anuario-2026/inocentes-por-adhesion-el-impacto-de-las-leyes-de-inocencia-fiscal/",
+      "acceso": "abierto",
+      "resumen": "Por Marcos A. Sequeira . Tributarista La Constitución Nacional dispuso en 1853 que ningún habitante puede ser penado sin juicio previo fundado en ley anterior al hecho del proceso, de manera que el contribuyente argentino, que hasta donde sé también es habitante, llevaba más de 160 años amparado por el principio de inocencia sin que nadie […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/08/inocencia-fiscal.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "799613f369",
+      "seccion": "economia",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-17T05:50:00-03:00",
+      "hora": "05:50",
+      "titulo": "Argentina 2027: el rumbo económico en debate, ¿cambio de modelo o profundización?",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/anuario/anuario-2026/argentina-2027-el-rumbo-economico-en-debate-cambio-de-modelo-o-profundizacion/",
+      "acceso": "abierto",
+      "resumen": "Mientras la macroeconomía muestra signos de orden fiscal y empuje exportador, la economía de bolsillo, las pymes y el consumo interno enfrentan un escenario de márgenes estrechos, alta presión tributaria e incertidumbre política Por Claudio Pizzi. Licenciado en administración y máster en dirección estratégica Un modelo económico define las reglas de juego, el rol del […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2022/07/pymes-inflacion.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "36be42edc1",
@@ -603,7 +664,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/DSXHJIL5NBARFH6KIYQIU3ADMA.png?auth=d5a918778a8012a530a91a248a5f41b418d9bb1393cbfdc200e9aba07b3f34fa&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.599,
         "x1": 0.886,
@@ -627,7 +688,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/WNJH77T27VELZBAD4Y3EAS4NNQ.jpg?auth=327cf088e1e2bf7bd40ce1da4480af67e685c133fe0f331d1b42ddaa18197659&smart=true&width=1075&height=724",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.424,
         "x1": 0.671,
@@ -651,7 +712,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/CMBARWNNHRERBNG4IP7PGXD2TU.jpeg?auth=9d2e69dc297f204f8e73ffd34c0333d54f6e4a716ab70a7770ae0aa7b1d726e3&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.466,
         "x1": 0.679,
@@ -675,7 +736,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/LAVDGC2QGFCTTCYNH2RRH4VQ4U.jpeg?auth=75e5353ba70e96a52d8e2bafc237ea0ec9a5783a4fb7d8c91abcfe4f8f8febfe&smart=true&width=1600&height=1057",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.063,
         "x1": 0.997,
@@ -705,7 +766,7 @@
           "url": "https://www.lanacion.com.ar/politica/luis-caputo-se-reunio-con-scott-bessent-en-el-g20-y-dijo-que-fue-excelente-nid15122026/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.291,
         "x1": 0.697,
@@ -729,7 +790,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/Q6YHKXOJFJCYXFFL64FOQD76DQ?auth=4da397fd8ff70b0f534a5792ce073ab0d1e959399b0f983dce4bde730015409f&smart=true&width=2952&height=2214",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.4,
         "x1": 0.581,
@@ -753,32 +814,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/KLUL6VLTBVF2TN42UVF6BSBWRY.png?auth=25037a5c754a0d6abec2ca0d583e627aa3d09ad51621fdf770f6130fdd9d4b2a&smart=true&width=520&height=352",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.306,
         "x1": 0.734,
         "y0": 0.147,
         "y1": 0.782
       }
-    },
-    {
-      "id": "6982274ff2",
-      "seccion": "argentina",
-      "rel": 21.6,
-      "relevancia": 21.6,
-      "fecha": "2026-12-16T17:48:17-03:00",
-      "hora": "17:48",
-      "titulo": "Senado: el oficialismo buscará aprobar el Presupuesto y el súper RIGI, pero debió postergar el acuerdo comercial con EE.UU.",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/senado-el-oficialismo-buscara-aprobar-el-presupuesto-y-el-super-rigi-pero-debio-postergar-el-acuerdo-nid16122026/",
-      "acceso": "suscripcion",
-      "resumen": "En la sesión de mañana también se incluirá el tratamiento de la Ley de Hojarasca, con media sanción de Diputados",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/KDT2KXBZR5CIRKR27AERGCZ4UM.jpg?auth=78ef723b381407cebc1ddbf0444abc68370aa8340a98c5e1928981392a894925&smart=true&width=3635&height=2423",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "200918fc5a",
@@ -796,7 +838,7 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/S4OBDTXS3BD6NEAGKJO4G4QCNQ.jpg?auth=d229c41a54e5ff21b6ef84325f2e8b66975002bec514c8fe28ac93d6eac0b5f9&smart=true&width=4958&height=3303",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.361,
         "x1": 0.983,
@@ -820,36 +862,12 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/WNJ2K5DG3ZF2TCRMP5UYNKUXHE.jpg?auth=ce03c0e9cb8841ca2e0a5b7e5967003622e972011ec0ffcb7f6437a75d2779f6&smart=true&width=4096&height=2732",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.29,
         "x1": 0.696,
         "y0": 0.097,
         "y1": 0.478
-      }
-    },
-    {
-      "id": "b2baba886e",
-      "seccion": "cordoba",
-      "rel": 21.6,
-      "relevancia": 21.6,
-      "fecha": "2026-12-16T17:14:57-03:00",
-      "hora": "17:14",
-      "titulo": "Diputados: Natalia de la Sota votó en contra tras cuestionar la reforma electoral del oficialismo",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/diputados--natalia-de-la-sota-voto-en-contra-tras-cuestionar-la-reforma-electoral-del-oficialismo_a6b22efd59e55ded27615b467",
-      "acceso": "abierto",
-      "resumen": "La diputada de Defendamos Córdoba sostuvo que el proyecto busca evitar una derrota de La Libertad Avanza en agosto y le quita a la ciudadanía la posibilidad de elegir.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b22f1219e55ded27615cd6f/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.393,
-        "x1": 0.646,
-        "y0": 0.312,
-        "y1": 0.754
       }
     },
     {
@@ -868,7 +886,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3QTBZS3PKRF4BASCZXNJJ3KP6A.jpg?auth=d28ac9493f0b0b19e814fecce6850c518fb91d5f3dcb506740e0a06dfffedbae&smart=true&width=6240&height=4160",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.55,
         "x1": 0.87,
@@ -892,7 +910,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/SKOKNBDIFVDPLFLHECN4FVTS7Y.jpeg?auth=0f58e7545c7d086b254ae3bdefecbff70088367e7bad45fda74b76d949cd8ec6&smart=true&width=1600&height=1066",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.701,
         "x1": 0.853,
@@ -916,32 +934,13 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/BO2QVHC6YZDGDHESYCOSI4MCS4.jpg?auth=a2b1b2ee71876053bbd42ec83380e288c7f177a5394b8ebbc5c5665ec546dacb&smart=true&width=6720&height=4480",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 0.16,
         "y0": 0.766,
         "y1": 1.0
       }
-    },
-    {
-      "id": "de1f7399c3",
-      "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-16T17:03:23-03:00",
-      "hora": "17:03",
-      "titulo": "La mitad de los diputados cordobeses no presentó ningún proyecto de ley propio en 2026",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/la-mitad-de-los-diputados-cordobeses-no-presento-ningun-proyecto-de-ley-propio-en-2026-aEKNU9d2equF",
-      "acceso": "abierto",
-      "resumen": "De los 18 representantes de la provincia en el Congreso, sólo nueve impulsaron iniciativas como autores principales. Juan Brügge y Gabriela Estévez encabezan el listado con 28 cada uno, mientras que Provincias Unidas concentra el 60,8% de las presentaciones. Ocho libertarios, sin proyectos. Leer más",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/a29f5e1b362d-0.webp",
-      "imagen_credito": "Perfil",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "702a382377",
@@ -959,7 +958,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Los-salarios-registrados-quedaron-debajo-de-la-inflacion-en-octubre.avif",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.616,
         "x1": 0.825,
@@ -983,26 +982,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/TGJPFJTFQZBSDFJQNEWWH4CYLM.jpg?auth=25957c0543d0f79a5bbb9c0c1bf4881ca0fd2d644f20f517c2dc2467b32b09e7&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "83574c491c",
-      "seccion": "cordoba",
-      "rel": 21.4,
-      "relevancia": 21.4,
-      "fecha": "2026-12-16T16:11:30-03:00",
-      "hora": "16:11",
-      "titulo": "El trabajo y la situación económica son las principales preocupaciones de los cordobeses, según Copec",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/el-trabajo-y-la-situacion-economica-son-las-principales-preocupaciones-de-los-cordobeses-segun-copec/",
-      "acceso": "abierto",
-      "resumen": "Así lo revela el último informe elaborado por el Observatorio de Seguridad y Convivencia del Consejo para la Planificación Estratégica de Córdoba (Copec), que analiza la evolución de la percepción y la opinión pública",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2021/05/emprendedora-preocupacion.jpg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     }
   ],
