@@ -1,57 +1,50 @@
 {
-  "actualizado": "2026-12-17T19:53:10-03:00",
+  "actualizado": "2026-12-18T07:53:28-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 98,
           "ejemplos": [
-            "Angie Rodríguez se retractó de acusar a Laura Sarabia: reconoció que no tenía pr",
-            "Todo lo que necesitas saber antes de ver ‘Avengers: Doomsday’: : X-Men, Cuatro F",
-            "Karen Martínez, esposa de Juanes, confesó por qué decidió perdonarle una infidel"
+            "J.A. Bayona regresará a Hollywood para dirigir la adaptación de uno de los manga",
+            "Mistral lanzó dos modelos de IA abiertos para competir con los chinos",
+            "Amazon, Walmart y eBay retiran juguetes infantiles con chatbots de IA por conten"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Corporación América Airports se quedó con el control total del aeropuerto de Bra"
+            "Garantías para el desarrollo: un aporte público al financiamiento productivo"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 14,
+      "leidas": 78,
+      "aceptadas": 13,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 67,
+          "cantidad": 63,
           "ejemplos": [
-            "A qué hora llegan las tormentas fuertes a Buenos Aires hoy, según el SMN",
-            "Daniel López Rosetti y el balance de fin de año: “La vida es la administración d",
-            "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La embajada británica calificó de “inapropiado y ofensivo” el gesto del diputado"
+            "Es oficial: estos son los feriados por Navidad 2026, según la ley",
+            "El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeo",
+            "La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgran"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Cocos hizo su primera emisión de una ON en dólares"
+            "Cómo votó cada senador el presupuesto 2027"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Un sí en Miami, un no en Buenos Aires y un lunes decisivo",
-            "Los exportadores advierten que “el Mercosur no se puede tirar por la ventana” y "
+            "Ghi presentó la nueva Policía Municipal y dijo que “la sociedad no quiere excusa"
           ]
         }
       }
@@ -82,13 +75,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
-            "Casación hizo lugar al recurso de CFK: dejaron sin efecto las restricciones a la",
-            "Madres de Plaza de Mayo de Gualeguaychú fueron multadas por pintar pañuelos en h"
+            "El saqueo libertario va a tener que esperar",
+            "Vacaciones en Miami de rodillas ante Trump",
+            "El Niño podría elevar el riesgo de dengue en Argentina"
           ]
         }
       }
@@ -96,27 +90,26 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 11,
+      "aceptadas": 9,
       "descartadas": {
-        "otro país": {
-          "cantidad": 2,
+        "titular sin tema de política/economía": {
+          "cantidad": 9,
           "ejemplos": [
-            "Burnham propone reemplazar la Cámara de los Lores por un Senado electo",
-            "Trump sufrió una contundente derrota en el Congreso por los archivos de Epstein"
+            "Causas pesadas / No sólo se acortan los plazos / Un camarista cada vez más solo",
+            "Mercado declaró y apuntó contra el actual subjefe de Policía de Córdoba",
+            "Belgrano va por otra estrella ante River en el Kempes: hora, TV y probables form"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Senado debatirá el martes el acuerdo comercial con Estados Unidos, clave para"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El exarmador de LLA de Santa Cruz habló de la muerte de Krueger y denunció manej"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 6,
-          "ejemplos": [
-            "Un alud en Perú dejó 13 muertos y cuatro desaparecidos",
-            "Brasil, el Caribe y Europa lideran las preferencias de los argentinos para las v",
-            "Instituto pone a prueba su gran momento ante Platense: hora y TV"
+            "Ratificaron el procesamiento del juez Abel Sánchez Torres"
           ]
         }
       }
@@ -124,14 +117,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 23,
+      "aceptadas": 24,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 44,
           "ejemplos": [
-            "Rentas prorrogó de forma excepcional el vencimiento del canon de la Terminal de ",
-            "Sube el valor de las sanciones por incumplimientos en riesgos del trabajo",
-            "La CNV modernizó el marco regulatorio de los fideicomisos financieros"
+            "Plataforma para regular la dispensa digital en Jujuy",
+            "Llegó la conducción autónoma asistida de Tesla a la región",
+            "La pasión como método"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -141,11 +134,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 12,
+          "cantidad": 11,
           "ejemplos": [
-            "Córdoba elimina el vencimiento del Carnet de Manipulador de Alimentos",
-            "Casas particulares: la ARCA habilitó el Certificado Digital de Ingresos Laborale",
-            "Aseguradoras: el cronograma de la SSN para estados contables, siniestros y emisi"
+            "Horas claves para UTA y para Passerini: presión paritaria y elecciones de alta t",
+            "Córdoba redefine la formación docente 2027 para diversificar el perfil profesion",
+            "Ética, moral y solidaridad son valores y virtudes que dignifican al gobernante"
           ]
         }
       }
@@ -153,14 +146,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 14,
           "ejemplos": [
-            "Tormentas en Córdoba: cayó granizo en el interior y rige alerta naranja en la ca",
-            "“Mi radio mágica”: historias que cobran vida sobre el escenario",
-            "Epifanía"
+            "Córdoba: un hombre de 71 años sufrió graves heridas tras la explosión de un quem",
+            "Viernes inestable y húmedo en Córdoba: dónde se esperan lluvias y ráfagas",
+            "La Banda Sinfónica de la Provincia presenta un nuevo concierto en el Teatro del "
           ]
         },
         "otro país": {
@@ -212,9 +205,9 @@
         "muy vieja": {
           "cantidad": 11,
           "ejemplos": [
-            "La Corte Suprema falló sobre Ganancias en jubilaciones y dijo por qué aumentar l",
-            "Gvozdenovich cruzó a Carrizo y presiona a los radicales libertarios: “La UCR no ",
-            "“Acá están hablando los intendentes”: Torres reivindicó el respaldo municipal a "
+            "El dólar en Córdoba: cuánto cotiza este miércoles 16 de diciembre",
+            "Por la suba en los servicios, la inflación de noviembre en Córdoba fue del 1,5%",
+            "La Corte Suprema falló sobre Ganancias en jubilaciones y dijo por qué aumentar l"
           ]
         }
       }

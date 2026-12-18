@@ -1,111 +1,76 @@
 {
-  "actualizado": "2026-12-17T19:53:10-03:00",
+  "actualizado": "2026-12-18T07:53:28-03:00",
   "notas": [
     {
-      "id": "adc0d6eaf2",
+      "id": "946a157397",
       "seccion": "cordoba",
-      "rel": 57.9,
-      "relevancia": 57.9,
-      "fecha": "2026-12-17T08:56:00-03:00",
-      "hora": "08:56",
-      "titulo": "El Senado debate el Presupuesto 2027 luego del acuerdo entre el Gobierno y las universidades",
+      "rel": 58.0,
+      "relevancia": 58.0,
+      "fecha": "2026-12-17T23:05:19-03:00",
+      "hora": "23:05",
+      "titulo": "Presupuesto 2027: el Senado lo aprobó y vuelve a Diputados",
       "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/lo-ultimo/el-senado-debate-el-presupuesto-2027-luego-del-acuerdo-entre-el-gobierno-y-las-universidades/",
+      "url": "https://comercioyjusticia.info/lo-ultimo/presupuesto-2027-el-senado-lo-aprobo-y-vuelve-a-diputados/",
       "acceso": "abierto",
-      "resumen": "La Cámara alta tiene su primera sesión del período de extraordinarias. El objetivo de La Libertad Avanza es aprobar la “ley de leyes” y que vuelva a Diputados con modificaciones. También se pondrá en discusión el Súper RIGI, la Ley de Hojarasca y pliegos judiciales. Las dudas sobre el acuerdo comercial con Estados Unidos.",
+      "resumen": "El Gobierno consiguió anoche la aprobación en el Senado del Presupuesto 2027, prioridad absoluta de la Casa Rosada, junto con la suspensión de las PASO. Tras una serie de modificaciones introducidas en la Cámara Alta, la “ley de leyes” deberá volver a Diputados, su cámara de origen, para que se convaliden los cambios. Se prevé […]",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/FTN2M7SFTRFWDPJGSAZF55GK7M.jpg?auth=b3118c2ae798f50c92bdf70e091bbf5f31febdace19db3d9c16df84e795f6563&smart=true&width=2000&height=1333",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/ZJHQVA5U2BA3JBRVNY5IZECNUI.png?auth=ab392be9db705b0062145ce99ee828c0cd915d364f302c083fdf2ecd47cd85d9&smart=true&width=702&height=374",
       "imagen_credito": "La Nación",
       "otros": [
         {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "El Senado aprobó por amplia mayoría el Presupuesto 2027",
+          "url": "https://hoydia.com.ar/politica/nacional/el-senado-aprobo-por-amplia-mayoria-el-presupuesto-2027/"
+        },
+        {
           "fuente": "La Nación",
-          "titulo": "Sesión del Senado, EN VIVO: se votan Presupuesto 2027, Súper RIGI y la Ley Hojarasca de Milei",
+          "titulo": "El Gobierno consiguió la aprobación en el Senado del Presupuesto 2027, el Súper RIGI y la Ley Hojarasca de Milei",
           "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-los-festejos-del-oficialismo-luego-de-sus-victorias-legislativas-nid17122026/"
         },
         {
-          "fuente": "Infobae",
-          "titulo": "Senado, en vivo: con críticas de la oposición, avanza el debate por el Presupuesto 2027",
-          "url": "https://www.infobae.com/politica/2026/12/17/senado-en-vivo-ultimas-noticias-del-debate-por-el-presupuesto-2027-ley-hojarasca-y-super-rigi/"
-        },
-        {
-          "fuente": "Página/12",
-          "titulo": "El Senado debate el Presupuesto 2027, con los fondos para las universidades",
-          "url": "https://www.pagina12.com.ar/2026/12/17/el-senado-debate-el-presupuesto-2027-con-los-fondos-para-las-universidades/"
+          "fuente": "Perfil",
+          "titulo": "Con críticas a la Nación por la falta de insumos y medicamentos, el Ente Metropolitano aprobó su presupuesto 2027",
+          "url": "https://www.perfil.com/cordoba/con-criticas-a-la-nacion-por-la-falta-de-insumos-y-medicamentos-el-ente-metropolitano-aprobo-su-presupuesto-2027-arAFl3j98K6l"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "4e37ac8c96",
-      "seccion": "cordoba",
+      "id": "64351cce67",
+      "seccion": "argentina",
       "rel": 45.9,
       "relevancia": 45.9,
-      "fecha": "2026-12-17T15:52:04-03:00",
-      "hora": "15:52",
-      "titulo": "Javier Milei le dará una entrevista a Pedro Rosemblat en Casa Rosada",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/javier-milei-le-dara-una-entrevista-a-pedro-rosemblat-en-casa-rosada_a6b242c07814c4eae107f694a",
-      "acceso": "abierto",
-      "resumen": "El mandatario aceptó el desafío del conductor del canal de streaming Gelatina, quien le propuso una entrevista después de los videos con IA que publicó el mandatario en sus redes sociales.",
+      "fecha": "2026-12-17T22:24:05-03:00",
+      "hora": "22:24",
+      "titulo": "Martín Menem opinó sobre la entrevista que Javier Milei le concedió a Pedro Rosemblat: “Se va a comer un baile”",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/martin-menem-opino-sobre-la-entrevista-que-javier-milei-le-concedio-a-pedro-rosemblat-se-va-a-comer-nid17122026/",
+      "acceso": "suscripcion",
+      "resumen": "El presidente de la Cámara de Diputados reconoció que el streamer es uno de los más “honestos intelectualmente” de la oposición y aseguró que podría ser una charla muy “fructífera”",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b242ee7814c4eae107f83fe/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/SDL52NMIQ5DJTGU34LAEF3SEYA.jpg?auth=bc9291bc03956b9ea5a346158d74c7a46cfce6a0cde3827ab2308f9525f7757d&smart=true&width=6000&height=4000",
+      "imagen_credito": "La Nación",
       "otros": [
         {
-          "fuente": "La Nación",
-          "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en Casa Rosada: “Mano a mano”",
-          "url": "https://www.lanacion.com.ar/politica/milei-invito-a-pedro-rosemblat-a-entrevistarlo-en-vivo-en-la-casa-rosada-mano-a-mano-nid17122026/"
-        },
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "Milei invitó a Pedro Rosemblat a entrevistarlo en vivo en la Casa Rosada",
-          "url": "https://hoydia.com.ar/politica/nacional/milei-invito-a-pedro-rosemblat-a-entrevistarlo-en-vivo-en-la-casa-rosada/"
+          "fuente": "Cba24n",
+          "titulo": "Javier Milei le dará una entrevista a Pedro Rosemblat en Casa Rosada",
+          "url": "https://www.cba24n.com.ar/argentina/javier-milei-le-dara-una-entrevista-a-pedro-rosemblat-en-casa-rosada_a6b242c07814c4eae107f694a"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
-        "x0": 0.147,
-        "x1": 0.853,
-        "y0": 0.066,
-        "y1": 0.522
-      }
-    },
-    {
-      "id": "3139ba97d8",
-      "seccion": "economia",
-      "rel": 34.0,
-      "relevancia": 34.0,
-      "fecha": "2026-12-17T19:44:02-03:00",
-      "hora": "19:44",
-      "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/17/milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte-contra-lula-es-lo-que-tenemos-que-sacar-del-continente/",
-      "acceso": "abierto",
-      "resumen": "Durante su participación en la última jornada del America Business Forum, el presidente destacó la caída abrupta del índice mayorista y cruzó al mandatario brasileño por “demonizar el éxito y hacerse del poder”",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/YTRDXHQCKRAR3F7ZCFCVE5KGV4.jpg?auth=c104a206bc8ed39980f9977f60f6fdef86ad6383ff06b53118f0fac75e6f6205&smart=true&width=2581&height=1452",
-      "imagen_credito": "Infobae",
-      "otros": [
-        {
-          "fuente": "La Nación",
-          "titulo": "Milei apuntó contra Lula en un foro en Miami: “Eso es lo que tenemos que terminar de sacar del continente”",
-          "url": "https://www.lanacion.com.ar/politica/javier-milei-en-un-foro-empresarial-en-miami-estamos-aniquilando-la-inflacion-nid17122026/"
-        }
-      ],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.44,
-        "x1": 0.639,
-        "y0": 0.077,
-        "y1": 0.409
+        "x0": 0.331,
+        "x1": 0.687,
+        "y0": 0.165,
+        "y1": 0.699
       }
     },
     {
       "id": "f0c7e66a6f",
       "seccion": "cordoba",
-      "rel": 33.9,
-      "relevancia": 33.9,
+      "rel": 44.3,
+      "relevancia": 44.3,
       "fecha": "2026-12-17T16:32:13-03:00",
       "hora": "16:32",
       "titulo": "Cámara de Casación ordenó sacarle la tobillera a Cristina Kirchner y flexibilizó las visitas",
@@ -114,22 +79,82 @@
       "acceso": "abierto",
       "resumen": "La Cámara de Casación Penal ordenó este jueves quitarle la tobillera electrónica a la ex presidenta Cristina Kirchner, que cumple prisión domiciliaria. En la resolución, el tribunal también permitió que la ex mandataria amplíe la cantidad de visitas que reciba en su casa ubicada en San José 1111. El monitoreo electrónico había sido impuesto por […]",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/ETGEVXCIYBALRHVI2M3S6DVOQI.jpg?auth=ded3bdcf262a5cf60e87fb9ef26db6d2382c21f4baa130243e320252c71e79c8&smart=true&width=1150&height=725",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/66TW6HXI4RH7TCKKUC74YXNPYU.JPG?auth=a4003ddd15cd4f462f1eaa18376d92046dd6aad687708035c1623d312df075fb&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [
         {
           "fuente": "La Nación",
-          "titulo": "Qué dice el fallo que ordenó sacarle la tobillera a Cristina Kirchner y flexibilizar restricciones para recibir visitas",
-          "url": "https://www.lanacion.com.ar/politica/que-dice-el-fallo-que-ordeno-sacarle-la-tobillera-a-cristina-kirchner-y-elimina-restricciones-para-nid17122026/"
+          "titulo": "Cristina Kirchner ya no tiene la tobillera, tras el fallo de Casación que ordenó quitársela y eliminó las restricciones a las visitas",
+          "url": "https://www.lanacion.com.ar/politica/casacion-planea-resolver-antes-de-fin-de-ano-si-cristina-kirchner-sigue-con-tobillera-electronica-nid17122026/"
+        },
+        {
+          "fuente": "Página/12",
+          "titulo": "Cristina, sin tobillera y con visitas libres",
+          "url": "https://www.pagina12.com.ar/2026/12/17/cristina-sin-tobillera-y-con-visitas-libres/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.401,
+        "x1": 0.583,
+        "y0": 0.101,
+        "y1": 0.373
+      }
+    },
+    {
+      "id": "18d53a212e",
+      "seccion": "economia",
+      "rel": 34.0,
+      "relevancia": 34.0,
+      "fecha": "2026-12-17T23:01:42-03:00",
+      "hora": "23:01",
+      "titulo": "Milei dijo que está “aniquilando la inflación” y criticó fuertemente a Lula",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-dijo-que-esta-aniquilando-la-inflacion-y-critico-fuertemente-a-lula/",
+      "acceso": "abierto",
+      "resumen": "Durante su participación en la última jornada del America Business Forum, el presidente destacó la caída abrupta del índice mayorista y fustigó al mandatario brasileño por “demonizar el éxito y hacerse del poder” Javier Milei defendió su programa económico y rescató el apoyo político de Donald Trump durante su disertación en el America Business Forum. […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/milei-america-business-forum.avif",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [
+        {
+          "fuente": "Infobae",
+          "titulo": "Milei dijo que está “aniquilando la inflación” y apuntó fuerte contra Lula: “Es lo que tenemos que sacar del continente”",
+          "url": "https://www.infobae.com/politica/2026/12/17/milei-dijo-que-esta-aniquilando-la-inflacion-y-apunto-fuerte-contra-lula-es-lo-que-tenemos-que-sacar-del-continente/"
+        }
+      ],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.394,
+        "x1": 0.609,
+        "y0": 0.156,
+        "y1": 0.515
+      }
+    },
+    {
+      "id": "68e0a91e00",
+      "seccion": "cordoba",
+      "rel": 33.9,
+      "relevancia": 33.9,
+      "fecha": "2026-12-18T07:28:26-03:00",
+      "hora": "07:28",
+      "titulo": "El dólar en Córdoba: cuánto cotiza este viernes 18 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-cuanto-cotiza-este-viernes-18-de-diciembre-aDTSA2n8V1N7",
+      "acceso": "abierto",
+      "resumen": "El dólar oficial en el Banco Nación se vende a $1.645 y cotiza a $1.595 para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/89b4717705e6-dolares-2347610.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este viernes 18 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid18122026/"
         }
       ],
       "dia": 0,
-      "rostros": {
-        "x0": 0.163,
-        "x1": 0.684,
-        "y0": 0.062,
-        "y1": 0.801
-      }
+      "rostros": null
     },
     {
       "id": "9138540d34",
@@ -158,64 +183,14 @@
           "url": "https://www.perfil.com/cordoba/por-la-suba-en-los-servicios-la-inflacion-de-noviembre-en-cordoba-fue-del-15-aR4Kr5u1aQIQ"
         }
       ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "c900bea69a",
-      "seccion": "cordoba",
-      "rel": 30.0,
-      "relevancia": 30.0,
-      "fecha": "2026-12-17T05:08:00-03:00",
-      "hora": "05:08",
-      "titulo": "Aguinaldo: más de la mitad de los hogares lo usará para pagar deudas",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/aguinaldo-mas-de-la-mitad-de-los-hogares-lo-usara-para-pagar-deudas/",
-      "acceso": "abierto",
-      "resumen": "Según un informe del Centro de Almaceneros de Córdoba, apenas uno por ciento de los consultados podrá ahorrar con ese ingreso extra. En tanto, 17% utilizará el dinero para completar las compras habituales de alimentos y mejorar variedad, surtido, cantidad y calidad. La radiografía de la crisis con datos relevados en todo el país Más […]",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/306ade4e6204-004665cc967a-oficializan-el-bono-para-jubilados-y-pensionados-2178306.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "Perfil",
-          "titulo": "Aguinaldo: el 53% de los hogares lo usará para pagar deudas y solo el 1% ahorrará",
-          "url": "https://www.perfil.com/cordoba/aguinaldo-el-53-de-los-hogares-lo-usara-para-pagar-deudas-y-solo-el-1-ahorrara-afDpM1P9BEGf"
-        }
-      ],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "721df68843",
-      "seccion": "economia",
-      "rel": 29.6,
-      "relevancia": 29.6,
-      "fecha": "2026-12-16T20:05:22-03:00",
-      "hora": "20:05",
-      "titulo": "Devolverán descuentos realizados por Bancor al aguinaldo de estatales",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/hoy-cordoba/devolveran-los-descuentos-realizados-por-bancor-al-aguinaldo-de-estatales/",
-      "acceso": "abierto",
-      "resumen": "Tras la denuncia de los afiliados, los gremios contactaron a la secretaría general de la Gobernación, que luego informó que la restitución de esos fondos se hará \"en las próximas horas\".",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b22f5679e55ded276160fdb/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [
-        {
-          "fuente": "Cba24n",
-          "titulo": "Gremios aseguran que se reintegrarán los descuentos realizados por Bancor sobre los aguinaldos",
-          "url": "https://www.cba24n.com.ar/cordoba/gremios-aseguran-que-se-reintegraran-los-descuentos-realizados-por-bancor-sobre-los-aguinaldos_a6b22f5549e55ded276160efa"
-        }
-      ],
       "dia": 1,
       "rostros": null
     },
     {
       "id": "d6c4cf7310",
       "seccion": "cordoba",
-      "rel": 27.6,
-      "relevancia": 27.6,
+      "rel": 25.6,
+      "relevancia": 25.6,
       "fecha": "2026-12-17T17:37:10-03:00",
       "hora": "17:37",
       "titulo": "Domingo Sesin seguirá siendo el presidente del TSJ en el 2027",
@@ -233,7 +208,7 @@
           "url": "https://comercioyjusticia.info/justicia/el-tsj-ratifico-a-domingo-sesin-como-presidente-para-2027/"
         }
       ],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.194,
         "x1": 0.616,
@@ -242,70 +217,57 @@
       }
     },
     {
-      "id": "b2379885f1",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-17T19:49:37-03:00",
-      "hora": "19:49",
-      "titulo": "El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/",
-      "acceso": "abierto",
-      "resumen": "El Banco Masventas opera con dos sucursales en Salta y Jujuy, y tiene unas 8.000 cuentas. El Banco Galicia asumirá temporalmente la totalidad de los depósitos",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/OGVVNRPBYF376R2RTEJ3RWSO3I.jpg?auth=cbf133cbe1ad602dfb565dcafbe1c2e43e63446ba3f36a7db6582ba7db9e8ce8&smart=true&width=800&height=537",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
-    },
-    {
-      "id": "f92c49a179",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-17T19:47:15-03:00",
-      "hora": "19:47",
-      "titulo": "Milei en Miami: “Estamos aniquilando la inflación y llevamos tres años con equilibrio fiscal”",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/milei-miami-inflacion-forum/",
-      "acceso": "abierto",
-      "resumen": "En America Business Forum, defendió el equilibrio fiscal y la desregulación económica. También destacó la baja de la inflación desde niveles superiores al 200% anual.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Milei-ante-empresarios-en-Miami-Estamos-aniquilando-la-inflacion-y-llevamos-tres-anos-con-equilibrio-fiscal.avif",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.386,
-        "x1": 0.62,
-        "y0": 0.17,
-        "y1": 0.521
-      }
-    },
-    {
-      "id": "90a5fd5a4b",
+      "id": "76f0f58c82",
       "seccion": "argentina",
       "rel": 22.0,
       "relevancia": 22.0,
-      "fecha": "2026-12-17T19:39:59-03:00",
-      "hora": "19:39",
-      "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
-      "acceso": "suscripcion",
-      "resumen": "Diego Barroetaveña y Mariano Borinsky fueron observados por el máximo tribunal por resolver que la causa AFA quedara en el juzgado de Campana; el pedido de juicio político",
+      "fecha": "2026-12-18T07:35:56-03:00",
+      "hora": "07:35",
+      "titulo": "El plan de los Milei para 2027: de \"pintar el país\" a ponerle “apenas un poco de violeta” a las provincias",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/",
+      "acceso": "abierto",
+      "resumen": "En función de cómo prosperen las negociaciones a lo largo y a lo ancho de Argentina, Karina Milei podría bajar candidatos propios en entre siete y doce provincias. Por otro lado, el interrogante sobre qué sucederá en la provincia de Buenos Aires y cómo jugará el peronismo",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/5HYX2AIBQJCTPN3KYTDH2IK7QY.jpg?auth=0b00c7c38126ed3146705af70093b93699879b941a18fb287d15f3c119889779&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
+      "imagen": "https://www.infobae.com/resizer/v2/W5IS3S5FVVAXNIR74YBWF65JZE.JPG?auth=b7d2b6f2f8d27c69c00d265e773085578cbb3a6bd3584bc5b7608ae6da6a8b23&smart=true&width=2756&height=1866",
+      "imagen_credito": "Infobae",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.099,
-        "x1": 0.981,
-        "y0": 0.148,
-        "y1": 0.865
+        "x0": 0.199,
+        "x1": 0.769,
+        "y0": 0.247,
+        "y1": 0.504
+      }
+    },
+    {
+      "id": "5d903481f6",
+      "seccion": "economia",
+      "rel": 22.0,
+      "relevancia": 22.0,
+      "fecha": "2026-12-18T06:00:51-03:00",
+      "hora": "06:00",
+      "titulo": "El BCRA suspendió al Banco Masventas por 30 días y el Banco Galicia asumirá sus depósitos",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/hoypais/el-bcra-suspendio-al-banco-masventas-por-30-dias-y-el-banco-galicia-asumira-sus-depositos/",
+      "acceso": "abierto",
+      "resumen": "La autoridad monetaria activó la reestructuración de la entidad salteña bajo el artículo 35 bis de la Ley de Entidades Financieras para resguardar a los ahorristas y garantizar la continuidad operativa en Salta y Jujuy.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/bcra-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [
+        {
+          "fuente": "Infobae",
+          "titulo": "El BCRA suspendió la operatoria de un banco regional por 30 días: qué tienen que saber sus clientes",
+          "url": "https://www.infobae.com/economia/2026/12/17/el-bcra-suspendio-la-operatoria-de-un-banco-regional-por-30-dias-que-tienen-que-saber-sus-clientes/"
+        }
+      ],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.0,
+        "x1": 0.219,
+        "y0": 0.534,
+        "y1": 0.837
       }
     },
     {
@@ -324,7 +286,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/LeyBiocombustibles-Principal-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.369,
         "x1": 0.499,
@@ -333,95 +295,28 @@
       }
     },
     {
-      "id": "28c2ac03e3",
+      "id": "923a712169",
       "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-16T19:54:06-03:00",
-      "hora": "19:54",
-      "titulo": "“¡Gran jornada legislativa!”: Karina Milei y la plana mayor del Gobierno celebraron la aprobación de la reforma electoral",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/16/gran-jornada-legislativa-karina-milei-celebro-la-aprobacion-de-la-reforma-electoral-en-diputados/",
-      "acceso": "abierto",
-      "resumen": "La secretaria de la Presidencia destacó el triunfo en la Cámara Baja por 139 votos a favor y 113 en contra e hizo énfasis en que se logró un ahorro fiscal. Las reacciones del arco político",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/MMNUPKARRRCK3MAYKDXUUX6X7E.jpg?auth=fce5f8870113d7d08630460fe9961ff096fe27cc20355aedd212f8358d25b1fc&smart=true&width=2000&height=1333",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.389,
-        "x1": 0.569,
-        "y0": 0.358,
-        "y1": 0.629
-      }
-    },
-    {
-      "id": "803adcc9ed",
-      "seccion": "economia",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-16T19:53:49-03:00",
-      "hora": "19:53",
-      "titulo": "Los bonos argentinos rebotaron hasta 4% y el riesgo país cayó debajo de los 900 puntos básicos",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/economia/2026/12/16/los-bonos-argentinos-rebotaron-hasta-4-y-el-riesgo-pais-cayo-debajo-de-los-900-puntos-basicos/",
-      "acceso": "abierto",
-      "resumen": "El “swap” de monedas con EEUU y la exitosa revisión del acuerdo con el FMI potenciaron a los títulos de deuda. El indicador de JP Morgan cayó 71 puntos, a 877 unidades, mínimo en un mes. El BCRA compró USD 175 millones en el mercado y el dólar cayó a $1.645 en el Banco Nación",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/VXVLGMVN6FAZ3GXC7PADPGBIWQ.JPG?auth=b515e37678b19b10504463d574cbc751c81300c3533e4816efa52a84c8e0873a&smart=true&width=5350&height=3567",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.214,
-        "x1": 0.543,
-        "y0": 0.167,
-        "y1": 0.556
-      }
-    },
-    {
-      "id": "8c311d730c",
-      "seccion": "economia",
       "rel": 21.9,
       "relevancia": 21.9,
-      "fecha": "2026-12-17T19:27:24-03:00",
-      "hora": "19:27",
-      "titulo": "Javier Milei cerró su gira en Estados Unidos con un discurso en el America Business Forum",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/argentina/javier-milei-cerro-su-gira-en-estados-unidos-con-un-discurso-en-el-america-business-forum_a6b245fb237f96dc193b2ee34",
-      "acceso": "abierto",
-      "resumen": "El mandatario nacional aseguró que está “aniquilando la inflación” y celebró los datos publicados por el Indec esta semana.",
+      "fecha": "2026-12-18T07:19:30-03:00",
+      "hora": "07:19",
+      "titulo": "Javier Milei y sus medidas, en vivo: “Defender la propiedad es terminar con la inflación”, dijo el Presidente",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-defender-la-propiedad-es-terminar-con-la-inflacion-dijo-el-nid18122026/",
+      "acceso": "suscripcion",
+      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/6b24605537f96dc193b2f7db/720.jpeg",
-      "imagen_credito": "Cba24n",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/X6ROOE2KCJGSTOKWHXHQ4VL2S4.JPG?auth=4489efe528252a23f0dd5fac8c8d2058bacf811a5dcef71192aa436681329e92&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
       "rostros": {
-        "x0": 0.431,
-        "x1": 0.624,
-        "y0": 0.179,
-        "y1": 0.527
+        "x0": 0.467,
+        "x1": 0.71,
+        "y0": 0.356,
+        "y1": 0.721
       }
-    },
-    {
-      "id": "b98468bbe6",
-      "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-17T19:20:46-03:00",
-      "hora": "19:20",
-      "titulo": "Las reservas del Banco Central superaron los US$51.500 millones tras el giro del FMI",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/reservas-banco-central-fmi/",
-      "acceso": "abierto",
-      "resumen": "El organismo desembolsó cerca de US$900 millones luego de aprobar la tercera revisión del acuerdo. El Gobierno deberá afrontar vencimientos por US$4.370 millones en enero.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Las-reservas-del-Banco-Central-superaron-los-US51.500-millones-tras-el-giro-del-FMI.avif",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "2f5eaad601",
@@ -439,7 +334,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/2OGWYRCHTZFDZE44DXS3YMYJCA.jpg?auth=917ba5a607d3bcdf2fb5a7f31f1f24af39d6e1d75f3fae6317454e187c80680e&smart=true&width=7241&height=4827",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -458,7 +353,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hdc-139-0a407189eed7804f-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -477,7 +372,7 @@
       "imagen": "https://www.infobae.com/resizer/v2/WLD5A3TBG5CCVPUG7WXL5OMR2Y.JPG?auth=162c149e0db0f646db042ce5e0876e34eab383b8f0bf358e6559bc9c1d6dd7bd&smart=true&width=4904&height=3269",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -496,80 +391,8 @@
       "imagen": "https://www.infobae.com/resizer/v2/ON2C7M53RNAFLFA7Q7YUMMJNXU.JPG?auth=b1698b440924d6df717146d1b0c674167a832ef37b8fc1f2932d485a25405c97&smart=true&width=4498&height=2999",
       "imagen_credito": "Infobae",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "c80a80e288",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-17T07:19:23-03:00",
-      "hora": "07:19",
-      "titulo": "El Gobierno obtuvo su reforma electoral y cree que el nuevo escenario favorecerá la reelección de Milei",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/17/el-gobierno-obtuvo-su-reforma-electoral-y-cree-que-el-nuevo-escenario-favorecera-a-la-reeleccion-de-milei/",
-      "acceso": "abierto",
-      "resumen": "La suspensión de las PASO, los cambios en la boleta única y la reducción de la publicidad estatal fueron celebrados por el oficialismo, que espera que el peronismo ordene su interna detrás de un candidato y apuesta a un escenario de polarización en 2027",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/RENRGY7FI5BXRLWLF3VVPD77CI.jpeg?auth=5e050450ca1dada6bd8b968077e81df6656d709b1ce8da12a1a04ac0fc6203ce&smart=true&width=1600&height=1066",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.2,
-        "x1": 0.767,
-        "y0": 0.06,
-        "y1": 0.581
-      }
-    },
-    {
-      "id": "4ecd22767e",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-17T07:14:33-03:00",
-      "hora": "07:14",
-      "titulo": "Milei encara el 2027 con más oxígeno y ahora todos los ojos de la Casa Rosada están en las definiciones de Kicillof",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/17/milei-encara-el-2027-con-mas-oxigeno-todos-los-ojos-de-la-casa-rosada-estan-en-las-definiciones-de-kicillof/",
-      "acceso": "abierto",
-      "resumen": "La suspensión de las PASO, la desaceleración de la inflación y los acuerdos con los gobernadores configuran un nuevo escenario para el Gobierno, que tiene como objetivo la reelección del Presidente",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/FTTSHOVBDNAXZMJZK4VVENE364.jpg?auth=f3af6c1127961e57533575668148cbac44ef9ef2801397e78a09b5730d6cc186&smart=true&width=8090&height=5393",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.393,
-        "x1": 0.869,
-        "y0": 0.369,
-        "y1": 0.627
-      }
-    },
-    {
-      "id": "8c0cb49dbb",
-      "seccion": "economia",
-      "rel": 21.8,
-      "relevancia": 21.8,
-      "fecha": "2026-12-17T18:50:14-03:00",
-      "hora": "18:50",
-      "titulo": "El ventrílocuo que hace hablar a Caputo",
-      "fuente": "Página/12",
-      "url": "https://www.pagina12.com.ar/2026/12/17/el-ventrilocuo-que-hace-hablar-a-caputo/",
-      "acceso": "suscripcion",
-      "resumen": "Tres fuentes de Washington confirmaron a Página I12 que llegó desde Washington el reclamo para que el ministro no involucre a Trump en la repesca de bonos, tema que desespera al Gobierno porque el Riesgo País no cede y puede…",
-      "impacto": null,
-      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/73MXXDYNFJE7NISLLFTG2AITXI.jpg?auth=993053dfa89a10c2bdab19326ca3ca3cda381b132344353d5d6d49572ed28653&smart=true&width=1200&height=800",
-      "imagen_credito": "Página/12",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.19,
-        "x1": 0.797,
-        "y0": 0.015,
-        "y1": 0.532
-      }
     },
     {
       "id": "efb25873a3",
@@ -587,7 +410,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Caputo-aclaro-que-los-US20.000-millones-del-swap-con-Estados-Unidos-se-usaran-solo-para-el-tipo-de-cambio.avif",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.429,
         "x1": 0.716,
@@ -611,7 +434,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hdc-138-2ad798fbf74b216b-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.42,
         "x1": 0.66,
@@ -635,7 +458,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/OTFYKAHRENEEPDLBYEKCT5BCTQ.png?auth=9c6798e7553794ee8d96d7311ae4905b7baea19fb1d26456f01ced236b0379f5&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.109,
         "x1": 0.829,
@@ -659,7 +482,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/EAPHK745Z5DCLJDJOMH7FMNFU4.jpg?auth=a8d52ea3ade9b1751483abd2bf951674edd63bdddd5f06f7c2de95c9ab0baa25&smart=true&width=4167&height=2777",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.0,
         "x1": 1.0,
@@ -683,7 +506,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/REU64QRUZFHLFEUMR7W4JPW57U.jpeg?auth=4cf1a59801d1445d5186d0aada1f9ab2d7b8761830422ee35d88522cd85984e7&smart=true&width=1280&height=853",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.116,
         "x1": 0.946,
@@ -707,7 +530,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/hdc-129-1b6ee2d863770d4e-optimized.jpg",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -726,8 +549,32 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/HMYJB3IC6NEIPCA2TPSPZEO5TA.jpg?auth=bde486c6cf2f17cbdc4b5638aeb806ea98cf7675d4e0605c7e921aa87c458c8a&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
+    },
+    {
+      "id": "13c9c44ca4",
+      "seccion": "cordoba",
+      "rel": 21.7,
+      "relevancia": 21.7,
+      "fecha": "2026-12-18T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Llaryora colocó US$177 millones, convalidó tasas acordes a un mercado exigente y logró cubrir vencimientos hasta junio",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/llaryora-coloco-us177-millones-convalido-tasas-acordes-a-un-mercado-exigente-y-logro-cubrir-vencimientos-hasta-junio/",
+      "acceso": "abierto",
+      "resumen": "La Provincia licitó dos instrumentos en el mercado doméstico. Por el bono en pesos, pagó CER más 9,99% a 24 meses. Parte de ese título fue a rollear un bono con vencimiento en mayo próximo. Logró una adhesión del 72% de los tenedores de esa herramienta. En tanto, el otro bono, recaudó US$40 millones y […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2025/12/llaryora-acosta.webp",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.753,
+        "x1": 0.943,
+        "y0": 0.237,
+        "y1": 0.521
+      }
     },
     {
       "id": "3557b7db33",
@@ -745,7 +592,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/K47M2ZEMCRDJ7PF7CXJSMCXOPA.jpg?auth=f4300206808977305afacc14f83909e2eb4c7098748ece83b58dd232e0ffcd3c&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -764,7 +611,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/VQYNIZVK7ZG67HIR3QIHLZJ5HE.jpg?auth=90d73d86edd5c05f692408645dd61772bbb463e1fc2f6e57f13aa1edc5cbd647&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -783,7 +630,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/BHHMQUNBLZA3FITFASQZXECUQU.jpg?auth=a01264ce7b2c3fd1d39300d970321d60bf9bf5d6767d49392daa91ad3c7e4c06&smart=true&width=5376&height=3584",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.251,
         "x1": 0.503,
@@ -807,7 +654,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/3D3BYAWH3ZDOBGFY6G2FSF5ARM.jpg?auth=277d1ead5690c318dd28937aca1d1e1e160b3334b71c7392e56fca7c406de6b1&smart=true&width=2310&height=1542",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -826,7 +673,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/M2XLG6OFQFBEPA2QHPZFHIJ3BI.jpg?auth=a987aee20cd532df2c5b412822a51b229e4f9171a2a0aa8195fa7384e8a00224&smart=true&width=3687&height=2458",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.589,
         "x1": 0.85,
@@ -850,7 +697,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/I32R5CYSKZDMFH56PQ22W54DPM.JPG?auth=e2176ef649908c43cff475ae94069628fc03ea4f83cdbb2834db5b0433db6081&smart=true&width=2000&height=1333",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
@@ -869,7 +716,7 @@
       "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Santiago-Cafiero.avif",
       "imagen_credito": "Hoy Día Córdoba",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.331,
         "x1": 0.6,
@@ -893,7 +740,7 @@
       "imagen": "https://resizer.glanacion.com/resizer/v2/B3DICJ4CAZHVXHBAV6QBKPRU6M.jpg?auth=d824ffd32305c099f4944a8d2b256c951d81c051464c059dba876aa22c70083a&smart=true&width=1200&height=800",
       "imagen_credito": "La Nación",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": {
         "x0": 0.337,
         "x1": 0.561,
@@ -917,26 +764,194 @@
       "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/PJDLPPLGINHDXJDDAGUW7PEQ2U.jpg?auth=fa1fcb2ee7c6fa9c7c2ec0e8e69e2db7ac030fd5d0e17e0fb32c0a30bd254b40&smart=true&width=942&height=628",
       "imagen_credito": "Página/12",
       "otros": [],
-      "dia": 0,
+      "dia": 1,
       "rostros": null
     },
     {
-      "id": "62000173a6",
-      "seccion": "cordoba",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-17T16:38:59-03:00",
-      "hora": "16:38",
-      "titulo": "El Gobierno de Córdoba oficializó un adicional de $100.000 para jubilados que perciban hasta $2 millones",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/leyes-y-comentarios/el-gobierno-de-cordoba-oficializo-un-adicional-de-100-000-para-jubilados-que-perciban-hasta-2-millones/",
-      "acceso": "abierto",
-      "resumen": "La suma se liquida junto con los haberes correspondientes al mes de diciembre de 2026. El pago es por única vez y tiene carácter no remunerativo, por lo que no se computará para el cálculo del aguinaldo (Sueldo Anual Complementario) ni de otros adicionales Ministerio de Economía de la Provincia de Córdoba Resolución N° 226 […]",
+      "id": "779fb4de91",
+      "seccion": "argentina",
+      "rel": 21.4,
+      "relevancia": 21.4,
+      "fecha": "2026-12-18T04:06:49-03:00",
+      "hora": "04:06",
+      "titulo": "Tras la presión de la Casa Rosada, el oficialismo tratará la semana próxima el acuerdo con Estados Unidos en el Senado",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/tras-la-presion-de-la-casa-rosada-el-oficialismo-tratara-la-semana-proxima-el-acuerdo-con-estados-nid18122026/",
+      "acceso": "suscripcion",
+      "resumen": "Diego Santilli se reunió con Patricia Bullrich y le transmitió la demanda del Ejecutivo de no postergar el Acuerdo sobre Comercio e Inversiones Recíprocos (ARTI) entre ambos países",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2023/10/jubilados-1-1-jpg-jpg.webp",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/N6QKDA6XCVFJ5JHK53Q3TEHHNQ.JPG?auth=8305e177039b789de753c3e9e71116e2ebf8b5ca478c11791d7fa0cfd27156e2&smart=true&width=3000&height=2000",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
+      "rostros": {
+        "x0": 0.824,
+        "x1": 0.954,
+        "y0": 0.273,
+        "y1": 0.468
+      }
+    },
+    {
+      "id": "8c0cb49dbb",
+      "seccion": "economia",
+      "rel": 20.7,
+      "relevancia": 20.7,
+      "fecha": "2026-12-18T00:01:00-03:00",
+      "hora": "00:01",
+      "titulo": "El ventrílocuo que hace hablar a Caputo",
+      "fuente": "Página/12",
+      "url": "https://www.pagina12.com.ar/2026/12/17/el-ventrilocuo-que-hace-hablar-a-caputo/",
+      "acceso": "suscripcion",
+      "resumen": "Tres fuentes de Washington confirmaron a Página I12 que llegó desde Washington el reclamo para que el ministro no involucre a Trump en la repesca de bonos, tema que desespera al Gobierno porque el Riesgo País no cede y puede…",
+      "impacto": null,
+      "imagen": "https://grupooctubre-pagina12-prod.web.arc-cdn.net/resizer/v2/73MXXDYNFJE7NISLLFTG2AITXI.jpg?auth=993053dfa89a10c2bdab19326ca3ca3cda381b132344353d5d6d49572ed28653&smart=true&width=1200&height=800",
+      "imagen_credito": "Página/12",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.19,
+        "x1": 0.797,
+        "y0": 0.015,
+        "y1": 0.532
+      }
+    },
+    {
+      "id": "b30bed129c",
+      "seccion": "cordoba",
+      "rel": 20.4,
+      "relevancia": 20.4,
+      "fecha": "2026-12-17T22:34:39-03:00",
+      "hora": "22:34",
+      "titulo": "La UCR presiona a LLA de Milei: los intendentes pegarán sus elecciones si De Loredo lidera la oposición",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/la-ucr-presiona-a-lla-de-milei-los-intendentes-pegaran-sus-elecciones-si-de-loredo-lidera-la-oposicion-awUol0Q5biao",
+      "acceso": "abierto",
+      "resumen": "La UCR puso sobre la mesa su estructura territorial para disputar el liderazgo opositor: De Loredo debe encabezar la fórmula para la gobernación y los jefes comunales pegarán sus comicios a la elección provincial. La carta de negociación ante Gabriel Bornoroni y Karina Milei. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/cc2f9e47527d-whatsapp-image-2026-11-17-at-63422-pm.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.249,
+        "x1": 0.434,
+        "y0": 0.277,
+        "y1": 0.556
+      }
+    },
+    {
+      "id": "acf8bb2e9b",
+      "seccion": "argentina",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-17T21:17:55-03:00",
+      "hora": "21:17",
+      "titulo": "Kicillof logró tener aprobado el presupuesto y la ley impositiva para su último año de gobierno",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/kicillof-acepto-que-el-presupuesto-bonaerense-incluya-un-fondo-a-repartir-entre-los-135-municipios-nid17122026/",
+      "acceso": "suscripcion",
+      "resumen": "La Ley de Financiamiento se postergó y también el fondo municipal a repartir entre las 135 comunas bonaerenses",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/OVMJU4NZQFFUFDFTTSZY7X65WQ.jpg?auth=798d818cfb685e39dabc048ccfb8e9144615b1ded549da2b7f4acf95dca9bf28&smart=true&width=2683&height=1789",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.377,
+        "x1": 0.62,
+        "y0": 0.182,
+        "y1": 0.547
+      }
+    },
+    {
+      "id": "90a5fd5a4b",
+      "seccion": "argentina",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-17T21:16:54-03:00",
+      "hora": "21:16",
+      "titulo": "Quiénes son los jueces que le quitaron la tobillera a Cristina Kirchner, y habían sido cuestionados por la Corte Suprema",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/quienes-son-los-jueces-que-le-quitaron-la-tobillera-a-cristina-kirchner-y-habian-sido-cuestionados-nid17122026/",
+      "acceso": "suscripcion",
+      "resumen": "Diego Barroetaveña y Mariano Borinsky fueron observados por el máximo tribunal por resolver que la causa AFA quedara en el juzgado de Campana; el pedido de juicio político",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/5HYX2AIBQJCTPN3KYTDH2IK7QY.jpg?auth=0b00c7c38126ed3146705af70093b93699879b941a18fb287d15f3c119889779&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.099,
+        "x1": 0.981,
+        "y0": 0.148,
+        "y1": 0.865
+      }
+    },
+    {
+      "id": "09c380ecb2",
+      "seccion": "cordoba",
+      "rel": 20.2,
+      "relevancia": 20.2,
+      "fecha": "2026-12-17T21:11:55-03:00",
+      "hora": "21:11",
+      "titulo": "Carmen Álvarez Rivero criticó al gobierno cordobés en el debate por el Presupuesto 2027",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/carmen-alvarez-rivero-critico-al-gobierno-cordobes-en-el-debate-por-el-presupuesto-2027_a6b24797937f96dc193b402c4",
+      "acceso": "abierto",
+      "resumen": "La senadora de La Libertad Avanza defendió el rumbo del gobierno y señaló la importancia de mantener el equilibrio fiscal.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2479a537f96dc193b404c4/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.336,
+        "x1": 0.651,
+        "y0": 0.134,
+        "y1": 0.75
+      }
+    },
+    {
+      "id": "f0bb3d56f5",
+      "seccion": "cordoba",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-17T20:10:02-03:00",
+      "hora": "20:10",
+      "titulo": "Sin Paso nacionales, el PJ mantiene las primarias en Buenos Aires y Grabois anuncia su candidatura a gobernador",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/nacional/sin-paso-nacionales-el-pj-mantiene-las-primarias-en-buenos-aires-y-grabois-anuncia-su-candidatura-a-gobernador/",
+      "acceso": "abierto",
+      "resumen": "El líder de Patria Grande, que apoya a Axel Kicillof como candidato presidencial, definió que jugará en la interna bonaerense.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Grabois-Kicillof-1.avif",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.294,
+        "x1": 0.434,
+        "y0": 0.062,
+        "y1": 0.285
+      }
+    },
+    {
+      "id": "fc86ea56b7",
+      "seccion": "cordoba",
+      "rel": 20.0,
+      "relevancia": 20.0,
+      "fecha": "2026-12-17T19:59:34-03:00",
+      "hora": "19:59",
+      "titulo": "El Concejo Deliberante aprobó la reforma electoral que acorta los plazos de convocatoria",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/politica/cordoba/el-concejo-deliberante-aprobo-la-reforma-electoral-que-acorta-los-plazos-de-convocatoria/",
+      "acceso": "abierto",
+      "resumen": "La iniciativa impulsada por el Ejecutivo redujo de 90 a 60 días la anticipación mínima para el llamado a elecciones en 2027 e incorporó regulaciones sobre inteligencia artificial, desinformación y accesibilidad.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Muni-elecciones-Concejo-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
       "rostros": null
     }
   ],
