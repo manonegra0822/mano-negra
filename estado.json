@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-18T07:53:28-03:00",
+  "actualizado": "2026-12-18T12:53:29-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,44 +7,53 @@
       "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 97,
           "ejemplos": [
-            "J.A. Bayona regresará a Hollywood para dirigir la adaptación de uno de los manga",
-            "Mistral lanzó dos modelos de IA abiertos para competir con los chinos",
-            "Amazon, Walmart y eBay retiran juguetes infantiles con chatbots de IA por conten"
+            "Video: una grieta en un acantilado del sur de California obliga a un hotel de lu",
+            "El ‘padre’ Alberto Linero aclaró qué significa realmente “padre putativo” en la ",
+            "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del vie"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Transferencias de autos usados 100% remotas y digitales: cómo funcionará la nuev"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Garantías para el desarrollo: un aporte público al financiamiento productivo"
+            "Cómo funcionará el plan de almacenamiento de energía con baterías que busca evit"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 78,
-      "aceptadas": 13,
+      "leidas": 82,
+      "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 63,
+          "cantidad": 64,
           "ejemplos": [
-            "Es oficial: estos son los feriados por Navidad 2026, según la ley",
-            "El súper festejo de Carla Pereyra por sus 40 años en Madrid junto al Cholo Simeo",
-            "La angustia de Mariano Martínez por el cierre del tradicional colegio de Belgran"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Cómo votó cada senador el presupuesto 2027"
+            "Polémica por el anuncio de Burnham sobre la Cámara de los Lores: la inusual inte",
+            "Qué se sabe del robo de propofol en el Hospital Italiano y el acuerdo al que lle",
+            "Canibalismo, brujería y romances: las insólitas versiones que desató la llegada "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 7,
           "ejemplos": [
-            "Ghi presentó la nueva Policía Municipal y dijo que “la sociedad no quiere excusa"
+            "De Córdoba a Sídney: convirtió las empanadas en un negocio con identidad propia",
+            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
+            "De la IA al consumidor: cómo las empresas están reinventando la interacción con "
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerd",
+            "Con el dato de inflación, las bandas del dólar se ajustarán un 1,5% y el techo s"
           ]
         }
       }
@@ -55,19 +64,19 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 5,
           "ejemplos": [
-            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad",
-            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
-            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!"
+            "Un arqueólogo es un hombre que busca",
+            "La epopeya permanente del pueblo palestino",
+            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad"
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 5,
           "ejemplos": [
+            "La memoria afectiva de los diciembres argentinos",
             "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
-            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas",
-            "¿De quién es el título? Lo que dejó la colación de FAMAF"
+            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas"
           ]
         }
       }
@@ -75,14 +84,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 1,
           "ejemplos": [
-            "El saqueo libertario va a tener que esperar",
-            "Vacaciones en Miami de rodillas ante Trump",
-            "El Niño podría elevar el riesgo de dengue en Argentina"
+            "Desactivaron un paquete con explosivos en el edificio central de YPF"
           ]
         }
       }
@@ -90,26 +97,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 19,
           "ejemplos": [
-            "Causas pesadas / No sólo se acortan los plazos / Un camarista cada vez más solo",
-            "Mercado declaró y apuntó contra el actual subjefe de Policía de Córdoba",
-            "Belgrano va por otra estrella ante River en el Kempes: hora, TV y probables form"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Senado debatirá el martes el acuerdo comercial con Estados Unidos, clave para"
+            "El deportes cordobés: la última visita guiada en el San Jerónimo para este 2026",
+            "La actividad metalúrgica cayó 1,9% en noviembre y acumula una baja de 4,7% en 20",
+            "Nueva generación de celulares plegables y relojes inteligentes llegó al mercado "
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Ratificaron el procesamiento del juez Abel Sánchez Torres"
+            "Talleres presentó su campaña de socios 2027 con una cuota integral y cambios en "
           ]
         }
       }
@@ -120,11 +121,11 @@
       "aceptadas": 24,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 44,
+          "cantidad": 43,
           "ejemplos": [
+            "Corporación América Airports compró el 100% del aeropuerto de Brasilia y sumó ot",
             "Plataforma para regular la dispensa digital en Jujuy",
-            "Llegó la conducción autónoma asistida de Tesla a la región",
-            "La pasión como método"
+            "Llegó la conducción autónoma asistida de Tesla a la región"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -134,11 +135,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 11,
+          "cantidad": 12,
           "ejemplos": [
-            "Horas claves para UTA y para Passerini: presión paritaria y elecciones de alta t",
-            "Córdoba redefine la formación docente 2027 para diversificar el perfil profesion",
-            "Ética, moral y solidaridad son valores y virtudes que dignifican al gobernante"
+            "Cae el riesgo país luego de los anuncios de respaldo financiero a la Argentina p",
+            "Marriott Buenos Aires Ezeiza Airport ofrece estacionamiento para todo el viaje a",
+            "La cena navideña aumentó un 25% interanual y se lleva hasta un 15% del ingreso d"
           ]
         }
       }
@@ -146,20 +147,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 16,
           "ejemplos": [
-            "Córdoba: un hombre de 71 años sufrió graves heridas tras la explosión de un quem",
-            "Viernes inestable y húmedo en Córdoba: dónde se esperan lluvias y ráfagas",
-            "La Banda Sinfónica de la Provincia presenta un nuevo concierto en el Teatro del "
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La ley de los archivos Epstein entra en vigor: Senado de EE.UU. rechaza el veto "
+            "Hallaron el cuerpo del adolescente de 16 años que fue arrastrado por la corrient",
+            "Conmoción en Córdoba: un alumno ingresó armado a un colegio y se quitó la vida",
+            "Más cordobeses buscan aprender un oficio: la UNC tuvo 1.626 egresados en 2026"
           ]
         }
       }
@@ -170,7 +165,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -184,16 +179,16 @@
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
-            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom",
-            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
+            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi",
+            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 19,
           "ejemplos": [
-            "Ratifican el procesamiento del camarista Abel Sánchez Torres por abuso de autori",
-            "Alejandro Mercado se declaró inocente y arremetió contra el actual jefe y subjef",
-            "Federico Braun apuesta por Córdoba: La Anónima abrió su noveno supermercado en l"
+            "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó",
+            "River-Belgrano en el Kempes: Córdoba no quiere repetir lo que pasó en La Plata",
+            "Tragedia en Córdoba: hallaron muerto al adolescente de 16 años que cayó al río S"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -203,11 +198,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 11,
+          "cantidad": 15,
           "ejemplos": [
-            "El dólar en Córdoba: cuánto cotiza este miércoles 16 de diciembre",
-            "Por la suba en los servicios, la inflación de noviembre en Córdoba fue del 1,5%",
-            "La Corte Suprema falló sobre Ganancias en jubilaciones y dijo por qué aumentar l"
+            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
+            "Con críticas a la Nación por la falta de insumos y medicamentos, el Ente Metropo",
+            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
           ]
         }
       }
