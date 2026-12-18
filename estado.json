@@ -1,59 +1,62 @@
 {
-  "actualizado": "2026-12-18T12:53:29-03:00",
+  "actualizado": "2026-12-18T19:53:25-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 96,
           "ejemplos": [
-            "Video: una grieta en un acantilado del sur de California obliga a un hotel de lu",
-            "El ‘padre’ Alberto Linero aclaró qué significa realmente “padre putativo” en la ",
-            "Temblor hoy en Perú EN VIVO: últimos sismos, epicentro y reporte del IGP del vie"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Transferencias de autos usados 100% remotas y digitales: cómo funcionará la nuev"
+            "Martín Vizcarra seguirá condenado a 14 años de prisión: Poder Judicial ratifica ",
+            "Párense de Manos IV en vivo: la inesperada advertencia de Balanza a Bauletti a m",
+            "Hombres armados bloquearon la vía Panamericana y quemaron un camión tipo niñera "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Cómo funcionará el plan de almacenamiento de energía con baterías que busca evit"
+            "El lunes habrá paro escalonado en las líneas de subterráneo y Premetro",
+            "Nuevas boyas, identificación automática y conectividad satelital: el plan tecnol"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 82,
-      "aceptadas": 9,
+      "leidas": 81,
+      "aceptadas": 17,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 64,
+          "cantidad": 45,
           "ejemplos": [
-            "Polémica por el anuncio de Burnham sobre la Cámara de los Lores: la inusual inte",
-            "Qué se sabe del robo de propofol en el Hospital Italiano y el acuerdo al que lle",
-            "Canibalismo, brujería y romances: las insólitas versiones que desató la llegada "
+            "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud",
+            "Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el S",
+            "Qué se sabe del robo de propofol en el Hospital Italiano y el acuerdo al que lle"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Contrapunto entre la embajada británica y el Gobierno: de la queja por la ruptur",
+            "Carne a EE.UU.: el Gobierno no prevé novedades por la millonaria cuota ampliada,"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 10,
           "ejemplos": [
-            "De Córdoba a Sídney: convirtió las empanadas en un negocio con identidad propia",
-            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
-            "De la IA al consumidor: cómo las empresas están reinventando la interacción con "
+            "Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de re",
+            "“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se pod",
+            "La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su m"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 7,
           "ejemplos": [
-            "Bullrich volvió a advertir sobre la economía y planteó la necesidad de un acuerd",
-            "Con el dato de inflación, las bandas del dólar se ajustarán un 1,5% y el techo s"
+            "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
+            "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
+            "Fecha límite: hasta qué día me pueden pagar el aguinaldo en diciembre 2026"
           ]
         }
       }
@@ -89,7 +92,7 @@
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Desactivaron un paquete con explosivos en el edificio central de YPF"
+            "Intelectuales, periodistas, artistas y universitarios participarán de un acto pa"
           ]
         }
       }
@@ -97,20 +100,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 0,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 16,
           "ejemplos": [
-            "El deportes cordobés: la última visita guiada en el San Jerónimo para este 2026",
-            "La actividad metalúrgica cayó 1,9% en noviembre y acumula una baja de 4,7% en 20",
-            "Nueva generación de celulares plegables y relojes inteligentes llegó al mercado "
+            "La Provincia pone en marcha una obra vial del Camino a 60 Cuadras",
+            "Córdoba registró más de 25.300 cheques rechazados en noviembre",
+            "El Chaqueño Palavecino y Q’ Lokura: propuestas para disfrutar antes de Navidad"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Talleres presentó su campaña de socios 2027 con una cuota integral y cambios en "
+            "Kast reforma su gabinete en medio de estancamiento económico en Chile"
           ]
         }
       }
@@ -118,28 +121,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 24,
+      "aceptadas": 23,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 43,
+          "cantidad": 44,
           "ejemplos": [
-            "Corporación América Airports compró el 100% del aeropuerto de Brasilia y sumó ot",
-            "Plataforma para regular la dispensa digital en Jujuy",
-            "Llegó la conducción autónoma asistida de Tesla a la región"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Entró en vigencia la “Ley Joaquín”: exigen medidas de seguridad obligatorias par"
+            "Córdoba: las escrituras cayeron 11,1% durante noviembre",
+            "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid",
+            "El Renar ordenó destruir materiales controlados por trituración y fundición"
           ]
         },
         "muy vieja": {
-          "cantidad": 12,
+          "cantidad": 13,
           "ejemplos": [
-            "Cae el riesgo país luego de los anuncios de respaldo financiero a la Argentina p",
-            "Marriott Buenos Aires Ezeiza Airport ofrece estacionamiento para todo el viaje a",
-            "La cena navideña aumentó un 25% interanual y se lleva hasta un 15% del ingreso d"
+            "Se suspenden las PASO de 2027: Diputados aprobó la reforma electoral",
+            "El trabajo y la situación económica son las principales preocupaciones de los co",
+            "Entró en vigencia la “Ley Joaquín”: exigen medidas de seguridad obligatorias par"
           ]
         }
       }
@@ -153,8 +150,8 @@
           "cantidad": 16,
           "ejemplos": [
             "Hallaron el cuerpo del adolescente de 16 años que fue arrastrado por la corrient",
-            "Conmoción en Córdoba: un alumno ingresó armado a un colegio y se quitó la vida",
-            "Más cordobeses buscan aprender un oficio: la UNC tuvo 1.626 egresados en 2026"
+            "El cierre de Anna’s Archive y la batalla por el libre acceso al conocimiento",
+            "Ignacio Codino y el la monumental tarea de montar a Borges"
           ]
         }
       }
@@ -165,7 +162,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -174,7 +171,7 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 12,
       "descartadas": {
         "otro país": {
           "cantidad": 2,
@@ -184,25 +181,19 @@
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 18,
           "ejemplos": [
             "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó",
             "River-Belgrano en el Kempes: Córdoba no quiere repetir lo que pasó en La Plata",
             "Tragedia en Córdoba: hallaron muerto al adolescente de 16 años que cayó al río S"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 15,
+          "cantidad": 18,
           "ejemplos": [
-            "Conci Carpinella llega a Villa Carlos Paz para acercar la salud a los pacientes ",
-            "Con críticas a la Nación por la falta de insumos y medicamentos, el Ente Metropo",
-            "Villa Allende planea su propia cañada: cómo es el proyecto de US$ 50 millones pa"
+            "El PJ blanqueó la reforma electoral y la sesión estalló por la furia de los jubi",
+            "La mitad de los diputados cordobeses no presentó ningún proyecto de ley propio e",
+            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
           ]
         }
       }
