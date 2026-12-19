@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-19T07:53:24-03:00",
+  "actualizado": "2026-12-19T12:41:29-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,11 +7,11 @@
       "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 98,
           "ejemplos": [
-            "Un juez federal de Miami le reconoció inmunidad soberana a Delcy Rodríguez",
-            "Alemania recuerda a víctimas en 10º aniversario de atentado islamista contra un ",
-            "Al menos siete muertos en bombardeos atribuidos a Arabia Saudí en la capital del"
+            "Alimentos y bebidas para combatir el dengue y evitar cuágulos sanguinios, según ",
+            "Ismael Fernández, asesor financiero: “Todo el mundo cree que pagar más entrada a",
+            "EN VIVO | Clima CDMX y resto de México hoy sábado 19 de diciembre: se prevén llu"
           ]
         },
         "sin ancla argentina": {
@@ -19,35 +19,42 @@
           "ejemplos": [
             "El Gobierno designó una nueva funcionaria en la Secretaría de Trabajo que será c"
           ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular "
+          ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 81,
-      "aceptadas": 4,
+      "leidas": 70,
+      "aceptadas": 3,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 8,
-          "ejemplos": [
-            "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural",
-            "En busca del tiempo perdido",
-            "La soja y el otro lado de la moneda"
-          ]
-        },
         "sección no permitida": {
-          "cantidad": 66,
+          "cantidad": 52,
           "ejemplos": [
-            "24 horas en El Calafate: la experiencia inolvidable de ver y escuchar crujir el ",
-            "¿Se terminan las luces de colores en el balcón para Navidad? La nueva tendencia ",
-            "Martin Sellner, autor de la teoría de la remigración: “El experimento de una Eur"
+            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc",
+            "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y",
+            "Apareció con vida a Delicia Mamani, la joven cordobesa que desapareció hace un a"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
-            "Picante, ácido y más chocolate: las nuevas tendencias que cambian el consumo de ",
-            "El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió "
+            "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuale",
+            "Cuáles son los 100 vuelos afectados por la medida de fuerza de ATE, que fue conv",
+            "Picante, ácido y más chocolate: las nuevas tendencias que cambian el consumo de "
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 11,
+          "ejemplos": [
+            "Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argent",
+            "Al ver que la Corte no le dará otra reelección, Insfrán prepara un plan B: su hi",
+            "El saldo comercial en lo que va del año se acerca a los US$30.000 millones"
           ]
         },
         "otro país": {
@@ -64,7 +71,7 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 3,
           "ejemplos": [
             "Un arqueólogo es un hombre que busca",
             "La epopeya permanente del pueblo palestino",
@@ -72,23 +79,24 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 7,
           "ejemplos": [
-            "La memoria afectiva de los diciembres argentinos",
-            "Fangio, Córdoba y tres Torinos: la misión imposible argentina",
-            "Territorio tomado: el jabalí avanza y Córdoba queda sin respuestas"
+            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
+            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!",
+            "La memoria afectiva de los diciembres argentinos"
           ]
         }
       }
     },
     {
       "medio": "Página/12",
-      "leidas": 4,
+      "leidas": 6,
       "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
+            "Apareció con vida en Bolivia Delicia Mamani, la joven desaparecida hace casi 13 ",
             "El drama de la desocupación",
             "Los morosos incobrables, bajo la alfombra"
           ]
@@ -98,14 +106,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Tras más de un año de búsqueda, encontraron con vida a Delicia Mamani",
-            "La desocupación subió al 8,3% y en Córdoba alcanzó el 10,9%",
-            "Córdoba registró más de 25.300 cheques rechazados en noviembre"
+            "Veinticinco años de aquel 19 de diciembre: lo que el 2001 rompió",
+            "Córdoba tendrá una jornada calurosa con máximas de 30°C y probabilidad de tormen",
+            "Epec programó cortes de luz en Córdoba para este sábado: zonas y horarios"
           ]
         },
         "otro país": {
@@ -119,10 +127,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 15,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 20,
           "ejemplos": [
             "Córdoba: las escrituras cayeron 11,1% durante noviembre",
             "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid",
@@ -130,11 +138,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 44,
+          "cantidad": 47,
           "ejemplos": [
-            "Milei y Caputo celebran aval de Bessent pero la realidad muestra otra cara: caen",
-            "La arquitectura jurídica de 2026",
-            "Una visita histórica con un fuerte mensaje a la clase política"
+            "Diputados aprobó la ley Malvinas, que penaliza la explotación ilegal de recursos",
+            "El Senado debate el Presupuesto 2027 luego del acuerdo entre el Gobierno y las u",
+            "Ordenaron allanar la vivienda de Carlos Rodrigo Kirchner por presuntas irregular"
           ]
         }
       }
@@ -142,14 +150,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 17,
           "ejemplos": [
-            "Tini Stoessel y Rodrigo De Paul se casan este sábado en una celebración en Exalt",
-            "“Navidad en puntas de pie”: cuentos, danza y música para compartir en familia",
-            "Belgrano vs River: Zelarayán sueña con repetir la gloria en el Kempes"
+            "Belgrano va por otra tarde histórica: Canal 10 palpita la final ante River desde",
+            "Interior de Córdoba: detuvieron a una mujer acusada de administrar dinero de una",
+            "Alta Gracia: hallan muerto a un hombre de 41 años y no descartan un ataque"
           ]
         }
       }
@@ -160,7 +168,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -172,11 +180,11 @@
       "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 20,
           "ejemplos": [
-            "Jeremías Lázaro y su potencial sin techo",
-            "Trofeo de Campeones: la madre de todas las finales",
-            "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó"
+            "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
+            "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
+            "Frente a jefes policiales investigados el poder político se mantiene en silencio"
           ]
         },
         "otro país": {
@@ -187,11 +195,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 19,
+          "cantidad": 18,
           "ejemplos": [
-            "El dólar en Córdoba: cuánto cotiza este jueves 17 de diciembre",
-            "Pasó Villarruel por Córdoba: agenda federal, sintonía con Prunotto y guiños al c",
-            "Un cambio en el mapa político cordobés: diez comunas se convierten en municipios"
+            "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y muri",
+            "“No celebro el oportunismo político”: Zárate cuestionó la reforma electoral en C",
+            "Escuelitas de verano: las colonias para chicos pueden costar hasta $2 millones"
           ]
         }
       }
