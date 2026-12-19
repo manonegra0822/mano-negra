@@ -1,17 +1,24 @@
 {
-  "actualizado": "2026-12-19T12:41:29-03:00",
+  "actualizado": "2026-12-19T12:53:09-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 96,
           "ejemplos": [
-            "Alimentos y bebidas para combatir el dengue y evitar cuágulos sanguinios, según ",
-            "Ismael Fernández, asesor financiero: “Todo el mundo cree que pagar más entrada a",
-            "EN VIVO | Clima CDMX y resto de México hoy sábado 19 de diciembre: se prevén llu"
+            "Ucrania atacó por novena vez en el año una de las mayores refinerías en el sur d",
+            "Artículo 19 apelará sentencia de 5 años contra Hugo Karam, exdirector de la Poli",
+            "Zar antidrogas de EEUU advierte a cárteles tras captura del Chapo Isidro: “Sin p"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Rogelio Frigerio logró la suspensión de las PASO en Entre Ríos y consolidó los c",
+            "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular "
           ]
         },
         "sin ancla argentina": {
@@ -19,34 +26,28 @@
           "ejemplos": [
             "El Gobierno designó una nueva funcionaria en la Secretaría de Trabajo que será c"
           ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular "
-          ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 70,
+      "leidas": 72,
       "aceptadas": 3,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 52,
+        "sin ancla argentina": {
+          "cantidad": 4,
           "ejemplos": [
-            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc",
-            "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y",
-            "Apareció con vida a Delicia Mamani, la joven cordobesa que desapareció hace un a"
+            "Elevan a juicio a los detenidos por intentar violentar el auto del presidente de",
+            "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuale",
+            "Cuáles son los 100 vuelos afectados por la medida de fuerza de ATE, que fue conv"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 3,
+        "sección no permitida": {
+          "cantidad": 53,
           "ejemplos": [
-            "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuale",
-            "Cuáles son los 100 vuelos afectados por la medida de fuerza de ATE, que fue conv",
-            "Picante, ácido y más chocolate: las nuevas tendencias que cambian el consumo de "
+            "José María Muscari celebró tres años de su familia con su hijo Lucio: “Todo es a",
+            "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y",
+            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc"
           ]
         },
         "titular sin tema de política/economía": {
@@ -111,9 +112,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
+            "Sampaoli denunciará a L’Équipe por acusarlo de fumar marihuana",
             "Veinticinco años de aquel 19 de diciembre: lo que el 2001 rompió",
-            "Córdoba tendrá una jornada calurosa con máximas de 30°C y probabilidad de tormen",
-            "Epec programó cortes de luz en Córdoba para este sábado: zonas y horarios"
+            "Córdoba tendrá una jornada calurosa con máximas de 30°C y probabilidad de tormen"
           ]
         },
         "otro país": {
@@ -168,7 +169,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -180,7 +181,7 @@
       "aceptadas": 10,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 20,
+          "cantidad": 19,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
@@ -195,11 +196,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 19,
           "ejemplos": [
+            "Riquelme volvió a cruzar a Talleres por Pavón: “Lo lógico es que devuelvan la pl",
             "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y muri",
-            "“No celebro el oportunismo político”: Zárate cuestionó la reforma electoral en C",
-            "Escuelitas de verano: las colonias para chicos pueden costar hasta $2 millones"
+            "“No celebro el oportunismo político”: Zárate cuestionó la reforma electoral en C"
           ]
         }
       }

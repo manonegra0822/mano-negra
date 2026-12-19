@@ -1,11 +1,11 @@
 {
-  "actualizado": "2026-12-19T12:41:29-03:00",
+  "actualizado": "2026-12-19T12:53:09-03:00",
   "notas": [
     {
       "id": "83fff9132c",
       "seccion": "cordoba",
-      "rel": 31.6,
-      "relevancia": 31.6,
+      "rel": 31.5,
+      "relevancia": 31.5,
       "fecha": "2026-12-18T16:23:56-03:00",
       "hora": "16:23",
       "titulo": "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Cristina Kirchner",
@@ -34,8 +34,8 @@
     {
       "id": "4533a8335e",
       "seccion": "economia",
-      "rel": 29.6,
-      "relevancia": 29.6,
+      "rel": 29.5,
+      "relevancia": 29.5,
       "fecha": "2026-12-19T10:09:59-03:00",
       "hora": "10:09",
       "titulo": "El juez Ariel Lijo ordenó que la causa contra Manuel Adorni pase al fuero Penal Económico",
@@ -196,30 +196,6 @@
       }
     },
     {
-      "id": "9397035b4e",
-      "seccion": "cordoba",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-19T10:42:59-03:00",
-      "hora": "10:42",
-      "titulo": "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra funcionarios del Gobierno",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/milei-apunto-contra-la-prensa-tras-el-hallazgo-de-los-paquetes-explosivos-contra-funcionarios-del-gobierno/",
-      "acceso": "abierto",
-      "resumen": "El Presidente expresó su solidaridad con Horacio Marín y el director de Parques Nacionales. Además, cuestionó a la familia Saguier y a los medios de comunicación que critican sus formas de ejercer el poder El presidente Javier Milei se pronunció sobre el hallazgo de los paquetes explosivos dirigidos al titular de YPF, Horacio Marín, y […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/images-4.jpeg",
-      "imagen_credito": "Comercio y Justicia",
-      "otros": [],
-      "dia": 0,
-      "rostros": {
-        "x0": 0.399,
-        "x1": 0.595,
-        "y0": 0.209,
-        "y1": 0.483
-      }
-    },
-    {
       "id": "43535c8ad7",
       "seccion": "argentina",
       "rel": 21.7,
@@ -241,6 +217,30 @@
         "x1": 0.866,
         "y0": 0.466,
         "y1": 0.916
+      }
+    },
+    {
+      "id": "9397035b4e",
+      "seccion": "cordoba",
+      "rel": 21.6,
+      "relevancia": 21.6,
+      "fecha": "2026-12-19T10:42:59-03:00",
+      "hora": "10:42",
+      "titulo": "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra funcionarios del Gobierno",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/milei-apunto-contra-la-prensa-tras-el-hallazgo-de-los-paquetes-explosivos-contra-funcionarios-del-gobierno/",
+      "acceso": "abierto",
+      "resumen": "El Presidente expresó su solidaridad con Horacio Marín y el director de Parques Nacionales. Además, cuestionó a la familia Saguier y a los medios de comunicación que critican sus formas de ejercer el poder El presidente Javier Milei se pronunció sobre el hallazgo de los paquetes explosivos dirigidos al titular de YPF, Horacio Marín, y […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/images-4.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.399,
+        "x1": 0.595,
+        "y0": 0.209,
+        "y1": 0.483
       }
     },
     {
@@ -522,10 +522,29 @@
       }
     },
     {
-      "id": "2de802cfde",
-      "seccion": "cordoba",
+      "id": "1999ca8ef6",
+      "seccion": "economia",
       "rel": 19.2,
       "relevancia": 19.2,
+      "fecha": "2026-12-18T14:50:46-03:00",
+      "hora": "14:50",
+      "titulo": "El riesgo país cayó por debajo de los 800 puntos por primera vez desde octubre",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/economia/el-riesgo-pais-cayo-por-debajo-de-los-800-puntos-por-primera-vez-desde-octubre/",
+      "acceso": "abierto",
+      "resumen": "El indicador de JP Morgan retrocedió 3,4% y cerró en 788 unidades. Los bonos y las acciones argentinas también registraron subas, mientras el dólar avanzó a $1.650.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-riesgo-pais-cayo-por-debajo-de-los-800-puntos-por-primera-vez-desde-octubre-optimized.png",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "2de802cfde",
+      "seccion": "cordoba",
+      "rel": 19.1,
+      "relevancia": 19.1,
       "fecha": "2026-12-18T19:45:53-03:00",
       "hora": "19:45",
       "titulo": "Interna UCR: Mestre se anota para la candidatura a gobernador y aguarda el fallo del juez electoral",
@@ -544,25 +563,6 @@
         "y0": 0.567,
         "y1": 0.762
       }
-    },
-    {
-      "id": "1999ca8ef6",
-      "seccion": "economia",
-      "rel": 19.2,
-      "relevancia": 19.2,
-      "fecha": "2026-12-18T14:50:46-03:00",
-      "hora": "14:50",
-      "titulo": "El riesgo país cayó por debajo de los 800 puntos por primera vez desde octubre",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/economia/el-riesgo-pais-cayo-por-debajo-de-los-800-puntos-por-primera-vez-desde-octubre/",
-      "acceso": "abierto",
-      "resumen": "El indicador de JP Morgan retrocedió 3,4% y cerró en 788 unidades. Los bonos y las acciones argentinas también registraron subas, mientras el dólar avanzó a $1.650.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/El-riesgo-pais-cayo-por-debajo-de-los-800-puntos-por-primera-vez-desde-octubre-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
     },
     {
       "id": "edc67f065d",
@@ -613,10 +613,29 @@
       }
     },
     {
+      "id": "b66649397f",
+      "seccion": "argentina",
+      "rel": 18.0,
+      "relevancia": 18.0,
+      "fecha": "2026-12-19T12:39:32-03:00",
+      "hora": "12:39",
+      "titulo": "Intelectuales, periodistas y dirigentes de distintos sectores respaldaron a Agustín Salvia y repudiaron los ataques de Javier Milei",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/19/intelectuales-periodistas-y-dirigentes-de-distintos-sectores-respaldaron-a-agustin-salvia-y-repudiaron-los-ataques-de-javier-milei/",
+      "acceso": "abierto",
+      "resumen": "En un acto realizado en el Teatro Picadero, referentes de distintos ámbitos cuestionaron las descalificaciones del Presidente. La convocatoria reunió más de 1900 adhesiones de representantes de diferentes espacios políticos e ideológicos. La emotiva participación de Esteban Bullrich",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/K7YP7GFTZZBIVOFWRJJGGLKM54.jpg?auth=99d48cff2ffa7135a251001467507f36c48641deec8124894b77022e2df596d4&smart=true&width=1920&height=1280",
+      "imagen_credito": "Infobae",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "1631fa2199",
       "seccion": "economia",
-      "rel": 18.1,
-      "relevancia": 18.1,
+      "rel": 18.0,
+      "relevancia": 18.0,
       "fecha": "2026-12-18T13:05:52-03:00",
       "hora": "13:05",
       "titulo": "Expectativa en las universidades por una recomposición salarial de hasta el 34% desde enero",
@@ -682,8 +701,8 @@
     {
       "id": "85b00722c6",
       "seccion": "economia",
-      "rel": 12.0,
-      "relevancia": 12.0,
+      "rel": 11.9,
+      "relevancia": 11.9,
       "fecha": "2026-12-19T12:32:10-03:00",
       "hora": "12:32",
       "titulo": "Canasta básica alimentaria: cuánto cuesta comprar los alimentos en diciembre",
@@ -842,8 +861,8 @@
     {
       "id": "68e0a91e00",
       "seccion": "cordoba",
-      "rel": 33.5,
-      "relevancia": -466.5,
+      "rel": 33.4,
+      "relevancia": -466.6,
       "fecha": "2026-12-18T07:28:26-03:00",
       "hora": "07:28",
       "titulo": "El dólar en Córdoba: cuánto cotiza este viernes 18 de diciembre",
@@ -907,30 +926,6 @@
       ],
       "dia": 1,
       "rostros": null
-    },
-    {
-      "id": "76f0f58c82",
-      "seccion": "argentina",
-      "rel": 22.0,
-      "relevancia": -478.0,
-      "fecha": "2026-12-18T07:35:56-03:00",
-      "hora": "07:35",
-      "titulo": "El plan de los Milei para 2027: de \"pintar el país\" a ponerle “apenas un poco de violeta” a las provincias",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/18/el-plan-de-los-milei-para-2027-de-pintar-el-pais-a-ponerle-apenas-un-poco-de-violeta-a-las-provincias/",
-      "acceso": "abierto",
-      "resumen": "En función de cómo prosperen las negociaciones a lo largo y a lo ancho de Argentina, Karina Milei podría bajar candidatos propios en entre siete y doce provincias. Por otro lado, el interrogante sobre qué sucederá en la provincia de Buenos Aires y cómo jugará el peronismo",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/W5IS3S5FVVAXNIR74YBWF65JZE.JPG?auth=b7d2b6f2f8d27c69c00d265e773085578cbb3a6bd3584bc5b7608ae6da6a8b23&smart=true&width=2756&height=1866",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.199,
-        "x1": 0.769,
-        "y0": 0.247,
-        "y1": 0.504
-      }
     }
   ],
   "opinion": []
