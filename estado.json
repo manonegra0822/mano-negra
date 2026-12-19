@@ -1,67 +1,58 @@
 {
-  "actualizado": "2026-12-19T12:53:09-03:00",
+  "actualizado": "2026-12-19T19:53:27-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 97,
           "ejemplos": [
-            "Ucrania atacó por novena vez en el año una de las mayores refinerías en el sur d",
-            "Artículo 19 apelará sentencia de 5 años contra Hugo Karam, exdirector de la Poli",
-            "Zar antidrogas de EEUU advierte a cárteles tras captura del Chapo Isidro: “Sin p"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Rogelio Frigerio logró la suspensión de las PASO en Entre Ríos y consolidó los c",
-            "Nucleoeléctrica Argentina abre una licitación para construir un reactor modular "
+            "Paolo Guerrero dimensiona sus éxitos con Alianza Lima y Corinthians: “Uno es un ",
+            "Histórico: Deportivo Madryn venció 3-2 a Colón y jugará por primera vez en la Li",
+            "River Plate iguala 0-0 con Belgrano en la final del Trofeo de Campeones en Córdo"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno designó una nueva funcionaria en la Secretaría de Trabajo que será c"
+            "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 72,
-      "aceptadas": 3,
+      "leidas": 87,
+      "aceptadas": 1,
       "descartadas": {
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Elevan a juicio a los detenidos por intentar violentar el auto del presidente de",
-            "Navidad 2026: todas las promociones y descuentos de bancos y billeteras virtuale",
-            "Cuáles son los 100 vuelos afectados por la medida de fuerza de ATE, que fue conv"
-          ]
-        },
         "sección no permitida": {
-          "cantidad": 53,
+          "cantidad": 81,
           "ejemplos": [
-            "José María Muscari celebró tres años de su familia con su hijo Lucio: “Todo es a",
-            "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y",
-            "Gustavo Saposnik, neurólogo:“Para que una persona modifique una conducta, no alc"
+            "River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del ",
+            "Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascen",
+            "El impactante look de Stefi Roitman para el casamiento de Tini Stoessel y Rodrig"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 2,
           "ejemplos": [
-            "Dan el primer paso para la construcción de un nuevo reactor nuclear en la Argent",
-            "Al ver que la Corte no le dará otra reelección, Insfrán prepara un plan B: su hi",
-            "El saldo comercial en lo que va del año se acerca a los US$30.000 millones"
+            "Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landrisc",
+            "Por qué subió la desocupación en el tercer trimestre de 2026"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Las claves para entender cómo se miden las variables económicas",
+            "Inversiones y altos rendimientos: cuál es el error más común al buscar mayor ren"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Mercado pesado para el maíz de la campaña 2026/27"
+            "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de es"
           ]
         }
       }
@@ -92,14 +83,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 5,
           "ejemplos": [
-            "Apareció con vida en Bolivia Delicia Mamani, la joven desaparecida hace casi 13 ",
-            "El drama de la desocupación",
-            "Los morosos incobrables, bajo la alfombra"
+            "Sin saludo navideño ni tregua",
+            "Murió Luis Landriscina, un símbolo de la cultura popular",
+            "Luis Landriscina, el cuento antes que el chiste"
           ]
         }
       }
@@ -107,20 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "Sampaoli denunciará a L’Équipe por acusarlo de fumar marihuana",
-            "Veinticinco años de aquel 19 de diciembre: lo que el 2001 rompió",
-            "Córdoba tendrá una jornada calurosa con máximas de 30°C y probabilidad de tormen"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Kast reforma su gabinete en medio de estancamiento económico en Chile"
+            "Belgrano va por otra estrella ante River en el Kempes",
+            "Revisarán los sobreseimientos de 13 familiares y allegados de Pablo Toviggino po",
+            "Secuestraron alcohol, pirotecnia y cuchillos en 60 colectivos de hinchas de Rive"
           ]
         }
       }
@@ -128,10 +113,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 13,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 20,
+          "cantidad": 16,
           "ejemplos": [
             "Córdoba: las escrituras cayeron 11,1% durante noviembre",
             "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid",
@@ -139,11 +124,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 47,
+          "cantidad": 56,
           "ejemplos": [
-            "Diputados aprobó la ley Malvinas, que penaliza la explotación ilegal de recursos",
-            "El Senado debate el Presupuesto 2027 luego del acuerdo entre el Gobierno y las u",
-            "Ordenaron allanar la vivienda de Carlos Rodrigo Kirchner por presuntas irregular"
+            "El TSJ ratificó a Domingo Sesin como presidente para 2027",
+            "Rentas prorrogó de forma excepcional el vencimiento del canon de la Terminal de ",
+            "El Gobierno de Córdoba oficializó un adicional de $100.000 para jubilados que pe"
           ]
         }
       }
@@ -156,9 +141,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "Belgrano va por otra tarde histórica: Canal 10 palpita la final ante River desde",
-            "Interior de Córdoba: detuvieron a una mujer acusada de administrar dinero de una",
-            "Alta Gracia: hallan muerto a un hombre de 41 años y no descartan un ataque"
+            "EN VIVO: Belgrano y River empatan por la final del Trofeo de Campeones",
+            "Polémica en la previa: el gesto de Lucas Beltrán a los hinchas de Belgrano",
+            "Banderas, gorros y pasión celeste: Belgrano copó de ilusión el Kempes"
           ]
         }
       }
@@ -178,10 +163,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 10,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 16,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
@@ -191,16 +176,16 @@
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
-            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi",
-            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom"
+            "La bendición de Karina acelera tiempos y tensiona la interna en la oposición",
+            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi"
           ]
         },
         "muy vieja": {
-          "cantidad": 19,
+          "cantidad": 23,
           "ejemplos": [
-            "Riquelme volvió a cruzar a Talleres por Pavón: “Lo lógico es que devuelvan la pl",
-            "Tragedia en Brasil: un colectivo con 53 argentinos chocó contra un camión y muri",
-            "“No celebro el oportunismo político”: Zárate cuestionó la reforma electoral en C"
+            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom",
+            "Ratifican el procesamiento del camarista Abel Sánchez Torres por abuso de autori",
+            "Alejandro Mercado se declaró inocente y arremetió contra el actual jefe y subjef"
           ]
         }
       }
