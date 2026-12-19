@@ -1,24 +1,23 @@
 {
-  "actualizado": "2026-12-18T19:53:25-03:00",
+  "actualizado": "2026-12-19T07:53:24-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 99,
           "ejemplos": [
-            "Martín Vizcarra seguirá condenado a 14 años de prisión: Poder Judicial ratifica ",
-            "Párense de Manos IV en vivo: la inesperada advertencia de Balanza a Bauletti a m",
-            "Hombres armados bloquearon la vía Panamericana y quemaron un camión tipo niñera "
+            "Un juez federal de Miami le reconoció inmunidad soberana a Delcy Rodríguez",
+            "Alemania recuerda a víctimas en 10º aniversario de atentado islamista contra un ",
+            "Al menos siete muertos en bombardeos atribuidos a Arabia Saudí en la capital del"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
+        "sin ancla argentina": {
+          "cantidad": 1,
           "ejemplos": [
-            "El lunes habrá paro escalonado en las líneas de subterráneo y Premetro",
-            "Nuevas boyas, identificación automática y conectividad satelital: el plan tecnol"
+            "El Gobierno designó una nueva funcionaria en la Secretaría de Trabajo que será c"
           ]
         }
       }
@@ -26,37 +25,35 @@
     {
       "medio": "La Nación",
       "leidas": 81,
-      "aceptadas": 17,
+      "aceptadas": 4,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 45,
-          "ejemplos": [
-            "Cómo actúan los edulcorantes en el cuerpo y qué efectos pueden tener en la salud",
-            "Pronóstico del tiempo: hasta cuándo seguirá el calor intenso en AMBA, según el S",
-            "Qué se sabe del robo de propofol en el Hospital Italiano y el acuerdo al que lle"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Contrapunto entre la embajada británica y el Gobierno: de la queja por la ruptur",
-            "Carne a EE.UU.: el Gobierno no prevé novedades por la millonaria cuota ampliada,"
-          ]
-        },
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 8,
           "ejemplos": [
-            "Por debajo de 2023: el ingreso disponible cayó en octubre, pero da señales de re",
-            "“Faltan varios pasos”: recién entre el segundo y tercer trimestre de 2027 se pod",
-            "La mora bancaria volvió a bajar en octubre, pero entre las empresas alcanzó su m"
+            "Fallo histórico: la Justicia ordenó limpiar una estancia afectada por un basural",
+            "En busca del tiempo perdido",
+            "La soja y el otro lado de la moneda"
+          ]
+        },
+        "sección no permitida": {
+          "cantidad": 66,
+          "ejemplos": [
+            "24 horas en El Calafate: la experiencia inolvidable de ver y escuchar crujir el ",
+            "¿Se terminan las luces de colores en el balcón para Navidad? La nueva tendencia ",
+            "Martin Sellner, autor de la teoría de la remigración: “El experimento de una Eur"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 7,
+          "cantidad": 2,
           "ejemplos": [
-            "Cuándo cobran el aguinaldo los docentes en diciembre 2026",
-            "Aguinaldo 2026: la fecha de cobro para los trabajadores en diciembre",
-            "Fecha límite: hasta qué día me pueden pagar el aguinaldo en diciembre 2026"
+            "Picante, ácido y más chocolate: las nuevas tendencias que cambian el consumo de ",
+            "El juez Lijo resolvió que Adorni deje de ser investigado por corrupción y envió "
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Mercado pesado para el maíz de la campaña 2026/27"
           ]
         }
       }
@@ -86,13 +83,14 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 5,
+      "leidas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
-            "Intelectuales, periodistas, artistas y universitarios participarán de un acto pa"
+            "El drama de la desocupación",
+            "Los morosos incobrables, bajo la alfombra"
           ]
         }
       }
@@ -105,9 +103,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 16,
           "ejemplos": [
-            "La Provincia pone en marcha una obra vial del Camino a 60 Cuadras",
-            "Córdoba registró más de 25.300 cheques rechazados en noviembre",
-            "El Chaqueño Palavecino y Q’ Lokura: propuestas para disfrutar antes de Navidad"
+            "Tras más de un año de búsqueda, encontraron con vida a Delicia Mamani",
+            "La desocupación subió al 8,3% y en Córdoba alcanzó el 10,9%",
+            "Córdoba registró más de 25.300 cheques rechazados en noviembre"
           ]
         },
         "otro país": {
@@ -121,10 +119,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 23,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 44,
+          "cantidad": 21,
           "ejemplos": [
             "Córdoba: las escrituras cayeron 11,1% durante noviembre",
             "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid",
@@ -132,11 +130,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 13,
+          "cantidad": 44,
           "ejemplos": [
-            "Se suspenden las PASO de 2027: Diputados aprobó la reforma electoral",
-            "El trabajo y la situación económica son las principales preocupaciones de los co",
-            "Entró en vigencia la “Ley Joaquín”: exigen medidas de seguridad obligatorias par"
+            "Milei y Caputo celebran aval de Bessent pero la realidad muestra otra cara: caen",
+            "La arquitectura jurídica de 2026",
+            "Una visita histórica con un fuerte mensaje a la clase política"
           ]
         }
       }
@@ -144,14 +142,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 14,
           "ejemplos": [
-            "Hallaron el cuerpo del adolescente de 16 años que fue arrastrado por la corrient",
-            "El cierre de Anna’s Archive y la batalla por el libre acceso al conocimiento",
-            "Ignacio Codino y el la monumental tarea de montar a Borges"
+            "Tini Stoessel y Rodrigo De Paul se casan este sábado en una celebración en Exalt",
+            "“Navidad en puntas de pie”: cuentos, danza y música para compartir en familia",
+            "Belgrano vs River: Zelarayán sueña con repetir la gloria en el Kempes"
           ]
         }
       }
@@ -171,8 +169,16 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 10,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 19,
+          "ejemplos": [
+            "Jeremías Lázaro y su potencial sin techo",
+            "Trofeo de Campeones: la madre de todas las finales",
+            "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó"
+          ]
+        },
         "otro país": {
           "cantidad": 2,
           "ejemplos": [
@@ -180,20 +186,12 @@
             "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 18,
-          "ejemplos": [
-            "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó",
-            "River-Belgrano en el Kempes: Córdoba no quiere repetir lo que pasó en La Plata",
-            "Tragedia en Córdoba: hallaron muerto al adolescente de 16 años que cayó al río S"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 19,
           "ejemplos": [
-            "El PJ blanqueó la reforma electoral y la sesión estalló por la furia de los jubi",
-            "La mitad de los diputados cordobeses no presentó ningún proyecto de ley propio e",
-            "Desarrollista Márquez: para la fiscalía fue una estafa piramidal para desviar fo"
+            "El dólar en Córdoba: cuánto cotiza este jueves 17 de diciembre",
+            "Pasó Villarruel por Córdoba: agenda federal, sintonía con Prunotto y guiños al c",
+            "Un cambio en el mapa político cordobés: diez comunas se convierten en municipios"
           ]
         }
       }
