@@ -1,58 +1,54 @@
 {
-  "actualizado": "2026-12-19T19:53:27-03:00",
+  "actualizado": "2026-12-20T07:53:22-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 2,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Paolo Guerrero dimensiona sus éxitos con Alianza Lima y Corinthians: “Uno es un ",
-            "Histórico: Deportivo Madryn venció 3-2 a Colón y jugará por primera vez en la Li",
-            "River Plate iguala 0-0 con Belgrano en la final del Trofeo de Campeones en Córdo"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El FMI enfatizó la necesidad de que los “ganadores” del modelo económico generen"
+            "Bruegel advierte de que la electrificación de la UE sigue estancada en el 23% y ",
+            "Detenido en Logroño un hombre acusado de estafar a musulmanes con falsas peregri",
+            "La venganza por el robo de 800 kilos de droga: procesaron a “Gafas”, el acusado "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 1,
+      "leidas": 86,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 81,
+          "cantidad": 74,
           "ejemplos": [
-            "River vs. Belgrano, EN VIVO, por el Trofeo de Campeones: el minuto a minuto del ",
-            "Deportivo Madryn vs. Colón, en vivo: el minuto a minuto de la final por el ascen",
-            "El impactante look de Stefi Roitman para el casamiento de Tini Stoessel y Rodrig"
+            "Navidad solidaria: abrir el corazón y sentir la alegría de compartir con quienes",
+            "Hay alerta amarilla por tormentas y calor extremo para este domingo 20 de diciem",
+            "Elongación por biomecánica: el método que rescata a los cuerpos de la rigidez y "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 6,
           "ejemplos": [
-            "Dirigentes políticos publicaron sentidos mensajes por la muerte de Luis Landrisc",
-            "Por qué subió la desocupación en el tercer trimestre de 2026"
+            "Cristian Auguadra, de los negocios inmobiliarios a jefe de la SIDE",
+            "Tras un exitoso plan: una provincia cubrirá casi un millón de hectáreas de culti",
+            "A metros del Lago Buenos Aires: prueban el futuro del maíz en cuatro localidades"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 3,
           "ejemplos": [
-            "Las claves para entender cómo se miden las variables económicas",
-            "Inversiones y altos rendimientos: cuál es el error más común al buscar mayor ren"
+            "En el primer año de Tapia al frente de Ceamse, el gasto en sueldos de altos carg",
+            "¿Arranca el crédito en 2027? La visión de los especialistas y los bancos",
+            "El fatal desfiladero económico que condujo al estallido de 2001"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Riesgo país en 805 puntos: los cinco factores que explican la fuerte caída de es"
+            "Finanzas: el Gobierno hilvanó tres buenas noticias para el mercado"
           ]
         }
       }
@@ -82,15 +78,14 @@
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 1,
+      "leidas": 4,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 2,
           "ejemplos": [
-            "Sin saludo navideño ni tregua",
-            "Murió Luis Landriscina, un símbolo de la cultura popular",
-            "Luis Landriscina, el cuento antes que el chiste"
+            "Rosatti presentó una tesis para reactivar la teoría de los dos demonios",
+            "Los carteles de “for sale” se multiplican"
           ]
         }
       }
@@ -103,9 +98,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 14,
           "ejemplos": [
-            "Belgrano va por otra estrella ante River en el Kempes",
-            "Revisarán los sobreseimientos de 13 familiares y allegados de Pablo Toviggino po",
-            "Secuestraron alcohol, pirotecnia y cuchillos en 60 colectivos de hinchas de Rive"
+            "Belgrano no pudo hacer pie ante un River de selección",
+            "¿Y si estas fiestas nos encuentran en movimiento?",
+            "River se lució en el Kempes: goleó 4-0 a Belgrano y obtuvo el Trofeo de Campeone"
           ]
         }
       }
@@ -113,22 +108,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 8,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 6,
           "ejemplos": [
+            "Belgrano cayó por goleada ante River y quedó a las puertas de cerrar el año con ",
             "Córdoba: las escrituras cayeron 11,1% durante noviembre",
-            "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid",
-            "El Renar ordenó destruir materiales controlados por trituración y fundición"
+            "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid"
           ]
         },
         "muy vieja": {
-          "cantidad": 56,
+          "cantidad": 70,
           "ejemplos": [
-            "El TSJ ratificó a Domingo Sesin como presidente para 2027",
-            "Rentas prorrogó de forma excepcional el vencimiento del canon de la Terminal de ",
-            "El Gobierno de Córdoba oficializó un adicional de $100.000 para jubilados que pe"
+            "Llaryora colocó US$177 millones, convalidó tasas acordes a un mercado exigente y",
+            "Plataforma para regular la dispensa digital en Jujuy",
+            "Llegó la conducción autónoma asistida de Tesla a la región"
           ]
         }
       }
@@ -136,14 +131,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 17,
           "ejemplos": [
-            "EN VIVO: Belgrano y River empatan por la final del Trofeo de Campeones",
-            "Polémica en la previa: el gesto de Lucas Beltrán a los hinchas de Belgrano",
-            "Banderas, gorros y pasión celeste: Belgrano copó de ilusión el Kempes"
+            "Cinco noches, grandes figuras y todos los ritmos: Villa María presentó su Festiv",
+            "El último adiós a Luis Landriscina: este domingo lo despedirán en Buenos Aires",
+            "Tini Stoessel y Rodrigo De Paul celebraron su boda rodeados de figuras del fútbo"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Honda actualizó los precios de sus Twister, cuánto cuestan la 125 y la 300"
           ]
         }
       }
@@ -154,7 +155,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -163,10 +164,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 9,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
@@ -181,11 +182,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 23,
+          "cantidad": 26,
           "ejemplos": [
-            "La Cámara Federal le quitó al SUOEM la facultad de reclamar por Ganancias en nom",
-            "Ratifican el procesamiento del camarista Abel Sánchez Torres por abuso de autori",
-            "Alejandro Mercado se declaró inocente y arremetió contra el actual jefe y subjef"
+            "Alerta por tormentas severas en Córdoba: prevén lluvia, granizo y fuertes ráfaga",
+            "El dólar en Córdoba: cuánto cotiza este viernes 18 de diciembre",
+            "La UCR presiona a LLA de Milei: los intendentes pegarán sus elecciones si De Lor"
           ]
         }
       }
