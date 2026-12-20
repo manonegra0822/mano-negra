@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-20T12:53:17-03:00",
+  "actualizado": "2026-12-20T19:53:30-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,82 +7,68 @@
       "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 97,
           "ejemplos": [
-            "Así cierra 2026 en Cuba: basureros frente a las casas y agua estancada",
-            "Pronóstico del estado del tiempo: las temperaturas que se esperan en Encarnación",
-            "México recibió a casi 21 mil migrantes deportados por Trump: alertan por violaci"
+            "Israel advirtió a la Junta de Paz que intervendrá militarmente contra Hamas si e",
+            "David González no querría continuar dirigiendo al América de Cali, mientras la d",
+            "Navidad contra el dengue: venden un Niño Jesús con mosquitero y otras novedades "
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "¿Fin de la estacionalidad de diciembre?: la inflación podría marcar su menor reg"
+            "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este a"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el tem"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 94,
-      "aceptadas": 5,
+      "leidas": 92,
+      "aceptadas": 9,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 86,
+          "cantidad": 81,
           "ejemplos": [
-            "El casamiento de Tini y Rodrigo De Paul, EN VIVO: invitados, las mejores fotos y",
-            "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento d",
-            "El enigmático mensaje de Martín Migueles a Wanda Nara que alimentó rumores de ca"
+            "La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera",
+            "Leo Messi, en la despedida de Tevez: “Mi viejo también quería eso, que estuviera",
+            "León XIV celebró la liberación de presos en la isla, pero crecen los reclamos po"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Sturzenegger defendió la derogación de la ley que obligaba a construir teatros c"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Aumenta la AUH: de cuánto es la la Asignación Universal por Hijo en enero 2027",
-            "Monto de la Asignación Universal por Hijo: de cuánto es la AUH en enero 2027, co"
-          ]
-        },
-        "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Ritondo dijo que si Pro llega a un acuerdo electoral con LLA, Lacunza no podrá s"
+            "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en"
           ]
         }
       }
     },
     {
       "medio": "La tinta",
-      "leidas": 10,
-      "aceptadas": 0,
-      "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Un arqueólogo es un hombre que busca",
-            "La epopeya permanente del pueblo palestino"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 8,
-          "ejemplos": [
-            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad",
-            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
-            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!"
-          ]
-        }
-      }
+      "error": "no se pudo leer el feed (<urlopen error timed out>)"
     },
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Los carteles de “for sale” se multiplican",
-            "Rosatti presentó una tesis para reactivar la teoría de los dos demonios",
-            "River cerró el año con goles, lujos y festejos"
+            "Rosatti presentó una tesis para reactivar la teoría de los dos demonios"
           ]
         }
       }
@@ -90,14 +76,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 17,
           "ejemplos": [
-            "Tres personas murieron tras un choque entre un auto y dos motos",
-            "Uvita Fernández apuntó contra el planteo de Zielinski y Licha López pidió discul",
-            "Detuvieron a nueve personas y detectaron 12 restricciones de ingreso"
+            "Paro de la CGT y ATE este lunes: qué servicios estarán afectados",
+            "Juan Pablo Ficovich se quedó con el Challenger de La Paz",
+            "Detuvieron a un joven mientras cortaba cables en un espacio subterráneo"
           ]
         }
       }
@@ -105,10 +91,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 6,
           "ejemplos": [
             "El 64% de las empresas ya ofrece incentivos de largo plazo",
             "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos",
@@ -122,11 +108,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 65,
+          "cantidad": 70,
           "ejemplos": [
-            "La Secretaría de Turismo, Parques Nacionales y Personal firmaron convenio de col",
-            "Corporación América Airports compró el 100% del aeropuerto de Brasilia y sumó ot",
-            "Llaryora colocó US$177 millones, convalidó tasas acordes a un mercado exigente y"
+            "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist",
+            "Córdoba: las escrituras cayeron 11,1% durante noviembre",
+            "Crean “FiscaFácil”, el sistema digital para inspecciones de defensa del consumid"
           ]
         }
       }
@@ -134,14 +120,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 16,
           "ejemplos": [
-            "Zielinski reconoció la superioridad de River y habló de su cruce con Montiel: \"H",
-            "Córdoba: estaba mal estacionado y tenía un arma",
-            "Ignacio Codino: “Biografía de Jorge Luis Borges es, sobre todo, una comedia”"
+            "Insólito: se golpearon al mismo tiempo y los dos terminaron noqueados",
+            "Yamaha XTZ150: cómo es la nueva moto adventure y cuánto cuesta",
+            "En Córdoba la Nochebuena sería con mesa adentro"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Millonaria recaudación en Córdoba: cuánto dinero dejó la final entre Belgrano y "
           ]
         },
         "otro país": {
@@ -158,7 +150,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -167,14 +159,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 12,
           "ejemplos": [
-            "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
-            "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
-            "Frente a jefes policiales investigados el poder político se mantiene en silencio"
+            "Luis Klinger es el Empresario del Año 2026 en la gala de Punto a Punto: uno por ",
+            "\"Hablalo con Carina\", la frase de cabecera de los opositores en Córdoba",
+            "‘Uvita’ Fernández le tiró con todo a Zielinski tras la goleada de River: “Esta v"
           ]
         },
         "otro país": {
@@ -184,11 +176,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 35,
+          "cantidad": 33,
           "ejemplos": [
-            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi",
-            "Cruz del Eje: un alumno disparó dentro de una escuela ProA y se suicidó",
-            "Passerini podrá extender hasta 36 meses los permisos precarios del transporte y "
+            "Interna UCR: Mestre se anota para la candidatura a gobernador y aguarda el fallo",
+            "Con shows en vivo y una cargada agenda, Embalse lanzó su temporada de verano",
+            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi"
           ]
         }
       }
