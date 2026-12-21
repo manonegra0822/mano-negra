@@ -1,44 +1,54 @@
 {
-  "actualizado": "2026-12-20T19:53:30-03:00",
+  "actualizado": "2026-12-21T07:53:41-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 99,
           "ejemplos": [
-            "Israel advirtió a la Junta de Paz que intervendrá militarmente contra Hamas si e",
-            "David González no querría continuar dirigiendo al América de Cali, mientras la d",
-            "Navidad contra el dengue: venden un Niño Jesús con mosquitero y otras novedades "
+            "Vox considera el indulto al exfiscal una nueva traición a España de Sánchez y el",
+            "Muere Lance Henriksen, el androide Bishop de Aliens: El regreso, a los 86 años",
+            "Dos detenidos por la muerte violenta de un ganadero en Ribadesella en septiembre"
           ]
         },
-        "sin ancla argentina": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El boom de la minería: las exportaciones podrían alcanzar un nuevo récord este a"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Más allá de Vaca Muerta: el futuro del petróleo y el gas convencionales y el tem"
+            "Senado: libertarios hacen cuentas de cara a la última sesión por el acuerdo come"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 92,
-      "aceptadas": 9,
+      "leidas": 95,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 81,
+          "cantidad": 76,
           "ejemplos": [
-            "La despedida de Carlos Tevez, en vivo: el minuto a minuto en la Bombonera",
-            "Leo Messi, en la despedida de Tevez: “Mi viejo también quería eso, que estuviera",
-            "León XIV celebró la liberación de presos en la isla, pero crecen los reclamos po"
+            "La mamá de Tini Stoessel rompió el silencio en medio del casamiento de su hija c",
+            "Los impactantes looks de Antonela Roccuzzo y Lionel Messi para el casamiento de ",
+            "Bernardo Stamateas, psicólogo: “Habitar el tiempo, lo único que deberíamos procu"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 6,
+          "ejemplos": [
+            "El Gobierno oficializó la salida del titular de la DGI y nombró a su reemplazant",
+            "Menos trigo, pero más dólares: el factor que permitiría superar los ingresos de ",
+            "El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos f"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 6,
+          "ejemplos": [
+            "Paro de la CGT y ATE: qué servicios se verán afectados este lunes y en qué horar",
+            "La revolución espiritual que puede cambiarlo todo",
+            "Nahuel Gallo: el gendarme que volvió del infierno venezolano"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -46,29 +56,41 @@
           "ejemplos": [
             "Sturzenegger defendió la derogación de la ley que obligaba a construir teatros c"
           ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Calendario Anses: comienza el pago de las prestaciones sociales que se cobran en"
-          ]
         }
       }
     },
     {
       "medio": "La tinta",
-      "error": "no se pudo leer el feed (<urlopen error timed out>)"
-    },
-    {
-      "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 4,
+      "leidas": 10,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 2,
           "ejemplos": [
-            "Los carteles de “for sale” se multiplican",
-            "Rosatti presentó una tesis para reactivar la teoría de los dos demonios"
+            "Un arqueólogo es un hombre que busca",
+            "La epopeya permanente del pueblo palestino"
+          ]
+        },
+        "muy vieja": {
+          "cantidad": 8,
+          "ejemplos": [
+            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad",
+            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
+            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!"
+          ]
+        }
+      }
+    },
+    {
+      "medio": "Página/12",
+      "leidas": 4,
+      "aceptadas": 2,
+      "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "La crisis autogenerada de los vuelos de cabotaje",
+            "La discusión por las reelecciones"
           ]
         }
       }
@@ -76,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 15,
           "ejemplos": [
-            "Paro de la CGT y ATE este lunes: qué servicios estarán afectados",
-            "Juan Pablo Ficovich se quedó con el Challenger de La Paz",
-            "Detuvieron a un joven mientras cortaba cables en un espacio subterráneo"
+            "Ludopatía: entran en vigencia las restricciones a las apuestas online y la publi",
+            "Buenos hasta el 2 de enero",
+            "La derrota de Belgrano no opaca el año histórico del fútbol cordobés"
           ]
         }
       }
@@ -91,14 +113,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 3,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 14,
           "ejemplos": [
-            "El 64% de las empresas ya ofrece incentivos de largo plazo",
-            "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos",
-            "LATAM recibió su avión número 400 y está entre las flotas comerciales más grande"
+            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac",
+            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol",
+            "Por qué la eficiencia energética exige recuperar el modelo público e integrado d"
           ]
         },
         "otro país": {
@@ -108,7 +130,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 70,
+          "cantidad": 58,
           "ejemplos": [
             "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist",
             "Córdoba: las escrituras cayeron 11,1% durante noviembre",
@@ -120,26 +142,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 16,
           "ejemplos": [
-            "Insólito: se golpearon al mismo tiempo y los dos terminaron noqueados",
-            "Yamaha XTZ150: cómo es la nueva moto adventure y cuánto cuesta",
-            "En Córdoba la Nochebuena sería con mesa adentro"
+            "Córdoba: murió el hombre de 71 años que sufrió quemaduras por la explosión de un",
+            "“Alerta naranja” en Córdoba: el verano comienza con calor y tormentas",
+            "Anticipan cortes varios de energía en Córdoba este lunes: el cronograma"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "Millonaria recaudación en Córdoba: cuánto dinero dejó la final entre Belgrano y "
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Honda actualizó los precios de sus Twister, cuánto cuestan la 125 y la 300"
           ]
         }
       }
@@ -159,28 +175,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 14,
           "ejemplos": [
-            "Luis Klinger es el Empresario del Año 2026 en la gala de Punto a Punto: uno por ",
-            "\"Hablalo con Carina\", la frase de cabecera de los opositores en Córdoba",
-            "‘Uvita’ Fernández le tiró con todo a Zielinski tras la goleada de River: “Esta v"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La bendición de Karina acelera tiempos y tensiona la interna en la oposición"
+            "Vivía en San Francisco y viajó a Chaco para Navidad: su expareja la mató frente ",
+            "Alerta por tormentas fuertes en Córdoba: prevén granizo y ráfagas de hasta 90 km",
+            "Quinteros sobre la detención de cuidacoches ilegales: \"El orden no admite disfra"
           ]
         },
         "muy vieja": {
           "cantidad": 33,
           "ejemplos": [
-            "Interna UCR: Mestre se anota para la candidatura a gobernador y aguarda el fallo",
-            "Con shows en vivo y una cargada agenda, Embalse lanzó su temporada de verano",
-            "\"Decir que ya no hay inflación es una exageración\": la advertencia de un economi"
+            "La bendición de Karina acelera tiempos y tensiona la interna en la oposición",
+            "Llaryora busca plebiscitar su gestión y ve lejana la unidad opositora",
+            "Quién es el precandidato peronista más competitivo, según las últimas encuestas"
           ]
         }
       }
