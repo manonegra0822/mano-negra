@@ -1,54 +1,48 @@
 {
-  "actualizado": "2026-12-21T17:04:20-03:00",
+  "actualizado": "2026-12-21T19:53:45-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 6,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 93,
+          "cantidad": 97,
           "ejemplos": [
-            "La UE eliminará o reducirá aranceles para productos Venezuela: afecta a café, ca",
-            "El zombi fiscal",
-            "El arquero Camilo Vargas alcanzó un récord histórico con la selección Colombia e"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "OptiRiver convierte los smartphones en herramientas de cartografía fluvial para "
+            "Decomisan más de 2,400 medicamentos sin registro sanitario que habrían ingresado",
+            "Vacaciones colectivas en Colombia: el plazo que deben cumplir las empresas para ",
+            "ChatGPT y Claude ya trabajan con agencias de publicidad y crean campañas con hum"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 7,
+      "leidas": 85,
+      "aceptadas": 11,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 9,
+        "sección no permitida": {
+          "cantidad": 59,
           "ejemplos": [
-            "La billetera digital de YPF ahora permite pagar con QR en comercios de todo el p",
-            "Apareció el “parche” y reflotan el programa financiero para el año electoral",
-            "El impacto del miniparo fue casi nulo, pero la CGT promete más conflictividad"
+            "Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Ai",
+            "“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de ",
+            "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la "
           ]
         },
-        "sección no permitida": {
-          "cantidad": 67,
+        "titular sin tema de política/economía": {
+          "cantidad": 10,
           "ejemplos": [
-            "Fiestas en Punta del Este 2027: agenda, precios de las entradas, DJs internacion",
-            "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la ",
-            "Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresi"
+            "Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas ",
+            "Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de",
+            "¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
-            "Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y",
+            "Ley de Cabotaje: expectativa por una importante reforma que busca reducir los co",
             "La economía no mejoró en octubre y acumula cuatro meses consecutivos de caída in",
-            "El juez Barroetaveña no intervendrá para decidir sobre el procesamiento de Chiqu"
+            "Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y"
           ]
         },
         "otro país": {
@@ -85,18 +79,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "“Primera potencia mundial”: Milei se adelantó al Día de los Inocentes"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La discusión por las reelecciones"
           ]
         }
       }
@@ -104,21 +92,27 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 10,
           "ejemplos": [
-            "Llega la Córdoba Game Jam 2027: 48 horas para crear videojuegos, juegos de mesa ",
-            "Contepomi amplió la base de Los Pumas y probó a 50 jugadores durante 2026",
-            "Los Pumas 7’s vuelven a Mar del Plata para defender la corona del Súper Seven"
+            "Belgrano entró en modo vacaciones: cuándo vuelve y qué jugadores que no continua",
+            "Advierten por tormentas fuertes a severas en distintos sectores de Córdoba",
+            "Kast exige sanciones contra una minera por la contaminación del río Mapocho"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La ONU designó a una secretaria general interina ante la falta de acuerdo"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 2,
           "ejemplos": [
-            "Dogos XV empieza a darle forma a su proyecto para la temporada 2027",
-            "Nito Artaza rechazó la derogación de dos leyes históricas para el teatro argenti"
+            "Condenaron a un concejal que drogaba a su esposa y reclutaba hombres para violar",
+            "Dogos XV empieza a darle forma a su proyecto para la temporada 2027"
           ]
         }
       }
@@ -126,14 +120,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 13,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
+            "Oficializan asueto estatal por Navidad y Año Nuevo",
             "Código Penal: fijan penas de prisión por entrar sin permiso a campos y dañar sil",
-            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac",
-            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol"
+            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -149,7 +143,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 50,
+          "cantidad": 48,
           "ejemplos": [
             "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra",
             "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist",
@@ -161,14 +155,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 15,
           "ejemplos": [
-            "Tras el paro de cuatro horas, la cúpula de la CGT advirtió que la conflictividad",
-            "Hallaron muerto a un relator de jineteadas en Córdoba: investigan si lo atacó un",
-            "Escuelas de Verano en Córdoba: cuánto cuestan, qué actividades ofrecen y dónde i"
+            "Tragedia en Córdoba: murió un niño de 2 años tras ser encontrado en una pileta",
+            "Alertan por tormentas de fuertes a severas en distintos sectores de Córdoba",
+            "La FPA desmanteló una organización narco: secuestró más de 1.600 dosis"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Villa María presentó la nueva edición del Festival Internacional de Peñas"
           ]
         }
       }
@@ -179,7 +179,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -188,24 +188,25 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 9,
+      "aceptadas": 11,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados ",
             "Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumen"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 19,
           "ejemplos": [
-            "El bolsillo sigue bajo presión: seis de cada diez argentinos se quedan sin plata",
-            "Omar De Felippe: \"Se terminó un contrato de manera abrupta\"",
-            "La final entre Belgrano y River dejó más de $14 mil millones en Córdoba"
+            "\"Estos meses son caóticos para la actividad notarial\": las operaciones cayeron u",
+            "\"Nunca dejó de ser un chico de Fuerte Apache\": Héctor Baldassi habló sobre la de",
+            "Las olas de calor se triplicaron en Córdoba y diciembre es el mes más crítico"
           ]
         },
         "muy vieja": {
-          "cantidad": 24,
+          "cantidad": 18,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
