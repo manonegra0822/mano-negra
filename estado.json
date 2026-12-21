@@ -1,66 +1,60 @@
 {
-  "actualizado": "2026-12-21T12:53:16-03:00",
+  "actualizado": "2026-12-21T17:04:20-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 93,
           "ejemplos": [
-            "Más de 3.750 millones de euros en décimos a la venta para tentar a la suerte est",
-            "El Salvador renueva el portal para concentrar promociones turísticas dirigidas a",
-            "Inauguran en Nayarit hospital inspirado en el modelo de salud de China: tomógraf"
+            "La UE eliminará o reducirá aranceles para productos Venezuela: afecta a café, ca",
+            "El zombi fiscal",
+            "El arquero Camilo Vargas alcanzó un récord histórico con la selección Colombia e"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Paro de la CGT, en vivo: “Vamos a llevar la conflictividad hasta las últimas ins"
+            "OptiRiver convierte los smartphones en herramientas de cartografía fluvial para "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 92,
-      "aceptadas": 11,
+      "leidas": 87,
+      "aceptadas": 7,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 70,
-          "ejemplos": [
-            "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la ",
-            "China reportó tres casos de un coronavirus que provocó casi 1000 muertes en el m",
-            "En qué canal pasan los premios Olimpia 2026"
-          ]
-        },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 9,
           "ejemplos": [
-            "Vuela en Chicago: la soja empezó la semana con importantes subas",
-            "Paro de la CGT y ATE: qué servicios se ven afectados este lunes y en qué horario",
-            "El mercado cripto cae a nivel global, pero crece en América Latina: qué lugar oc"
+            "La billetera digital de YPF ahora permite pagar con QR en comercios de todo el p",
+            "Apareció el “parche” y reflotan el programa financiero para el año electoral",
+            "El impacto del miniparo fue casi nulo, pero la CGT promete más conflictividad"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+        "sección no permitida": {
+          "cantidad": 67,
           "ejemplos": [
-            "“Es nuestra policía sanitaria”: el Gobierno redefinió las funciones del Senasa, ",
-            "Sturzenegger defendió la derogación de la ley que obligaba a construir teatros c"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la",
-            "Con el swap chino, el Gobierno ya tiene casi todos los dólares para los pagos de"
+            "Fiestas en Punta del Este 2027: agenda, precios de las entradas, DJs internacion",
+            "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la ",
+            "Navidad 2026 EN VIVO: clima en Nochebuena, frases y recetas en la cuenta regresi"
           ]
         },
         "sin ancla argentina": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y",
+            "La economía no mejoró en octubre y acumula cuatro meses consecutivos de caída in",
+            "El juez Barroetaveña no intervendrá para decidir sobre el procesamiento de Chiqu"
+          ]
+        },
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno oficializó los asuetos de Navidad y Año Nuevo: quiénes tendrán dos f"
+            "El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la"
           ]
         }
       }
@@ -91,20 +85,18 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 1,
+      "aceptadas": 4,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 4,
-          "ejemplos": [
-            "La crisis autogenerada de los vuelos de cabotaje",
-            "Paro de la CGT y ATE: qué pasa con el transporte y el resto de los servicios",
-            "La discusión por las reelecciones"
-          ]
-        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "“Primera potencia mundial”: Milei se adelantó al Día de los Inocentes"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La discusión por las reelecciones"
           ]
         }
       }
@@ -112,21 +104,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 4,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 14,
+          "ejemplos": [
+            "Llega la Córdoba Game Jam 2027: 48 horas para crear videojuegos, juegos de mesa ",
+            "Contepomi amplió la base de Los Pumas y probó a 50 jugadores durante 2026",
+            "Los Pumas 7’s vuelven a Mar del Plata para defender la corona del Súper Seven"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 2,
           "ejemplos": [
-            "Nito Artaza rechazó la derogación de dos leyes históricas para el teatro argenti",
-            "Milei: “La foto es espantosa, pero es la mejor película de la historia”"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 12,
-          "ejemplos": [
-            "Las olas de calor se triplicaron en la ciudad de Córdoba",
-            "Murió Juan Pablo Baylac, exvocero de Fernando de la Rúa, a 25 años de la crisis ",
-            "Tormentas en Córdoba: alerta naranja el lunes y lluvias hasta Navidad"
+            "Dogos XV empieza a darle forma a su proyecto para la temporada 2027",
+            "Nito Artaza rechazó la derogación de dos leyes históricas para el teatro argenti"
           ]
         }
       }
@@ -134,14 +126,20 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 8,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 15,
           "ejemplos": [
+            "Código Penal: fijan penas de prisión por entrar sin permiso a campos y dañar sil",
             "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac",
-            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol",
-            "Por qué la eficiencia energética exige recuperar el modelo público e integrado d"
+            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Oficializan Ley de Prevención de la Ludopatía y Regulación de Juegos de Azar y A"
           ]
         },
         "otro país": {
@@ -151,7 +149,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 57,
+          "cantidad": 50,
           "ejemplos": [
             "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra",
             "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist",
@@ -163,14 +161,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "Roque Iturre, 25 años dando vida al pesebre de una residencia de personas mayore",
-            "Rentas Córdoba anunció facilidades de pago para acceder al 30% de descuento",
-            "Cine, música coral y museos: propuestas culturales para los días previos a Navid"
+            "Tras el paro de cuatro horas, la cúpula de la CGT advirtió que la conflictividad",
+            "Hallaron muerto a un relator de jineteadas en Córdoba: investigan si lo atacó un",
+            "Escuelas de Verano en Córdoba: cuánto cuestan, qué actividades ofrecen y dónde i"
           ]
         }
       }
@@ -190,18 +188,24 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 3,
+      "aceptadas": 9,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 15,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
+            "Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumen"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 16,
+          "ejemplos": [
+            "El bolsillo sigue bajo presión: seis de cada diez argentinos se quedan sin plata",
             "Omar De Felippe: \"Se terminó un contrato de manera abrupta\"",
-            "La final entre Belgrano y River dejó más de $14 mil millones en Córdoba",
-            "Avengers: Doomsday superó el millón de espectadores y arrasa en los cines argent"
+            "La final entre Belgrano y River dejó más de $14 mil millones en Córdoba"
           ]
         },
         "muy vieja": {
-          "cantidad": 32,
+          "cantidad": 24,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
