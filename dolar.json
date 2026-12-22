@@ -2,9 +2,9 @@
   "nombre": "Dólar oficial",
   "compra": 1605.0,
   "venta": 1655.0,
-  "actualizado": "2026-12-22T16:59-03:00",
-  "consultado": "2026-12-22T16:59-03:00",
-  "fecha_fuente": "2026-12-22T13:10-03:00",
+  "actualizado": "2026-12-22T19:53-03:00",
+  "consultado": "2026-12-22T19:53-03:00",
+  "fecha_fuente": "2026-12-22T15:05-03:00",
   "fuente": "dolarapi.com",
   "vigente": true,
   "anterior": {

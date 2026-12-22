@@ -1,67 +1,66 @@
 {
-  "actualizado": "2026-12-22T12:53:11-03:00",
+  "actualizado": "2026-12-22T19:53:22-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 96,
+          "cantidad": 94,
           "ejemplos": [
-            "Cayó alias Winnie Pooh, señalado cabecilla de las disidencias de ‘Walter Mendoza",
-            "‘Lost Order’ renace tras diez años y Yasumi Matsuno explica su cambio de rumbo",
-            "Mario Oporto y la crisis de la escuela secundaria: “Muchas veces caímos en que n"
+            "Movilidad en Bogotá en VIVO hoy, 22 de diciembre: se presenta alto flujo vehicul",
+            "Detención de 27 personas por extorsión y halconeo termina con narcobloqueos en C",
+            "Aplazan por cuarta vez el lanzamiento de satélite europeo meteorológico, sin nue"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Los libertarios no consiguieron quórum y el acuerdo comercial entre Argentina y ",
-            "Empezó el verano: todo lo que hay que saber sobre velocidades, radares y drones "
+            "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza tras invert"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad"
+            "Javier Milei se cruzó con Martín Palermo en la calle, bajó de su auto y lo salud"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Gobierno se encamina a sancionar el Presupuesto 2027 y cerrar el año con otra"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 87,
-      "aceptadas": 7,
+      "leidas": 88,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 69,
+          "cantidad": 60,
           "ejemplos": [
-            "Mamdani a Donald Trump por la “Operation Safe Passage” en Nueva York: “No necesi",
-            "Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo ",
-            "Superclásicos 2027: cuando juegan River y Boca, tras el sorteo de la Liga Profes"
+            "Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos ",
+            "Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco d",
+            "Neymar renovó con Santos: de evitar el descenso a soñar con volver a conquistar "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 7,
+          "cantidad": 9,
           "ejemplos": [
-            "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”,",
-            "Investigan una repentina desaparición de 199 ovejas",
-            "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco cons"
+            "El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal",
+            "Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobr",
+            "La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogar"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 3,
+          "cantidad": 7,
           "ejemplos": [
-            "Reestructuración: el Gobierno reorganizó la Secretaría de Agricultura y redujo l",
-            "Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia ",
-            "El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno eximió a River del pago de derechos de importación para las obras de"
+            "Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027",
+            "Precios en suba en el Mercado Agroganadero de Cañuelas",
+            "De cara a 2027, crece el pesimismo industrial y se enfría el optimismo de los su"
           ]
         }
       }
@@ -92,20 +91,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
-          "ejemplos": [
-            "Juicio por la muerte de Maradona: en un fallo unánime, condenaron a los seis acu",
-            "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washingto",
-            "Así fue el lobby de Estados Unidos para que Argentina se someta a los deseos de "
-          ]
-        },
-        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Se cayó la sesión en el Senado para debatir el acuerdo de entrega de soberanía a"
+            "Juicio por la muerte de Maradona: en un fallo unánime, condenaron a los seis acu"
           ]
         }
       }
@@ -118,9 +109,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Juicio por la muerte de Maradona: condenaron a los seis acusados",
-            "Deberá indemnizar a una mujer por insultarla y dañar su auto durante una discusi",
-            "Un hombre murió tras despistar e impactar contra un guardarraíl en la Ruta 9 Sur"
+            "Inauguraron la renovación de la peatonal y la manzana histórica del centro",
+            "Racing y Estudiantes de Río Cuarto ya conocen sus zonas en la Primera Nacional 2",
+            "Adjudicaron por casi $192.000 millones la construcción del muelle militar de Ush"
           ]
         }
       }
@@ -128,14 +119,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 17,
+      "aceptadas": 21,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 22,
           "ejemplos": [
-            "Juicio por la muerte de Maradona llega a su fin",
-            "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología rede",
-            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots"
+            "Juicio por la muerte de Maradona: en fallo unánime, concluyó con los seis acusad",
+            "Córdoba declaró asueto administrativo para el 24 y 31 de diciembre",
+            "El TSJ designó a sus representantes ante el Consejo de la Magistratura para 2027"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -145,11 +136,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 44,
+          "cantidad": 36,
           "ejemplos": [
+            "El oficialismo votará en la Legislatura acortar el llamado a elecciones, fogonea",
             "El 64% de las empresas ya ofrece incentivos de largo plazo",
-            "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos",
-            "El turismo impulsa la economía de Miami"
+            "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos"
           ]
         }
       }
@@ -157,14 +148,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Caso Maradona: condenaron a Luque, Cosachov y Forlini por la muerte de Diego",
-            "Ailín Pérez ganó, pero su rival sufrió una grave fractura durante el combate",
-            "Autos eléctricos más baratos: Smart anunció una fuerte rebaja en Argentina"
+            "Córdoba: cómo funcionarán los servicios en Nochebuena y Navidad",
+            "Operativo Puma Blanco: secuestran más de 400 kilos de estupefacientes",
+            "“Rostizame”: Laura García del Castaño y una poesía que interpela el mundo contem"
           ]
         }
       }
@@ -184,14 +175,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 29,
           "ejemplos": [
-            "Navidad en Río Ceballos: más de 6.000 niños recibieron a Papá Noel y sortearon u",
-            "Ni la Navidad logra repuntar las ventas en Córdoba: comerciante estima que las v",
-            "Córdoba extiende el Boleto Educativo al verano y suma viajes gratis y descuentos"
+            "Agredió a una mujer en un incidente de tránsito: deberá indemnizarla y formarse ",
+            "El juicio por violencia de género al exministro de Seguridad Alfonso Mosquera co",
+            "Tras el reclamo por el estado del Parque Kempes, la Provincia anunció arreglos p"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -202,11 +193,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 3,
           "ejemplos": [
-            "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
-            "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
-            "Cristian Buttié: “Veo una elección en Córdoba mucho más ajustada que en 2023”"
+            "Luis Klinger es el Empresario del Año 2026 en la gala de Punto a Punto: uno por ",
+            "\"Hablalo con Carina\", la frase de cabecera de los opositores en Córdoba",
+            "‘Uvita’ Fernández le tiró con todo a Zielinski tras la goleada de River: “Esta v"
           ]
         }
       }
