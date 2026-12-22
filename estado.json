@@ -1,54 +1,45 @@
 {
-  "actualizado": "2026-12-21T19:53:45-03:00",
+  "actualizado": "2026-12-22T07:53:32-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Decomisan más de 2,400 medicamentos sin registro sanitario que habrían ingresado",
-            "Vacaciones colectivas en Colombia: el plazo que deben cumplir las empresas para ",
-            "ChatGPT y Claude ya trabajan con agencias de publicidad y crean campañas con hum"
+            "Madrid, País Vasco y Navarra, las autonomías más competitivas durante nueve años",
+            "El número 63.042, segundo cuarto premio del sorteo de Navidad",
+            "La red de Sito Miñanco tenía una estructura propia para reparar sus coches calet"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 11,
+      "leidas": 95,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 59,
+          "cantidad": 85,
           "ejemplos": [
-            "Las impactantes imágenes del fuerte temporal que azota la provincia de Buenos Ai",
-            "“Son fruto del trabajo diario”: el gobierno porteño compartió los resultados de ",
-            "Mirtha Legrand se despide de la TV EN VIVO: el programa especial del adiós a la "
+            "Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu s",
+            "Efemérides del 22 de diciembre: ¿qué pasó un día como hoy?",
+            "Clara, profesora de matemática aplicada: “Jugar siempre al mismo número en el Go"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 2,
           "ejemplos": [
-            "Frávega colocó un fideicomiso por más de $10.000 millones respaldado por ventas ",
-            "Impacto en Chicago: la soja empezó la semana con importantes subas y ganó más de",
-            "¿Cuánto de tus ahorros poner en cripto? La regla para dormir tranquilo"
+            "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco cons",
+            "Manos de diamante: el secreto para ganar cuando el mercado sube, cae o parece qu"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Ley de Cabotaje: expectativa por una importante reforma que busca reducir los co",
-            "La economía no mejoró en octubre y acumula cuatro meses consecutivos de caída in",
-            "Boom de dólares: las exportaciones de carne vacuna crecieron un 34,5% en valor y"
-          ]
-        },
-        "otro país": {
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "El Gobierno acelera en el Senado el acuerdo con Estados Unidos, pero posterga la"
+            "El Gobierno eximió a River del pago de derechos de importación para las obras de"
           ]
         }
       }
@@ -79,8 +70,16 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washingto",
+            "“Sin una respuesta, se profundizará el reclamo”",
+            "Palos y gases en Puente Pueyrredón"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
@@ -92,14 +91,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 15,
           "ejemplos": [
-            "Belgrano entró en modo vacaciones: cuándo vuelve y qué jugadores que no continua",
-            "Advierten por tormentas fuertes a severas en distintos sectores de Córdoba",
-            "Kast exige sanciones contra una minera por la contaminación del río Mapocho"
+            "Córdoba, la única parada argentina de Fede Vigevani en 2026",
+            "Tapa 22-12-26",
+            "Viñeta de Jericles – 22-12-26"
           ]
         },
         "otro país": {
@@ -107,27 +106,20 @@
           "ejemplos": [
             "La ONU designó a una secretaria general interina ante la falta de acuerdo"
           ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Condenaron a un concejal que drogaba a su esposa y reclutaba hombres para violar",
-            "Dogos XV empieza a darle forma a su proyecto para la temporada 2027"
-          ]
         }
       }
     },
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 14,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 21,
           "ejemplos": [
-            "Oficializan asueto estatal por Navidad y Año Nuevo",
-            "Código Penal: fijan penas de prisión por entrar sin permiso a campos y dañar sil",
-            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac"
+            "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología rede",
+            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots",
+            "Profesionales de salud: Fesprosa convoca a un banderazo contra el acuerdo con Es"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -143,11 +135,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 48,
+          "cantidad": 41,
           "ejemplos": [
+            "Belgrano cayó por goleada ante River y quedó a las puertas de cerrar el año con ",
             "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra",
-            "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist",
-            "Córdoba: las escrituras cayeron 11,1% durante noviembre"
+            "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist"
           ]
         }
       }
@@ -160,9 +152,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Tragedia en Córdoba: murió un niño de 2 años tras ser encontrado en una pileta",
-            "Alertan por tormentas de fuertes a severas en distintos sectores de Córdoba",
-            "La FPA desmanteló una organización narco: secuestró más de 1.600 dosis"
+            "“El acuerdo con Estados Unidos es de sumisión y saqueo, sin estrategia propia”",
+            "Entre días de 30 grados y las lluvias, cómo sigue el tiempo en Córdoba",
+            "Autopista Córdoba-Rosario: murió un automovilista y una mujer está en grave esta"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -179,7 +171,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -188,7 +180,7 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 12,
       "descartadas": {
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 2,
@@ -206,7 +198,7 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 17,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
