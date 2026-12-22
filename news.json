@@ -1,65 +1,130 @@
 {
-  "actualizado": "2026-12-22T07:53:32-03:00",
+  "actualizado": "2026-12-22T12:53:11-03:00",
   "notas": [
     {
-      "id": "1e3202242b",
+      "id": "ab35c79218",
       "seccion": "cordoba",
-      "rel": 33.7,
-      "relevancia": 33.7,
-      "fecha": "2026-12-21T11:02:50-03:00",
-      "hora": "11:02",
-      "titulo": "ATE bloqueó el acceso al Aeropuerto de Córdoba y anticipa cortes sorpresivos",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/hoy-cordoba/ate-bloqueo-acceso-aeropuerto-de-cordoba/",
-      "acceso": "abierto",
-      "resumen": "En el marco del paro nacional de 24 horas contra el Gobierno de Javier Milei, el gremio estatal interrumpió media calzada en la avenida La Voz del Interior y dispuso un corte total en el puente Centenario desde las 9. El titular provincial, Federico Giuliani, cuestionó la medida de cuatro horas de la CGT.",
-      "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/609210b40490-aeropuerto-internacional-ingeniero-ambrosio-taravella-2345307.webp",
-      "imagen_credito": "Perfil",
-      "otros": [
-        {
-          "fuente": "Perfil",
-          "titulo": "Paro de ATE en Córdoba: bloquean el acceso al aeropuerto y anticipan más cortes sorpresivos",
-          "url": "https://www.perfil.com/cordoba/paro-de-ate-en-cordoba-bloquean-el-acceso-al-aeropuerto-y-anticipan-mas-cortes-sorpresivos-ax7EZ3W3m30K"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.747,
-        "x1": 0.887,
-        "y0": 0.417,
-        "y1": 0.644
-      }
-    },
-    {
-      "id": "c604d39c74",
-      "seccion": "cordoba",
-      "rel": 33.1,
-      "relevancia": 33.1,
-      "fecha": "2026-12-21T09:51:00-03:00",
-      "hora": "09:51",
-      "titulo": "Reforma electoral en Córdoba: Alejandra Ferrero advirtió que \"es un atropello\" y la oposición dará batalla",
+      "rel": 58.0,
+      "relevancia": 58.0,
+      "fecha": "2026-12-22T10:53:22-03:00",
+      "hora": "10:53",
+      "titulo": "El Gobierno busca convertir en ley el Presupuesto 2027 y el Súper RIGI",
       "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/reforma-electoral-en-cordoba--alejandra-ferrero-advirtio-que--es-un-atropello--y-la-oposicion-dara-batalla_a6b291c305266edca28d2b7d4",
+      "url": "https://www.cba24n.com.ar/argentina/el-gobierno-busca-convertir-en-ley-el-presupuesto-2027-y-el-super-rigi_a6b2a79c4e0c41958223d1fe4",
       "acceso": "abierto",
-      "resumen": "La presidenta del bloque de la UCR en la Legislatura habló con SRT Media en la previa de la conferencia conjunta de la oposición y de la sesión de este martes. Acusó a Martín Llaryora de “inclinar la cancha”, cuestionó el proyecto por la autonomía municipal y confirmó que buscan ir todos juntos con Rodrigo de Loredo a la cabeza.",
+      "resumen": "La sesión especial de este martes tratará las modificaciones que introdujo el Senado respecto al financiamiento universitario y a las condiciones para las grandes inversiones.",
       "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/688a4c96bca6e8c2e025bad8/720.jpeg",
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2a8048e0c41958223d6b23/720.jpeg",
       "imagen_credito": "Cba24n",
       "otros": [
         {
+          "fuente": "La Nación",
+          "titulo": "Sesión en el Senado y Diputados, EN VIVO: presupuesto 2027, súper RIGI y acuerdo con EE.UU. en el día de la cadena nacional de Milei",
+          "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/"
+        },
+        {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "Milei hablará hoy por cadena nacional: la agenda del Gobierno",
+          "url": "https://hoydia.com.ar/politica/nacional/milei-hablara-hoy-por-cadena-nacional-la-agenda-del-gobierno/"
+        },
+        {
           "fuente": "Página/12",
-          "titulo": "Llaryora baraja una reforma electoral para arrinconar a la oposición",
-          "url": "https://www.pagina12.com.ar/2026/12/21/llaryora-baraja-una-reforma-electoral-para-arrinconar-a-la-oposicion/"
+          "titulo": "Milei juntó a sus legisladores con miras a 2027 y habla por cadena nacional",
+          "url": "https://www.pagina12.com.ar/2026/12/22/milei-junto-a-sus-legisladores-con-miras-a-2027-y-habla-por-cadena-nacional/"
+        },
+        {
+          "fuente": "La Nación",
+          "titulo": "El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
+          "url": "https://www.lanacion.com.ar/politica/el-gobierno-consiguio-los-dictamenes-y-manana-buscara-convertir-en-ley-el-presupuesto-2027-y-el-nid21122026/"
         }
       ],
-      "dia": 1,
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "b32008a6e1",
+      "seccion": "argentina",
+      "rel": 34.0,
+      "relevancia": 34.0,
+      "fecha": "2026-12-22T12:42:12-03:00",
+      "hora": "12:42",
+      "titulo": "Senado, en vivo: el oficialismo no consiguió quórum para tratar el acuerdo comercial entre Argentina y Estados Unidos",
+      "fuente": "Infobae",
+      "url": "https://www.infobae.com/politica/2026/12/22/senado-en-vivo-las-ultimas-noticias-sobre-el-debate-del-acuerdo-comercial-entre-argentina-y-estados-unidos/",
+      "acceso": "abierto",
+      "resumen": "La Libertad Avanza no reunió los 37 senadores necesarios para iniciar la sesión. Bullrich anunció que se posterga el debate por “razones de carácter político”",
+      "impacto": null,
+      "imagen": "https://www.infobae.com/resizer/v2/KXXI5RCNIJFE3J7FF7FBK5WNLE.png?auth=fb4577e71f4623a66a4b1126c2dbd1e3a8bc18b63dd60c08772e82d3eb8e6e7d&smart=true&width=1671&height=941",
+      "imagen_credito": "Infobae",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "El Gobierno debió postergar en el Senado el tratamiento del acuerdo entre la Argentina y Estados Unidos",
+          "url": "https://www.lanacion.com.ar/politica/el-gobierno-debio-postergar-en-el-senado-el-tratamiento-del-acuerdo-entre-la-argentina-y-estados-nid22122026/"
+        },
+        {
+          "fuente": "Hoy Día Córdoba",
+          "titulo": "El Senado debate el acuerdo comercial entre Argentina y Estados Unidos",
+          "url": "https://hoydia.com.ar/politica/nacional/el-senado-debate-el-acuerdo-comercial-entre-argentina-y-estados-unidos/"
+        }
+      ],
+      "dia": 0,
       "rostros": {
-        "x0": 0.444,
-        "x1": 0.77,
-        "y0": 0.049,
-        "y1": 0.607
+        "x0": 0.329,
+        "x1": 0.551,
+        "y0": 0.267,
+        "y1": 0.641
       }
+    },
+    {
+      "id": "3ab8699eeb",
+      "seccion": "cordoba",
+      "rel": 34.0,
+      "relevancia": 34.0,
+      "fecha": "2026-12-22T08:19:03-03:00",
+      "hora": "08:19",
+      "titulo": "El dólar en Córdoba: a cuánto cotiza este martes 22 de diciembre",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-dolar-en-cordoba-a-cuanto-cotiza-este-martes-22-de-diciembre-acqA50P2p98p",
+      "acceso": "abierto",
+      "resumen": "Este martes 22 de diciembre el dólar oficial en el Banco Nación se vende a 1.650 pesos y cotiza a 1.600 pesos para la compra. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/5494110d4943-pesos-argentinos-y-dolares-2351999.webp",
+      "imagen_credito": "Perfil",
+      "otros": [
+        {
+          "fuente": "La Nación",
+          "titulo": "Dólar hoy y dólar blue, EN VIVO: a cuánto cotiza el oficial y cuál es el precio del paralelo este martes 22 de diciembre",
+          "url": "https://www.lanacion.com.ar/economia/dolar/dolar-hoy-y-dolar-blue-en-vivo-a-cuanto-cotiza-el-oficial-y-cual-es-el-precio-del-paralelo-este-nid22122026/"
+        }
+      ],
+      "dia": 0,
+      "rostros": null
+    },
+    {
+      "id": "58cbdf6c99",
+      "seccion": "cordoba",
+      "rel": 33.6,
+      "relevancia": 33.6,
+      "fecha": "2026-12-22T10:13:53-03:00",
+      "hora": "10:13",
+      "titulo": "Se espera una larga sesión en la Legislatura por el Presupuesto y la Reforma Electoral",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/lo-ultimo/se-espera-una-larga-sesion-en-la-legislatura-por-el-presupuesto-y-la-reforma-electoral/",
+      "acceso": "abierto",
+      "resumen": "Se espera una extensa jornada legislativa en Córdoba, donde este martes 22 la Legislatura provincial debatirá dos iniciativas centrales para el Gobierno de Martín Llaryora: el Presupuesto 2027 y la Reforma Electoral.El oficialismo buscará cerrar el año con la aprobación de ambos proyectos, aunque deberá hacerlo sin el acompañamiento de los bloques opositores.Hacemos Unidos por […]",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2a5b05e0c41958223b4deb/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [
+        {
+          "fuente": "Cba24n",
+          "titulo": "Sesión clave en la Legislatura: el oficialismo busca aprobar el Presupuesto 2027 y la reforma electoral",
+          "url": "https://www.cba24n.com.ar/cordoba/sesion-clave-en-la-legislatura--el-oficialismo-busca-aprobar-el-presupuesto-2027-y-la-reforma-electoral_a6b2a5a36e0c41958223b43f2"
+        }
+      ],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "3f51f4fd08",
@@ -125,25 +190,6 @@
         "y0": 0.068,
         "y1": 0.679
       }
-    },
-    {
-      "id": "faf2f01b1c",
-      "seccion": "cordoba",
-      "rel": 22.0,
-      "relevancia": 22.0,
-      "fecha": "2026-12-22T07:36:15-03:00",
-      "hora": "07:36",
-      "titulo": "La Provincia de Córdoba oficializó el asueto administrativo para el 24 y el 31",
-      "fuente": "Cba24n",
-      "url": "https://www.cba24n.com.ar/cordoba/la-provincia-de-cordoba-oficializo-el-asueto-administrativo-para-el-24-y-el-31_a6b2a4d17e0c41958223accab",
-      "acceso": "abierto",
-      "resumen": "Fue dispuesto a través de una Resolución de la Secretaría General de la Gobernación.",
-      "impacto": null,
-      "imagen": "https://srt-assets.tadevel-cdn.com/69c590f3a61c2da2b91510d5/720.jpeg",
-      "imagen_credito": "Cba24n",
-      "otros": [],
-      "dia": 0,
-      "rostros": null
     },
     {
       "id": "b7281759c6",
@@ -267,36 +313,6 @@
       }
     },
     {
-      "id": "8b16a3acd8",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-21T19:02:01-03:00",
-      "hora": "19:02",
-      "titulo": "El Gobierno consiguió los dictámenes y mañana buscará convertir en ley el presupuesto 2027 y el Súper RIGI",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/el-gobierno-consiguio-los-dictamenes-y-manana-buscara-convertir-en-ley-el-presupuesto-2027-y-el-nid21122026/",
-      "acceso": "suscripcion",
-      "resumen": "El oficialismo avanzó sin cambios con todas las iniciativas que puso a consideración; también despachó cinco tratados internacionales vinculados a la alianza con Estados Unidos; se debatirán en el recinto este martes",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/NEFYH5GVIFFZPIV2TFGMRFNPYU.JPG?auth=0235d6a632e12b669a2a89c96ffac15909241056bd4ef3236757b6ecbc331e16&smart=true&width=2500&height=1667",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "Infobae",
-          "titulo": "Diputados: el oficialismo dictaminó el Presupuesto 2027 y el Súper RIGI y se aprobarán mañana",
-          "url": "https://www.infobae.com/politica/2026/12/21/diputados-el-oficialismo-dictamino-el-presupuesto-2027-y-el-super-rigi-y-se-aprobaran-manana/"
-        }
-      ],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.281,
-        "x1": 0.871,
-        "y0": 0.311,
-        "y1": 0.588
-      }
-    },
-    {
       "id": "e545660901",
       "seccion": "argentina",
       "rel": 21.9,
@@ -359,144 +375,23 @@
       }
     },
     {
-      "id": "e45a20d715",
+      "id": "22fed30368",
       "seccion": "economia",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-21T12:31:38-03:00",
-      "hora": "12:31",
-      "titulo": "Mercados: con el pago de enero prácticamente asegurado, el riesgo país perfora los 800 puntos",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/dolar/mercados-con-el-pago-de-enero-practicamente-asegurado-el-riesgo-pais-perfora-los-800-puntos-nid21122026/",
-      "acceso": "suscripcion",
-      "resumen": "El BCRA confirmó el uso de US$1788 millones del swap con China; los bonos soberanos extienden las subas y el Merval avanza 2,3%",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/K5YLMEF3NVGLPECMYUYRGXB6F4.jpg?auth=65e492fc849d9811f116f9eb9ab75d36f39a20c0c6e877d32cbb84347f914cd9&smart=true&width=6000&height=4000",
-      "imagen_credito": "La Nación",
-      "otros": [
-        {
-          "fuente": "Hoy Día Córdoba",
-          "titulo": "El riesgo país cayó 14,4% en la semana y se acercó a los 800 puntos",
-          "url": "https://hoydia.com.ar/economia/el-riesgo-pais-cayo-por-debajo-de-los-800-puntos-por-primera-vez-desde-octubre/"
-        }
-      ],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "1dd482f792",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-21T12:15:21-03:00",
-      "hora": "12:15",
-      "titulo": "Pensión vitalicia para travestis y trans víctimas de violencia: qué se sabe del proyecto del kirchnerismo en la Legislatura bonaerense",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/pension-vitalicia-para-travestis-y-trans-victimas-de-violencia-que-se-sabe-del-proyecto-del-nid21122026/",
-      "acceso": "suscripcion",
-      "resumen": "La iniciativa obtuvo media sanción en Diputados y deberá ser tratada por el Senado; contempla una reparación económica, cobertura de IOMA y compatibilidad con otros ingresos, mientras la oposición cuestiona su impacto fiscal",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/PDZFTOHKYREOLE7S5I7IFRYOOI.jpg?auth=591fe0bffb99e2aa443693a23b3f457da40f8cd82d88fed86781871f051210a3&smart=true&width=2080&height=1387",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "e1c2131f74",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-21T12:12:23-03:00",
-      "hora": "12:12",
-      "titulo": "Carlos Bianco acusó a Milei de “comprar” en el Congreso la suspensión de las PASO",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/carlos-bianco-acuso-a-milei-de-comprar-en-el-congreso-la-suspension-de-las-paso-nid21122026/",
-      "acceso": "suscripcion",
-      "resumen": "El ministro de Gobierno bonaerense se refirió a las concesiones económicas que cedió el Presidente para lograr el apoyo de aliados y citó una publicación de LA NACION",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/5T5JM2RLLNEW3MCSQIGR4PXIUM.JPG?auth=0cae1a330416820c28763eb3dc1598933fa981c069166f9db31ed894670c0705&smart=true&width=752&height=564",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.134,
-        "x1": 0.944,
-        "y0": 0.201,
-        "y1": 0.511
-      }
-    },
-    {
-      "id": "dc78e8a356",
-      "seccion": "argentina",
-      "rel": 21.9,
-      "relevancia": 21.9,
-      "fecha": "2026-12-21T12:10:38-03:00",
-      "hora": "12:10",
-      "titulo": "La Libertad Avanza porteña difundió su balance del 2026, con un mensaje en clave electoral: “La Ciudad tiene que ir al ritmo de la Nación”",
-      "fuente": "Infobae",
-      "url": "https://www.infobae.com/politica/2026/12/21/la-libertad-avanza-portena-difundio-su-balance-del-2026-con-un-mensaje-en-clave-electoral-la-ciudad-tiene-que-ir-al-ritmo-de-la-nacion/",
-      "acceso": "abierto",
-      "resumen": "Así lo planteó la presidenta del partido en el distrito, Pilar Ramírez, en un video que repasó las iniciativas aprobadas por la Legislatura a instancias de los libertarios. El pronunciamiento se conoció en medio de las tensas negociaciones por las elecciones de 2027 con el PRO de Mauricio Macri, que gobierna la Ciudad desde 2007",
-      "impacto": null,
-      "imagen": "https://www.infobae.com/resizer/v2/Y3XWN7SJABHCHCXQW3B5VR7YMA.jpeg?auth=5f5dd7fdd6868afe1ba03685a3a5bc372a25d3e7b871f1fa7fa2338f40d2cdc0&smart=true&width=1280&height=854",
-      "imagen_credito": "Infobae",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.013,
-        "x1": 0.143,
-        "y0": 0.298,
-        "y1": 0.493
-      }
-    },
-    {
-      "id": "67f4e45b35",
-      "seccion": "cordoba",
       "rel": 21.8,
       "relevancia": 21.8,
-      "fecha": "2026-12-21T11:35:57-03:00",
-      "hora": "11:35",
-      "titulo": "El Senado debate el acuerdo comercial entre Argentina y Estados Unidos",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/nacional/el-senado-debate-el-acuerdo-comercial-entre-argentina-y-estados-unidos/",
-      "acceso": "abierto",
-      "resumen": "El oficialismo busca acelerar la ratificación del entendimiento impulsado por Milei para fortalecer el vínculo con la administración de Donald Trump.",
+      "fecha": "2026-12-22T11:38:03-03:00",
+      "hora": "11:38",
+      "titulo": "Plazo fijo: cuál es la tasa de interés banco por banco este martes 22 de diciembre",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/plazo-fijo-cual-es-la-tasa-de-interes-banco-por-banco-este-martes-22-de-diciembre-nid22122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Banco Central de la República Argentina (BCRA) les permite a los ahorristas conocer el rendimiento de estos instrumentos de inversión en pesos con una tabla comparativa de tasas",
       "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Javier-Milei_-reverencias-a-Donald-Trump-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.184,
-        "x1": 0.347,
-        "y0": 0.173,
-        "y1": 0.398
-      }
-    },
-    {
-      "id": "3c06131052",
-      "seccion": "cordoba",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-22T06:00:00-03:00",
-      "hora": "06:00",
-      "titulo": "Nuevos anuncios de Llaryora: beneficios para vacaciones en Córdoba y la continuidad del BEG, sin costo fiscal",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/",
-      "acceso": "abierto",
-      "resumen": "El Gobernador lanzó el programa “Verano Cordobés”, que incluye diferentes beneficios para incentivar la temporada en la provincia. Será a través de Bancor y sus diferentes herramientas. En paralelo, dijo que el BEG se sostendrá aun en los meses sin actividad educativa. -La idea es que la medida estimule el movimiento para asistir a actividades […]",
-      "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.14.18.jpeg",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/J4ICIRUBHNFVZBGECO756UU4AM.jpg?auth=747474f431b1567a005dd54353873a970904fba8d43554412581c5903a18e9b4&smart=true&width=2000&height=1333",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.0,
-        "x1": 0.586,
-        "y0": 0.725,
-        "y1": 1.0
-      }
+      "rostros": null
     },
     {
       "id": "5f2d2b312c",
@@ -523,47 +418,28 @@
       }
     },
     {
-      "id": "11f95e7783",
+      "id": "88ac4d0c9d",
       "seccion": "argentina",
-      "rel": 21.7,
-      "relevancia": 21.7,
-      "fecha": "2026-12-21T11:17:17-03:00",
-      "hora": "11:17",
-      "titulo": "Milei reconoció que 2026 fue “un año difícil” y adelantó de qué hablará en la cadena nacional de mañana",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-sobre-la-pobreza-en-la-argentina-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-nid21122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Presidente confirmó al jefe de Gabinete, Diego Santilli, como candidato a gobernador bonaerense y dijo le encanta Patricia Bullrich",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/7MWQSHX2BVENVLGDXCTEYJ7UBI.JPG?auth=e799fbc2253aeeb272a57da989a6f5a05591d3035c4cfca778d5dec31086c682&smart=true&width=2000&height=1333",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.36,
-        "x1": 0.58,
-        "y0": 0.127,
-        "y1": 0.457
-      }
-    },
-    {
-      "id": "d9f27e1fd7",
-      "seccion": "economia",
       "rel": 21.6,
       "relevancia": 21.6,
-      "fecha": "2026-12-22T05:29:00-03:00",
-      "hora": "05:29",
-      "titulo": "El BCRA busca 100 jóvenes profesionales: hay tiempo hasta el 4 de enero para postularse",
-      "fuente": "Comercio y Justicia",
-      "url": "https://comercioyjusticia.info/profesionales/el-bcra-busca-100-jovenes-profesionales-hay-tiempo-hasta-el-4-de-enero-para-postularse/",
-      "acceso": "abierto",
-      "resumen": "Se trata de una búsqueda pública externa. Incorporarán perfiles en disciplinas como ciencia de datos, inteligencia artificial, ciberseguridad y actuario, además de las especialidades habituales en ciencias económicas, sistemas, ingeniería, diseño gráfico, ciencias químicas y seguridad. Además, buscan gerente/a principal de tesoro El Banco Central de la República Argentina (BCRA) abrió una convocatoria para incorporar […]",
+      "fecha": "2026-12-22T10:44:49-03:00",
+      "hora": "10:44",
+      "titulo": "Tierra del Fuego sin RIGI: el oficialismo votó en contra y se cae el compromiso con Milei",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/politica/tierra-del-fuego-sin-rigi-el-oficialismo-voto-en-contra-y-se-cae-el-compromiso-con-milei-nid22122026/",
+      "acceso": "suscripcion",
+      "resumen": "La Legislatura provincial rechazó la adhesión por 10 votos contra 5; los dos legisladores del bloque oficialista votaron en contra, pese a que el gobernador Melella lo había promovido",
       "impacto": null,
-      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2024/04/BCRA-jpg.webp",
-      "imagen_credito": "Comercio y Justicia",
+      "imagen": "https://resizer.glanacion.com/resizer/v2/7KQGXZU2UVF6HEUVN626TKRCSM.jpg?auth=7e8350c2375a79ee62f9881f111009e57b6b7a60858fdef99aa4d17ed8719c92&smart=true&width=1500&height=1000",
+      "imagen_credito": "La Nación",
       "otros": [],
       "dia": 0,
-      "rostros": null
+      "rostros": {
+        "x0": 0.616,
+        "x1": 0.82,
+        "y0": 0.461,
+        "y1": 0.768
+      }
     },
     {
       "id": "53d3670a70",
@@ -588,6 +464,49 @@
         "y0": 0.316,
         "y1": 0.814
       }
+    },
+    {
+      "id": "966ab280dc",
+      "seccion": "cordoba",
+      "rel": 21.5,
+      "relevancia": 21.5,
+      "fecha": "2026-12-22T10:03:33-03:00",
+      "hora": "10:03",
+      "titulo": "El desgaste del cordobesismo y la crisis de la capital, según un encuestador: \"Passerini no puede competir ni en un centro vecinal\"",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-desgaste-del-cordobesismo-y-la-crisis-de-la-capital-segun-un-encuestador-passerini-no-puede-competir-ni-en-un-centro-vecinal-axiyE7F9lzYb",
+      "acceso": "abierto",
+      "resumen": "El consultor político Gastón Toro advierte sobre el agotamiento del modelo político que gobierna Córdoba y ubica el techo electoral de Martín Llaryora en torno al 30%. El peso de la capital, la unidad opositora y la capacidad de Milei para transferir votos a sus candidatos provinciales aparecen como ejes de su análisis. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/7f8a2d89d139-daniel-passerini.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.399,
+        "x1": 0.64,
+        "y0": 0.116,
+        "y1": 0.523
+      }
+    },
+    {
+      "id": "95b059c9b5",
+      "seccion": "economia",
+      "rel": 21.5,
+      "relevancia": 21.5,
+      "fecha": "2026-12-22T09:48:40-03:00",
+      "hora": "09:48",
+      "titulo": "Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda",
+      "fuente": "La Nación",
+      "url": "https://www.lanacion.com.ar/economia/caputo-confirmo-que-china-le-giro-us1800-millones-del-swap-y-anuncio-que-va-a-recomprar-deuda-nid20122026/",
+      "acceso": "suscripcion",
+      "resumen": "El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”",
+      "impacto": null,
+      "imagen": "https://resizer.glanacion.com/resizer/v2/Z3PXDRZA2VG6JDMN6HJBB5CBPI.jpg?auth=0cb9713069f3c50b0187fab7b55b3180fb3eb69e54dc73982c9569a76a1b9fa6&smart=true&width=759&height=537",
+      "imagen_credito": "La Nación",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "d017fc2e2d",
@@ -686,44 +605,6 @@
       }
     },
     {
-      "id": "49fdc969d4",
-      "seccion": "economia",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-21T10:00:56-03:00",
-      "hora": "10:00",
-      "titulo": "Millones de dólares en riesgo: una iniciativa en Europa sobre biocombustibles dejaría a la Argentina afuera de ese mercado",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/campo/millones-de-dolares-en-riesgo-una-iniciativa-en-europa-sobre-biocombustibles-dejaria-a-la-argentina-nid20122026/",
-      "acceso": "suscripcion",
-      "resumen": "En ese bloque se puso a consideración un borrador con fuertes exigencias que impedirían, según los exportadores, la comercialización de cultivos con destino a la aviación sostenible; también incluye obligaciones para el biodiésel de soja",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/5WRQURJ2FBDE7BTRHJDRMPDWP4.png?auth=ec49b2b5145eeb1f8281b67fdcaa2711dfb1b55411ee9a1ad86326a5b9c6e0c2&smart=true&width=978&height=772",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
-      "id": "95b059c9b5",
-      "seccion": "economia",
-      "rel": 21.5,
-      "relevancia": 21.5,
-      "fecha": "2026-12-21T09:59:08-03:00",
-      "hora": "09:59",
-      "titulo": "Caputo confirmó que China desembolsó US$1800 millones del swap y que va a recomprar deuda",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/economia/caputo-confirmo-que-china-le-giro-us1800-millones-del-swap-y-anuncio-que-va-a-recomprar-deuda-nid20122026/",
-      "acceso": "suscripcion",
-      "resumen": "El Gobierno pidió US$5000 millones y el primer giro llegó el viernes; por otro lado, la recompra se haría con asistencia del Tesoro de Estados Unidos; el ministro advirtió que así harán frente a una eventual “incertidumbre”",
-      "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/Z3PXDRZA2VG6JDMN6HJBB5CBPI.jpg?auth=0cb9713069f3c50b0187fab7b55b3180fb3eb69e54dc73982c9569a76a1b9fa6&smart=true&width=759&height=537",
-      "imagen_credito": "La Nación",
-      "otros": [],
-      "dia": 1,
-      "rostros": null
-    },
-    {
       "id": "56bc17bde7",
       "seccion": "economia",
       "rel": 21.3,
@@ -746,6 +627,49 @@
         "y0": 0.242,
         "y1": 0.85
       }
+    },
+    {
+      "id": "ddfff3426a",
+      "seccion": "cordoba",
+      "rel": 21.2,
+      "relevancia": 21.2,
+      "fecha": "2026-12-22T07:57:52-03:00",
+      "hora": "07:57",
+      "titulo": "Los intendentes, la moneda que todos quieren en el bolsillo",
+      "fuente": "Hoy Día Córdoba",
+      "url": "https://hoydia.com.ar/opinion/los-intendentes-la-moneda-que-todos-quieren-en-el-bolsillo/",
+      "acceso": "abierto",
+      "resumen": "Los jefes comunales radicales le pusieron precio a su territorio y condicionaron a La Libertad Avanza. Llaryora les abre la puerta para votar cuando quieran y les adelanta fondos.",
+      "impacto": null,
+      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/11/1754876189-optimized.jpg",
+      "imagen_credito": "Hoy Día Córdoba",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.346,
+        "x1": 0.637,
+        "y0": 0.138,
+        "y1": 0.635
+      }
+    },
+    {
+      "id": "faf2f01b1c",
+      "seccion": "cordoba",
+      "rel": 21.1,
+      "relevancia": 21.1,
+      "fecha": "2026-12-22T07:36:15-03:00",
+      "hora": "07:36",
+      "titulo": "La Provincia de Córdoba oficializó el asueto administrativo para el 24 y el 31",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/cordoba/la-provincia-de-cordoba-oficializo-el-asueto-administrativo-para-el-24-y-el-31_a6b2a4d17e0c41958223accab",
+      "acceso": "abierto",
+      "resumen": "Fue dispuesto a través de una Resolución de la Secretaría General de la Gobernación.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/69c590f3a61c2da2b91510d5/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
     },
     {
       "id": "e61a56a12a",
@@ -772,44 +696,44 @@
       }
     },
     {
-      "id": "1ea8c3de9e",
-      "seccion": "cordoba",
-      "rel": 21.1,
-      "relevancia": 21.1,
-      "fecha": "2026-12-21T11:43:58-03:00",
-      "hora": "11:43",
-      "titulo": "Llaryora se reunió con pastores evangélicos de los 26 departamentos",
-      "fuente": "Hoy Día Córdoba",
-      "url": "https://hoydia.com.ar/politica/cordoba/llaryora-se-reunio-con-pastores-evangelicos-de-los-26-departamentos/",
-      "acceso": "abierto",
-      "resumen": "La reunión se realizó en el Centro Cívico, con una jornada de oración por Córdoba. El gobernador destacó el trabajo social de las iglesias y pidió fortalecer el diálogo.",
-      "impacto": null,
-      "imagen": "https://hoydia.com.ar/wp-content/uploads/2026/12/Llaryora-recibio-a-pastores-y-lideres-evangelicos-de-los-26-departamentos-de-Cordoba-optimized.png",
-      "imagen_credito": "Hoy Día Córdoba",
-      "otros": [],
-      "dia": 1,
-      "rostros": {
-        "x0": 0.364,
-        "x1": 0.771,
-        "y0": 0.305,
-        "y1": 0.842
-      }
-    },
-    {
-      "id": "f376e23d4e",
+      "id": "3c06131052",
       "seccion": "cordoba",
       "rel": 20.9,
       "relevancia": 20.9,
-      "fecha": "2026-12-22T01:18:45-03:00",
-      "hora": "01:18",
-      "titulo": "El PJ juega su mayoría para aprobar la reforma electoral de Llaryora frente al rechazo opositor",
-      "fuente": "Perfil",
-      "url": "https://www.perfil.com/cordoba/el-pj-juega-su-mayoria-para-aprobar-la-reforma-electoral-de-llaryora-frente-al-rechazo-opositor-ayKNK1f6heDO",
+      "fecha": "2026-12-22T06:00:00-03:00",
+      "hora": "06:00",
+      "titulo": "Nuevos anuncios de Llaryora: beneficios para vacaciones en Córdoba y la continuidad del BEG, sin costo fiscal",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/economia/nuevos-anuncios-de-llaryora-beneficios-para-vacaciones-en-cordoba-y-la-continuidad-del-beg-sin-costo-fiscal/",
       "acceso": "abierto",
-      "resumen": "El oficialismo logró imponer su mayoría en comisión y llevará el proyecto del Panal al recinto con un poroteo ajustado. La eventual adhesión de Graciela Bisotto resulta decisiva frente a una oposición que reafirmó su rechazo y busca evitar cualquier fisura en sus filas. Leer más",
+      "resumen": "El Gobernador lanzó el programa “Verano Cordobés”, que incluye diferentes beneficios para incentivar la temporada en la provincia. Será a través de Bancor y sus diferentes herramientas. En paralelo, dijo que el BEG se sostendrá aun en los meses sin actividad educativa. -La idea es que la medida estimule el movimiento para asistir a actividades […]",
       "impacto": null,
-      "imagen": "https://media.perfil.com/prod/images/gm_preview/caf42af64a11-sesion-oficialismo-nueva.webp",
-      "imagen_credito": "Perfil",
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-21-at-20.14.18.jpeg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 0,
+      "rostros": {
+        "x0": 0.0,
+        "x1": 0.586,
+        "y0": 0.725,
+        "y1": 1.0
+      }
+    },
+    {
+      "id": "d9f27e1fd7",
+      "seccion": "economia",
+      "rel": 20.8,
+      "relevancia": 20.8,
+      "fecha": "2026-12-22T05:29:00-03:00",
+      "hora": "05:29",
+      "titulo": "El BCRA busca 100 jóvenes profesionales: hay tiempo hasta el 4 de enero para postularse",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/profesionales/el-bcra-busca-100-jovenes-profesionales-hay-tiempo-hasta-el-4-de-enero-para-postularse/",
+      "acceso": "abierto",
+      "resumen": "Se trata de una búsqueda pública externa. Incorporarán perfiles en disciplinas como ciencia de datos, inteligencia artificial, ciberseguridad y actuario, además de las especialidades habituales en ciencias económicas, sistemas, ingeniería, diseño gráfico, ciencias químicas y seguridad. Además, buscan gerente/a principal de tesoro El Banco Central de la República Argentina (BCRA) abrió una convocatoria para incorporar […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2024/04/BCRA-jpg.webp",
+      "imagen_credito": "Comercio y Justicia",
       "otros": [],
       "dia": 0,
       "rostros": null
@@ -834,28 +758,23 @@
       "rostros": null
     },
     {
-      "id": "8243078e79",
-      "seccion": "argentina",
-      "rel": 20.0,
-      "relevancia": 20.0,
-      "fecha": "2026-12-22T07:36:48-03:00",
-      "hora": "07:36",
-      "titulo": "Javier Milei y sus medidas, en vivo: “Nunca negamos que hay un sector que no la está pasando bien”, dijo el Presidente",
-      "fuente": "La Nación",
-      "url": "https://www.lanacion.com.ar/politica/javier-milei-y-sus-medidas-en-vivo-nunca-negamos-que-hay-un-sector-que-no-la-esta-pasando-bien-dijo-nid22122026/",
-      "acceso": "suscripcion",
-      "resumen": "El minuto a minuto de las decisiones del jefe de Estado, las reacciones de la oposición y las declaraciones de los funcionarios",
+      "id": "f376e23d4e",
+      "seccion": "cordoba",
+      "rel": 20.1,
+      "relevancia": 20.1,
+      "fecha": "2026-12-22T01:18:45-03:00",
+      "hora": "01:18",
+      "titulo": "El PJ juega su mayoría para aprobar la reforma electoral de Llaryora frente al rechazo opositor",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/el-pj-juega-su-mayoria-para-aprobar-la-reforma-electoral-de-llaryora-frente-al-rechazo-opositor-ayKNK1f6heDO",
+      "acceso": "abierto",
+      "resumen": "El oficialismo logró imponer su mayoría en comisión y llevará el proyecto del Panal al recinto con un poroteo ajustado. La eventual adhesión de Graciela Bisotto resulta decisiva frente a una oposición que reafirmó su rechazo y busca evitar cualquier fisura en sus filas. Leer más",
       "impacto": null,
-      "imagen": "https://resizer.glanacion.com/resizer/v2/HWWKOQTJGJAGRO3U2ENT46QS7Q.JPG?auth=0389355046e4801d575eb209cf3b6c15beac7ecb7fc39cd53ac4bea7f63a7e6c&smart=true&width=2000&height=1334",
-      "imagen_credito": "La Nación",
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/caf42af64a11-sesion-oficialismo-nueva.webp",
+      "imagen_credito": "Perfil",
       "otros": [],
       "dia": 0,
-      "rostros": {
-        "x0": 0.319,
-        "x1": 0.639,
-        "y0": 0.088,
-        "y1": 0.569
-      }
+      "rostros": null
     },
     {
       "id": "16b5dc4bab",
@@ -882,10 +801,29 @@
       }
     },
     {
+      "id": "d7583a5239",
+      "seccion": "cordoba",
+      "rel": 19.4,
+      "relevancia": 19.4,
+      "fecha": "2026-12-22T09:11:56-03:00",
+      "hora": "09:11",
+      "titulo": "Piden tratar en Diputados la prórroga del Estatuto del Periodista",
+      "fuente": "Cba24n",
+      "url": "https://www.cba24n.com.ar/argentina/piden-tratar-en-diputados-la-prorroga-del-estatuto-del-periodista_a6b2a6219e0c41958223b9f02",
+      "acceso": "abierto",
+      "resumen": "La legisladora cordobesa Carolina Basualdo solicitará incorporar el proyecto al temario de la sesión prevista para este martes. La iniciativa ya tiene media sanción del Senado y busca extender la vigencia de la norma hasta junio de 2027.",
+      "impacto": null,
+      "imagen": "https://srt-assets.tadevel-cdn.com/6b2a68dce0c41958223c3241/720.jpeg",
+      "imagen_credito": "Cba24n",
+      "otros": [],
+      "dia": 0,
+      "rostros": null
+    },
+    {
       "id": "6a593ae49a",
       "seccion": "cordoba",
-      "rel": 19.6,
-      "relevancia": 19.6,
+      "rel": 18.8,
+      "relevancia": 18.8,
       "fecha": "2026-12-21T17:35:29-03:00",
       "hora": "17:35",
       "titulo": "\"Llaryora está asustado y tiene miedo\": Alejandra Ferrero apuntó contra el gobernador por la reforma electoral",
@@ -903,8 +841,8 @@
     {
       "id": "ecfd7601d4",
       "seccion": "cordoba",
-      "rel": 19.6,
-      "relevancia": 19.6,
+      "rel": 18.7,
+      "relevancia": 18.7,
       "fecha": "2026-12-21T17:17:27-03:00",
       "hora": "17:17",
       "titulo": "Buena semana para Milei, muy mala para el armado opositor en Córdoba",
@@ -927,8 +865,8 @@
     {
       "id": "9a655c6b96",
       "seccion": "cordoba",
-      "rel": 19.5,
-      "relevancia": 19.5,
+      "rel": 18.7,
+      "relevancia": 18.7,
       "fecha": "2026-12-21T16:52:32-03:00",
       "hora": "16:52",
       "titulo": "\"Son tasas bastante bajas a nivel país\": Rentas Córdoba lanzó un plan para pagar deudas en hasta 48 cuotas",
@@ -942,6 +880,68 @@
       "otros": [],
       "dia": 1,
       "rostros": null
+    },
+    {
+      "id": "91493a42d7",
+      "seccion": "cordoba",
+      "rel": 18.6,
+      "relevancia": 18.6,
+      "fecha": "2026-12-21T16:21:53-03:00",
+      "hora": "16:21",
+      "titulo": "\"Las expensas aumentaron más que la inflación\": mantener un departamento puede costar hasta $300.000 por mes",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/las-expensas-aumentaron-mas-que-la-inflacion-mantener-un-departamento-puede-costar-hasta-300.000-por-mes-afNhV5h19rDR",
+      "acceso": "abierto",
+      "resumen": "El presidente de la Cámara de la Propiedad Horizontal de Córdoba advirtió que los gastos comunes subieron por encima del índice de precios durante el último año. Las expensas de un departamento de un dormitorio se ubican entre $150.000 y $230.000, mientras que las unidades de dos y tres dormitorios pueden superar los $300.000. Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/1f523804a772-images.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "e12eb13cb3",
+      "seccion": "cordoba",
+      "rel": 18.5,
+      "relevancia": 18.5,
+      "fecha": "2026-12-21T15:58:00-03:00",
+      "hora": "15:58",
+      "titulo": "Córdoba: planes de pago sin interés y descuentos para regularizar deudas impositivas en 2027",
+      "fuente": "Comercio y Justicia",
+      "url": "https://comercioyjusticia.info/lo-ultimo/cordoba-planes-de-pago-sin-interes-y-descuentos-para-regularizar-deudas-impositivas-en-2027/",
+      "acceso": "abierto",
+      "resumen": "El Gobierno de Córdoba difundió una serie de facilidades de pago para que los contribuyentes “puedan regularizar sus obligaciones tributarias y acceder a los descuentos y beneficios impositivos previstos para 2027”. A través del programa Alivio Cordobés, los contribuyentes podrán regularizar sus deudas vencidas en seis cuotas sin interés. Asimismo, quienes necesiten un mayor plazo […]",
+      "impacto": null,
+      "imagen": "https://comercioyjusticia.info/wp-content/uploads/2024/02/Rentas.jpg",
+      "imagen_credito": "Comercio y Justicia",
+      "otros": [],
+      "dia": 1,
+      "rostros": null
+    },
+    {
+      "id": "78bb2183bf",
+      "seccion": "cordoba",
+      "rel": 18.5,
+      "relevancia": 18.5,
+      "fecha": "2026-12-21T15:46:30-03:00",
+      "hora": "15:46",
+      "titulo": "De cara al supermartes, De Loredo acusó a Llaryora de \"preparar la trampa\" electoral",
+      "fuente": "Perfil",
+      "url": "https://www.perfil.com/cordoba/de-cara-al-supermartes-de-loredo-acuso-a-llaryora-de-preparar-la-trampa-electoral-a1xoQ0D9pAw4",
+      "acceso": "abierto",
+      "resumen": "El radical en carrera a la gobernación denunció que Llaryora busca inclinar la cancha electoral para 2027, calificó la reforma como una \"trampa democrática\" y anticipó el rechazo de la bancada UCR Leer más",
+      "impacto": null,
+      "imagen": "https://media.perfil.com/prod/images/gm_preview/36c690e79f1c-whatsapp-image-2026-12-21-at-32427-pm.webp",
+      "imagen_credito": "Perfil",
+      "otros": [],
+      "dia": 1,
+      "rostros": {
+        "x0": 0.443,
+        "x1": 0.923,
+        "y0": 0.169,
+        "y1": 0.432
+      }
     }
   ],
   "opinion": []

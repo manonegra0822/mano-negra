@@ -1,39 +1,61 @@
 {
-  "actualizado": "2026-12-22T07:53:32-03:00",
+  "actualizado": "2026-12-22T12:53:11-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 96,
           "ejemplos": [
-            "Madrid, País Vasco y Navarra, las autonomías más competitivas durante nueve años",
-            "El número 63.042, segundo cuarto premio del sorteo de Navidad",
-            "La red de Sito Miñanco tenía una estructura propia para reparar sus coches calet"
+            "Cayó alias Winnie Pooh, señalado cabecilla de las disidencias de ‘Walter Mendoza",
+            "‘Lost Order’ renace tras diez años y Yasumi Matsuno explica su cambio de rumbo",
+            "Mario Oporto y la crisis de la escuela secundaria: “Muchas veces caímos en que n"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Los libertarios no consiguieron quórum y el acuerdo comercial entre Argentina y ",
+            "Empezó el verano: todo lo que hay que saber sobre velocidades, radares y drones "
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "PAMI Santa Cruz: piden citar a una testigo bajo reserva de identidad"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 95,
+      "leidas": 87,
       "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 85,
+          "cantidad": 69,
           "ejemplos": [
-            "Temporada de Capricornio: cómo aprovechar la energía del mes zodiacal según tu s",
-            "Efemérides del 22 de diciembre: ¿qué pasó un día como hoy?",
-            "Clara, profesora de matemática aplicada: “Jugar siempre al mismo número en el Go"
+            "Mamdani a Donald Trump por la “Operation Safe Passage” en Nueva York: “No necesi",
+            "Juicio por la muerte de Maradona EN VIVO: se conocieron las condenas a Leopoldo ",
+            "Superclásicos 2027: cuando juegan River y Boca, tras el sorteo de la Liga Profes"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 7,
           "ejemplos": [
-            "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco cons",
-            "Manos de diamante: el secreto para ganar cuando el mercado sube, cae o parece qu"
+            "El acuerdo comercial con Estados Unidos: expertos advierten que es “asimétrico”,",
+            "Investigan una repentina desaparición de 199 ovejas",
+            "Tras comprar 328.400 hectáreas: el empresario Martín Varsavsky reveló cinco cons"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Reestructuración: el Gobierno reorganizó la Secretaría de Agricultura y redujo l",
+            "Human Rights Watch alerta sobre la ley Malvinas y le envía una carta a Patricia ",
+            "El Gobierno reestructuró la Anmat: le cambió el nombre y tendrá nuevas funciones"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -52,17 +74,17 @@
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
-            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di",
-            "Un arqueólogo es un hombre que busca",
-            "La epopeya permanente del pueblo palestino"
+            "El libro del año: «Carne de cañón»",
+            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti",
+            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di"
           ]
         },
         "muy vieja": {
           "cantidad": 7,
           "ejemplos": [
-            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad",
-            "Te serviré: las “mucamas de Dios” llegan a indagatoria",
-            "Ese refugio llamado anime: otakus del mundo, ¡feliz día!"
+            "Un arqueólogo es un hombre que busca",
+            "La epopeya permanente del pueblo palestino",
+            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad"
           ]
         }
       }
@@ -75,15 +97,15 @@
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
+            "Juicio por la muerte de Maradona: en un fallo unánime, condenaron a los seis acu",
             "Acuerdo con Estados Unidos: 136 obligaciones para la Argentina, 8 para Washingto",
-            "“Sin una respuesta, se profundizará el reclamo”",
-            "Palos y gases en Puente Pueyrredón"
+            "Así fue el lobby de Estados Unidos para que Argentina se someta a los deseos de "
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "“Primera potencia mundial”: Milei se adelantó al Día de los Inocentes"
+            "Se cayó la sesión en el Senado para debatir el acuerdo de entrega de soberanía a"
           ]
         }
       }
@@ -91,20 +113,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Córdoba, la única parada argentina de Fede Vigevani en 2026",
-            "Tapa 22-12-26",
-            "Viñeta de Jericles – 22-12-26"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La ONU designó a una secretaria general interina ante la falta de acuerdo"
+            "Juicio por la muerte de Maradona: condenaron a los seis acusados",
+            "Deberá indemnizar a una mujer por insultarla y dañar su auto durante una discusi",
+            "Un hombre murió tras despistar e impactar contra un guardarraíl en la Ruta 9 Sur"
           ]
         }
       }
@@ -112,14 +128,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 18,
           "ejemplos": [
+            "Juicio por la muerte de Maradona llega a su fin",
             "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología rede",
-            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots",
-            "Profesionales de salud: Fesprosa convoca a un banderazo contra el acuerdo con Es"
+            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -128,18 +144,12 @@
             "Oficializan Ley de Prevención de la Ludopatía y Regulación de Juegos de Azar y A"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El turismo impulsa la economía de Miami"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 41,
+          "cantidad": 44,
           "ejemplos": [
-            "Belgrano cayó por goleada ante River y quedó a las puertas de cerrar el año con ",
-            "Milei apuntó contra la prensa tras el hallazgo de los paquetes explosivos contra",
-            "Amenazaron a dos jueces que ordenaron retirarle la tobillera electrónica a Crist"
+            "El 64% de las empresas ya ofrece incentivos de largo plazo",
+            "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos",
+            "El turismo impulsa la economía de Miami"
           ]
         }
       }
@@ -150,17 +160,11 @@
       "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "“El acuerdo con Estados Unidos es de sumisión y saqueo, sin estrategia propia”",
-            "Entre días de 30 grados y las lluvias, cómo sigue el tiempo en Córdoba",
-            "Autopista Córdoba-Rosario: murió un automovilista y una mujer está en grave esta"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Villa María presentó la nueva edición del Festival Internacional de Peñas"
+            "Caso Maradona: condenaron a Luque, Cosachov y Forlini por la muerte de Diego",
+            "Ailín Pérez ganó, pero su rival sufrió una grave fractura durante el combate",
+            "Autos eléctricos más baratos: Smart anunció una fuerte rebaja en Argentina"
           ]
         }
       }
@@ -180,8 +184,16 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 12,
+      "aceptadas": 13,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 26,
+          "ejemplos": [
+            "Navidad en Río Ceballos: más de 6.000 niños recibieron a Papá Noel y sortearon u",
+            "Ni la Navidad logra repuntar las ventas en Córdoba: comerciante estima que las v",
+            "Córdoba extiende el Boleto Educativo al verano y suma viajes gratis y descuentos"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 2,
           "ejemplos": [
@@ -189,16 +201,8 @@
             "Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumen"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 19,
-          "ejemplos": [
-            "\"Estos meses son caóticos para la actividad notarial\": las operaciones cayeron u",
-            "\"Nunca dejó de ser un chico de Fuerte Apache\": Héctor Baldassi habló sobre la de",
-            "Las olas de calor se triplicaron en Córdoba y diciembre es el mes más crítico"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 17,
+          "cantidad": 9,
           "ejemplos": [
             "Apareció con vida en Bolivia Delicia Mamani, la estudiante cordobesa que era bus",
             "Luis Klinger es El Empresario del Año de Punto a Punto: todos los ganadores",
