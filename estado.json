@@ -1,35 +1,23 @@
 {
-  "actualizado": "2026-12-22T19:53:22-03:00",
+  "actualizado": "2026-12-23T07:53:24-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 94,
+          "cantidad": 98,
           "ejemplos": [
-            "Movilidad en Bogotá en VIVO hoy, 22 de diciembre: se presenta alto flujo vehicul",
-            "Detención de 27 personas por extorsión y halconeo termina con narcobloqueos en C",
-            "Aplazan por cuarta vez el lanzamiento de satélite europeo meteorológico, sin nue"
+            "La Fiscalía denuncia al expresidente de Vox en Murcia por un presunto delito de ",
+            "Murió a los 81 años Jorge Bocacci, la voz que presentó a los Titanes en el Ring ",
+            "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González por el"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Aeropuertos Argentina finalizó la renovación de las pistas de Ezeiza tras invert"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Javier Milei se cruzó con Martín Palermo en la calle, bajó de su auto y lo salud"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El Gobierno se encamina a sancionar el Presupuesto 2027 y cerrar el año con otra"
+            "Rechazaron el jury a Laura De Marinis, la jueza de menores porteña que declaró i"
           ]
         }
       }
@@ -37,30 +25,29 @@
     {
       "medio": "La Nación",
       "leidas": 88,
-      "aceptadas": 12,
+      "aceptadas": 10,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 60,
+          "cantidad": 73,
           "ejemplos": [
-            "Operativo León: Ponzio pasó de entrenador interino a firmar un contrato por dos ",
-            "Incautaron un avión proveniente de Bolivia con 450 kilos de cocaína: hay cinco d",
-            "Neymar renovó con Santos: de evitar el descenso a soñar con volver a conquistar "
+            "Penas de casi 9 años de prisión para los narcos que escondían más de 1500 kilos ",
+            "El expreso pedido que hizo la familia de Clint Eastwood tras su muerte a los 96 ",
+            "Dos choques en la Panamericana complican el tránsito en la previa de la Nochebue"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 3,
           "ejemplos": [
-            "El temporal con granizo ya dejó hasta 24.000 hectáreas afectadas en la principal",
-            "Revés: la Justicia declaró inconstitucionales cinco resoluciones del Senasa sobr",
-            "La confianza del consumidor subió en diciembre un 4,8%, potenciada por los hogar"
+            "Los CEO de 2026: los nombramientos más relevantes del mercado argentino",
+            "Los 120 nuevos CEO del año",
+            "Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 7,
+          "cantidad": 2,
           "ejemplos": [
-            "Tras varias concesiones, el Gobierno logró sancionar el presupuesto 2027",
-            "Precios en suba en el Mercado Agroganadero de Cañuelas",
-            "De cara a 2027, crece el pesimismo industrial y se enfría el optimismo de los su"
+            "El Presidente dijo que la economía seguirá su curso “desinflacionario”",
+            "Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tr"
           ]
         }
       }
@@ -91,12 +78,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 3,
           "ejemplos": [
-            "Juicio por la muerte de Maradona: en un fallo unánime, condenaron a los seis acu"
+            "Por ahora, la Argentina sigue siendo un país soberano",
+            "Maradona: muerte evitable y condenas inéditas",
+            "Murió Clint Eastwood, actor y director legendario de Hollywood"
           ]
         }
       }
@@ -109,9 +98,9 @@
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Inauguraron la renovación de la peatonal y la manzana histórica del centro",
-            "Racing y Estudiantes de Río Cuarto ya conocen sus zonas en la Primera Nacional 2",
-            "Adjudicaron por casi $192.000 millones la construcción del muelle militar de Ush"
+            "La suerte y el azar",
+            "Identificación de 49 víctimas: un largo camino a casa",
+            "La 9 de Julio empieza a imaginar su renovación"
           ]
         }
       }
@@ -119,14 +108,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 21,
+      "aceptadas": 23,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 22,
+          "cantidad": 23,
           "ejemplos": [
-            "Juicio por la muerte de Maradona: en fallo unánime, concluyó con los seis acusad",
-            "Córdoba declaró asueto administrativo para el 24 y 31 de diciembre",
-            "El TSJ designó a sus representantes ante el Consejo de la Magistratura para 2027"
+            "El Colegio de Escribanos renovó sus autoridades y celebró el cierre de año junto",
+            "El Consejo de Médicos entregó los Premios Remo Bergoglio",
+            "Se conocieron los ganadores del UNC Innova: duplican la producción de biocarbón "
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -136,11 +125,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 36,
+          "cantidad": 33,
           "ejemplos": [
-            "El oficialismo votará en la Legislatura acortar el llamado a elecciones, fogonea",
-            "El 64% de las empresas ya ofrece incentivos de largo plazo",
-            "Copa Airlines inició vuelos hacia Phoenix, Estados Unidos"
+            "La CGT concreta un nuevo paro contra las políticas de Milei, ahora de sólo cuatr",
+            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac",
+            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol"
           ]
         }
       }
@@ -148,14 +137,27 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 11,
           "ejemplos": [
-            "Córdoba: cómo funcionarán los servicios en Nochebuena y Navidad",
-            "Operativo Puma Blanco: secuestran más de 400 kilos de estupefacientes",
-            "“Rostizame”: Laura García del Castaño y una poesía que interpela el mundo contem"
+            "Alerta en Córdoba: advierten por tormentas, granizo y abundantes lluvias",
+            "Córdoba: tras un paro de la UTA de algunas horas, se restablece el servicio en l",
+            "Córdoba: anticipan diversos cortes de energía para este miércoles"
+          ]
+        },
+        "otro país": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Senado: se cayó la sesión por el acuerdo comercial ARTI con Estados Unidos",
+            "El Premio de Pintura Bancor distinguió a sus artistas y anunció nuevos espacios "
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "De interino a dueño del banco: Ponzio seguirá al frente de River"
           ]
         }
       }
@@ -175,14 +177,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 16,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 29,
+          "cantidad": 25,
           "ejemplos": [
+            "Protesta en el transporte urbano: está resentido el servicio en Coniferal",
             "Agredió a una mujer en un incidente de tránsito: deberá indemnizarla y formarse ",
-            "El juicio por violencia de género al exministro de Seguridad Alfonso Mosquera co",
-            "Tras el reclamo por el estado del Parque Kempes, la Provincia anunció arreglos p"
+            "El juicio por violencia de género al exministro de Seguridad Alfonso Mosquera co"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -193,11 +195,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 3,
+          "cantidad": 6,
           "ejemplos": [
-            "Luis Klinger es el Empresario del Año 2026 en la gala de Punto a Punto: uno por ",
-            "\"Hablalo con Carina\", la frase de cabecera de los opositores en Córdoba",
-            "‘Uvita’ Fernández le tiró con todo a Zielinski tras la goleada de River: “Esta v"
+            "Vivía en San Francisco y viajó a Chaco para Navidad: su expareja la mató frente ",
+            "Alerta por tormentas fuertes en Córdoba: prevén granizo y ráfagas de hasta 90 km",
+            "Quinteros sobre la detención de naranjitas \"Blue\" y admite que volvieron a las c"
           ]
         }
       }
