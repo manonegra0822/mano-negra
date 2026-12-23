@@ -1,52 +1,59 @@
 {
-  "actualizado": "2026-12-23T12:53:10-03:00",
+  "actualizado": "2026-12-23T19:53:23-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 97,
           "ejemplos": [
-            "Caso Jet Set: por qué la Corte de Apelación bloqueó el intento de los hermanos E",
-            "El impacto de El Niño en las vacaciones de verano: cómo estará el tiempo en los ",
-            "Corte Suprema abrió indagación a tres congresistas del Pacto Histórico por los p"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Ludopatía y apuestas online: cuánto costaría poner en marcha las medidas de prev"
+            "Cuáles fueron los nombres más elegidos para los bebés en Argentina durante 2026",
+            "Ni las acusaciones de EEUU le quitan la escolta a Rocha Moya: gobernadora confir",
+            "‘Hollow Knight: Silksong’ recibirá ‘Steelslayer’, una expansión gratuita en 2027"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 93,
-      "aceptadas": 12,
+      "leidas": 81,
+      "aceptadas": 8,
       "descartadas": {
-        "sección no permitida": {
-          "cantidad": 75,
+        "otro país": {
+          "cantidad": 1,
           "ejemplos": [
-            "La NASA prepara caminatas espaciales de emergencia para reparar una falla en la ",
-            "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques",
-            "La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa"
+            "Recompra con Estados Unidos y swap con China: las aclaraciones del Gobierno sobr"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 5,
+        "sección no permitida": {
+          "cantidad": 66,
           "ejemplos": [
-            "“No queremos morir”: el pedido de Timothée Chalamet sobre la seguridad de la IA",
-            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
-            "El gráfico que muestra el mal año de la Argentina frente a casi todos los países"
+            "Cómo preparar el clásico postre de maní para Navidad y conquistar a todos en la ",
+            "De Santiago Abascal y David Broncano a Javier Milei y Pedro Rosemblat: el antece",
+            "Navidad 2026: qué es y cómo se hace el pan dulce relleno de cookies"
           ]
         },
         "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Los jueces de Comodoro Py cerraron el año con un brindis que dejó una postal de ",
+            "La productividad busca al salario, no al revés"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Miles de hectáreas: designaron al funcionario que manejará una de las estancias ",
+            "El Tribunal Superior de Justicia porteño revocó la absolución del dirigente de i",
+            "El ingreso promedio llegó a $1.281.063 en el tercer trimestre y subió la desigua"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "A cuánto llega la jubilación mínima en enero de 2027"
+            "El detalle viral en el fondo de la entrevista de Rosemblat a Milei"
           ]
         }
       }
@@ -77,20 +84,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 2,
+      "aceptadas": 3,
       "descartadas": {
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Polémica en los Olimpia: se omitió a Faustino Oro en el premio final",
+            "Paquete bomba en YPF: detuvieron en Avellaneda a uno de los sospechosos"
+          ]
+        },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
             "“10 de diciembre de 2027″: con música de Lali y Miranda!, Bullrich juega al mist"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 3,
-          "ejemplos": [
-            "Maradona: muerte evitable y condenas inéditas",
-            "Insfrán dijo que el fallo de la Corte se basa en argumentos endebles",
-            "Murió Clint Eastwood, actor y director legendario de Hollywood"
           ]
         }
       }
@@ -98,14 +104,28 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 7,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "Murió Clint Eastwood, ícono del cine y ganador de cuatro premios Oscar",
-            "La Cañada luce nueva iluminación led en sus muros y árboles",
-            "Tormentas en Córdoba: alerta naranja por lluvias, granizo y ráfagas de hasta 100"
+            "La NBA disputará cinco partidos en Navidad: los cruces, horarios y dónde verlos",
+            "Carlos Paz abrió la temporada y prepara su primer fin de semana teatral",
+            "Inauguraron otro tramo de la Autovía Ruta 19"
+          ]
+        },
+        "otro país": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Francia adelantó una semana las elecciones de 2027 para esquivar el 1º de Mayo",
+            "Eisenkot acordó con Trump coordinar acciones contra Irán y desarmar a Hamás",
+            "El Gobierno no usará los dólares del swap con China para pagar la deuda de enero"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Belgrano ya conoce las condiciones para una posible salida de Lucas Passerini a "
           ]
         }
       }
@@ -113,28 +133,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 24,
+      "aceptadas": 23,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 27,
+          "cantidad": 29,
           "ejemplos": [
-            "Arajet cierra 2026 con 2.2 millones de pasajeros transportados",
-            "MacStation cierra un año marcado por la expansión, innovación y consolidación en",
-            "Piquillín: detuvieron a dos prófugos de una banda narco"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Oficializan Ley de Prevención de la Ludopatía y Regulación de Juegos de Azar y A"
+            "Causa Andis: citaron a Diego Spagnuolo a indagatoria por supuestos sobreprecios ",
+            "Córdoba y la ARCA unifican el régimen simplificado para entidades sin fines de l",
+            "Trata de personas: imputaron a dos familiares por la desaparición de Delicia Mam"
           ]
         },
         "muy vieja": {
           "cantidad": 28,
           "ejemplos": [
-            "Paro de la CGT y ATE este lunes 21: cronograma de bancos, ANSES, PAMI y audienci",
-            "La ley contra la Ludopatía fue promulgada",
-            "La CGT concreta un nuevo paro contra las políticas de Milei, ahora de sólo cuatr"
+            "Prestaciones por discapacidad: actualizan los aranceles de diciembre 1,50%",
+            "“El 2026 ha sido un año muy duro”, dijo Milei quien habló de nuevas medidas",
+            "Córdoba: planes de pago sin interés y descuentos para regularizar deudas imposit"
           ]
         }
       }
@@ -142,28 +156,28 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
-        "otro país": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Delicia Mamani: la Justicia confirmó dos imputados y pidió la detención internac",
-            "Dos miradas sobre el cierre legislativo: acuerdo con EE.UU. y los números del Pr",
-            "Senado: se cayó la sesión por el acuerdo comercial ARTI con Estados Unidos"
-          ]
-        },
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 12,
           "ejemplos": [
-            "Detuvieron a un sospechoso por el paquete explosivo enviado a YPF",
-            "El tenis argentino ya tiene agenda para enero: los días y horarios de la United ",
-            "Dopaje y manipulación de controles: la sanción que dejará a un tenista siete año"
+            "Alta Gracia: la familia de una mujer que murió denunció agresiones y sospecha de",
+            "Un niño de dos años murió tras ahogarse en la pileta de su casa",
+            "Prorrogan incentivos a la industria automotriz"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
+          "cantidad": 3,
+          "ejemplos": [
+            "Estafas por viajes de egresados: piden a los afectados que se presenten en la fi",
+            "Barros Schelotto llegó a Racing, habló de su proyecto y dejó definiciones sobre ",
+            "Con música de BOM, Patricia Bullrich publicó un video jugando al truco: “Nos vem"
+          ]
+        },
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Con música de BOM, Patricia Bullrich publicó un video jugando al truco: “Nos vem"
+            "Delicia Mamani: la Justicia confirmó dos imputados y pidió la detención internac"
           ]
         }
       }
@@ -183,29 +197,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 18,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 21,
+          "cantidad": 23,
           "ejemplos": [
-            "Sebastián Zuccardi: el arte de convertir un lugar en una marca reconocida en tod",
-            "Avioneta narco en Córdoba: dos prófugos, 450 kilos de cocaína y la pista de un c",
-            "Tormentas fuertes y posible granizo en Córdoba: qué zonas están bajo alerta y ha"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
-          "ejemplos": [
-            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados ",
-            "Crisis de salud mental en Córdoba: reclaman duplicar el presupuesto por el aumen"
+            "Alarma en el norte de Córdoba: piden auxilio ante la invasión de mosquitos, que ",
+            "Condenaron a “Gabriela” Fernández por múltiples abusos sexuales y le revocaron e",
+            "\"Si no me dan el vehículo en 30 días, la compañía me pone un sustituto\": qué cam"
           ]
         },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 13,
           "ejemplos": [
-            "Omar De Felippe: \"Se terminó un contrato de manera abrupta\"",
-            "La final entre Belgrano y River dejó más de $14 mil millones en Córdoba",
-            "Avengers: Doomsday superó el millón de espectadores y arrasa en los cines argent"
+            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados ",
+            "\"Estos meses son caóticos para la actividad notarial\": las operaciones cayeron u",
+            "\"Nunca dejó de ser un chico de Fuerte Apache\": Héctor Baldassi habló sobre la de"
           ]
         }
       }
