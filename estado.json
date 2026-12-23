@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-23T07:53:24-03:00",
+  "actualizado": "2026-12-23T12:53:10-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -9,45 +9,44 @@
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "La Fiscalía denuncia al expresidente de Vox en Murcia por un presunto delito de ",
-            "Murió a los 81 años Jorge Bocacci, la voz que presentó a los Titanes en el Ring ",
-            "La Audiencia Nacional absuelve al expresidente madrileño Ignacio González por el"
+            "Caso Jet Set: por qué la Corte de Apelación bloqueó el intento de los hermanos E",
+            "El impacto de El Niño en las vacaciones de verano: cómo estará el tiempo en los ",
+            "Corte Suprema abrió indagación a tres congresistas del Pacto Histórico por los p"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Rechazaron el jury a Laura De Marinis, la jueza de menores porteña que declaró i"
+            "Ludopatía y apuestas online: cuánto costaría poner en marcha las medidas de prev"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 10,
+      "leidas": 93,
+      "aceptadas": 12,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 73,
+          "cantidad": 75,
           "ejemplos": [
-            "Penas de casi 9 años de prisión para los narcos que escondían más de 1500 kilos ",
-            "El expreso pedido que hizo la familia de Clint Eastwood tras su muerte a los 96 ",
-            "Dos choques en la Panamericana complican el tránsito en la previa de la Nochebue"
+            "La NASA prepara caminatas espaciales de emergencia para reparar una falla en la ",
+            "Un megaoperativo en ocho estados de Brasil desbarata un presunto plan de ataques",
+            "La intimidad del festejo de Carlos Tevez por su aniversario de casado con Vanesa"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 5,
           "ejemplos": [
-            "Los CEO de 2026: los nombramientos más relevantes del mercado argentino",
-            "Los 120 nuevos CEO del año",
-            "Gildo Insfrán respondió al fallo de la Corte: “Condiciona el escenario electoral"
+            "“No queremos morir”: el pedido de Timothée Chalamet sobre la seguridad de la IA",
+            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este ",
+            "El gráfico que muestra el mal año de la Argentina frente a casi todos los países"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "El Presidente dijo que la economía seguirá su curso “desinflacionario”",
-            "Diputados: el oficialismo sancionó un paquete de proyectos económicos y cinco tr"
+            "A cuánto llega la jubilación mínima en enero de 2027"
           ]
         }
       }
@@ -58,15 +57,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 4,
           "ejemplos": [
+            "Navidad por cuenta propia",
             "El libro del año: «Carne de cañón»",
-            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti",
-            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di"
+            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti"
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 6,
           "ejemplos": [
             "Un arqueólogo es un hombre que busca",
             "La epopeya permanente del pueblo palestino",
@@ -78,13 +77,19 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 2,
       "descartadas": {
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "“10 de diciembre de 2027″: con música de Lali y Miranda!, Bullrich juega al mist"
+          ]
+        },
         "titular sin tema de política/economía": {
           "cantidad": 3,
           "ejemplos": [
-            "Por ahora, la Argentina sigue siendo un país soberano",
             "Maradona: muerte evitable y condenas inéditas",
+            "Insfrán dijo que el fallo de la Corte se basa en argumentos endebles",
             "Murió Clint Eastwood, actor y director legendario de Hollywood"
           ]
         }
@@ -93,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 13,
           "ejemplos": [
-            "La suerte y el azar",
-            "Identificación de 49 víctimas: un largo camino a casa",
-            "La 9 de Julio empieza a imaginar su renovación"
+            "Murió Clint Eastwood, ícono del cine y ganador de cuatro premios Oscar",
+            "La Cañada luce nueva iluminación led en sus muros y árboles",
+            "Tormentas en Córdoba: alerta naranja por lluvias, granizo y ráfagas de hasta 100"
           ]
         }
       }
@@ -108,14 +113,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 23,
+      "aceptadas": 24,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 27,
           "ejemplos": [
-            "El Colegio de Escribanos renovó sus autoridades y celebró el cierre de año junto",
-            "El Consejo de Médicos entregó los Premios Remo Bergoglio",
-            "Se conocieron los ganadores del UNC Innova: duplican la producción de biocarbón "
+            "Arajet cierra 2026 con 2.2 millones de pasajeros transportados",
+            "MacStation cierra un año marcado por la expansión, innovación y consolidación en",
+            "Piquillín: detuvieron a dos prófugos de una banda narco"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -125,11 +130,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 33,
+          "cantidad": 28,
           "ejemplos": [
-            "La CGT concreta un nuevo paro contra las políticas de Milei, ahora de sólo cuatr",
-            "Derecho cooperativo y mutual: la CAM entregó los primeros diplomas de una formac",
-            "ACA proyecta invertir US$ 50 millones para ampliar su planta de bioetanol"
+            "Paro de la CGT y ATE este lunes 21: cronograma de bancos, ANSES, PAMI y audienci",
+            "La ley contra la Ludopatía fue promulgada",
+            "La CGT concreta un nuevo paro contra las políticas de Milei, ahora de sólo cuatr"
           ]
         }
       }
@@ -137,27 +142,28 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 2,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 11,
+        "otro país": {
+          "cantidad": 4,
           "ejemplos": [
-            "Alerta en Córdoba: advierten por tormentas, granizo y abundantes lluvias",
-            "Córdoba: tras un paro de la UTA de algunas horas, se restablece el servicio en l",
-            "Córdoba: anticipan diversos cortes de energía para este miércoles"
+            "Delicia Mamani: la Justicia confirmó dos imputados y pidió la detención internac",
+            "Dos miradas sobre el cierre legislativo: acuerdo con EE.UU. y los números del Pr",
+            "Senado: se cayó la sesión por el acuerdo comercial ARTI con Estados Unidos"
           ]
         },
-        "otro país": {
-          "cantidad": 2,
+        "titular sin tema de política/economía": {
+          "cantidad": 13,
           "ejemplos": [
-            "Senado: se cayó la sesión por el acuerdo comercial ARTI con Estados Unidos",
-            "El Premio de Pintura Bancor distinguió a sus artistas y anunció nuevos espacios "
+            "Detuvieron a un sospechoso por el paquete explosivo enviado a YPF",
+            "El tenis argentino ya tiene agenda para enero: los días y horarios de la United ",
+            "Dopaje y manipulación de controles: la sanción que dejará a un tenista siete año"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "De interino a dueño del banco: Ponzio seguirá al frente de River"
+            "Con música de BOM, Patricia Bullrich publicó un video jugando al truco: “Nos vem"
           ]
         }
       }
@@ -177,14 +183,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 17,
+      "aceptadas": 18,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 25,
+          "cantidad": 21,
           "ejemplos": [
-            "Protesta en el transporte urbano: está resentido el servicio en Coniferal",
-            "Agredió a una mujer en un incidente de tránsito: deberá indemnizarla y formarse ",
-            "El juicio por violencia de género al exministro de Seguridad Alfonso Mosquera co"
+            "Sebastián Zuccardi: el arte de convertir un lugar en una marca reconocida en tod",
+            "Avioneta narco en Córdoba: dos prófugos, 450 kilos de cocaína y la pista de un c",
+            "Tormentas fuertes y posible granizo en Córdoba: qué zonas están bajo alerta y ha"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -195,11 +201,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 9,
           "ejemplos": [
-            "Vivía en San Francisco y viajó a Chaco para Navidad: su expareja la mató frente ",
-            "Alerta por tormentas fuertes en Córdoba: prevén granizo y ráfagas de hasta 90 km",
-            "Quinteros sobre la detención de naranjitas \"Blue\" y admite que volvieron a las c"
+            "Omar De Felippe: \"Se terminó un contrato de manera abrupta\"",
+            "La final entre Belgrano y River dejó más de $14 mil millones en Córdoba",
+            "Avengers: Doomsday superó el millón de espectadores y arrasa en los cines argent"
           ]
         }
       }
