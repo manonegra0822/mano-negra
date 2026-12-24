@@ -1,45 +1,58 @@
 {
-  "actualizado": "2026-12-24T07:53:12-03:00",
+  "actualizado": "2026-12-24T12:53:16-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 97,
           "ejemplos": [
-            "Más de 10.000 demoras y 456 vuelos cancelados por la tormenta invernal que golpe",
-            "El BOE publica la convalidación del decreto que extiende las bonificaciones al t",
-            "La mayoría de niños y madres jóvenes morían de cánceres curables, ¿vamos a volve"
+            "Santa Claus está repartiendo millones de regalos por el mundo, según el Pentágon",
+            "Adiós a las cadenas de Navidad: programa saludos y crea tarjetas en WhatsApp",
+            "Rusia prohibió la entrada a cerca de 150 representantes europeos en respuesta a "
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Mauricio Macri reivindicó el rol del PRO como garante del cambio: “El próximo pa"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 p"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 85,
-      "aceptadas": 7,
+      "leidas": 89,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 75,
+          "cantidad": 78,
           "ejemplos": [
-            "Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de d",
-            "La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en ",
-            "Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre"
+            "Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Nav",
+            "La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Te",
+            "Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebue"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algun",
-            "La pelea del siglo, un ladrillazo infumable"
+            "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio mi",
+            "Rechazan excarcelar a los acusados de intentar robar el auto oficial de Horacio ",
+            "De Vaca Muerta a Tamaulipas, la nueva obra energética que Techint hará en México"
           ]
         },
-        "otro país": {
+        "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Una relación asimétrica ante la necesidad económica"
+            "Cobraron de más y el Estado las descubrió: 24 empresas de colectivos deberán dev"
           ]
         }
       }
@@ -50,15 +63,15 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 5,
           "ejemplos": [
+            "En defensa del Grinch: las bondades de ser un odioso en Navidad",
             "Navidad por cuenta propia",
-            "El libro del año: «Carne de cañón»",
-            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti"
+            "El libro del año: «Carne de cañón»"
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 5,
           "ejemplos": [
             "Un arqueólogo es un hombre que busca",
             "La epopeya permanente del pueblo palestino",
@@ -75,7 +88,7 @@
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Spagnuolo, otra vez a declarar"
+            "El pez por la boca muere"
           ]
         }
       }
@@ -83,21 +96,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Netanyahu no acepta la derrota",
-            "La cultura del prevaricato / ¿Se acuerdan de Rapoza?",
-            "Un recorrido por las tradiciones navideñas alrededor del mundo"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Aprueban un proyecto petrolero en Vaca Muerta con inversión inicial de US$457 mi",
-            "Estados Unidos y China acordaron prolongar su tregua arancelaria por seis meses"
+            "Leve repunte en Córdoba: las ventas navideñas crecieron 1,2% tras la caída de 20",
+            "De la Merienda +50 a la cena de Año Nuevo: encuentros para conocer gente y compa",
+            "Talleres anunció el regreso de Frank Darío Kudelka como entrenador"
           ]
         }
       }
@@ -105,10 +111,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 23,
+      "aceptadas": 21,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 27,
+          "cantidad": 26,
           "ejemplos": [
             "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr",
             "El arte de hacer propio un símbolo",
@@ -116,11 +122,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 30,
+          "cantidad": 33,
           "ejemplos": [
-            "Nuevos anuncios de Llaryora: beneficios para vacaciones en Córdoba y la continui",
-            "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología rede",
-            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots"
+            "Se espera una larga sesión en la Legislatura por el Presupuesto y la Reforma Ele",
+            "Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y habrá vuelos d",
+            "Juicio por la muerte de Maradona llega a su fin"
           ]
         }
       }
@@ -128,21 +134,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 3,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 18,
           "ejemplos": [
-            "Villa Carlos Paz presentó su temporada teatral 2027: más de 50 propuestas para e",
-            "Las sanciones que recibieron Belgrano y River tras la pelea en el Kempes",
-            "Hora por hora: qué dice el pronóstico para recibir la Navidad en Córdoba"
+            "Condenaron a 19 años de prisión a una persona trans acusada de abusar a 9 mujere",
+            "Es oficial: Frank Darío Kudelka vuelve a Talleres para la temporada 2027",
+            "Dolor en el automovilismo: murió un piloto de TC Pista a los 27 años"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 2,
+          "cantidad": 1,
           "ejemplos": [
-            "Estafas por viajes de egresados: piden a los afectados que se presenten en la fi",
-            "Barros Schelotto llegó a Racing, habló de su proyecto y dejó definiciones sobre "
+            "Lali Espósito respondió con música y afecto tras la entrevista de Pedro Rosembla"
           ]
         }
       }
@@ -162,22 +167,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 14,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 23,
+          "cantidad": 17,
           "ejemplos": [
-            "Navidad en Córdoba: cuál es el esquema de servicios para este 24 y 25 de diciemb",
-            "Alarma en el norte de Córdoba: piden auxilio ante la invasión de mosquitos, que ",
-            "Condenaron a “Gabriela” Fernández por múltiples abusos sexuales y le revocaron e"
+            "Pirotecnia en Córdoba: las multas por usar fuegos artificiales pueden superar lo",
+            "Clima en Córdoba: anticipan lluvias, tormentas y temperaturas de hasta 32°C para",
+            "Navidad en Córdoba: cuál es el esquema de servicios para este 24 y 25 de diciemb"
           ]
         },
         "muy vieja": {
-          "cantidad": 13,
+          "cantidad": 18,
           "ejemplos": [
-            "Alerta por tormentas en Córdoba: nueve departamentos bajo aviso por fuertes vien",
-            "El PJ juega su mayoría para aprobar la reforma electoral de Llaryora frente al r",
-            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados "
+            "Navidad en Río Ceballos: más de 6.000 niños recibieron a Papá Noel y sortearon u",
+            "Ni la Navidad logra repuntar las ventas en Córdoba: comerciante estima que las v",
+            "Encuesta de Grupo Feedback: el desgaste del cordobesismo, en el centro de la esc"
           ]
         }
       }
