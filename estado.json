@@ -1,59 +1,45 @@
 {
-  "actualizado": "2026-12-23T19:53:23-03:00",
+  "actualizado": "2026-12-24T07:53:12-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 100,
           "ejemplos": [
-            "Cuáles fueron los nombres más elegidos para los bebés en Argentina durante 2026",
-            "Ni las acusaciones de EEUU le quitan la escolta a Rocha Moya: gobernadora confir",
-            "‘Hollow Knight: Silksong’ recibirá ‘Steelslayer’, una expansión gratuita en 2027"
+            "Más de 10.000 demoras y 456 vuelos cancelados por la tormenta invernal que golpe",
+            "El BOE publica la convalidación del decreto que extiende las bonificaciones al t",
+            "La mayoría de niños y madres jóvenes morían de cánceres curables, ¿vamos a volve"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 81,
-      "aceptadas": 8,
+      "leidas": 85,
+      "aceptadas": 7,
       "descartadas": {
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Recompra con Estados Unidos y swap con China: las aclaraciones del Gobierno sobr"
-          ]
-        },
         "sección no permitida": {
-          "cantidad": 66,
+          "cantidad": 75,
           "ejemplos": [
-            "Cómo preparar el clásico postre de maní para Navidad y conquistar a todos en la ",
-            "De Santiago Abascal y David Broncano a Javier Milei y Pedro Rosemblat: el antece",
-            "Navidad 2026: qué es y cómo se hace el pan dulce relleno de cookies"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Los jueces de Comodoro Py cerraron el año con un brindis que dejó una postal de ",
-            "La productividad busca al salario, no al revés"
+            "Hay alerta roja y naranja por tormentas y calor extremo para este jueves 24 de d",
+            "La ley que ya se aplica en Texas y cambia los taxes para los dueños de casas en ",
+            "Tarjeta de “Feliz Navidad” para enviar hoy, jueves 24 de diciembre"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "Miles de hectáreas: designaron al funcionario que manejará una de las estancias ",
-            "El Tribunal Superior de Justicia porteño revocó la absolución del dirigente de i",
-            "El ingreso promedio llegó a $1.281.063 en el tercer trimestre y subió la desigua"
+            "Pronóstico: el 2027 llegará con lluvias superiores a los 100 milímetros en algun",
+            "La pelea del siglo, un ladrillazo infumable"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "El detalle viral en el fondo de la entrevista de Rosemblat a Milei"
+            "Una relación asimétrica ante la necesidad económica"
           ]
         }
       }
@@ -84,19 +70,12 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 3,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Polémica en los Olimpia: se omitió a Faustino Oro en el premio final",
-            "Paquete bomba en YPF: detuvieron en Avellaneda a uno de los sospechosos"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "“10 de diciembre de 2027″: con música de Lali y Miranda!, Bullrich juega al mist"
+            "Spagnuolo, otra vez a declarar"
           ]
         }
       }
@@ -104,28 +83,21 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "La NBA disputará cinco partidos en Navidad: los cruces, horarios y dónde verlos",
-            "Carlos Paz abrió la temporada y prepara su primer fin de semana teatral",
-            "Inauguraron otro tramo de la Autovía Ruta 19"
+            "Netanyahu no acepta la derrota",
+            "La cultura del prevaricato / ¿Se acuerdan de Rapoza?",
+            "Un recorrido por las tradiciones navideñas alrededor del mundo"
           ]
         },
         "otro país": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
-            "Francia adelantó una semana las elecciones de 2027 para esquivar el 1º de Mayo",
-            "Eisenkot acordó con Trump coordinar acciones contra Irán y desarmar a Hamás",
-            "El Gobierno no usará los dólares del swap con China para pagar la deuda de enero"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Belgrano ya conoce las condiciones para una posible salida de Lucas Passerini a "
+            "Aprueban un proyecto petrolero en Vaca Muerta con inversión inicial de US$457 mi",
+            "Estados Unidos y China acordaron prolongar su tregua arancelaria por seis meses"
           ]
         }
       }
@@ -136,19 +108,19 @@
       "aceptadas": 23,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 29,
+          "cantidad": 27,
           "ejemplos": [
-            "Causa Andis: citaron a Diego Spagnuolo a indagatoria por supuestos sobreprecios ",
-            "Córdoba y la ARCA unifican el régimen simplificado para entidades sin fines de l",
-            "Trata de personas: imputaron a dos familiares por la desaparición de Delicia Mam"
+            "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr",
+            "El arte de hacer propio un símbolo",
+            "Concha y Toro afronta la crisis del vino con planes de crecimiento: Argentina, p"
           ]
         },
         "muy vieja": {
-          "cantidad": 28,
+          "cantidad": 30,
           "ejemplos": [
-            "Prestaciones por discapacidad: actualizan los aranceles de diciembre 1,50%",
-            "“El 2026 ha sido un año muy duro”, dijo Milei quien habló de nuevas medidas",
-            "Córdoba: planes de pago sin interés y descuentos para regularizar deudas imposit"
+            "Nuevos anuncios de Llaryora: beneficios para vacaciones en Córdoba y la continui",
+            "AgTech 2026-2027: la inteligencia artificial, los drones y la biotecnología rede",
+            "IA en salud mental: qué dicen los profesionales en psicología sobre los chatbots"
           ]
         }
       }
@@ -156,28 +128,21 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 15,
           "ejemplos": [
-            "Alta Gracia: la familia de una mujer que murió denunció agresiones y sospecha de",
-            "Un niño de dos años murió tras ahogarse en la pileta de su casa",
-            "Prorrogan incentivos a la industria automotriz"
+            "Villa Carlos Paz presentó su temporada teatral 2027: más de 50 propuestas para e",
+            "Las sanciones que recibieron Belgrano y River tras la pelea en el Kempes",
+            "Hora por hora: qué dice el pronóstico para recibir la Navidad en Córdoba"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 3,
+          "cantidad": 2,
           "ejemplos": [
             "Estafas por viajes de egresados: piden a los afectados que se presenten en la fi",
-            "Barros Schelotto llegó a Racing, habló de su proyecto y dejó definiciones sobre ",
-            "Con música de BOM, Patricia Bullrich publicó un video jugando al truco: “Nos vem"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Delicia Mamani: la Justicia confirmó dos imputados y pidió la detención internac"
+            "Barros Schelotto llegó a Racing, habló de su proyecto y dejó definiciones sobre "
           ]
         }
       }
@@ -202,17 +167,17 @@
         "titular sin tema de política/economía": {
           "cantidad": 23,
           "ejemplos": [
+            "Navidad en Córdoba: cuál es el esquema de servicios para este 24 y 25 de diciemb",
             "Alarma en el norte de Córdoba: piden auxilio ante la invasión de mosquitos, que ",
-            "Condenaron a “Gabriela” Fernández por múltiples abusos sexuales y le revocaron e",
-            "\"Si no me dan el vehículo en 30 días, la compañía me pone un sustituto\": qué cam"
+            "Condenaron a “Gabriela” Fernández por múltiples abusos sexuales y le revocaron e"
           ]
         },
         "muy vieja": {
           "cantidad": 13,
           "ejemplos": [
-            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados ",
-            "\"Estos meses son caóticos para la actividad notarial\": las operaciones cayeron u",
-            "\"Nunca dejó de ser un chico de Fuerte Apache\": Héctor Baldassi habló sobre la de"
+            "Alerta por tormentas en Córdoba: nueve departamentos bajo aviso por fuertes vien",
+            "El PJ juega su mayoría para aprobar la reforma electoral de Llaryora frente al r",
+            "El Parque Kempes, entre la basura y el deterioro: bancos rotos, juegos oxidados "
           ]
         }
       }
