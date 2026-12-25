@@ -1,58 +1,58 @@
 {
-  "actualizado": "2026-12-24T12:53:16-03:00",
+  "actualizado": "2026-12-25T14:29:45-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 98,
           "ejemplos": [
-            "Santa Claus está repartiendo millones de regalos por el mundo, según el Pentágon",
-            "Adiós a las cadenas de Navidad: programa saludos y crea tarjetas en WhatsApp",
-            "Rusia prohibió la entrada a cerca de 150 representantes europeos en respuesta a "
+            "Familia de Tepito ahorra todo el año para regalar cenas de Navidad a los más nec",
+            "¿Cómo bajar los kilos de más en Navidad? La rutina de Canelo Álvarez que combina",
+            "Administrador de Alianza Lima explica el cambio en el equipo de vóley tras salid"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Mauricio Macri reivindicó el rol del PRO como garante del cambio: “El próximo pa"
+            "Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus prec"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "Sacó dinero de un cajero automático en Neuquén y el insólito billete de 20.000 p"
+            "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad s"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
+      "leidas": 75,
       "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 78,
+          "cantidad": 64,
           "ejemplos": [
-            "Santa Claus tracker, en vivo: recorrido y llegada de Papá Noel a EE.UU. esta Nav",
-            "La medida de la CBP en vigor hasta el 17 de enero sobre un paso fronterizo en Te",
-            "Por dónde está Papá Noel EN VIVO: horarios, cuándo llega y el camino en Nochebue"
+            "Wanda Nara sorprendió a los niños del Hospital Garrahan e hizo un pedido especia",
+            "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes ",
+            "El plan de Maserati para renacer tras años de crisis: socios chinos, un ex-Ferra"
           ]
         },
         "titular sin tema de política/economía": {
           "cantidad": 4,
           "ejemplos": [
-            "Agua, frío y gas de Vaca Muerta: la carta argentina para entrar en el negocio mi",
-            "Rechazan excarcelar a los acusados de intentar robar el auto oficial de Horacio ",
-            "De Vaca Muerta a Tamaulipas, la nueva obra energética que Techint hará en México"
+            "De Tesla a Fred Perry: las marcas extranjeras que desembarcaron en la Argentina ",
+            "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evit",
+            "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería"
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "Cobraron de más y el Estado las descubrió: 24 empresas de colectivos deberán dev"
+            "La injerencia de la política y del poder económico, las razones detrás del fuert"
           ]
         }
       }
@@ -63,7 +63,7 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 4,
           "ejemplos": [
             "En defensa del Grinch: las bondades de ser un odioso en Navidad",
             "Navidad por cuenta propia",
@@ -71,11 +71,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 6,
           "ejemplos": [
+            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di",
             "Un arqueólogo es un hombre que busca",
-            "La epopeya permanente del pueblo palestino",
-            "Alquileres para todxs: de la expectativa edulcorada a la amarga realidad"
+            "La epopeya permanente del pueblo palestino"
           ]
         }
       }
@@ -83,12 +83,14 @@
     {
       "medio": "Página/12",
       "leidas": 6,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 4,
           "ejemplos": [
-            "El pez por la boca muere"
+            "Ni las compras navideñas levantaron las ventas de los comercios",
+            "Quirno, en la mira: Chile presentó otra protesta diplomática por la frontera",
+            "“Resistir contra la deshumanización”, el llamado del Papa en esta Navidad"
           ]
         }
       }
@@ -96,14 +98,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 18,
           "ejemplos": [
-            "Leve repunte en Córdoba: las ventas navideñas crecieron 1,2% tras la caída de 20",
-            "De la Merienda +50 a la cena de Año Nuevo: encuentros para conocer gente y compa",
-            "Talleres anunció el regreso de Frank Darío Kudelka como entrenador"
+            "Incendios simultáneos en Comodoro Rivadavia en plena Nochebuena: investigan si f",
+            "Últimos brindis con la agenda cultural del 2026",
+            "Las estaciones de servicio cerrarán ocho horas en Navidad y Año Nuevo"
           ]
         }
       }
@@ -111,22 +113,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 21,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 8,
           "ejemplos": [
+            "Los argentinos tienen en el exterior más de US$450.000 millones",
             "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr",
-            "El arte de hacer propio un símbolo",
-            "Concha y Toro afronta la crisis del vino con planes de crecimiento: Argentina, p"
+            "El arte de hacer propio un símbolo"
           ]
         },
         "muy vieja": {
-          "cantidad": 33,
+          "cantidad": 65,
           "ejemplos": [
-            "Se espera una larga sesión en la Legislatura por el Presupuesto y la Reforma Ele",
-            "Paro aeronáutico: el Gobierno dictó la conciliación obligatoria y habrá vuelos d",
-            "Juicio por la muerte de Maradona llega a su fin"
+            "Trata de personas: imputaron a dos familiares por la desaparición de Delicia Mam",
+            "Nucleoeléctrica Argentina convocó a licitación para el proyecto de una central n",
+            "Cronograma de transporte, basura y oficinas públicas en Córdoba por las fiestas "
           ]
         }
       }
@@ -134,20 +136,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 14,
           "ejemplos": [
-            "Condenaron a 19 años de prisión a una persona trans acusada de abusar a 9 mujere",
-            "Es oficial: Frank Darío Kudelka vuelve a Talleres para la temporada 2027",
-            "Dolor en el automovilismo: murió un piloto de TC Pista a los 27 años"
+            "El viento y los fuegos artificiales desataron incendios simultáneos en Comodoro ",
+            "El juicio a Fernando Albareda comenzará dos años y medio después del crimen de s",
+            "En la víspera de Navidad, cerró una empresa textil con 40 trabajadores"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Lali Espósito respondió con música y afecto tras la entrevista de Pedro Rosembla"
+            "Pity Álvarez sufrió una descompensación durante su detención y debió ser interna"
           ]
         }
       }
@@ -167,22 +169,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 15,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 9,
           "ejemplos": [
-            "Pirotecnia en Córdoba: las multas por usar fuegos artificiales pueden superar lo",
-            "Clima en Córdoba: anticipan lluvias, tormentas y temperaturas de hasta 32°C para",
-            "Navidad en Córdoba: cuál es el esquema de servicios para este 24 y 25 de diciemb"
+            "Cómo elegir una plataforma de póker online: seguridad, métodos de pago y condici",
+            "La informalidad laboral en el Gran Córdoba alcanzó el 47,7% y se ubicó por encim",
+            "Pirotecnia en Córdoba: las multas por usar fuegos artificiales pueden superar lo"
           ]
         },
         "muy vieja": {
-          "cantidad": 18,
+          "cantidad": 33,
           "ejemplos": [
-            "Navidad en Río Ceballos: más de 6.000 niños recibieron a Papá Noel y sortearon u",
-            "Ni la Navidad logra repuntar las ventas en Córdoba: comerciante estima que las v",
-            "Encuesta de Grupo Feedback: el desgaste del cordobesismo, en el centro de la esc"
+            "Avioneta narco en Córdoba: cómo fue el operativo encubierto que terminó con siet",
+            "Verano Joven en Córdoba: más de 20 mil inscriptos en apenas dos días para viajar",
+            "Sebastián Zuccardi: el arte de convertir un lugar en una marca reconocida en tod"
           ]
         }
       }
