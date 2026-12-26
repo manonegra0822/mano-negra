@@ -1,58 +1,48 @@
 {
-  "actualizado": "2026-12-25T14:29:45-03:00",
+  "actualizado": "2026-12-26T13:46:17-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 98,
+          "cantidad": 99,
           "ejemplos": [
-            "Familia de Tepito ahorra todo el año para regalar cenas de Navidad a los más nec",
-            "¿Cómo bajar los kilos de más en Navidad? La rutina de Canelo Álvarez que combina",
-            "Administrador de Alianza Lima explica el cambio en el equipo de vóley tras salid"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Las acciones y los bonos consolidaron el rebote de diciembre y anotaron sus prec"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Con consumidores cautelosos que usaron mucho la tarjeta, las ventas de Navidad s"
+            "La IA gana espacio en la moda y preocupa a las agencias de modelos",
+            "Disidencias de las Farc de Mordisco y Calarcá junto al ELN lideran reclutamiento",
+            "Un anciano resulta herido grave tras ser atropellado por un coche que salió desp"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 75,
-      "aceptadas": 6,
+      "leidas": 81,
+      "aceptadas": 4,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 64,
+          "cantidad": 62,
           "ejemplos": [
-            "Wanda Nara sorprendió a los niños del Hospital Garrahan e hizo un pedido especia",
-            "Alerta en el río Paraná: cuál es la situación en Rosario, Santa Fe y Corrientes ",
-            "El plan de Maserati para renacer tras años de crisis: socios chinos, un ex-Ferra"
+            "Martín Quiroz, abogado de inmigración, sobre el nuevo requisito del Uscis: “Hay ",
+            "Temporada: un dato clave en el puerto de Punta del Este anticipa el ritmo del mo",
+            "Noticias del Uscis hoy: un informe revela el estancamiento en el procesamiento d"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 10,
           "ejemplos": [
-            "De Tesla a Fred Perry: las marcas extranjeras que desembarcaron en la Argentina ",
-            "Vacaciones de verano 2027: cómo conviene pagar en el exterior y qué errores evit",
-            "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería"
+            "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo produ",
+            "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+            "Tiempo de contrastes en el agro: más producción, rentabilidad ajustada y activid"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 5,
           "ejemplos": [
-            "La injerencia de la política y del poder económico, las razones detrás del fuert"
+            "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron un",
+            "Elecciones 2027: sin PASO, prevén más candidatos, pero no menos polarización",
+            "Subieron los depósitos en dólares y superaron la barrera de los US$45.000 millon"
           ]
         }
       }
@@ -63,34 +53,39 @@
       "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 2,
           "ejemplos": [
             "En defensa del Grinch: las bondades de ser un odioso en Navidad",
-            "Navidad por cuenta propia",
-            "El libro del año: «Carne de cañón»"
+            "Navidad por cuenta propia"
           ]
         },
         "muy vieja": {
-          "cantidad": 6,
+          "cantidad": 8,
           "ejemplos": [
-            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di",
-            "Un arqueólogo es un hombre que busca",
-            "La epopeya permanente del pueblo palestino"
+            "El libro del año: «Carne de cañón»",
+            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti",
+            "La mesa servida y lo que queda fuera de cuadro: la injusticia afectiva en los di"
           ]
         }
       }
     },
     {
       "medio": "Página/12",
-      "leidas": 6,
-      "aceptadas": 2,
+      "leidas": 4,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 3,
           "ejemplos": [
-            "Ni las compras navideñas levantaron las ventas de los comercios",
-            "Quirno, en la mira: Chile presentó otra protesta diplomática por la frontera",
-            "“Resistir contra la deshumanización”, el llamado del Papa en esta Navidad"
+            "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cient",
+            "Más mentiroso no se puede",
+            "Indagarán a trece represores por los niños cautivos en los campos de concentraci"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "$LIBRA: La lluvia de planteos judiciales que se viene tras el sincericidio de Mi"
           ]
         }
       }
@@ -98,14 +93,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 15,
           "ejemplos": [
-            "Incendios simultáneos en Comodoro Rivadavia en plena Nochebuena: investigan si f",
-            "Últimos brindis con la agenda cultural del 2026",
-            "Las estaciones de servicio cerrarán ocho horas en Navidad y Año Nuevo"
+            "Cáñamo: una investigación de la UNDAV busca descontaminar el Riachuelo",
+            "MiDocta centralizará todos los reclamos ciudadanos desde el lunes en Córdoba",
+            "Asaltaron al físico nuclear Andrés Kreiner y denuncian amenazas políticas"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Putin firmó un decreto para reclutar a 286.000 soldados en 2027"
           ]
         }
       }
@@ -113,22 +114,21 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 7,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 2,
           "ejemplos": [
-            "Los argentinos tienen en el exterior más de US$450.000 millones",
-            "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr",
-            "El arte de hacer propio un símbolo"
+            "Tras derribar un presunto misil ruso en su espacio aéreo, Helsinki pide explicac",
+            "Los argentinos tienen en el exterior más de US$450.000 millones"
           ]
         },
         "muy vieja": {
-          "cantidad": 65,
+          "cantidad": 74,
           "ejemplos": [
-            "Trata de personas: imputaron a dos familiares por la desaparición de Delicia Mam",
-            "Nucleoeléctrica Argentina convocó a licitación para el proyecto de una central n",
-            "Cronograma de transporte, basura y oficinas públicas en Córdoba por las fiestas "
+            "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr",
+            "El arte de hacer propio un símbolo",
+            "Concha y Toro afronta la crisis del vino con planes de crecimiento: Argentina, p"
           ]
         }
       }
@@ -136,14 +136,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 16,
           "ejemplos": [
-            "El viento y los fuegos artificiales desataron incendios simultáneos en Comodoro ",
-            "El juicio a Fernando Albareda comenzará dos años y medio después del crimen de s",
-            "En la víspera de Navidad, cerró una empresa textil con 40 trabajadores"
+            "Se descompensó y murió en un balneario de Córdoba",
+            "Incendio en una vivienda de IPV Argüello deja al propietario con quemaduras",
+            "Temporal en Córdoba: viviendas dañadas y árboles caídos tras el paso de la torme"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El Centro Cultural Universitario abre una convocatoria para proyectos expositivo"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -169,22 +175,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 8,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 9,
+          "cantidad": 11,
           "ejemplos": [
-            "Cómo elegir una plataforma de póker online: seguridad, métodos de pago y condici",
-            "La informalidad laboral en el Gran Córdoba alcanzó el 47,7% y se ubicó por encim",
-            "Pirotecnia en Córdoba: las multas por usar fuegos artificiales pueden superar lo"
+            "Una falla de alta tensión provocó un corte masivo de luz en la ciudad de Córdoba",
+            "Córdoba en alerta por aumento de los cheques sin fondos: se prenden las alarmas ",
+            "Los robos y hurtos cayeron 20,9% en 2026, pero la sensación de inseguridad no ba"
           ]
         },
         "muy vieja": {
-          "cantidad": 33,
+          "cantidad": 35,
           "ejemplos": [
-            "Avioneta narco en Córdoba: cómo fue el operativo encubierto que terminó con siet",
-            "Verano Joven en Córdoba: más de 20 mil inscriptos en apenas dos días para viajar",
-            "Sebastián Zuccardi: el arte de convertir un lugar en una marca reconocida en tod"
+            "La informalidad laboral en el Gran Córdoba alcanzó el 47,7% y se ubicó por encim",
+            "Pirotecnia en Córdoba: las multas por usar fuegos artificiales pueden superar lo",
+            "Clima en Córdoba: anticipan lluvias, tormentas y temperaturas de hasta 32°C para"
           ]
         }
       }
