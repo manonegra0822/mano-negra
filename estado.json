@@ -1,53 +1,48 @@
 {
-  "actualizado": "2026-12-27T14:16:05-03:00",
+  "actualizado": "2026-12-28T18:22:07-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 3,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 97,
           "ejemplos": [
-            "Mineras pagarán hasta S/0,3966 por metro cúbico de agua en zonas con escasez des",
-            "Bomberos perforaron una pared para rescatar a un perro atrapado entre dos muros ",
-            "La Fiscalía imputa a cuatro presuntos integrantes de Los Triana por secuestro, e"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Autos 0 km sin vender: cuántos son y qué podría pasar con los fabricados en 2025"
+            "¿Qué sigue para los líderes de Cuba?",
+            "El video en el que La Roca Johnson se declaró hincha de Boca Juniors: la “confus",
+            "Demócratas dicen que Rubio no presentó pruebas de amenaza de Cuba para justifica"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 96,
+      "leidas": 89,
       "aceptadas": 8,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 9,
-          "ejemplos": [
-            "Mariano Recalde propuso que el subte de la ciudad de Buenos Aires sea gratis",
-            "“Las puertas sí se abren”: tiene 25 años, no heredó un campo, pero se hizo produ",
-            "PNC de Anses: cuál es el monto de las Pensiones No Contributivas en enero de 202"
-          ]
-        },
         "sección no permitida": {
-          "cantidad": 77,
+          "cantidad": 72,
           "ejemplos": [
-            "Pilar Sordo aborda la diferencia entre el tiempo que marca el reloj y el que sen",
-            "A partir de los 40 años, qué estudio se utiliza para detectar cambios en las mam",
-            "Gustavo Quinteros, ilusionado como DT de Vélez: “Quiero ganar la Sudamericana; h"
+            "Un analista internacional explicó en detalle el ataque militar de Estados Unidos",
+            "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latin",
+            "Qué lugar tienen estos seis alimentos en una dieta orientada a controlar el cole"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
+            "Semillas. El Gobierno reorganizó las oficinas de un organismo clave para el camp",
             "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron un",
-            "A cuánto llega la jubilación mínima en enero de 2027"
+            "La inflación de diciembre podría ser la más baja para ese mes en diez años"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 5,
+          "ejemplos": [
+            "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
+            "“Graves daños”: fuerte caída de la soja en Chicago tras una advertencia de Trump",
+            "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían "
           ]
         }
       }
@@ -55,20 +50,20 @@
     {
       "medio": "La tinta",
       "leidas": 10,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 1,
           "ejemplos": [
-            "En defensa del Grinch: las bondades de ser un odioso en Navidad"
+            "Informe sobre cómo detener el sistema “devorador de mundos” que nos acecha"
           ]
         },
         "muy vieja": {
-          "cantidad": 9,
+          "cantidad": 8,
           "ejemplos": [
+            "En defensa del Grinch: las bondades de ser un odioso en Navidad",
             "Navidad por cuenta propia",
-            "El libro del año: «Carne de cañón»",
-            "¿Quién piensa, quién enseña, quién aprende? Preguntas sobre la inteligencia arti"
+            "El libro del año: «Carne de cañón»"
           ]
         }
       }
@@ -78,23 +73,12 @@
       "leidas": 4,
       "aceptadas": 0,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
+        "muy vieja": {
+          "cantidad": 4,
           "ejemplos": [
             "Violento y sospechoso asalto a un investigador del Conicet que denuncia el cient",
-            "Más mentiroso no se puede"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 1,
-          "ejemplos": [
+            "Más mentiroso no se puede",
             "Indagarán a trece represores por los niños cautivos en los campos de concentraci"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "$LIBRA: La lluvia de planteos judiciales que se viene tras el sincericidio de Mi"
           ]
         }
       }
@@ -105,11 +89,17 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "Una jubilada cordobesa sufrió un ACV en Italia y su familia busca repatriarla",
-            "ARCA devolverá una cuota del Monotributo a quienes cumplan con los pagos",
-            "Aoun denuncia una «escalada peligrosa» tras la muerte del jefe militar de Hezbol"
+            "Mbappé fue el gran ganador y Messi se quedó sin premios en los Globe Soccer Awar",
+            "Repuntaron las ventas en supermercados y shoppings, pero cayeron los mayoristas",
+            "Adecoagro busca quedarse con activos de SanCor y Arsa"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Llaryora condecoró a 60 policías por el operativo Puma Blanco"
           ]
         }
       }
@@ -120,19 +110,31 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 16,
           "ejemplos": [
-            "EE UU desvía vuelos hacia Miami y despliega aviones cisterna cerca de Cuba",
-            "Reintegro del Monotributo: cómo acceder al 100% o al 50% en marzo de 2027 y cuál",
-            "Tras derribar un presunto misil ruso en su espacio aéreo, Helsinki pide explicac"
+            "Cuestiones jurídicas sobre la Navidad",
+            "Inteligencia artificial y justicia: auditar antes de sentenciar",
+            "Córdoba remite a la Comisión Arbitral los padrones y alícuotas de Ingresos Bruto"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "La Legislatura de Córdoba estableció el receso administrativo de enero de 2027 y"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Ataque de EE UU a La Habana desata ruptura diplomática y divide reacciones inter"
           ]
         },
         "muy vieja": {
-          "cantidad": 71,
+          "cantidad": 57,
           "ejemplos": [
-            "No habrá bancos el jueves 31 de diciembre",
-            "Los argentinos tienen en el exterior más de US$450.000 millones",
-            "El retail se reinventa: cuatro cambios que transformarán la experiencia de compr"
+            "Gastos fijos e ingresos en enero de 2027: los nuevos ajustes en salud y tarifas,",
+            "Revés judicial para Economía: declaran inconstitucional la prohibición de cobrar",
+            "Tras derribar un presunto misil ruso en su espacio aéreo, Helsinki pide explicac"
           ]
         }
       }
@@ -140,14 +142,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 1,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 15,
           "ejemplos": [
-            "Rescataron más de 30 aves silvestres que eran vendidas ilegalmente en Córdoba",
-            "Estados Unidos reforzó su presencia militar cerca de Cuba en medio de la tensión",
-            "Leer en viaje"
+            "Díaz-Canel: “Cuba nunca atacará a Estados Unidos”",
+            "Choque múltiple en Circunvalación: una camioneta volcó en la zona del Tropezón",
+            "La Unión Europea pide “máxima moderación” tras el ataque de EE. UU. a Cuba"
           ]
         }
       }
@@ -167,22 +169,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 4,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 18,
           "ejemplos": [
-            "Una cordobesa sufrió un ACV en Italia y su familia pide ayuda urgente para poder",
-            "“Fue un momento aterrador”: el cordobés Leandro Bolmaro habló tras la caída que ",
-            "Cerró Terra Camiare: bajó sus persianas una de las bodegas más importantes de Có"
+            "Vacaciones 2027: viajar a Brasil puede costar hasta tres veces más que vacaciona",
+            "\"La oferta de Carlos Paz está a la altura de Brasil\": los productores anticipan ",
+            "Operativo Puma Blanco: seis meses \"invisibles\" en el monte para secuestrar casi "
           ]
         },
         "muy vieja": {
-          "cantidad": 29,
+          "cantidad": 26,
           "ejemplos": [
-            "Navidad 2026 en Córdoba: se vendió más, cayó la rentabilidad y las tarjetas de c",
-            "Cómo elegir una plataforma de póker online: seguridad, métodos de pago y condici",
-            "La informalidad laboral en el Gran Córdoba alcanzó el 47,7% y se ubicó por encim"
+            "Catterberg: “La mayoría de los gobernadores van a adelantar y reelegir”",
+            "Una falla de alta tensión provocó un corte masivo de luz en la ciudad de Córdoba",
+            "Córdoba en alerta por aumento de los cheques sin fondos: se prenden las alarmas "
           ]
         }
       }
