@@ -1,24 +1,17 @@
 {
-  "actualizado": "2026-12-29T15:31:18-03:00",
+  "actualizado": "2026-12-29T19:53:25-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
           "cantidad": 98,
           "ejemplos": [
-            "Retiro de AFP: Presentan cuarto proyecto que daría hasta 4 UIT sin necesidad de ",
-            "Precio del dólar hoy martes 29 de diciembre en México: peso mexicano busca recup",
-            "Se quedó dormido en un tren en 1989, llegó a una fábrica italiana sin querer y a"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Sandra Pettovello se reunió por primera vez con la cúpula de la CGT y acordaron ",
-            "Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cub"
+            "El Festival Internacional de Música Sacra de Bogotá arrancó su gira nacional en ",
+            "Once semanas de investigación terminaron con el arresto de un agente por la muer",
+            "Exiliados cubanos en Madrid respaldaron la intervención de Estados Unidos y pidi"
           ]
         }
       }
@@ -26,29 +19,30 @@
     {
       "medio": "La Nación",
       "leidas": 92,
-      "aceptadas": 8,
+      "aceptadas": 5,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 71,
+          "cantidad": 74,
           "ejemplos": [
-            "Alerta por la calidad del agua en Brasil: las nuevas medidas que afectan a los d",
-            "Se incendió un barco en el puerto de Punta del Este e investigan qué pasó",
-            "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Un"
+            "Alexis Mac Allister habló de su futuro y abrió un debate: qué clubes argentinos ",
+            "La tragedia de los Pomar: el auto rojo que nadie encontró, las teorías disparata",
+            "“Veíamos destellos azules cuando cerrábamos los ojos”: el recuerdo de Christina "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 8,
           "ejemplos": [
-            "Luego de 32 años, ponen en marcha el registro de empresas sancionadas por Defens",
-            "Tras 15 años prófugo, el exmilitar Carlos Malatto será juzgado en Italia por crí",
-            "Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT"
+            "El Niño: más de 860.000 hectáreas están cubiertas por agua en cuatro provincias",
+            "La Cámpora y la izquierda se manifestaron frente a la embajada de Estados Unidos",
+            "Día histórico: la exportación de maíz alcanzó un récord de 45 millones de tonela"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 2,
+          "cantidad": 5,
           "ejemplos": [
-            "Tiros y un herido en la puerta de la Uatre por una interna sindical",
-            "El diagnóstico del titular de la UIA sobre el presente de la industria: “Es el s"
+            "El juez López Biscayart dictó la inhibición general de bienes de Adorni y su muj",
+            "La Cámara Federal ordenó profundizar la investigación en la causa por el espiona",
+            "Terminal de Retiro: un canon que perdió contra la inflación y un contrato a prue"
           ]
         }
       }
@@ -93,20 +87,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 13,
           "ejemplos": [
-            "Martes con calor y lluvias en la Capital, con alerta por tormentas que vienen de",
-            "El hermano de Sergio Fittipaldi irá a juicio por presunto narcotráfico en Córdob",
-            "Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para si"
+            "Suben los trámites de Migraciones y el “pasaporte dorado” costará US$500.000",
+            "Prorrogan para 2027 el descuento adicional de hasta 25% en luz y gas",
+            "Australian Open 2027: 10 argentinos al cuadro principal y 11 disputarán la qualy"
           ]
         },
         "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Guillermo Coppola fue internado de urgencia"
+            "El Gobierno pidió en la ONU una transición democrática en Cuba y ofreció apoyo i"
           ]
         }
       }
@@ -114,7 +108,7 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 13,
+      "aceptadas": 14,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 24,
@@ -137,11 +131,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 41,
+          "cantidad": 40,
           "ejemplos": [
+            "El Indec difundirá mañana tres informes sobre el consumo",
             "EE UU desvía vuelos hacia Miami y despliega aviones cisterna cerca de Cuba",
-            "Reintegro del Monotributo: cómo acceder al 100% o al 50% en marzo de 2027 y cuál",
-            "RIGI sumó 32 proyectos en 2026 que comprometen inversiones por US$ 131.467"
+            "Reintegro del Monotributo: cómo acceder al 100% o al 50% en marzo de 2027 y cuál"
           ]
         }
       }
@@ -149,14 +143,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "Becas Deportivas 2027 en Córdoba: quiénes pueden inscribirse, qué beneficios ofr",
-            "Kudelka inició su segunda etapa en Talleres: “Mi cabeza no estaba puesta aquí, p",
-            "Robó una ambulancia en barrio Güemes, chocó contra un árbol y terminó detenido e"
+            "Crimen de Manuel en Traslasierra: se conoció la autopsia",
+            "Epec informó cuatro cortes programados de luz en Córdoba para el miércoles",
+            "Encuentran a un hombre muerto en Villa Allende Parque y secuestran plantas de ma"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -173,7 +167,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -182,14 +176,20 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 13,
+      "aceptadas": 14,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 22,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "\"El año pasado pasaron 50 mil personas, van a ser más este año\": La Calera apues",
-            "Siciliano vuelve a la Muni: la diaria del vecino y expectativa para 2027, los ej",
-            "Crimen en Córdoba: quién era el abogado que encontraron asesinado en el baúl de "
+            "Detuvieron a un policía por el asesinato del abogado Diego Britos: investigan un"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 23,
+          "ejemplos": [
+            "Sánchez Freytes vuelve a quedar al frente de la Justicia electoral en Córdoba",
+            "Shows de lunes a lunes y el regreso de la Joaqui: la gran apuesta nocturna de Ca",
+            "\"El año pasado pasaron 50 mil personas, van a ser más este año\": La Calera apues"
           ]
         },
         "otro país": {
@@ -199,11 +199,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 11,
           "ejemplos": [
+            "Una familia busca reunir US$200.000 para repatriar a una jubilada que sufrió un ",
             "Una cordobesa sufrió un ACV en Italia y su familia pide ayuda urgente para poder",
-            "“Fue un momento aterrador”: el cordobés Leandro Bolmaro habló tras la caída que ",
-            "Cerró Terra Camiare: bajó sus persianas una de las bodegas más importantes de Có"
+            "“Fue un momento aterrador”: el cordobés Leandro Bolmaro habló tras la caída que "
           ]
         }
       }
