@@ -1,48 +1,54 @@
 {
-  "actualizado": "2026-12-28T18:22:07-03:00",
+  "actualizado": "2026-12-29T15:31:18-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 3,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 97,
+          "cantidad": 98,
           "ejemplos": [
-            "¿Qué sigue para los líderes de Cuba?",
-            "El video en el que La Roca Johnson se declaró hincha de Boca Juniors: la “confus",
-            "Demócratas dicen que Rubio no presentó pruebas de amenaza de Cuba para justifica"
+            "Retiro de AFP: Presentan cuarto proyecto que daría hasta 4 UIT sin necesidad de ",
+            "Precio del dólar hoy martes 29 de diciembre en México: peso mexicano busca recup",
+            "Se quedó dormido en un tren en 1989, llegó a una fábrica italiana sin querer y a"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Sandra Pettovello se reunió por primera vez con la cúpula de la CGT y acordaron ",
+            "Aerolíneas Argentinas desvía sus vuelos a Miami para evitar el espacio aéreo cub"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 89,
+      "leidas": 92,
       "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 72,
+          "cantidad": 71,
           "ejemplos": [
-            "Un analista internacional explicó en detalle el ataque militar de Estados Unidos",
-            "Desintegración y silencio: el ataque a Cuba expone la parálisis de América Latin",
-            "Qué lugar tienen estos seis alimentos en una dieta orientada a controlar el cole"
-          ]
-        },
-        "sin ancla argentina": {
-          "cantidad": 4,
-          "ejemplos": [
-            "Semillas. El Gobierno reorganizó las oficinas de un organismo clave para el camp",
-            "Empezaron sin oficinas, con dos camionetas que debían al banco y construyeron un",
-            "La inflación de diciembre podría ser la más baja para ese mes en diez años"
+            "Alerta por la calidad del agua en Brasil: las nuevas medidas que afectan a los d",
+            "Se incendió un barco en el puerto de Punta del Este e investigan qué pasó",
+            "Estados Unidos atacó a Cuba, EN VIVO: El Consejo de Seguridad de las Naciones Un"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 11,
           "ejemplos": [
-            "Oro rojo: el tesoro que una familia cultiva en una tierra de petróleo y minería",
-            "“Graves daños”: fuerte caída de la soja en Chicago tras una advertencia de Trump",
-            "Las ventas en supermercados subieron por primera vez desde mayo, pero cerrarían "
+            "Luego de 32 años, ponen en marcha el registro de empresas sancionadas por Defens",
+            "Tras 15 años prófugo, el exmilitar Carlos Malatto será juzgado en Italia por crí",
+            "Sandra Pettovello recibió por primera vez en tres años a la cúpula de la CGT"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 2,
+          "ejemplos": [
+            "Tiros y un herido en la puerta de la Uatre por una interna sindical",
+            "El diagnóstico del titular de la UIA sobre el presente de la industria: “Es el s"
           ]
         }
       }
@@ -53,13 +59,14 @@
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Cocinar en son de paz",
             "Informe sobre cómo detener el sistema “devorador de mundos” que nos acecha"
           ]
         },
         "muy vieja": {
-          "cantidad": 8,
+          "cantidad": 7,
           "ejemplos": [
             "En defensa del Grinch: las bondades de ser un odioso en Navidad",
             "Navidad por cuenta propia",
@@ -86,20 +93,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 17,
           "ejemplos": [
-            "Mbappé fue el gran ganador y Messi se quedó sin premios en los Globe Soccer Awar",
-            "Repuntaron las ventas en supermercados y shoppings, pero cayeron los mayoristas",
-            "Adecoagro busca quedarse con activos de SanCor y Arsa"
+            "Martes con calor y lluvias en la Capital, con alerta por tormentas que vienen de",
+            "El hermano de Sergio Fittipaldi irá a juicio por presunto narcotráfico en Córdob",
+            "Lautaro Martínez: “Mi gol a Inglaterra será recordado por los argentinos para si"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
+        "otro país": {
           "cantidad": 1,
           "ejemplos": [
-            "Llaryora condecoró a 60 policías por el operativo Puma Blanco"
+            "Guillermo Coppola fue internado de urgencia"
           ]
         }
       }
@@ -107,14 +114,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 5,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 24,
           "ejemplos": [
-            "Cuestiones jurídicas sobre la Navidad",
-            "Inteligencia artificial y justicia: auditar antes de sentenciar",
-            "Córdoba remite a la Comisión Arbitral los padrones y alícuotas de Ingresos Bruto"
+            "Cobros en Córdoba: cuándo depositan los haberes de fin de año a estatales y jubi",
+            "Grupo Veneto desembarca en la ciudad de Córdoba con más de 260 nuevos departamen",
+            "Vacaciones y seguridad: crece el interés por cajas privadas para proteger los bi"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -130,11 +137,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 57,
+          "cantidad": 41,
           "ejemplos": [
-            "Gastos fijos e ingresos en enero de 2027: los nuevos ajustes en salud y tarifas,",
-            "Revés judicial para Economía: declaran inconstitucional la prohibición de cobrar",
-            "Tras derribar un presunto misil ruso en su espacio aéreo, Helsinki pide explicac"
+            "EE UU desvía vuelos hacia Miami y despliega aviones cisterna cerca de Cuba",
+            "Reintegro del Monotributo: cómo acceder al 100% o al 50% en marzo de 2027 y cuál",
+            "RIGI sumó 32 proyectos en 2026 que comprometen inversiones por US$ 131.467"
           ]
         }
       }
@@ -142,14 +149,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 15,
           "ejemplos": [
-            "Díaz-Canel: “Cuba nunca atacará a Estados Unidos”",
-            "Choque múltiple en Circunvalación: una camioneta volcó en la zona del Tropezón",
-            "La Unión Europea pide “máxima moderación” tras el ataque de EE. UU. a Cuba"
+            "Becas Deportivas 2027 en Córdoba: quiénes pueden inscribirse, qué beneficios ofr",
+            "Kudelka inició su segunda etapa en Talleres: “Mi cabeza no estaba puesta aquí, p",
+            "Robó una ambulancia en barrio Güemes, chocó contra un árbol y terminó detenido e"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Emiten una alerta por tormentas por la tarde en la zona central de la provincia "
           ]
         }
       }
@@ -160,7 +173,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -169,22 +182,28 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 6,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 18,
+          "cantidad": 22,
           "ejemplos": [
-            "Vacaciones 2027: viajar a Brasil puede costar hasta tres veces más que vacaciona",
-            "\"La oferta de Carlos Paz está a la altura de Brasil\": los productores anticipan ",
-            "Operativo Puma Blanco: seis meses \"invisibles\" en el monte para secuestrar casi "
+            "\"El año pasado pasaron 50 mil personas, van a ser más este año\": La Calera apues",
+            "Siciliano vuelve a la Muni: la diaria del vecino y expectativa para 2027, los ej",
+            "Crimen en Córdoba: quién era el abogado que encontraron asesinado en el baúl de "
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Andrés Malamud tras el ataque de Estados Unidos a Cuba: “Los objetivos son domés"
           ]
         },
         "muy vieja": {
-          "cantidad": 26,
+          "cantidad": 14,
           "ejemplos": [
-            "Catterberg: “La mayoría de los gobernadores van a adelantar y reelegir”",
-            "Una falla de alta tensión provocó un corte masivo de luz en la ciudad de Córdoba",
-            "Córdoba en alerta por aumento de los cheques sin fondos: se prenden las alarmas "
+            "Una cordobesa sufrió un ACV en Italia y su familia pide ayuda urgente para poder",
+            "“Fue un momento aterrador”: el cordobés Leandro Bolmaro habló tras la caída que ",
+            "Cerró Terra Camiare: bajó sus persianas una de las bodegas más importantes de Có"
           ]
         }
       }
