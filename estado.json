@@ -1,17 +1,31 @@
 {
-  "actualizado": "2026-12-30T07:53:33-03:00",
+  "actualizado": "2026-12-30T12:53:11-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 95,
           "ejemplos": [
-            "Jacobo Bucaram, hijo del expresidente de Ecuador Abdalá Bucaram, sería extradita",
-            "Coatepec Harinas se moviliza contra la extorsión: habitantes exigen seguridad an",
-            "Sánchez viaja a Francia para hacer una ofrenda floral en la tumba de Azaña"
+            "Beca Gertrudis Bocanegra aumentará su pago en 2027: en qué estados aplica y cómo",
+            "El papa oficia el funeral del cardenal Herranz y pide seguir el ejemplo de su di",
+            "Presuntos ladrones de carros tuvieron que encerrarse en un negocio en Bogotá: lo"
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "“Con el aparato represor, cero piedad”: el PRO se alineó con el Gobierno y avaló"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 4,
+          "ejemplos": [
+            "Verano 2027: qué documentos no pueden faltar y qué revisar antes de salir de via",
+            "Aumenta el saldo negativo de la SUBE: a cuánto sube el límite de emergencia y en",
+            "Naranja X duplica cada donación para asistir a las comunidades afectadas por las"
           ]
         }
       }
@@ -19,22 +33,34 @@
     {
       "medio": "La Nación",
       "leidas": 88,
-      "aceptadas": 5,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 80,
+          "cantidad": 72,
           "ejemplos": [
-            "Cuál es el pozo del Quini 6 para el sorteo de este miércoles 30 de diciembre",
-            "Neymar fue papá por quinta vez con Bruna Biancardi: “¡Bienvenida al mundo, hija!",
-            "Marco Rubio, sobre el fin del régimen cubano: “La oportunidad existe si ellos se"
+            "Kim Jong-un promete ampliar el arsenal nuclear de Corea del Norte tras condenar ",
+            "Alquileres: cuánto aumentarán los contratos en enero de 2027",
+            "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas "
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "El fiscal apeló la decisión de Lijo de autorizar a Piccirillo a cumplir prisión "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 3,
+          "cantidad": 6,
           "ejemplos": [
-            "“Nacieron todos juntos”: una invasión de mosquitos causa alarma en el norte de C",
-            "Es argentino y creó una startup para capacitar trabajadores que hoy usan marcas ",
-            "Cuba y la contradicción permanente"
+            "Cómo se prepara la Argentina para exportar GNL en 2027",
+            "Logro del Conicet: crearon una variedad de soja con más del 80% de vainas de cua",
+            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este "
+          ]
+        },
+        "otro país": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Los líderes de las principales empresas de IA declararán ante el Congreso de EE."
           ]
         }
       }
@@ -45,14 +71,15 @@
       "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 2,
+          "cantidad": 4,
           "ejemplos": [
-            "Cocinar en son de paz",
-            "Informe sobre cómo detener el sistema “devorador de mundos” que nos acecha"
+            "Acceso ahora: que el derecho llegue",
+            "Cómo empezar el año sin elegir la informalidad",
+            "Cocinar en son de paz"
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 5,
           "ejemplos": [
             "En defensa del Grinch: las bondades de ser un odioso en Navidad",
             "Navidad por cuenta propia",
@@ -79,21 +106,20 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 14,
+          "cantidad": 13,
           "ejemplos": [
-            "Defensa Civil recibió 598 llamados en Córdoba tras la lluvia y el granizo",
-            "Charla íntima: del niño con sarampión en la Casa Cuna al maestro que se emociona",
-            "De Navidades y Pesebres: de la tradición colonial a los museos e iglesias de Cór"
+            "Instituto asegura otra pieza de su estructura: Facundo Suárez renovó hasta 2027",
+            "Instituto busca un alero para completar el plantel: Zezular, la primera opción y",
+            "Zielinski ya marcó el camino: los seis puestos que Belgrano busca reforzar"
           ]
         },
-        "otro país": {
-          "cantidad": 2,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Baja de impuestos: socialismo, liberalismo y China",
-            "El Gobierno pidió en la ONU una transición democrática en Cuba y ofreció apoyo i"
+            "Belgrano y Tersuave renuevan su alianza para el fútbol femenino en 2027"
           ]
         }
       }
@@ -101,14 +127,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 15,
+      "aceptadas": 16,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 26,
           "ejemplos": [
+            "ANSES oficializó un aumento para las asignaciones familiares",
             "Financiamiento universitario: declaran abstracta una causa colectiva y qué vías ",
-            "Dudas sobre los recaudos ante la llegada de El Niño",
-            "El trabajo que viene: cuáles son las tendencias hacia 2032"
+            "Dudas sobre los recaudos ante la llegada de El Niño"
           ]
         },
         "otro país": {
@@ -125,11 +151,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 36,
+          "cantidad": 35,
           "ejemplos": [
+            "Trump anunció que Estados Unidos atacó Cuba y advirtió sobre una nueva ofensiva",
             "Fuerte caída real de la recaudación por multas de la Caminera",
-            "Cooperativas eléctricas, protagonistas de la electromovilidad",
-            "El Tribunal Superior avaló que EPEC sea una sociedad anónima"
+            "Cooperativas eléctricas, protagonistas de la electromovilidad"
           ]
         }
       }
@@ -137,14 +163,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 8,
+      "aceptadas": 2,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 12,
+          "cantidad": 18,
           "ejemplos": [
-            "Después de la tormenta, Córdoba continúa en alerta: cómo sigue el tiempo",
-            "La agenda de Talleres para la pretemporada: tres partidos en siete días, con fec",
-            "Temporal en Córdoba: cortes de luz, voladuras, 100 árboles caídos y anegaciones"
+            "Villa Carlos Paz: un hombre de 34 años murió mientras jugaba un partido de fútbo",
+            "El token de APROSS será obligatorio desde enero para retirar algunos medicamento",
+            "Santa Rosa de Calamuchita anticipa un gran verano: playas, gastronomía y agenda "
           ]
         }
       }
@@ -164,19 +190,20 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 15,
+      "aceptadas": 21,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
-            "Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos p",
-            "Sánchez Freytes vuelve a quedar al frente de la Justicia electoral en Córdoba",
-            "Shows de lunes a lunes y el regreso de la Joaqui: la gran apuesta nocturna de Ca"
+            "Endeudamiento: la mora bancaria escaló al 7,3% y es la más alta de la región",
+            "Ángel Carabajal renueva ‘Bien Argentino’: “Este año logramos que el espectáculo ",
+            "El conductor de la Amarok arrastrada por el Suquía: “El agua me daba arriba de l"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "La Cumbre estrenó su polideportivo y Llaryora anunció 15 viviendas sociales y ob",
             "Detuvieron a un policía por el asesinato del abogado Diego Britos: investigan un"
           ]
         },
@@ -187,11 +214,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 14,
+          "cantidad": 7,
           "ejemplos": [
-            "Yoani Sánchez dijo que hay silencio en la zona ministerial de La Habana tras el ",
-            "Tormentas fuertes en Córdoba: prevén ráfagas de hasta 90 km/h y posible caída de",
-            "Las conexiones de los cordobeses detenidos por intentar robar el auto de Rosatti"
+            "Mendiolaza renovó la calle Cárcano con una inversión de más de $600 millones",
+            "Fiesta Piemontesa de Luque 2027: grilla completa y cuánto cuesta disfrutar de la",
+            "“Fue humo para la tribuna”: Córdoba prohibió la pirotecnia hace diez años, pero "
           ]
         }
       }
