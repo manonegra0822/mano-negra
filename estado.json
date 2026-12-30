@@ -1,66 +1,66 @@
 {
-  "actualizado": "2026-12-30T12:53:11-03:00",
+  "actualizado": "2026-12-30T19:53:24-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 1,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 95,
+          "cantidad": 97,
           "ejemplos": [
-            "Beca Gertrudis Bocanegra aumentará su pago en 2027: en qué estados aplica y cómo",
-            "El papa oficia el funeral del cardenal Herranz y pide seguir el ejemplo de su di",
-            "Presuntos ladrones de carros tuvieron que encerrarse en un negocio en Bogotá: lo"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "“Con el aparato represor, cero piedad”: el PRO se alineó con el Gobierno y avaló"
+            "Mamá de Unicornio Negro denuncia que la policía cateó y cerró la casa del Brujo ",
+            "Pareja de Noroña acusa ataque por la espalda tras viralizarse video de su caída ",
+            "Rescatista de animales fue ultimada a balazos en el refugio donde cuidaba a 150 "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 1,
           "ejemplos": [
-            "Verano 2027: qué documentos no pueden faltar y qué revisar antes de salir de via",
-            "Aumenta el saldo negativo de la SUBE: a cuánto sube el límite de emergencia y en",
-            "Naranja X duplica cada donación para asistir a las comunidades afectadas por las"
+            "Cómo fue el incidente con un camión cisterna en el paso fronterizo de Misiones c"
+          ]
+        },
+        "sin ancla argentina": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Vaca Muerta: TGS obtuvo un crédito internacional de USD 1.100 millones para fina"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 88,
-      "aceptadas": 8,
+      "leidas": 89,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 72,
+          "cantidad": 64,
           "ejemplos": [
-            "Kim Jong-un promete ampliar el arsenal nuclear de Corea del Norte tras condenar ",
-            "Alquileres: cuánto aumentarán los contratos en enero de 2027",
-            "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas "
+            "Estados Unidos atacó Cuba, EN VIVO: Trump afirmó que Rubio mantiene “muy buenas ",
+            "Carlos Gutiérrez, veterinario: “Tu gato no es una copia directa de ti, pero sí a",
+            "Qué es el impactante fenómeno de la “supercelda” que golpeó a Córdoba y dejó zon"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 5,
           "ejemplos": [
-            "El fiscal apeló la decisión de Lijo de autorizar a Piccirillo a cumplir prisión "
+            "El Gobierno cerró su mejor año en el Congreso, con un 70% de leyes propias y un ",
+            "TGS consiguió un préstamo de US$1100 millones para su megaproyecto en Vaca Muert",
+            "El riesgo país trepó un 40%, mientras que el dólar subió por debajo de la inflac"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 12,
           "ejemplos": [
-            "Cómo se prepara la Argentina para exportar GNL en 2027",
-            "Logro del Conicet: crearon una variedad de soja con más del 80% de vainas de cua",
-            "Real hoy: a cuánto cotiza la moneda brasilera oficial y el precio del blue este "
+            "Polémica por la frase de un funcionario de Trump en el Escudo de las Américas: “",
+            "Bajó la morosidad bancaria de las familias: cuánto incidió la depuración de los ",
+            "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del merca"
           ]
         },
-        "otro país": {
+        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "Los líderes de las principales empresas de IA declararán ante el Congreso de EE."
+            "El texto de renuncia del concejal de LLA que fue detenido en un operativo: “Inde"
           ]
         }
       }
@@ -109,17 +109,11 @@
       "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 14,
           "ejemplos": [
-            "Instituto asegura otra pieza de su estructura: Facundo Suárez renovó hasta 2027",
-            "Instituto busca un alero para completar el plantel: Zezular, la primera opción y",
-            "Zielinski ya marcó el camino: los seis puestos que Belgrano busca reforzar"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Belgrano y Tersuave renuevan su alianza para el fútbol femenino en 2027"
+            "Córdoba cierra el 2026 con sintonía electoral y los efectos del Niño",
+            "Murió el arquero del Santos Diógenes Vinicius: descartan un choque y detuvieron ",
+            "Passalacqua reclamó ayuda a la Nación por más de 300 camiones varados en Posadas"
           ]
         }
       }
@@ -127,35 +121,28 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 16,
+      "aceptadas": 15,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 26,
+          "cantidad": 23,
           "ejemplos": [
-            "ANSES oficializó un aumento para las asignaciones familiares",
-            "Financiamiento universitario: declaran abstracta una causa colectiva y qué vías ",
-            "Dudas sobre los recaudos ante la llegada de El Niño"
+            "La SSS suspende etapas del régimen de multas y revisa el trámite por denuncias",
+            "AUH: extendieron hasta marzo el plazo para presentar la Libreta y no perder el 2",
+            "La industria volvió a retroceder en noviembre y acumula una contracción del 2% e"
           ]
         },
         "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Año 2026: evaluación de la situación internacional",
-            "Ataque de EE UU a La Habana desata ruptura diplomática y divide reacciones inter"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
           "cantidad": 1,
           "ejemplos": [
-            "La Legislatura de Córdoba estableció el receso administrativo de enero de 2027 y"
+            "Año 2026: evaluación de la situación internacional"
           ]
         },
         "muy vieja": {
-          "cantidad": 35,
+          "cantidad": 41,
           "ejemplos": [
-            "Trump anunció que Estados Unidos atacó Cuba y advirtió sobre una nueva ofensiva",
-            "Fuerte caída real de la recaudación por multas de la Caminera",
-            "Cooperativas eléctricas, protagonistas de la electromovilidad"
+            "Cuestiones jurídicas sobre la Navidad",
+            "Inteligencia artificial y justicia: auditar antes de sentenciar",
+            "La ARCA prorrogó las exenciones de Ganancias e IVA para importaciones de Mipymes"
           ]
         }
       }
@@ -163,14 +150,20 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 2,
+      "aceptadas": 4,
       "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 18,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Villa Carlos Paz: un hombre de 34 años murió mientras jugaba un partido de fútbo",
-            "El token de APROSS será obligatorio desde enero para retirar algunos medicamento",
-            "Santa Rosa de Calamuchita anticipa un gran verano: playas, gastronomía y agenda "
+            "Un simulador para ser intendente y un “Age of Empires argentino”, los juegos vir"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 15,
+          "ejemplos": [
+            "Papa León: “Es más urgente que nunca el diálogo entre Estados Unidos y Cuba\"",
+            "Córdoba: cómo funcionarán los servicios durante fin de año y 1º de enero",
+            "Por el temporal se le derrumbó el techo de la casa y necesita de la solidaridad "
           ]
         }
       }
@@ -190,14 +183,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 21,
+      "aceptadas": 20,
       "descartadas": {
         "titular sin tema de política/economía": {
           "cantidad": 19,
           "ejemplos": [
-            "Endeudamiento: la mora bancaria escaló al 7,3% y es la más alta de la región",
-            "Ángel Carabajal renueva ‘Bien Argentino’: “Este año logramos que el espectáculo ",
-            "El conductor de la Amarok arrastrada por el Suquía: “El agua me daba arriba de l"
+            "Aborto legal en Córdoba: 9.341 prácticas en un año y sin el respaldo de Nación",
+            "Detienen al presunto instigador del crimen de Gabriela Pérez en 2023 en el almue",
+            "Crimen del abogado Diego Britos: detuvieron e imputaron a un policía por el homi"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -214,11 +207,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 8,
           "ejemplos": [
-            "Mendiolaza renovó la calle Cárcano con una inversión de más de $600 millones",
-            "Fiesta Piemontesa de Luque 2027: grilla completa y cuánto cuesta disfrutar de la",
-            "“Fue humo para la tribuna”: Córdoba prohibió la pirotecnia hace diez años, pero "
+            "Vacaciones 2027: viajar a Brasil puede costar hasta tres veces más que vacaciona",
+            "\"La oferta de Carlos Paz está a la altura de Brasil\": los productores anticipan ",
+            "Passerini reconfigura el gabinete: Llaryora pone a Siciliano y la UCR habla de \""
           ]
         }
       }
