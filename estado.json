@@ -1,59 +1,55 @@
 {
-  "actualizado": "2026-12-31T07:53:27-03:00",
+  "actualizado": "2026-12-31T12:53:28-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 0,
+      "aceptadas": 2,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 96,
           "ejemplos": [
-            "Las ONG ecologistas temen riesgos de desregulación, alargamiento nuclear y despr",
-            "La ultraderecha portuguesa propone blindar en la Constitución la jubilación a lo",
-            "Frente Amplio llama \"cobarde\" a Feijóo ante el ataque de Trump a Cuba: \"No ha si"
+            "México reduce a minutos el tiempo de espera para recibir pagos del extranjero: l",
+            "Mirar el año que se va sin que eso se convierta en una carga",
+            "2027 arranca con lluvia, nieve y viento en el norte y poco nuboso en el resto de"
           ]
         },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
+        "sin ancla argentina": {
+          "cantidad": 2,
           "ejemplos": [
-            "Francisco Paoltroni denunció a Insfrán por presunta violación sistemática de los"
+            "Aguinaldos impagos y 1.500 empleos en riesgo: se agravó la crisis de una históri",
+            "Una reconocida marca de ropa despidió 40 empleados y adeuda indemnizaciones, sue"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 91,
-      "aceptadas": 3,
+      "leidas": 94,
+      "aceptadas": 6,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 80,
+          "cantidad": 78,
           "ejemplos": [
-            "Hay alerta amarilla por tormentas y vientos fuertes para este jueves 31 de dicie",
-            "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de di",
-            "La reforma de una antigua casa derivó en un diseño en L, con el jardín y la pile"
-          ]
-        },
-        "otro país": {
-          "cantidad": 2,
-          "ejemplos": [
-            "Carne: la caída en la disponibilidad de ganado podría limitar el crecimiento de ",
-            "El gobernador de Misiones pidió ayuda a Nación ante las demoras de 72 horas en e"
+            "Murió Peter Walker, el primer hombre Marlboro",
+            "¿Es feriado hoy, jueves 31 de diciembre, en la Argentina?",
+            "Franco Colapinto hizo un balance de su temporada en la Fórmula 1: el error que m"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 6,
           "ejemplos": [
-            "Viral: Cómo es Trapitos, el juego para estacionar en la calle",
-            "De un peluche a un negocio tecnológico: la startup que usa inteligencia artifici",
-            "Tenía 100 años: murió Haydée Carrique de Capelle, una mujer ligada a los orígene"
+            "“Nuestro cliente no tiene rentabilidad”: la maquinaria agrícola cierra un año di",
+            "Tomar un avión en la Argentina: cuáles son las nuevas opciones, según adónde vay",
+            "Aerolíneas Argentinas volvió a registrar pérdidas en el tercer trimestre del año"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
+        "sin ancla argentina": {
+          "cantidad": 4,
           "ejemplos": [
-            "El senador formoseño Francisco Paoltroni denunció a Gildo Insfrán por “crímenes "
+            "Impuestos, multas y transporte: lo que cambia en la economía a partir de mañana",
+            "US$30.011 millones: pese a un diciembre histórico para la exportación, las cerea",
+            "Transporte, prepagas y tarifas: los aumentos que llegan en enero"
           ]
         }
       }
@@ -99,20 +95,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 3,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 17,
           "ejemplos": [
-            "Haití, entre la crisis y la intervención de Bukele",
-            "Tapa 31-12-26",
-            "Viñeta de Jericles – 31-12-26"
-          ]
-        },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "El acuerdo comercial del país con Estados Unidos se complica en el Senado"
+            "Tres tragos Año Nuevo y otras recomendaciones de un «viejo sabio» de Córdoba",
+            "Cómo transferir un auto o una moto 100% online, paso a paso",
+            "Fin de la casa de catálogo: peso, verdad y refugio"
           ]
         }
       }
@@ -120,14 +110,14 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 12,
+      "aceptadas": 13,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
+            "La mitad de las industrias de Córdoba cierran el año en negativo y con expectati",
             "La SSS suspende etapas del régimen de multas y revisa el trámite por denuncias",
-            "AUH: extendieron hasta marzo el plazo para presentar la Libreta y no perder el 2",
-            "La industria volvió a retroceder en noviembre y acumula una contracción del 2% e"
+            "AUH: extendieron hasta marzo el plazo para presentar la Libreta y no perder el 2"
           ]
         },
         "otro país": {
@@ -139,9 +129,9 @@
         "muy vieja": {
           "cantidad": 51,
           "ejemplos": [
-            "Comercio y Justicia lanza un 2×1 en cursos de verano con destacados referentes d",
-            "Un frente inesperado: ahora Llaryora mira atentamente la situación en Cuba",
-            "Tecnología, empleo y bienestar: UNC ofrecerá 40 cursos virtuales gratuitos desde"
+            "Grupo Veneto desembarca en la ciudad de Córdoba con más de 260 nuevos departamen",
+            "Vacaciones y seguridad: crece el interés por cajas privadas para proteger los bi",
+            "El Gobierno autorizó la recontratación de empleados públicos"
           ]
         }
       }
@@ -149,20 +139,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 6,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 13,
+          "cantidad": 15,
           "ejemplos": [
-            "Talleres y Boca: qué cambia tras la última decisión judicial por el caso Cristia",
-            "Choque fatal en Córdoba: murieron dos personas tras la colisión entre un camión ",
-            "El tiempo: anticipan mucho sol para un ameno cambio de año en Córdoba"
-          ]
-        },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Un simulador para ser intendente y un “Age of Empires argentino”, los juegos vir"
+            "Superceldas y megatormentas en Córdoba: qué son, cómo se forman y por qué las si",
+            "Crimen de Gabriela Pérez en Córdoba: arrestan al acusado de ordenar el ataque",
+            "A los 78 años se animó a escribir su primer libro: la historia de María Angélica"
           ]
         }
       }
@@ -173,7 +157,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
+      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
     },
     {
       "medio": "Cadena 3",
@@ -182,14 +166,14 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 20,
+      "aceptadas": 17,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 20,
+          "cantidad": 21,
           "ejemplos": [
-            "Clima en Córdoba: cómo estará el tiempo el 31 de diciembre y el 1° de enero",
-            "Córdoba: cuáles serán los servicios en Año Nuevo",
-            "Aborto legal en Córdoba: 9.341 prácticas en un año y sin el respaldo de Nación"
+            "Nuevo detenido por el hackeo de cuentas en la UNC: habría intentado ingresar a 6",
+            "Escándalo en concurso judicial: una empleada fue cesanteada y otras dos fueron s",
+            "Las Higueras se conectará a la red cloacal de Río Cuarto y barrio Universidad se"
           ]
         },
         "deportes/policiales/clima/espectáculos": {
@@ -199,18 +183,12 @@
             "Detuvieron a un policía por el asesinato del abogado Diego Britos: investigan un"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Andrés Malamud tras el ataque de Estados Unidos a Cuba: “Los objetivos son domés"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 7,
+          "cantidad": 10,
           "ejemplos": [
-            "Chubut: La Libertad Avanza cerró un acuerdo con Ignacio Torres",
-            "Córdoba: hallaron a un abogado ejecutado en el baúl de un Audi",
-            "Vacaciones 2027: viajar a Brasil puede costar hasta tres veces más que vacaciona"
+            "\"A la gente le va mal porque trabaja pocas horas\": Bugliotti sobre la economía a",
+            "Hackeo de mails: Fracasó el intento de los abogados de Martín Hevia para que el ",
+            "Andrés Malamud tras el ataque de Estados Unidos a Cuba: “Los objetivos son domés"
           ]
         }
       }
