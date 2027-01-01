@@ -1,5 +1,5 @@
 {
-  "actualizado": "2027-01-01T07:53:26-03:00",
+  "actualizado": "2027-01-01T12:53:15-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,44 +7,41 @@
       "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 100,
           "ejemplos": [
-            "Ángela Aguilar y Nodal reciben 2027 entre fuegos artificiales y con un recuento ",
-            "Muere Louie Pérez, fundador de Los Lobos, a los 73 años, en vísperas de Año Nuev",
-            "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban c"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Las 8 cosas que conviene revisarle al auto antes de emprender un viaje largo en "
+            "Zara Larsson negó ser la mujer del video viral de una pelea callejera",
+            "Jorge Muñoz asumió la alcaldía de Miraflores a medianoche y anunció obras, segur",
+            "Adolescente de 16 años quedó herido en explosión en taller de pirotecnia clandes"
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 81,
-      "aceptadas": 8,
+      "leidas": 82,
+      "aceptadas": 14,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 71,
+          "cantidad": 63,
           "ejemplos": [
-            "Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en ",
-            "Año nuevo: cómo aprovecharlo al máximo, según la numerología",
-            "Gaby Piccoli, escritora y activista cuántica: \" La desaceleración consciente es "
+            "El sugestivo mensaje de la mamá de Tini en Año Nuevo: “A este año no le faltó na",
+            "Nuevo aumento de transporte público en el AMBA de enero 2027: cuánto sale viajar",
+            "Un hombre murió tras caer de un murallón en Mar del Plata"
           ]
         },
         "sin ancla argentina": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "Los aumentos establecidos para enero del 2027: qué servicios actualizan su valor",
             "Impuestos, multas y transporte: lo que cambia en la economía a partir de hoy"
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 3,
           "ejemplos": [
-            "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra"
+            "Calendario de Anses de enero 2027: cuándo cobran jubilados, pensionados y benefi",
+            "Tiene 28 años, era budista, pero decidió crear el “ChatGPT de los católicos”",
+            "De la abogacía a buscar agua: el hombre que sigue las señales de una cinta de ac"
           ]
         }
       }
@@ -52,10 +49,10 @@
     {
       "medio": "La tinta",
       "leidas": 10,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 4,
+          "cantidad": 3,
           "ejemplos": [
             "Acceso ahora: que el derecho llegue",
             "Cómo empezar el año sin elegir la informalidad",
@@ -63,11 +60,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 5,
+          "cantidad": 7,
           "ejemplos": [
-            "En defensa del Grinch: las bondades de ser un odioso en Navidad",
-            "Navidad por cuenta propia",
-            "El libro del año: «Carne de cañón»"
+            "Informe sobre cómo detener el sistema “devorador de mundos” que nos acecha",
+            "La crisis ambiental que profundizó Milei en 2026: las fuerzas del infierno subie",
+            "En defensa del Grinch: las bondades de ser un odioso en Navidad"
           ]
         }
       }
@@ -93,11 +90,17 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 14,
           "ejemplos": [
-            "El arranque de la United Cup, NBA en año nuevo y partidazos en Europa",
-            "Tres tragos para Año Nuevo y otras recomendaciones de un «viejo sabio» de Córdob",
-            "Adorni pidió autorización para vender un departamento pese a la inhibición de su"
+            "Crimen de Gabriela Pérez: imputaron al presunto instigador",
+            "Los Critics Choice Awards abren la temporada de premios",
+            "Cómo sigue el cronograma de pago a los estatales de Córdoba"
+          ]
+        },
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Calor en Córdoba, en el primer día de 2027: cuándo cambiaría el tiempo"
           ]
         }
       }
@@ -105,10 +108,10 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 7,
+      "aceptadas": 6,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 5,
+          "cantidad": 4,
           "ejemplos": [
             "La mitad de las industrias de Córdoba cierran el año en negativo y con expectati",
             "La SSS suspende etapas del régimen de multas y revisa el trámite por denuncias",
@@ -116,11 +119,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 68,
+          "cantidad": 70,
           "ejemplos": [
-            "Financiamiento universitario: declaran abstracta una causa colectiva y qué vías ",
-            "La Cámara Federal excluyó a 48 postulantes a peritos por no tener la matrícula a",
-            "Asignaciones familiares en enero 2027: la Anses aplica un aumento del 1,52% y fi"
+            "Cuatro distritos mantendrán las PASO en 2027 tras la suspensión de las internas ",
+            "ANSES oficializó un aumento para las asignaciones familiares",
+            "Financiamiento universitario: declaran abstracta una causa colectiva y qué vías "
           ]
         }
       }
@@ -128,14 +131,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 9,
+      "aceptadas": 8,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 11,
+          "cantidad": 12,
           "ejemplos": [
-            "Choque entre una camioneta y un colectivo interurbano en Carlos Paz: dos heridos",
-            "Córdoba: las autoridades judiciales que cumplirán funciones durante el receso de",
-            "Córdoba: cómo funcionan los servicios durante el 1º de enero"
+            "Denuncian golpiza a un joven en un boliche de Despeñaderos: un patovica le fract",
+            "Año nuevo fatal en Córdoba: chocaron dos motos, murió un joven y tres resultaron",
+            "¡Llegó con el brindis! Delfina, la primera bebé de 2027 en la Argentina"
           ]
         }
       }
@@ -155,28 +158,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 11,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 17,
+          "cantidad": 13,
           "ejemplos": [
             "Córdoba incorporará el trabajo comunitario como alternativa para pagar multas de",
             "De \"Tierra de Festivales\" a \"Ciudad de Shows\": la apuesta de Córdoba para crecer",
             "Nuevo detenido por el hackeo de cuentas en la UNC: habría intentado ingresar a 6"
           ]
         },
-        "deportes/policiales/clima/espectáculos": {
-          "cantidad": 1,
-          "ejemplos": [
-            "La Cumbre estrenó su polideportivo y Llaryora anunció 15 viviendas sociales y ob"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 21,
+          "cantidad": 33,
           "ejemplos": [
-            "El dólar en Córdoba: a cuánto cotiza este miércoles 30 de diciembre",
-            "Clima en Córdoba: tras el temporal, rige una alerta por ráfagas de hasta 75 km/h",
-            "Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos p"
+            "La tormenta en Córdoba desató una batalla en redes: grieta por obra pública, rec",
+            "\"Es un problema de salud pública de dimensión epidémica\": el reclamo para reglam",
+            "Endeudamiento: la mora bancaria escaló al 7,3% y es la más alta de la región"
           ]
         }
       }
