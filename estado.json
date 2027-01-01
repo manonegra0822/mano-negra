@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-31T19:53:30-03:00",
+  "actualizado": "2027-01-01T07:53:26-03:00",
   "medios": [
     {
       "medio": "Infobae",
@@ -7,40 +7,44 @@
       "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 100,
+          "cantidad": 99,
           "ejemplos": [
-            "Zhengzhou, ciudad de oportunidades abierta al mundo: de ciudad del interior de C",
-            "Patricia Cerezo, espectacular de rojo, confía en su amiga Paloma Cuevas en su de",
-            "Vinculan a proceso a Yosmi Mariano “N”, el exnovio de Livia Brito acusado de rob"
+            "Ángela Aguilar y Nodal reciben 2027 entre fuegos artificiales y con un recuento ",
+            "Muere Louie Pérez, fundador de Los Lobos, a los 73 años, en vísperas de Año Nuev",
+            "Sobornos en efectivo y etiquetas despegadas con secador de pelo: así desviaban c"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Las 8 cosas que conviene revisarle al auto antes de emprender un viaje largo en "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 80,
-      "aceptadas": 7,
+      "leidas": 81,
+      "aceptadas": 8,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 67,
+          "cantidad": 71,
           "ejemplos": [
-            "Estados Unidos atacó Cuba, EN VIVO: Díaz-Canel llamó a un diálogo “respetuoso, s",
-            "Año Nuevo 2027, EN VIVO: los festejos en la Argentina y en el mundo del 31 de di",
-            "Tragedia en Guaminí: un padre, su hijo y un hombre de 75 años murieron tras un c"
-          ]
-        },
-        "titular sin tema de política/economía": {
-          "cantidad": 5,
-          "ejemplos": [
-            "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra",
-            "Federico Pinedo renunció como sherpa en el G-20",
-            "Tenía 89 años: murió el ingeniero agrónomo que fue uno de los pioneros del merca"
+            "Pinamar recibió el Año Nuevo con cenas privadas, fiestas y miles de personas en ",
+            "Año nuevo: cómo aprovecharlo al máximo, según la numerología",
+            "Gaby Piccoli, escritora y activista cuántica: \" La desaceleración consciente es "
           ]
         },
         "sin ancla argentina": {
           "cantidad": 1,
           "ejemplos": [
-            "La fiscal del caso Adorni quiere que lo indaguen por presunta evasión"
+            "Impuestos, multas y transporte: lo que cambia en la economía a partir de hoy"
+          ]
+        },
+        "titular sin tema de política/economía": {
+          "cantidad": 1,
+          "ejemplos": [
+            "Confirman que una empresa de Tofoni no puede ser querellante en una causa contra"
           ]
         }
       }
@@ -86,14 +90,14 @@
     {
       "medio": "Hoy Día Córdoba",
       "leidas": 20,
-      "aceptadas": 4,
+      "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 16,
+          "cantidad": 15,
           "ejemplos": [
-            "Adorni pidió autorización para vender un departamento pese a la inhibición de su",
-            "Rituales y cábalas de Año Nuevo para recibir el 2027",
-            "Detienen a otro estudiante por robar fotos íntimas de alumnas de la UNC"
+            "El arranque de la United Cup, NBA en año nuevo y partidazos en Europa",
+            "Tres tragos para Año Nuevo y otras recomendaciones de un «viejo sabio» de Córdob",
+            "Adorni pidió autorización para vender un departamento pese a la inhibición de su"
           ]
         }
       }
@@ -101,28 +105,22 @@
     {
       "medio": "Comercio y Justicia",
       "leidas": 80,
-      "aceptadas": 9,
+      "aceptadas": 7,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 5,
           "ejemplos": [
             "La mitad de las industrias de Córdoba cierran el año en negativo y con expectati",
             "La SSS suspende etapas del régimen de multas y revisa el trámite por denuncias",
             "AUH: extendieron hasta marzo el plazo para presentar la Libreta y no perder el 2"
           ]
         },
-        "otro país": {
-          "cantidad": 1,
-          "ejemplos": [
-            "Año 2026: evaluación de la situación internacional"
-          ]
-        },
         "muy vieja": {
-          "cantidad": 55,
+          "cantidad": 68,
           "ejemplos": [
-            "El Gobierno endureció los controles para ingresar al Estado y fijó veto de cinco",
-            "El Tribunal de Cuentas de Córdoba adhirió al asueto del 31 y fijó receso en ener",
-            "Medicamentos del PAMI: desde enero regirá la validación digital y piden DNI de q"
+            "Financiamiento universitario: declaran abstracta una causa colectiva y qué vías ",
+            "La Cámara Federal excluyó a 48 postulantes a peritos por no tener la matrícula a",
+            "Asignaciones familiares en enero 2027: la Anses aplica un aumento del 1,52% y fi"
           ]
         }
       }
@@ -130,14 +128,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 10,
+      "aceptadas": 9,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 10,
+          "cantidad": 11,
           "ejemplos": [
             "Choque entre una camioneta y un colectivo interurbano en Carlos Paz: dos heridos",
             "Córdoba: las autoridades judiciales que cumplirán funciones durante el receso de",
-            "Crimen de Diego Britos: la querella dice que Arrieta es el autor material del ho"
+            "Córdoba: cómo funcionan los servicios durante el 1º de enero"
           ]
         }
       }
@@ -157,10 +155,10 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 14,
+      "aceptadas": 11,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 19,
+          "cantidad": 17,
           "ejemplos": [
             "Córdoba incorporará el trabajo comunitario como alternativa para pagar multas de",
             "De \"Tierra de Festivales\" a \"Ciudad de Shows\": la apuesta de Córdoba para crecer",
@@ -174,11 +172,11 @@
           ]
         },
         "muy vieja": {
-          "cantidad": 16,
+          "cantidad": 21,
           "ejemplos": [
-            "Detuvieron a un policía por el asesinato del abogado Diego Britos: investigan un",
-            "Sánchez Freytes vuelve a quedar al frente de la Justicia electoral en Córdoba",
-            "Tras la baja de la inflación, midieron a Milei contra Kicillof y Massa"
+            "El dólar en Córdoba: a cuánto cotiza este miércoles 30 de diciembre",
+            "Clima en Córdoba: tras el temporal, rige una alerta por ráfagas de hasta 75 km/h",
+            "Fuerte temporal en Córdoba: calles anegadas, árboles caídos y graves destrozos p"
           ]
         }
       }
