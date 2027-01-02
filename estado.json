@@ -1,74 +1,53 @@
 {
-  "actualizado": "2027-01-01T19:53:34-03:00",
+  "actualizado": "2027-01-02T07:53:23-03:00",
   "medios": [
     {
       "medio": "Infobae",
       "leidas": 100,
-      "aceptadas": 1,
+      "aceptadas": 0,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 99,
+          "cantidad": 100,
           "ejemplos": [
-            "EN VIVO | Seguridad, crimen y narcotráfico en México hoy 1 de enero: El Güero Ra",
-            "Nuevo gobernador de Lambayeque juró en silla de ruedas y con oxígeno tras ser ho",
-            "Los mejores trucos para no dejar el gimnasio en este 2027 y cumplir con tus prop"
+            "Al menos 58 muertos, entre ellos nueve menores, en ataques de EEUU e Israel cont",
+            "Ministro de Defensa israelí promete actuar con \"prudencia\" en la guerra contra I",
+            "Israel cierra todos los lugares de culto de la Ciudad Vieja de Jerusalén por la "
           ]
         }
       }
     },
     {
       "medio": "La Nación",
-      "leidas": 79,
-      "aceptadas": 8,
+      "leidas": 83,
+      "aceptadas": 7,
       "descartadas": {
         "sección no permitida": {
-          "cantidad": 61,
+          "cantidad": 66,
           "ejemplos": [
-            "Informan sobre explosiones en tres ciudades de Irán, en pkena tensión con Estado",
-            "Estados Unidos atacó Cuba, EN VIVO: La Habana reconoció que fabricaba drones “de",
-            "Aumenta el Seguro Social en Texas: cuánto cobrará un jubilado a partir del 1° de"
+            "Playa Chic, el nuevo balneario con aguas frescas y transparentes en el corazón s",
+            "EE.UU. e Israel lanzaron una feroz ofensiva conjunta contra Irán",
+            "El mensaje del primer ministro de Israel, Gadi Eisenkot, tras la nueva ofensiva "
           ]
         },
         "titular sin tema de política/economía": {
-          "cantidad": 6,
+          "cantidad": 9,
           "ejemplos": [
-            "Con una maniobra en el cierre del año, la AFA buscó debilitar la acusación en un",
-            "Quirno y Carlos Bianco se cruzaron en redes por los drones cubanos: “¿Usted lee ",
-            "Unos 58 conductores dieron positivo de alcoholemia durante los festejos de Año N"
+            "El regreso del whisky y los cigarrillos",
+            "Cómo conviene pagar en Brasil y qué opciones evitar",
+            "“El Niño potente”: prever la logística de la cosecha en lotes con riesgo de exce"
           ]
         },
-        "sin ancla argentina": {
-          "cantidad": 4,
+        "deportes/policiales/clima/espectáculos": {
+          "cantidad": 1,
           "ejemplos": [
-            "Aumentos en las dietas: los senadores nacionales cobrarán este mes más de $13 mi",
-            "Los bancos esperan ruido político, tensión con el dólar y más ciberataques",
-            "Las elecciones, el evento de 2027 para los mercados: por qué preocupa el bolsill"
+            "Mercado convulsionado: cuando los precios están en manos de distintos factores e"
           ]
         }
       }
     },
     {
       "medio": "La tinta",
-      "leidas": 10,
-      "aceptadas": 0,
-      "descartadas": {
-        "titular sin tema de política/economía": {
-          "cantidad": 3,
-          "ejemplos": [
-            "Acceso ahora: que el derecho llegue",
-            "Cómo empezar el año sin elegir la informalidad",
-            "Cocinar en son de paz"
-          ]
-        },
-        "muy vieja": {
-          "cantidad": 7,
-          "ejemplos": [
-            "Informe sobre cómo detener el sistema “devorador de mundos” que nos acecha",
-            "La crisis ambiental que profundizó Milei en 2026: las fuerzas del infierno subie",
-            "En defensa del Grinch: las bondades de ser un odioso en Navidad"
-          ]
-        }
-      }
+      "error": "no se pudo leer el feed (HTTP Error 503: Service Unavailable)"
     },
     {
       "medio": "Página/12",
@@ -112,17 +91,18 @@
       "aceptadas": 5,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 1,
+          "cantidad": 2,
           "ejemplos": [
+            "EEUU e Israel lanzaron un fuerte ataque contra Irán y volvió la tensión en Medio",
             "La mitad de las industrias de Córdoba cierran el año en negativo y con expectati"
           ]
         },
         "muy vieja": {
-          "cantidad": 74,
+          "cantidad": 73,
           "ejemplos": [
-            "Rechazaron el amparo de Magistrados por la equiparación salarial",
-            "La SSS suspende etapas del régimen de multas y revisa el trámite por denuncias",
-            "AUH: extendieron hasta marzo el plazo para presentar la Libreta y no perder el 2"
+            "El TSJ de Córdoba actualiza el arancel por cédulas de notificación de la Justici",
+            "Movilidad previsional de enero 2027: la Anses publica los nuevos montos de jubil",
+            "Rechazaron el amparo de Magistrados por la equiparación salarial"
           ]
         }
       }
@@ -130,14 +110,14 @@
     {
       "medio": "Cba24n",
       "leidas": 20,
-      "aceptadas": 5,
+      "aceptadas": 4,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 15,
+          "cantidad": 16,
           "ejemplos": [
-            "Córdoba invita a tres fiestas con entrada gratuita para este fin de semana",
-            "El Festival de Jesús María agotó entradas para una de sus noches: el comunicado",
-            "“10 Horas x Formosa”: jornada solidaria con el apoyo de Ricardo Darín, Los Calig"
+            "Ricardo Iorio tiene su monumento: inauguraron una escultura de 11 metros en las ",
+            "SL Teatro presenta una variada programación de verano con nueve espectáculos",
+            "Córdoba invita a tres fiestas con entrada gratuita para este fin de semana"
           ]
         }
       }
@@ -148,7 +128,7 @@
     },
     {
       "medio": "Punto a Punto",
-      "error": "no se pudo leer el feed (HTTP Error 415: Unsupported Media Type)"
+      "error": "no se pudo leer el feed (not well-formed (invalid token): line 1, column 2513)"
     },
     {
       "medio": "Cadena 3",
@@ -157,22 +137,22 @@
     {
       "medio": "Perfil",
       "leidas": 50,
-      "aceptadas": 2,
+      "aceptadas": 1,
       "descartadas": {
         "titular sin tema de política/economía": {
-          "cantidad": 8,
+          "cantidad": 7,
           "ejemplos": [
+            "Miguel Ángel Rodríguez apuesta a la comedia en Carlos Paz: “Son tiempos cuando e",
             "Córdoba incorporará el trabajo comunitario como alternativa para pagar multas de",
-            "De \"Tierra de Festivales\" a \"Ciudad de Shows\": la apuesta de Córdoba para crecer",
-            "Nuevo detenido por el hackeo de cuentas en la UNC: habría intentado ingresar a 6"
+            "De \"Tierra de Festivales\" a \"Ciudad de Shows\": la apuesta de Córdoba para crecer"
           ]
         },
         "muy vieja": {
-          "cantidad": 40,
+          "cantidad": 42,
           "ejemplos": [
-            "Aborto legal en Córdoba: 9.341 prácticas en un año y sin el respaldo de Nación",
-            "Detienen al presunto instigador del crimen de Gabriela Pérez en 2023 en el almue",
-            "Córdoba actualiza las tarifas de la ITV: cuánto pagarán los automovilistas desde"
+            "Córdoba: cuáles serán los servicios en Año Nuevo",
+            "Luis Juez blanqueó la propuesta de LLA a De Loredo: ser el vice de Bornoroni par",
+            "Aborto legal en Córdoba: 9.341 prácticas en un año y sin el respaldo de Nación"
           ]
         }
       }
